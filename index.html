@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>VVM Class 9 Virtual Science Laboratory</title>
+<title>VVM Science Laboratory — Class 9 &amp; Class 10</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -21,6 +21,7 @@
     --u1: #0f766e; --u1-soft: #e6f5f3; --u1-mid: #99f6e4;
     --u2: #15803d; --u2-soft: #e8f6ec; --u2-mid: #86efac;
     --u3: #1d4ed8; --u3-soft: #ebf1fe; --u3-mid: #93c5fd;
+    --u4: #7c3aed; --u4-soft: #f3eefe; --u4-mid: #c4b5fd;
 
     --green: #16a34a; --green-soft: #dcfce7;
     --amber: #b45309; --amber-soft: #fef3c7;
@@ -59,16 +60,17 @@
   /* ---------- Top App Shell ---------- */
   .topbar {
     position: sticky; top: 0; z-index: 40;
-    background: rgba(255, 255, 255, 0.9);
+    background: rgba(255, 255, 255, 0.92);
     backdrop-filter: blur(14px);
     border-bottom: 1px solid var(--border);
-    padding: 0 28px;
-    height: 70px;
-    display: flex; align-items: center; justify-content: space-between; gap: 18px;
+    padding: 0 24px;
+    min-height: 70px;
+    display: flex; align-items: center; justify-content: space-between; gap: 14px;
+    overflow-x: auto;
   }
   .brand {
-    display: flex; align-items: center; gap: 13px;
-    cursor: pointer; user-select: none;
+    display: flex; align-items: center; gap: 12px;
+    cursor: pointer; user-select: none; flex-shrink: 0; white-space: nowrap;
   }
   .brand-mark {
     width: 42px; height: 42px; border-radius: 13px;
@@ -83,9 +85,9 @@
   .brand-text span {
     display: block; font-size: 12px; color: var(--ink-muted); font-family: var(--font-mono); letter-spacing: 0.04em; text-transform: uppercase;
   }
-  .topbar-right { display: flex; align-items: center; gap: 12px; }
+  .topbar-right { display: flex; align-items: center; gap: 10px; flex-shrink: 0; white-space: nowrap; }
   .pill {
-    display: inline-flex; align-items: center; gap: 7px;
+    display: inline-flex; align-items: center; gap: 7px; white-space: nowrap; flex-shrink: 0;
     padding: 7px 14px; border-radius: 999px;
     font-size: 13.5px; font-weight: 600;
     background: var(--surface-soft); border: 1px solid var(--border); color: var(--ink-soft);
@@ -93,7 +95,7 @@
   }
   .pill.done { background: var(--green-soft); color: #166534; border-color: #bbf7d0; }
   .btn-icon {
-    height: 40px; padding: 0 14px; border-radius: 11px;
+    height: 40px; padding: 0 14px; border-radius: 11px; white-space: nowrap; flex-shrink: 0;
     border: 1px solid var(--border); background: #fff; color: var(--ink);
     cursor: pointer; font-weight: 600; font-size: 14px;
     display: inline-flex; align-items: center; gap: 7px;
@@ -142,6 +144,164 @@
   .tab.active.t1 { background: var(--u1); border-color: var(--u1); }
   .tab.active.t2 { background: var(--u2); border-color: var(--u2); }
   .tab.active.t3 { background: var(--u3); border-color: var(--u3); }
+  .tab.active.t4 { background: var(--u4); border-color: var(--u4); }
+
+  /* ---------- Entry Splash Animation ---------- */
+  .splash {
+    position: fixed; inset: 0; z-index: 200;
+    background: radial-gradient(circle at 30% 25%, #0f3a47 0%, #0d1b2a 55%, #070d16 100%);
+    color: #f8fafc;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    padding: 32px; text-align: center;
+    transition: opacity 0.65s cubic-bezier(.22,1,.36,1), visibility 0.65s;
+  }
+  .splash.gone { opacity: 0; visibility: hidden; pointer-events: none; }
+  .orbit-wrap {
+    position: relative; width: 170px; height: 170px; margin-bottom: 30px;
+    display: grid; place-items: center;
+  }
+  .orbit {
+    position: absolute; inset: 0; border-radius: 50%;
+    border: 2px solid rgba(125, 211, 252, 0.35);
+    animation: spinOrbit 5.5s linear infinite;
+  }
+  .orbit.o2 {
+    inset: 14px; border-color: rgba(110, 231, 183, 0.45);
+    transform: rotateX(62deg) rotateY(22deg);
+    animation: spinOrbit2 4.2s linear infinite reverse;
+  }
+  .orbit.o3 {
+    inset: 26px; border-color: rgba(196, 181, 253, 0.5);
+    animation: spinOrbit3 3.4s linear infinite;
+  }
+  .orbit-dot {
+    position: absolute; top: -6px; left: 50%; transform: translateX(-50%);
+    width: 12px; height: 12px; border-radius: 50%;
+    background: #38bdf8; box-shadow: 0 0 18px #38bdf8;
+  }
+  .orbit.o2 .orbit-dot { background: #4ade80; box-shadow: 0 0 18px #4ade80; }
+  .orbit.o3 .orbit-dot { background: #c084fc; box-shadow: 0 0 18px #c084fc; }
+  .orbit-core {
+    width: 68px; height: 68px; border-radius: 22px;
+    background: linear-gradient(135deg, #0f766e, #1d4ed8, #7c3aed);
+    display: grid; place-items: center;
+    font-family: var(--font-display); font-size: 28px; font-weight: 700; color: #fff;
+    box-shadow: 0 0 42px rgba(56, 189, 248, 0.42);
+    animation: corePulse 2.1s ease-in-out infinite;
+  }
+  @keyframes spinOrbit { to { transform: rotate(360deg); } }
+  @keyframes spinOrbit2 { from { transform: rotate(0deg) scaleX(0.72); } to { transform: rotate(360deg) scaleX(0.72); } }
+  @keyframes spinOrbit3 { from { transform: rotate(0deg) scaleY(0.62); } to { transform: rotate(360deg) scaleY(0.62); } }
+  @keyframes corePulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.09); } }
+  .splash h1 {
+    font-family: var(--font-display); font-size: clamp(38px, 5vw, 64px);
+    margin: 0 0 10px; letter-spacing: -0.025em;
+    background: linear-gradient(90deg, #e0f2fe, #bbf7d0, #e9d5ff);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+    animation: fadeRise 0.8s cubic-bezier(.22,1,.36,1) both;
+  }
+  .splash p {
+    font-size: 19px; color: #cbd5e1; margin: 0 0 28px; max-width: 580px;
+    animation: fadeRise 0.9s 0.14s cubic-bezier(.22,1,.36,1) both;
+  }
+  @keyframes fadeRise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
+  .splash-bar {
+    width: min(320px, 75vw); height: 6px; border-radius: 999px;
+    background: rgba(255,255,255,0.14); overflow: hidden; margin-bottom: 24px;
+  }
+  .splash-bar i {
+    display: block; height: 100%; width: 0%;
+    background: linear-gradient(90deg, #38bdf8, #4ade80, #c084fc);
+    animation: loadFill 2.2s cubic-bezier(.22,1,.36,1) forwards;
+  }
+  @keyframes loadFill { to { width: 100%; } }
+  .splash-btn {
+    border: 1px solid rgba(255,255,255,0.3); background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(8px); color: #fff; font-weight: 700; font-size: 16px;
+    padding: 13px 30px; border-radius: 999px; cursor: pointer;
+    transition: all 0.2s;
+  }
+  .splash-btn:hover { background: #fff; color: #0f172a; transform: translateY(-2px); }
+
+  /* ---------- Class Selector Screen ---------- */
+  .class-select {
+    min-height: 100vh; display: none; flex-direction: column;
+    align-items: center; justify-content: center;
+    padding: 40px 28px 60px;
+    background: radial-gradient(circle at 12% 14%, #e6f5f3 0%, transparent 42%),
+                radial-gradient(circle at 88% 82%, #ebf1fe 0%, transparent 44%),
+                var(--bg);
+  }
+  .class-select.active { display: flex; }
+  .cs-head { text-align: center; max-width: 720px; margin-bottom: 38px; }
+  .cs-head .eyebrow {
+    font-family: var(--font-mono); font-size: 13px; font-weight: 700; letter-spacing: 0.1em;
+    text-transform: uppercase; color: var(--u1); margin-bottom: 10px;
+  }
+  .cs-head h1 {
+    font-family: var(--font-display); font-size: clamp(36px, 4.4vw, 56px);
+    line-height: 1.08; margin: 0 0 12px; letter-spacing: -0.025em;
+  }
+  .cs-head p { font-size: 19px; color: var(--ink-soft); margin: 0; }
+  .cs-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+    gap: 26px; width: 100%; max-width: 960px;
+  }
+  .cs-card {
+    background: #fff; border: 2px solid var(--border); border-radius: 28px;
+    padding: 36px 34px; cursor: pointer; box-shadow: var(--shadow);
+    transition: all 0.24s cubic-bezier(.22,1,.36,1);
+    display: flex; flex-direction: column; gap: 18px; position: relative; overflow: hidden;
+  }
+  .cs-card::before {
+    content: ''; position: absolute; top: 0; left: 0; right: 0; height: 7px;
+    background: var(--cs-grad);
+  }
+  .cs-card:hover { transform: translateY(-7px); box-shadow: var(--shadow-lg); border-color: var(--cs-accent); }
+  .cs-badge {
+    display: inline-flex; align-items: center; gap: 8px; align-self: flex-start;
+    padding: 6px 14px; border-radius: 999px; font-family: var(--font-mono);
+    font-size: 12.5px; font-weight: 700; background: var(--cs-soft); color: var(--cs-accent);
+  }
+  .cs-card h2 { font-family: var(--font-display); font-size: 38px; line-height: 1.06; margin: 0; letter-spacing: -0.02em; }
+  .cs-card p { font-size: 17px; color: var(--ink-soft); margin: 0; line-height: 1.55; }
+  .cs-units { display: flex; flex-wrap: wrap; gap: 8px; }
+  .cs-cta {
+    margin-top: auto; display: inline-flex; align-items: center; justify-content: center;
+    padding: 15px 24px; border-radius: 14px; font-size: 17px; font-weight: 800;
+    color: #fff; background: var(--cs-grad); border: none; cursor: pointer;
+    box-shadow: 0 10px 22px rgba(15, 23, 42, 0.16);
+  }
+
+  /* ---------- Exam Guide / Deep Extras ---------- */
+  .guide-pills { display: flex; flex-wrap: wrap; gap: 9px; margin-bottom: 18px; }
+  .guide-pill {
+    padding: 7px 14px; border-radius: 999px; font-family: var(--font-mono);
+    font-size: 13px; font-weight: 600; background: #eef2ff; color: #3730a3; border: 1px solid #c7d2fe;
+  }
+  .guide-deep {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+    color: #f8fafc; border-radius: var(--radius-lg); padding: 30px 34px; margin-bottom: 22px;
+    box-shadow: var(--shadow-lg);
+  }
+  .guide-deep h3 { font-family: var(--font-display); font-size: 26px; color: #7dd3fc; margin: 0 0 16px; }
+  .guide-note {
+    background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 15px; padding: 16px 20px; margin-bottom: 12px;
+    font-size: 18px; line-height: 1.62; color: #e2e8f0;
+  }
+  .trap-card {
+    background: #fff7ed; border: 1.5px solid #fdba74; border-radius: var(--radius-lg);
+    padding: 24px 28px; margin-bottom: 22px;
+  }
+  .trap-card h3 { font-family: var(--font-display); color: #9a3412; font-size: 24px; margin: 0 0 12px; }
+  .trap-card li { font-size: 17.5px; line-height: 1.6; color: #431407; margin-bottom: 9px; }
+  .viva-item {
+    background: #fff; border: 1px solid var(--border); border-left: 5px solid #7c3aed;
+    border-radius: 15px; padding: 18px 22px; margin-bottom: 12px; box-shadow: var(--shadow-sm);
+  }
+  .viva-item strong { display: block; font-family: var(--font-display); font-size: 19px; margin-bottom: 6px; color: var(--ink); }
+  .viva-item p { margin: 0; font-size: 16.5px; color: #334155; }
   .tab-count {
     font-family: var(--font-mono); font-size: 12px; opacity: 0.78;
     padding: 1px 7px; border-radius: 999px; background: rgba(127,127,127,0.14);
@@ -221,7 +381,8 @@
     transition: all 0.15s; flex-shrink: 0;
   }
   .back-btn:hover { background: var(--surface-soft); border-color: var(--ink); }
-  .studio-title { display: flex; align-items: center; gap: 10px; min-width: 0; flex-shrink: 1; }
+  .studio-title { display: flex; align-items: center; gap: 10px; min-width: 0; flex-shrink: 0; }
+  .studio-title .exp-num { flex-shrink: 0; white-space: nowrap; }
   .studio-title strong {
     font-family: var(--font-display); font-size: 18px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 240px;
   }
@@ -646,16 +807,68 @@
 </head>
 <body>
 
+  <!-- ENTRY SPLASH ANIMATION -->
+  <section class="splash" id="entrySplash">
+    <div class="orbit-wrap">
+      <div class="orbit"><span class="orbit-dot"></span></div>
+      <div class="orbit o2"><span class="orbit-dot"></span></div>
+      <div class="orbit o3"><span class="orbit-dot"></span></div>
+      <div class="orbit-core">V</div>
+    </div>
+    <h1>VVM Science Laboratory</h1>
+    <p>Interactive NCERT Practical Studio for Class 9 &amp; Class 10 — theory, self-assembly setup, simulations, observations &amp; deep VVM exam guides.</p>
+    <div class="splash-bar"><i></i></div>
+    <button class="splash-btn" onclick="dismissSplash()">Enter Laboratory →</button>
+  </section>
+
+  <!-- CLASS 9 / CLASS 10 SELECTOR -->
+  <section class="class-select" id="classSelectView">
+    <div class="cs-head">
+      <div class="eyebrow">100 Interactive NCERT Experiments</div>
+      <h1>Choose Your Laboratory</h1>
+      <p>Pick your class to jump straight into a distraction-free, computer-first practical bench with complete deep exam guides.</p>
+    </div>
+    <div class="cs-grid">
+      <article class="cs-card" style="--cs-accent:#0f766e;--cs-soft:#e6f5f3;--cs-grad:linear-gradient(135deg,#0f766e,#1d4ed8);" onclick="selectClass(9)">
+        <span class="cs-badge">CLASS IX · 44 EXPERIMENTS</span>
+        <h2>Class 9<br />Science Lab</h2>
+        <p>Complete NCERT Class 9 Lab Manual with microscopes, chemistry separation, osmosis, graphs, pendulums, wave pulses (with linear mass density guide!) &amp; sound reflection.</p>
+        <div class="cs-units">
+          <span class="chip">Unit I · Materials (17)</span>
+          <span class="chip">Unit II · Biology (14)</span>
+          <span class="chip">Unit III · Physics (13)</span>
+        </div>
+        <div id="csProg9" style="font-family:var(--font-mono);font-size:13px;color:var(--ink-muted);">0 / 44 completed</div>
+        <button class="cs-cta">Open Class 9 Lab →</button>
+      </article>
+
+      <article class="cs-card" style="--cs-accent:#7c3aed;--cs-soft:#f3eefe;--cs-grad:linear-gradient(135deg,#7c3aed,#1d4ed8);" onclick="selectClass(10)">
+        <span class="cs-badge">CLASS X · 56 EXPERIMENTS</span>
+        <h2>Class 10<br />Science Lab</h2>
+        <p>Complete NCERT Class 10 Lab Manual covering chemical reactions, pH, soaps, stomata, photosynthesis, respiration, optics ray diagrams, Ohm's law, circuits &amp; electromagnetism.</p>
+        <div class="cs-units">
+          <span class="chip">Unit I · Chemistry (22)</span>
+          <span class="chip">Unit II · Biology (11)</span>
+          <span class="chip">Unit III · Optics (14)</span>
+          <span class="chip">Unit IV · Electricity &amp; Mag (9)</span>
+        </div>
+        <div id="csProg10" style="font-family:var(--font-mono);font-size:13px;color:var(--ink-muted);">0 / 56 completed</div>
+        <button class="cs-cta">Open Class 10 Lab →</button>
+      </article>
+    </div>
+  </section>
+
   <!-- DASHBOARD TOP BAR -->
-  <header class="topbar" id="dashTopbar">
+  <header class="topbar" id="dashTopbar" style="display:none;">
     <div class="brand" onclick="showDashboard()">
-      <div class="brand-mark">V9</div>
+      <div class="brand-mark" id="brandMark">V9</div>
       <div class="brand-text">
-        <strong>VVM Class 9 Lab</strong>
-        <span>NCERT Science · 44 Experiments</span>
+        <strong id="brandTitle">VVM Class 9 Lab</strong>
+        <span id="brandSub">NCERT Science · 44 Experiments</span>
       </div>
     </div>
     <div class="topbar-right">
+      <button class="btn-icon" onclick="showClassSelector()">⇄ Switch Class</button>
       <div class="pill" id="topProgressPill">0 / 44 Completed</div>
       <button class="btn-icon" onclick="toggleFullscreen()" title="Toggle Fullscreen">
         <span>⛶</span> Fullscreen
@@ -664,11 +877,11 @@
   </header>
 
   <!-- DASHBOARD VIEW -->
-  <main class="dash" id="dashboardView">
+  <main class="dash hidden" id="dashboardView">
     <section class="dash-hero">
       <div>
-        <h1>Class 9 Interactive<br />Science Laboratory</h1>
-        <p>Every single experiment from Unit I (Materials), Unit II (World of Living), and Unit III (Moving Things, People &amp; Ideas) — theory, self-assembly setup checklist, hands-on simulation, observations, conclusion, precautions, teacher notes &amp; all questions.</p>
+        <h1 id="dashHeading">Class 9 Interactive<br />Science Laboratory</h1>
+        <p id="dashSub">Every single experiment with theory, self-assembly setup checklist, hands-on simulation, observations, conclusion, precautions, teacher notes, deep exam guide &amp; all questions.</p>
       </div>
       <div class="progress-card">
         <div class="progress-card-top">
@@ -680,12 +893,7 @@
     </section>
 
     <div class="dash-controls">
-      <div class="tabs" id="unitTabs">
-        <button class="tab active" data-unit="all">All Experiments <span class="tab-count">44</span></button>
-        <button class="tab t1" data-unit="1">Unit I · Materials <span class="tab-count">17</span></button>
-        <button class="tab t2" data-unit="2">Unit II · Biology <span class="tab-count">14</span></button>
-        <button class="tab t3" data-unit="3">Unit III · Physics <span class="tab-count">13</span></button>
-      </div>
+      <div class="tabs" id="unitTabs"></div>
       <div class="search-wrap">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
         <input id="searchInput" type="search" placeholder="Search experiment, topic, apparatus..." />
@@ -712,6 +920,7 @@
   <div class="toast" id="toast"></div>
 
   <script src="data.js"></script>
+  <script src="data10.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

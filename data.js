@@ -1,4 +1,4 @@
-window.EXPERIMENTS = [
+window.EXPERIMENTS_9 = [
   {
     "id": 1,
     "unit": 1,
@@ -254,7 +254,38 @@ window.EXPERIMENTS = [
         "q": "Which type of mirror is fitted in the simple microscope? What is its function?",
         "a": "A movable plano-concave mirror is fitted below the stage. Its function is to reflect and direct light upward onto the specimen on the stage."
       }
-    ]
+    ],
+    "examGuide": {
+      "topics": [
+        "Resolving power of human eye (0.1 mm)",
+        "Single convex lens optics (virtual, erect, magnified image)",
+        "Plano-concave mirror lighting"
+      ],
+      "extraFormulas": [
+        {
+          "label": "Simple Microscope Magnification",
+          "expr": "M = 1 + D/f  (image at D = 25 cm)  |  M = D/f (relaxed eye)"
+        }
+      ],
+      "deepNotes": [
+        "The simple microscope uses a single convex lens of short focal length (f). Placing the object within f (between pole and focus) creates a VIRTUAL, ERECT, and MAGNIFIED image — that is why dissecting small flowers or insects is easy (directions are NOT inverted!).",
+        "Resolving power (ability to see two close points separately) of the naked eye is ≈ 0.1 mm (100 μm). A magnifying glass cannot increase wavelength-limited resolution much — it mainly increases the visual angle subtended at the eye."
+      ],
+      "traps": [
+        "Do NOT confuse 'erect image' (simple microscope) with 'inverted image' (compound microscope).",
+        "Always use the plane mirror side for natural daylight and the concave side for dim artificial lamp light."
+      ],
+      "viva": [
+        {
+          "q": "If a simple lens has focal length f = 5 cm, what is its maximum magnification at D = 25 cm?",
+          "a": "M = 1 + D/f = 1 + 25/5 = 6X."
+        },
+        {
+          "q": "Why is the minimum distance of distinct vision D = 25 cm for a healthy human eye?",
+          "a": "At closer distances the eye lens cannot curve steeply enough to focus comfortably without severe strain."
+        }
+      ]
+    }
   },
   {
     "id": 2,
@@ -563,7 +594,40 @@ window.EXPERIMENTS = [
         "correct": 0,
         "a": "(a) diaphragm — the iris diaphragm below the stage adjusts the light intensity."
       }
-    ]
+    ],
+    "examGuide": {
+      "topics": [
+        "Two-stage magnification (objective × eyepiece)",
+        "Real vs virtual image stages",
+        "Optical tube length & inversion",
+        "Oil immersion / resolving limit"
+      ],
+      "extraFormulas": [
+        {
+          "label": "Compound Magnification",
+          "expr": "M = M_obj × M_eye  |  M_obj ≈ L/f_o,  M_eye ≈ 1 + D/f_e"
+        }
+      ],
+      "deepNotes": [
+        "The objective lens (short f_o) forms a REAL, INVERTED, MAGNIFIED intermediate image inside the body tube. The eyepiece then acts like a simple magnifier on that image, forming a final VIRTUAL, INVERTED, highly magnified image.",
+        "Because the image is inverted both top-to-bottom and left-to-right, moving the slide LEFT makes the image appear to move RIGHT, and moving UP makes it appear DOWN — a classic VVM/Olympiad question!",
+        "Higher magnification reduces the Field of View (FOV) diameter and makes the image dimmer — that is why you must open the iris diaphragm slightly when switching from 10X to 40X."
+      ],
+      "traps": [
+        "NEVER focus with the coarse knob under 40X high power — working distance is tiny and you will crack the slide or scratch the objective.",
+        "Magnification is NOT additive (10+40≠50); it is ALWAYS multiplicative (10×40 = 400X)."
+      ],
+      "viva": [
+        {
+          "q": "You observe the letter 'b' under a compound microscope. How does it appear?",
+          "a": "Rotated 180° — it appears as 'q'!"
+        },
+        {
+          "q": "An object drifts toward the top-left of your eyepiece view. Which way must you push the slide to re-center it?",
+          "a": "Toward the top-left (same direction it drifted in view) so the opposite inverted motion brings it back to center."
+        }
+      ]
+    }
   },
   {
     "id": 3,
@@ -808,7 +872,40 @@ window.EXPERIMENTS = [
         "q": "Why is the density of water at 80 °C less than its density at 30 °C?",
         "a": "On heating from 30 °C to 80 °C, water expands (its volume increases) while its mass stays constant. Since ρ = M/V, density decreases."
       }
-    ]
+    ],
+    "examGuide": {
+      "topics": [
+        "Specific gravity (relative density)",
+        "Least count & zero error",
+        "Weight vs mass calibration (g variation)",
+        "Parallax error at meniscus"
+      ],
+      "extraFormulas": [
+        {
+          "label": "Relative Density (no unit)",
+          "expr": "RD = ρ_substance / ρ_water(4°C) = M_liquid / M_equal volume water"
+        },
+        {
+          "label": "Zero Error Correction",
+          "expr": "True Reading = Observed Reading − Zero Error"
+        }
+      ],
+      "deepNotes": [
+        "Relative Density (Specific Gravity) is dimensionless (pure ratio with NO units). If kerosene has ρ = 810 kg/m³ = 0.81 g/mL, its RD is 0.81.",
+        "Convex vs Concave Meniscus: Water/kerosene wet glass → CONCAVE meniscus → read the LOWER meniscus. Mercury does NOT wet glass → CONVEX meniscus → read the UPPER meniscus!",
+        "Water behaves anomalously between 0 °C and 4 °C: it contracts when warmed from 0 °C to 4 °C (maximum density 1000 kg/m³ at 4 °C), then expands above 4 °C."
+      ],
+      "traps": [
+        "A spring balance measures FORCE (mg), not mass! At the poles g is slightly higher than at the equator, and on the Moon g is 1/6th of Earth's.",
+        "1 g/cm³ = 1 g/mL = 1000 kg/m³ (students often forget the factor of 1000!)."
+      ],
+      "viva": [
+        {
+          "q": "If a spring balance reads 200 g on Earth, what mass will a beam balance and a spring balance read on the Moon?",
+          "a": "Beam balance compares masses so it STILL reads 200 g. Spring balance depends on g so it reads ≈ 200/6 ≈ 33.3 g."
+        }
+      ]
+    }
   },
   {
     "id": 4,
@@ -1074,7 +1171,35 @@ window.EXPERIMENTS = [
         "q": "At which temperature is the density of water maximum?",
         "a": "4 °C (approximately 1000 kg/m³ or 1 g/mL)."
       }
-    ]
+    ],
+    "examGuide": {
+      "topics": [
+        "Water displacement method",
+        "Regular vs irregular solids",
+        "Sinker method for floating solids",
+        "Error from bubbles & porosity"
+      ],
+      "extraFormulas": [
+        {
+          "label": "Sinker Method (floating solid)",
+          "expr": "V_solid = V_(solid+sinker) − V_sinker"
+        }
+      ],
+      "deepNotes": [
+        "If the solid floats (ρ < ρ_water, e.g., cork or wax), attach a heavy metallic sinker: measure water level with sinker alone (V₁), then with sinker + floating solid submerged (V₂). Volume of solid = V₂ − V₁.",
+        "For a porous solid (like chalk/sponge), coating it thinly with melted wax prevents water absorption (remember to subtract wax volume if precision matters), or use a liquid that doesn't enter pores."
+      ],
+      "traps": [
+        "Trapped air bubbles cling to the solid → V₂ reads TOO HIGH → calculated density M/V comes out TOO LOW.",
+        "If the solid touches the bottom? Actually sinking on the bottom is fine for volume displacement, as long as you do NOT read the spring balance weight while resting on the bottom!"
+      ],
+      "viva": [
+        {
+          "q": "A solid cube of side 2 cm weighs 21.6 g. Is it aluminium (2.7 g/cm³) or iron (7.8 g/cm³)?",
+          "a": "V = 2³ = 8 cm³. ρ = 21.6 / 8 = 2.7 g/cm³ → Aluminium!"
+        }
+      ]
+    }
   },
   {
     "id": 5,
@@ -1329,7 +1454,38 @@ window.EXPERIMENTS = [
         "q": "Where do you come across the phenomenon of compressibility of gases and liquids in daily life?",
         "a": "Compressed gases: LPG cylinders, CNG tanks, bicycle/car tyres, oxygen cylinders, aerosols. Incompressible liquids: hydraulic jacks, hydraulic car brakes, and syringes pushing fluid."
       }
-    ]
+    ],
+    "examGuide": {
+      "topics": [
+        "Boyle's Law (P₁V₁ = P₂V₂)",
+        "Bulk modulus / compressibility factor",
+        "Kinetic molecular theory",
+        "Intermolecular spacing"
+      ],
+      "extraFormulas": [
+        {
+          "label": "Boyle's Law (constant T)",
+          "expr": "P₁V₁ = P₂V₂  →  PV = constant"
+        },
+        {
+          "label": "Compressibility (β)",
+          "expr": "β = −(1/V)(ΔV/ΔP)  (Gases ≫ Liquids > Solids)"
+        }
+      ],
+      "deepNotes": [
+        "When you halve the volume of air inside the syringe (40 mL → 20 mL) at constant temperature, the pressure inside DOUBLES (Boyle's Law: P ∝ 1/V) — that is why the piston feels exponentially harder to push the farther in you go!",
+        "Rapid compression also heats the gas slightly (adiabatic compression — just like a bicycle pump getting warm!)."
+      ],
+      "traps": [
+        "Liquids are NOT 100% incompressible in reality — they are just ~10,000 times less compressible than gases (tiny compressibility measurable under huge pressures)."
+      ],
+      "viva": [
+        {
+          "q": "If air in a syringe starts at 1 atm and 40 mL, what pressure is needed to compress it isothermally to 10 mL?",
+          "a": "P₂ = P₁V₁/V₂ = (1 × 40)/10 = 4 atm."
+        }
+      ]
+    }
   },
   {
     "id": 6,
@@ -1524,7 +1680,34 @@ window.EXPERIMENTS = [
         "q": "List some applications of sublimation in daily life.",
         "a": "Naphthalene mothballs repelling insects, camphor air fresheners/ritual use, dry ice refrigeration/stage fog, and purifying ammonium chloride or iodine."
       }
-    ]
+    ],
+    "examGuide": {
+      "topics": [
+        "Phase diagram & Triple Point",
+        "Sublimation vs Deposition",
+        "Enthalpy of sublimation",
+        "Examples of sublimable substances"
+      ],
+      "extraFormulas": [
+        {
+          "label": "Hess's Energy Relation",
+          "expr": "ΔH_sublimation = ΔH_fusion + ΔH_vaporisation"
+        }
+      ],
+      "deepNotes": [
+        "Why do substances like dry ice (CO₂), iodine, camphor, naphthalene, and NH₄Cl sublime at 1 atm? On a phase diagram, their TRIPLE POINT pressure is higher than (or vapour pressure near melting exceeds) atmospheric pressure, so solid converts directly into gas.",
+        "Technically, Solid → Gas is sublimation, and the reverse Gas → Solid on the cool funnel walls is called DEPOSITION (or desublimation)."
+      ],
+      "traps": [
+        "Ammonium chloride actually undergoes thermal dissociation on strong heating: NH₄Cl(s) ⇌ NH₃(g) + HCl(g), which recombine back into solid NH₄Cl on the cooler funnel walls — a classic high-level twist question!"
+      ],
+      "viva": [
+        {
+          "q": "Which gas at −78 °C is called dry ice and why?",
+          "a": "Solid CO₂ — because at 1 atm it sublimes directly into CO₂ gas without melting into a wet liquid."
+        }
+      ]
+    }
   },
   {
     "id": 7,
@@ -1704,7 +1887,34 @@ window.EXPERIMENTS = [
         "q": "Amongst evaporation and condensation which process is more indisciplined? Justify your answer.",
         "a": "Evaporation is more 'indisciplined' (random/disordered) because liquid molecules escape into the freely moving, highly disordered vapour state, increasing randomness (entropy)."
       }
-    ]
+    ],
+    "examGuide": {
+      "topics": [
+        "Evaporation vs Boiling differences",
+        "Cooling effect (latent heat)",
+        "4 factors controlling evaporation",
+        "Humidity & wet-bulb cooling"
+      ],
+      "extraFormulas": [
+        {
+          "label": "4 Key Factors",
+          "expr": "Rate ↑ with Surface Area ↑, Temp ↑, Wind Speed ↑, Humidity ↓"
+        }
+      ],
+      "deepNotes": [
+        "Evaporation happens at ALL temperatures below boiling point (surface phenomenon), whereas boiling happens ONLY at the boiling point throughout the bulk liquid (bulk phenomenon with bubbles).",
+        "Evaporation ALWAYS causes cooling because the highest-energy molecules escape first, lowering the average kinetic energy (temperature) of the remaining liquid (sweat cooling, earthen matka pots, desert coolers, spirit feeling cold on skin!)."
+      ],
+      "traps": [
+        "Volatile liquids (spirit, acetone, ether) feel colder on your palm than water because they evaporate MUCH faster, absorbing latent heat rapidly."
+      ],
+      "viva": [
+        {
+          "q": "Why do desert coolers cool better on hot, dry days than on humid rainy days?",
+          "a": "Low humidity allows rapid evaporation of water, absorbing large latent heat from the incoming air."
+        }
+      ]
+    }
   },
   {
     "id": 8,
@@ -1973,7 +2183,39 @@ window.EXPERIMENTS = [
         "q": "Why do we fix a two-holed cork in the round bottom flask while determining the boiling point of water?",
         "a": "One hole holds the thermometer to measure vapour temperature, and the second hole holds a glass tube allowing steam to escape safely so dangerous pressure does not build up inside the flask."
       }
-    ]
+    ],
+    "examGuide": {
+      "topics": [
+        "Latent heat of fusion & vaporisation",
+        "Heating curve plateaus",
+        "Effect of pressure & impurities",
+        "Regelation of ice"
+      ],
+      "extraFormulas": [
+        {
+          "label": "Latent Heat Values (water)",
+          "expr": "L_fusion = 3.34×10⁵ J/kg  |  L_vap = 2.26×10⁶ J/kg"
+        },
+        {
+          "label": "Sensible Heat",
+          "expr": "Q = m c ΔT   |   Phase change: Q = m L"
+        }
+      ],
+      "deepNotes": [
+        "Steam at 100 °C causes far more severe burns than boiling water at 100 °C because steam carries extra latent heat of vaporisation (2260 J per gram!).",
+        "Impurities (like adding salt to water): RAISE the boiling point (boiling point elevation) and LOWER the melting point (freezing point depression — used to melt road ice!).",
+        "Higher pressure (pressure cooker) raises water's boiling point above 100 °C, cooking food faster. At high altitude (low pressure), water boils below 100 °C."
+      ],
+      "traps": [
+        "Adding salt to crushed ice creates a freezing mixture that can drop to −18 °C (used to freeze kulfi/ice cream!)."
+      ],
+      "viva": [
+        {
+          "q": "At Shimla or Leh (high altitude), does water boil above or below 100 °C?",
+          "a": "BELOW 100 °C because atmospheric pressure is lower, so vapour pressure matches air pressure at a lower temperature."
+        }
+      ]
+    }
   },
   {
     "id": 9,
@@ -2209,7 +2451,34 @@ window.EXPERIMENTS = [
         "q": "Would the solubility of NaCl in water increase or decrease in the presence of MgCl₂/CaCl₂? Explain.",
         "a": "It decreases due to the common ion effect — the extra Cl⁻ ions already present in solution shift the dissolution equilibrium backward, suppressing further dissolution of NaCl."
       }
-    ]
+    ],
+    "examGuide": {
+      "topics": [
+        "Temperature dependence of solubility",
+        "Le Chatelier / endothermic vs exothermic dissolution",
+        "Common ion effect",
+        "Crystallisation"
+      ],
+      "extraFormulas": [
+        {
+          "label": "Solubility Formula",
+          "expr": "S = (Mass of solute / Mass of solvent) × 100"
+        }
+      ],
+      "deepNotes": [
+        "Notice the crucial difference between SOLUBILITY (per 100 g of SOLVENT) and MASS PERCENT (per 100 g of SOLUTION)! If 36 g salt dissolves in 100 g water: Solubility = 36 g/100 g water, while Mass % = 36/136 × 100 = 26.47%!",
+        "Most solids (like KNO₃, sugar) increase sharply in solubility with temperature; NaCl increases only slightly; a few (like Ca(OH)₂, Ce₂(SO₄)₃) actually DECREASE in solubility when heated!"
+      ],
+      "traps": [
+        "Always divide by mass of SOLVENT (not total solution) for solubility!"
+      ],
+      "viva": [
+        {
+          "q": "If solubility of salt is 25 g per 100 g water, what is its mass percentage?",
+          "a": "25 / (100 + 25) × 100 = 20%."
+        }
+      ]
+    }
   },
   {
     "id": 10,
@@ -2397,7 +2666,37 @@ window.EXPERIMENTS = [
         "q": "830 g of salt solution contains 50 g of common salt. Calculate its concentration in mass percentage.",
         "a": "Mass % = (50 / 830) × 100 ≈ 6.02%."
       }
-    ]
+    ],
+    "examGuide": {
+      "topics": [
+        "Mass/mass %, Mass/volume %, Volume/volume %",
+        "Molarity (intro)",
+        "Dilution formula C₁V₁ = C₂V₂"
+      ],
+      "extraFormulas": [
+        {
+          "label": "Mass % (w/w)",
+          "expr": "(m_solute / m_solution) × 100"
+        },
+        {
+          "label": "Dilution Equation",
+          "expr": "C₁m₁ = C₂m₂  (solute mass stays conserved!)"
+        }
+      ],
+      "deepNotes": [
+        "Mass percent (w/w) is independent of temperature because mass does not change with thermal expansion, unlike volume-based concentrations (w/v or molarity).",
+        "10% salt solution does NOT mean 10 g salt + 100 g water! That gives 10/110 = 9.09%, NOT 10%. It must be 10 g salt + 90 g water = 100 g solution."
+      ],
+      "traps": [
+        "Adding 50 g water to 100 g of 10% salt solution does NOT halve it — new % = 10/150 × 100 = 6.67%."
+      ],
+      "viva": [
+        {
+          "q": "How much salt is needed to make 250 g of 12% (w/w) solution?",
+          "a": "Salt = 0.12 × 250 = 30 g; Water = 250 − 30 = 220 g."
+        }
+      ]
+    }
   },
   {
     "id": 11,
@@ -2561,7 +2860,33 @@ window.EXPERIMENTS = [
         "q": "Can two components of a mixture that are both soluble in water be separated by any technique? Justify.",
         "a": "Yes — techniques like fractional crystallisation (using differences in solubility with temperature), distillation (if boiling points differ), or chromatography can separate two water-soluble substances."
       }
-    ]
+    ],
+    "examGuide": {
+      "topics": [
+        "Order-of-separation strategy",
+        "Solubility vs volatility matrix",
+        "Alternative solvent separation (CS₂)"
+      ],
+      "extraFormulas": [
+        {
+          "label": "Optimal Order Rule",
+          "expr": "Sublime volatile solid FIRST → Dissolve soluble → Filter insoluble → Evaporate"
+        }
+      ],
+      "deepNotes": [
+        "Exam papers love changing one component (e.g., sand + camphor + sugar, or sulphur + iron + salt, or sand + iodine + NaCl). Always build a 3×3 property grid: Magnetic? Sublimes? Water-soluble? CS₂-soluble?",
+        "If soil replaces sand, soil contains clay particles (1–1000 nm) that form a stable colloid and pass straight through ordinary filter paper."
+      ],
+      "traps": [
+        "Remember CS₂ is EXTREMELY flammable — never heat CS₂ on a Bunsen burner!"
+      ],
+      "viva": [
+        {
+          "q": "How would you separate iron filings, ammonium chloride, and sand?",
+          "a": "1) Bar magnet removes iron filings. 2) Sublimation removes NH₄Cl. 3) Sand remains behind."
+        }
+      ]
+    }
   },
   {
     "id": 12,
@@ -2800,7 +3125,33 @@ window.EXPERIMENTS = [
         "q": "What is observed when a beam of light is passed through a true solution vs a suspension?",
         "a": "In a true solution, the light path is NOT visible (no scattering). In a suspension, particles scatter light so the beam path becomes visible (until particles settle down)."
       }
-    ]
+    ],
+    "examGuide": {
+      "topics": [
+        "Tyndall effect conditions",
+        "Brownian motion",
+        "True solution vs colloid vs suspension master table"
+      ],
+      "extraFormulas": [
+        {
+          "label": "Size Thresholds",
+          "expr": "True < 1 nm  |  Colloid 1–1000 nm  |  Suspension > 1000 nm"
+        }
+      ],
+      "deepNotes": [
+        "Even if a mixture LOOKS clear to the naked eye (like diluted milk or starch water), shine a laser/torch through it: if the beam path lights up, it is NOT a true solution — it is a colloid showing the Tyndall effect!",
+        "Alloys (brass, bronze, steel) and air are solid/gas TRUE SOLUTIONS (homogeneous mixtures)."
+      ],
+      "traps": [
+        "Colloids are HETEROGENEOUS even though they look homogeneous to the naked eye — a favourite Class 9 VVM MCQ trap!"
+      ],
+      "viva": [
+        {
+          "q": "Can filtration with ordinary filter paper separate starch colloid from water?",
+          "a": "No — colloidal particles pass straight through ordinary filter paper pores. You need centrifugation or ultra-filtration."
+        }
+      ]
+    }
   },
   {
     "id": 13,
@@ -3008,7 +3359,33 @@ window.EXPERIMENTS = [
         "q": "Classify as true solution, suspension, or colloid: (i) milk, (ii) CuSO₄ solution, (iii) jam, (iv) gum, (v) soil in water, (vi) sand in water.",
         "a": "(i) Milk: Colloid. (ii) CuSO₄ solution: True solution. (iii) Jam: Colloid (gel). (iv) Gum: Colloid. (v) Soil in water: Suspension. (vi) Sand in water: Suspension."
       }
-    ]
+    ],
+    "examGuide": {
+      "topics": [
+        "Types of colloids (sol, gel, emulsion, aerosol, foam)",
+        "Coagulation & electrophoresis",
+        "Tyndall effect & Brownian motion"
+      ],
+      "extraFormulas": [
+        {
+          "label": "Sulphur Sol Chemistry",
+          "expr": "H₂S + 2HNO₃ → S(sol) + 2NO₂↑ + 2H₂O"
+        }
+      ],
+      "deepNotes": [
+        "Colloids consist of two phases: Dispersed Phase (solute-like) and Dispersion Medium (solvent-like). Examples: Fog = liquid in gas (aerosol); Milk = liquid in liquid (emulsion); Cheese/Jelly = liquid in solid (gel); Smoke = solid in gas.",
+        "Brownian motion (random zig-zag motion from bombardment by medium molecules) keeps colloidal particles from settling under gravity."
+      ],
+      "traps": [
+        "Do NOT write 'homogeneous' for colloids! Colloids are strictly heterogeneous two-phase systems."
+      ],
+      "viva": [
+        {
+          "q": "Why does sunlight streaming through a dusty room or dense forest canopy become visible?",
+          "a": "Tyndall effect — tiny suspended dust/mist particles scatter the light beam."
+        }
+      ]
+    }
   },
   {
     "id": 14,
@@ -3168,7 +3545,33 @@ window.EXPERIMENTS = [
         "q": "How can you verify that the lower layer is water?",
         "a": "Drain a few drops onto anhydrous CuSO₄ (white → blue), or check if it mixes completely with extra water (unlike kerosene), or test if a drop dissolves salt."
       }
-    ]
+    ],
+    "examGuide": {
+      "topics": [
+        "Polar vs non-polar intermolecular forces",
+        "Density ordering",
+        "Hydrophobic vs hydrophilic"
+      ],
+      "extraFormulas": [
+        {
+          "label": "Layer Order Rule",
+          "expr": "Denser liquid ALWAYS settles at the bottom"
+        }
+      ],
+      "deepNotes": [
+        "Like dissolves like: Water is POLAR (hydrogen bonding); kerosene/oil/CCl₄ are NON-POLAR (weak van der Waals forces) — that is why they are immiscible.",
+        "Watch out! Not all organic liquids float on water — carbon tetrachloride (CCl₄, ρ ≈ 1.59 g/mL) and chloroform (ρ ≈ 1.49 g/mL) are denser than water, so they form the BOTTOM layer!"
+      ],
+      "traps": [
+        "Forgetting to remove the top glass stopper creates a partial vacuum above the liquid and stops draining."
+      ],
+      "viva": [
+        {
+          "q": "Water and CCl₄ are shaken in a separating funnel. Which layer drains out first?",
+          "a": "CCl₄ drains first because its density (1.59 g/mL) is greater than water's (1.0 g/mL)."
+        }
+      ]
+    }
   },
   {
     "id": 15,
@@ -3363,7 +3766,33 @@ window.EXPERIMENTS = [
         "q": "What is the utility of acetone in daily life?",
         "a": "Used widely as nail polish remover, paint/varnish thinner, industrial solvent, and lab glassware cleaner."
       }
-    ]
+    ],
+    "examGuide": {
+      "topics": [
+        "Simple vs Fractional distillation",
+        "Counter-current cooling in Liebig condenser",
+        "Azeotropes / ΔT < 25 K rule"
+      ],
+      "extraFormulas": [
+        {
+          "label": "Rule of Thumb",
+          "expr": "ΔT ≥ 25 K → Simple  |  ΔT < 25 K → Fractional Distillation"
+        }
+      ],
+      "deepNotes": [
+        "Why does cold water enter the BOTTOM of the condenser and exit the TOP? Counter-current flow keeps the coldest jacket water meeting the coolest condensed liquid and prevents trapped air pockets, giving maximum cooling efficiency!",
+        "Adding small boiling chips (porcelain pieces) inside the flask prevents violent 'bumping' (superheating)."
+      ],
+      "traps": [
+        "Methanol (61 °C) + Ethanol (78 °C) differ by only 17 K → cannot be separated cleanly by simple distillation; use a fractionating column with glass beads."
+      ],
+      "viva": [
+        {
+          "q": "Which industrial process separates liquid air into N₂, O₂, and Ar?",
+          "a": "Fractional distillation of liquid air (boiling points: N₂ −196 °C, Ar −186 °C, O₂ −183 °C)."
+        }
+      ]
+    }
   },
   {
     "id": 16,
@@ -3569,7 +3998,34 @@ window.EXPERIMENTS = [
         "q": "Why does brass react with dil. HCl and corrode in rainy season to form CuCO₃·Cu(OH)₂?",
         "a": "Brass is a mixture (alloy) of copper and zinc, so both retain their chemical properties: zinc reacts with dil. HCl to liberate H₂, and copper slowly reacts with moist CO₂/O₂ to form green basic copper carbonate."
       }
-    ]
+    ],
+    "examGuide": {
+      "topics": [
+        "Law of Definite Proportions",
+        "Stoichiometry calculation (56:32 = 7:4)",
+        "Exothermic synthesis",
+        "H₂ vs H₂S lab tests"
+      ],
+      "extraFormulas": [
+        {
+          "label": "Fixed Mass Ratio (FeS)",
+          "expr": "Fe : S = 56 : 32 = 7 : 4  (e.g. 5.6 g : 3.2 g)"
+        }
+      ],
+      "deepNotes": [
+        "FeS follows the Law of Constant Proportions: 56 g Fe reacts with exactly 32 g S (atomic weights!). If you mix 10 g Fe with 3.2 g S and heat, 4.4 g Fe stays UNREACTED — so the product still attracts a magnet!",
+        "Remember gas tests: H₂ (colourless, odourless) burns with a POP sound. H₂S (rotten egg smell, poisonous) turns moist lead acetate paper shiny BLACK (PbS)."
+      ],
+      "traps": [
+        "A mixture has a variable melting point and components separate physically; a pure compound has a sharp fixed melting/boiling point and separates only chemically."
+      ],
+      "viva": [
+        {
+          "q": "If 7 g iron reacts with 10 g sulphur, how much FeS is formed and what remains unused?",
+          "a": "7 g Fe reacts with exactly 4 g S to form 11 g FeS; 6 g S remains unreacted!"
+        }
+      ]
+    }
   },
   {
     "id": 17,
@@ -3762,7 +4218,37 @@ window.EXPERIMENTS = [
         "q": "How can the law be verified using a combination reaction? Suggest a procedure.",
         "a": "Place a known mass of phosphorus (or copper filings) in a sealed, air-tight flask and weigh it. Heat to initiate combination (e.g., 2Cu + O₂ → 2CuO), cool completely without opening, and re-weigh — total mass remains identical."
       }
-    ]
+    ],
+    "examGuide": {
+      "topics": [
+        "Lavoisier's Law of Conservation of Mass",
+        "Open vs closed system error",
+        "Nuclear exception (E = Δmc²)"
+      ],
+      "extraFormulas": [
+        {
+          "label": "Mass Conservation",
+          "expr": "Σ m(reactants) = Σ m(products)   (closed system)"
+        },
+        {
+          "label": "Einstein's Note (advanced)",
+          "expr": "E = Δm c²  (chemical Δm is ~10⁻¹¹ g, undetectable!)"
+        }
+      ],
+      "deepNotes": [
+        "If a gas escapes (e.g., CaCO₃ + HCl → CO₂↑ in an OPEN beaker), mass appears to decrease — NOT because the law fails, but because the escaping gas wasn't weighed! Always use a sealed/closed flask when gas forms.",
+        "Conversely, burning magnesium ribbon in air appears to GAIN mass because O₂ from air combines with Mg (2Mg + O₂ → 2MgO)."
+      ],
+      "traps": [
+        "Always verify the state symbols: (s), (l), (aq) stay in the beaker; (g) escapes unless sealed!"
+      ],
+      "viva": [
+        {
+          "q": "Does mass change during a chemical reaction according to relativity?",
+          "a": "Technically by an impossibly tiny amount Δm = ΔE/c² (~10⁻¹¹ g for typical lab reactions), completely negligible in chemistry."
+        }
+      ]
+    }
   },
   {
     "id": 18,
@@ -3995,7 +4481,34 @@ window.EXPERIMENTS = [
         "correct": 0,
         "a": "(a) Outermost boundary is the rigid Cell wall, immediately inside is the Cell membrane, the dark round body is the Nucleus, and the large central clear space is the Vacuole."
       }
-    ]
+    ],
+    "examGuide": {
+      "topics": [
+        "Plant vs animal cell comparison",
+        "Staining specificity (safranin vs methylene blue)",
+        "Glycerine mounting function",
+        "Turgor & central vacuole"
+      ],
+      "extraFormulas": [
+        {
+          "label": "Key Organelles",
+          "expr": "Cellulose cell wall + Large central vacuole (tonoplast) + Peripheral nucleus"
+        }
+      ],
+      "deepNotes": [
+        "Why glycerine? Glycerine has a high boiling point (does NOT dry out/evaporate quickly like water) and a high refractive index (~1.47), making the slide crisp and long-lasting.",
+        "Safranin stains lignified walls, nuclei, and cell walls red/pink; methylene blue stains nuclei and acidic nucleic acids deep blue."
+      ],
+      "traps": [
+        "Why does onion peel lack chloroplasts? Onion bulb grows UNDERGROUND in darkness — it stores food rather than performing photosynthesis!"
+      ],
+      "viva": [
+        {
+          "q": "Why should we lower the cover slip at a 45° angle with a needle?",
+          "a": "So air gets pushed gently ahead of the advancing liquid edge instead of trapping round dark-rimmed air bubbles."
+        }
+      ]
+    }
   },
   {
     "id": 19,
@@ -4226,7 +4739,33 @@ window.EXPERIMENTS = [
         "q": "Name two structures visible in cheek cells only under very high magnification (e.g., electron microscope).",
         "a": "Mitochondria, Golgi apparatus, endoplasmic reticulum (ER), ribosomes, or lysosomes."
       }
-    ]
+    ],
+    "examGuide": {
+      "topics": [
+        "Squamous epithelium structure & function",
+        "Plant vs animal cell table",
+        "Why stain animal cells"
+      ],
+      "extraFormulas": [
+        {
+          "label": "Animal Cell Marker",
+          "expr": "NO cell wall · NO plastids · Has centrioles · Central nucleus"
+        }
+      ],
+      "deepNotes": [
+        "Human cheek cells are stratified squamous epithelial cells — flat, thin, scale-like cells protecting the inner oral lining from abrasion during chewing.",
+        "Without methylene blue, cheek cells are almost transparent and invisible under bright-field microscopy because cytoplasm lacks pigments and thick walls."
+      ],
+      "traps": [
+        "Check the book MCQ trap: Cheek cells do NOT have a cell wall — outer boundary is plasma membrane!"
+      ],
+      "viva": [
+        {
+          "q": "Why do we rinse the mouth before scraping cheek cells?",
+          "a": "To wash away food debris and loose bacteria so the slide shows clean epithelial cells."
+        }
+      ]
+    }
   },
   {
     "id": 20,
@@ -4398,7 +4937,34 @@ window.EXPERIMENTS = [
         "correct": 1,
         "a": "(b) selectively permeable membrane."
       }
-    ]
+    ],
+    "examGuide": {
+      "topics": [
+        "Osmosis vs diffusion",
+        "Hypotonic / Isotonic / Hypertonic",
+        "Reverse osmosis & plasmolysis",
+        "Turgor pressure & lysis"
+      ],
+      "extraFormulas": [
+        {
+          "label": "Osmotic Direction",
+          "expr": "Water moves: Hypotonic (high water) → Hypertonic (low water)"
+        }
+      ],
+      "deepNotes": [
+        "Diffusion is movement of ANY particles (solid/liquid/gas) down a concentration gradient with NO membrane needed. Osmosis is strictly movement of SOLVENT (water) across a selectively permeable membrane.",
+        "If an animal cell (RBC or de-shelled egg) stays in pure water long enough, it can swell and burst (haemolysis/lysis). Plant cells don't burst because the rigid cellulose cell wall pushes back (wall pressure = turgor pressure)!"
+      ],
+      "traps": [
+        "The book text briefly writes 'calcium chloride' of egg shells — scientifically egg shells are calcium carbonate (CaCO₃): CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂↑!"
+      ],
+      "viva": [
+        {
+          "q": "Why do raisins swell in plain water and grapes shrink in thick sugar syrup?",
+          "a": "Endosmosis in hypotonic water vs exosmosis in hypertonic sugar syrup."
+        }
+      ]
+    }
   },
   {
     "id": 21,
@@ -4603,7 +5169,34 @@ window.EXPERIMENTS = [
         "q": "Will plasmolysis occur when cells are placed in an isotonic solution?",
         "a": "No. In an isotonic solution, water concentration is equal inside and outside, so there is no net movement of water."
       }
-    ]
+    ],
+    "examGuide": {
+      "topics": [
+        "Anthocyanin pigment in vacuole",
+        "Deplasmolysis (reversibility)",
+        "Incipient vs complete plasmolysis",
+        "Why Rhoeo leaf is chosen"
+      ],
+      "extraFormulas": [
+        {
+          "label": "Key Sequence",
+          "expr": "Turgid → Exosmosis → Flaccid → Plasmolysed (reversible if placed back in water!)"
+        }
+      ],
+      "deepNotes": [
+        "If you quickly move a plasmolysed cell back into pure water, water re-enters by endosmosis and the pink protoplast expands back to the cell wall — this is DEPLASMOLYSIS. (Only if cells aren't dead!)",
+        "Rhoeo/Tradescantia lower epidermis contains purple anthocyanin pigment dissolved inside the cell sap, giving natural high-contrast visibility without stain. If boiled first, the membrane denatures and becomes dead/permeable — NO plasmolysis occurs!"
+      ],
+      "traps": [
+        "What fills the colourless gap between cell wall and shrunk plasma membrane in a plasmolysed cell? The EXTERNAL hypertonic sugar/salt solution (NOT air or vacuum!)."
+      ],
+      "viva": [
+        {
+          "q": "If Rhoeo peel is boiled before adding salt solution, will plasmolysis occur?",
+          "a": "No! Heat destroys the selectively permeable plasma membrane, killing the cell so osmolar control fails."
+        }
+      ]
+    }
   },
   {
     "id": 22,
@@ -4771,7 +5364,33 @@ window.EXPERIMENTS = [
         "q": "Name some other common adulterants used in foods.",
         "a": "Starch in milk, chalk/washing powder in flour/sugar, brick powder in chilli powder, argemone oil in mustard oil, metanil yellow in turmeric/dal, and papaya seeds in black pepper."
       }
-    ]
+    ],
+    "examGuide": {
+      "topics": [
+        "Amylose-iodine complex (blue-black)",
+        "Metanil yellow toxicology & FSSAI tests",
+        "Common Indian food adulterants"
+      ],
+      "extraFormulas": [
+        {
+          "label": "Quick Adulterant Table",
+          "expr": "Starch + I₂ → Blue-black  |  Metanil yellow + HCl → Pink/Magenta"
+        }
+      ],
+      "deepNotes": [
+        "Iodine (I₃⁻ ions) slips inside the helical coils of amylose (a starch chain), forming a deep blue-black charge-transfer complex. Heating breaks the helix (colour disappears) and cooling brings it back!",
+        "Metanil yellow is a non-permitted azo dye banned under food safety laws — chronic intake harms liver, kidneys, nervous system, and is potentially carcinogenic."
+      ],
+      "traps": [
+        "Cold-stored potatoes turn sweet because amylase breaks insoluble starch down into soluble simple sugars (maltose/glucose)."
+      ],
+      "viva": [
+        {
+          "q": "How would you test starch adulteration in milk?",
+          "a": "Add a few drops of iodine solution — pure milk stays brownish/yellow, starch-adulterated milk turns blue-black."
+        }
+      ]
+    }
   },
   {
     "id": 23,
@@ -4971,7 +5590,34 @@ window.EXPERIMENTS = [
         "q": "You can bite soft fruits like guava, grapes, and banana, but not a piece of wood. Why?",
         "a": "Edible pulp of fruits is mostly soft, thin-walled parenchyma cells, whereas wood is made of hard, dead, thick-walled lignified sclerenchyma and xylem fibres."
       }
-    ]
+    ],
+    "examGuide": {
+      "topics": [
+        "Parenchyma, Collenchyma & Sclerenchyma comparison",
+        "Chlorenchyma & Aerenchyma",
+        "Lignin vs pectin vs cellulose",
+        "Sclereids (stone cells) vs fibres"
+      ],
+      "extraFormulas": [
+        {
+          "label": "Wall Composition",
+          "expr": "Parenchyma: Cellulose  |  Collenchyma: Pectin+Cellulose (corners)  |  Sclerenchyma: Lignin"
+        }
+      ],
+      "deepNotes": [
+        "Special parenchyma types: CHLOREchyma (with chloroplasts, photosynthesis in leaves) and AERENchyma (huge air cavities giving buoyancy to aquatic plants like lotus/water hyacinth!).",
+        "Collenchyma gives FLEXIBILITY (lets stems bend without breaking). Sclerenchyma (lignified dead cells) gives HARD rigidity (coconut husk, walnut shell, pear grit/stone cells!)."
+      ],
+      "traps": [
+        "Xylem vessels and tracheids ALSO stain deep red with safranin because they are lignified — distinguish them by location (inside vascular bundles) vs sclerenchyma caps!"
+      ],
+      "viva": [
+        {
+          "q": "Why does coconut husk float and resist tearing?",
+          "a": "Its fibres are dead, thick-walled lignified sclerenchyma cells enclosing hollow air-filled lumens."
+        }
+      ]
+    }
   },
   {
     "id": 24,
@@ -5131,7 +5777,33 @@ window.EXPERIMENTS = [
         "q": "What are the features observed in a neuron?",
         "a": "A cell body (cyton) containing a nucleus, short branched dendrites that receive impulses, a single long axon (myelinated or non-myelinated) that conducts impulses away, ending in synaptic terminals."
       }
-    ]
+    ],
+    "examGuide": {
+      "topics": [
+        "Striated vs Smooth vs Cardiac muscle table",
+        "Myelin sheath & saltatory conduction",
+        "Syncytium & sarcomere"
+      ],
+      "extraFormulas": [
+        {
+          "label": "Muscle Triad",
+          "expr": "Striated: Vol/Multinuc/Unbranched | Smooth: Invol/1-nuc/Spindle | Cardiac: Invol/1-nuc/Branched"
+        }
+      ],
+      "deepNotes": [
+        "Striated (skeletal) muscle bands are alternating dark A-bands (myosin thick filaments) and light I-bands (actin thin filaments). Muscle fatigue occurs due to lactic acid buildup during intense anaerobic exercise.",
+        "Myelinated neurons transmit electrical impulses MUCH faster than non-myelinated ones because signals jump between gaps called Nodes of Ranvier (saltatory conduction)."
+      ],
+      "traps": [
+        "Cardiac muscle ALSO has striations — don't mix it up! It is involuntary, branched, and has intercalated discs (never fatigues!)."
+      ],
+      "viva": [
+        {
+          "q": "Which muscle tissue never fatigues throughout life?",
+          "a": "Cardiac muscle tissue of the heart."
+        }
+      ]
+    }
   },
   {
     "id": 25,
@@ -5343,7 +6015,34 @@ window.EXPERIMENTS = [
         "q": "What do the cones in pine (Pinus) represent?",
         "a": "They represent the reproductive organs — male cones produce pollen grains, and female cones bear exposed (naked) ovules/seeds."
       }
-    ]
+    ],
+    "examGuide": {
+      "topics": [
+        "Plant Kingdom evolution ladder",
+        "Cryptogams vs Phanerogams",
+        "Gymnosperms vs Angiosperms",
+        "Fungi ≠ Plants (Whittaker 5-Kingdom)"
+      ],
+      "extraFormulas": [
+        {
+          "label": "Evolution Ladder",
+          "expr": "Thallophyta → Bryophyta → Pteridophyta → Gymnosperm → Angiosperm"
+        }
+      ],
+      "deepNotes": [
+        "Crucial taxonomy fact: Agaricus (mushroom) belongs to Kingdom FUNGI (heterotrophic saprophyte, chitin cell wall, NO chlorophyll) — though grouped in older lab manuals under thalloid plants!",
+        "Bryophytes (mosses) are called 'Amphibians of the Plant Kingdom' because they live on land but need water for fertilisation (swimming sperm). Pteridophytes (ferns) are the FIRST true vascular plants (xylem + phloem). Gymnosperms bear NAKED seeds on cones; Angiosperms bear ENCLOSED seeds inside fruits."
+      ],
+      "traps": [
+        "Cryptogams (hidden/seedless): Thallophyta, Bryophyta, Pteridophyta. Phanerogams (seed-bearing): Gymnosperms & Angiosperms."
+      ],
+      "viva": [
+        {
+          "q": "Which plant group first evolved true vascular tissues (xylem and phloem)?",
+          "a": "Pteridophytes (ferns)."
+        }
+      ]
+    }
   },
   {
     "id": 26,
@@ -5513,7 +6212,34 @@ window.EXPERIMENTS = [
         "q": "What is the difference between a Herbarium and a herbarium sheet?",
         "a": "A herbarium sheet is a single mounted card (40×28 cm) holding one dried specimen. A Herbarium is the institution/laboratory housing a systematic collection of many such sheets."
       }
-    ]
+    ],
+    "examGuide": {
+      "topics": [
+        "Taxonomy & Botanical Nomenclature",
+        "Standard herbarium dimensions (40×28 cm / ~41×29 cm)",
+        "Famous herbaria (Kew, BSI Kolkata)",
+        "Preservation chemicals"
+      ],
+      "extraFormulas": [
+        {
+          "label": "Binomial Naming",
+          "expr": "Genus species  (e.g. Mangifera indica — italics/underlined)"
+        }
+      ],
+      "deepNotes": [
+        "Famous herbaria asked in Olympiads: Royal Botanic Gardens, Kew (UK — world's largest) and Central National Herbarium (BSI, Howrah/Kolkata, India).",
+        "Always include locality, habitat, date, collector name, and local/scientific name on the bottom-right label — without metadata a dried specimen loses scientific value!"
+      ],
+      "traps": [
+        "Never use cellophane tape — it yellows, peels, and damages delicate specimens over decades."
+      ],
+      "viva": [
+        {
+          "q": "Why is one leaf mounted with its ventral (lower) side facing up?",
+          "a": "To allow taxonomists to examine underside hairs, venation, colour, glands, or stomatal density without peeling the specimen off."
+        }
+      ]
+    }
   },
   {
     "id": 27,
@@ -5702,7 +6428,35 @@ window.EXPERIMENTS = [
         "q": "Feathers are an adaptive feature of birds. How are they helpful?",
         "a": "They provide lift and thrust for flight, insulate the body to maintain constant warm temperature, and offer waterproofing and camouflage."
       }
-    ]
+    ],
+    "examGuide": {
+      "topics": [
+        "Invertebrates vs Vertebrates",
+        "Cold-blooded vs warm-blooded",
+        "Body symmetry & coelom",
+        "Flight adaptations in Aves"
+      ],
+      "extraFormulas": [
+        {
+          "label": "Heart Chambers",
+          "expr": "Fish: 2  |  Amphibian/Reptile: 3 (Croc: 4)  |  Bird/Mammal: 4"
+        }
+      ],
+      "deepNotes": [
+        "Earthworm (Annelida) is a true coelomate with closed circulation, skin breathing (cutaneous respiration), and hermaphrodite reproduction (clitellum forms cocoon!).",
+        "Cockroach (Arthropoda — largest phylum!) has an OPEN circulatory system (haemolymph), jointed appendages, and tracheal respiration via lateral spiracles.",
+        "Bony fish vs Cartilaginous fish (shark): Bony fish have operculum covering gills and an air/swim bladder (don't sink when resting!)."
+      ],
+      "traps": [
+        "Earthworm's skin MUST stay moist to dissolve oxygen for respiration — in dry sunlight it suffocates!"
+      ],
+      "viva": [
+        {
+          "q": "Which organism among these has an open circulatory system?",
+          "a": "Cockroach (Phylum Arthropoda)."
+        }
+      ]
+    }
   },
   {
     "id": 28,
@@ -5868,7 +6622,33 @@ window.EXPERIMENTS = [
         "q": "Do all flowers have all the floral parts?",
         "a": "No. Complete flowers have all four whorls (sepals, petals, stamens, carpels). Incomplete/unisexual flowers (e.g., maize, cucumber, papaya) lack one or more floral parts."
       }
-    ]
+    ],
+    "examGuide": {
+      "topics": [
+        "Vascular bundle arrangement (ring vs scattered)",
+        "Secondary growth (cambium)",
+        "Stomata shape (bean vs dumbbell)"
+      ],
+      "extraFormulas": [
+        {
+          "label": "5-Second Diagnostic",
+          "expr": "Monocot: 1 cot, fibrous, parallel, 3s  |  Dicot: 2 cot, tap, reticulate, 4s/5s"
+        }
+      ],
+      "deepNotes": [
+        "Extra anatomical contrast asked in Class 9/10 VVM: Monocot stems have SCATTERED vascular bundles (no cambium → no wood/secondary growth). Dicot stems have vascular bundles arranged in a RING (with cambium → woody trunk growth!).",
+        "Monocot guard cells are dumbbell-shaped; dicot guard cells are bean/kidney-shaped!"
+      ],
+      "traps": [
+        "Exceptions exist! Banana & palm look tree-like yet are MONOCOTS; Smilax is a monocot with reticulate-like veins."
+      ],
+      "viva": [
+        {
+          "q": "A cross-section of a stem shows vascular bundles scattered randomly. Is it monocot or dicot?",
+          "a": "Monocot!"
+        }
+      ]
+    }
   },
   {
     "id": 29,
@@ -6031,7 +6811,32 @@ window.EXPERIMENTS = [
         "q": "Suggest three measures to check mosquito breeding.",
         "a": "(1) Eliminate stagnant water / empty coolers & containers weekly. (2) Spray thin layer of kerosene/oil on stagnant water to suffocate larvae's breathing siphons. (3) Introduce larvivorous fish (e.g., Gambusia) or use safe biological/chemical larvicides."
       }
-    ]
+    ],
+    "examGuide": {
+      "topics": [
+        "Complete metamorphosis (Holometabolous)",
+        "Anopheles vs Aedes vs Culex comparison",
+        "Breeding control strategies"
+      ],
+      "extraFormulas": [
+        {
+          "label": "Disease Vectors",
+          "expr": "Anopheles → Malaria  |  Aedes → Dengue/Chikungunya/Zika  |  Culex → Filariasis"
+        }
+      ],
+      "deepNotes": [
+        "High-yield exam comparison: Anopheles rests at a 45° angle to walls, lays eggs singly with air floats on clean water; Culex rests parallel, lays egg rafts on dirty/polluted water; Aedes (tiger mosquito, black-and-white stripes) bites in DAYTIME and breeds in clean stagnant water (coolers, flower pots)!"
+      ],
+      "traps": [
+        "Spraying kerosene/oil on ponds kills larvae NOT by poisoning, but by breaking surface tension and blocking their breathing siphon tubes!"
+      ],
+      "viva": [
+        {
+          "q": "Which biological agent feeds actively on mosquito larvae in ponds?",
+          "a": "Gambusia fish (larvivorous fish)."
+        }
+      ]
+    }
   },
   {
     "id": 30,
@@ -6221,7 +7026,35 @@ window.EXPERIMENTS = [
         "q": "Why are people suffering from malaria anaemic?",
         "a": "Because Plasmodium invades and repeatedly ruptures large numbers of red blood cells (RBCs), drastically lowering haemoglobin and RBC count."
       }
-    ]
+    ],
+    "examGuide": {
+      "topics": [
+        "Asexual (schizogony) vs sexual (sporogony)",
+        "Quinine & Cinchona bark",
+        "Sickle-cell malaria resistance",
+        "Ronald Ross discovery"
+      ],
+      "extraFormulas": [
+        {
+          "label": "Cycle Locations",
+          "expr": "Human: Liver → RBC (Chills)  |  Mosquito: Midgut → Salivary Glands"
+        }
+      ],
+      "deepNotes": [
+        "Sir Ronald Ross discovered in 1897 (Secunderabad, India) that female Anopheles transmits malaria — winning the 1902 Nobel Prize!",
+        "Haemozoin is the toxic yellow-brown pigment released when infected RBCs rupture, triggering periodic fever spikes (every 48 hrs in P. vivax, 72 hrs in P. malariae).",
+        "Traditional anti-malarial drug Quinine is extracted from the bark of the Cinchona tree (modern drugs include chloroquine & artemisinin)."
+      ],
+      "traps": [
+        "IMPORTANT textbook erratum: When a mosquito bites an infected human, it ingests GAMETOCYTES (not sporozoites!). Humans receive SPOROZOITES from the mosquito."
+      ],
+      "viva": [
+        {
+          "q": "Which Plasmodium species causes cerebral malaria and is the most fatal?",
+          "a": "Plasmodium falciparum."
+        }
+      ]
+    }
   },
   {
     "id": 31,
@@ -6389,7 +7222,33 @@ window.EXPERIMENTS = [
         "q": "How do farmers check the spread of diseases in their fields?",
         "a": "Using disease-resistant crop varieties, seed treatment, crop rotation, destroying infected plants, proper field drainage, and timely fungicides/bactericides/pesticides."
       }
-    ]
+    ],
+    "examGuide": {
+      "topics": [
+        "Plant pathogens (fungi, bacteria, viruses)",
+        "Bordeaux mixture & crop control",
+        "Deficiency vs infectious disease"
+      ],
+      "extraFormulas": [
+        {
+          "label": "Classic Diseases",
+          "expr": "Wheat Rust (Fungus) · Citrus Canker (Bacteria) · Tobacco Mosaic (Virus)"
+        }
+      ],
+      "deepNotes": [
+        "Not every yellow leaf is infected! Nitrogen deficiency turns older leaves uniformly pale yellow (chlorosis); iron deficiency yellows young leaves; magnesium causes interveinal yellowing.",
+        "Fungal rusts/smuts produce millions of airborne spores; viral diseases (TMV, papaya leaf curl) have NO hyphae/spores and typically spread via insect vectors like whiteflies or aphids."
+      ],
+      "traps": [
+        "Bacterial & viral plant diseases cannot be cured with fungicides!"
+      ],
+      "viva": [
+        {
+          "q": "Name the first virus ever discovered (by Ivanovsky / Beijerinck) in a crop plant.",
+          "a": "Tobacco Mosaic Virus (TMV)."
+        }
+      ]
+    }
   },
   {
     "id": 32,
@@ -6676,7 +7535,38 @@ window.EXPERIMENTS = [
         "q": "What type of speed–time graph do you expect for an object with varying speed?",
         "a": "A curved line (or inclined straight line if acceleration is uniform) — NOT a horizontal line."
       }
-    ]
+    ],
+    "examGuide": {
+      "topics": [
+        "Uniform vs non-uniform motion",
+        "Slope = tan θ interpretation",
+        "Distance vs displacement",
+        "Interpolation vs extrapolation"
+      ],
+      "extraFormulas": [
+        {
+          "label": "Slope & Angle",
+          "expr": "Speed v = Δs/Δt = tan θ  (θ = angle with time axis)"
+        },
+        {
+          "label": "Average Speed (equal distances)",
+          "expr": "v_avg = 2v₁v₂ / (v₁ + v₂)  [Harmonic mean!]"
+        }
+      ],
+      "deepNotes": [
+        "If Car A makes angle 30° and Car B makes angle 60° with the time axis, ratio of their speeds is tan 30° : tan 60° = (1/√3) : √3 = 1 : 3 (NOT 30:60 = 1:2!).",
+        "A distance–time graph can NEVER slope downward (distance travelled only increases or stays flat), whereas a displacement–time (x–t) graph CAN slope downward when an object reverses direction!"
+      ],
+      "traps": [
+        "Equal distances at speeds v₁ & v₂: average speed is 2v₁v₂/(v₁+v₂), NOT (v₁+v₂)/2!"
+      ],
+      "viva": [
+        {
+          "q": "Two lines on an s–t graph make 30° and 60° with the t-axis. Find the ratio of their speeds.",
+          "a": "v₁/v₂ = tan 30° / tan 60° = 1/3 (1 : 3)."
+        }
+      ]
+    }
   },
   {
     "id": 33,
@@ -6933,7 +7823,37 @@ window.EXPERIMENTS = [
         "q": "State considerations while choosing graph scales.",
         "a": "Data range, available grid length, maximum paper usage, and simple readable unit increments."
       }
-    ]
+    ],
+    "examGuide": {
+      "topics": [
+        "3 Equations of Motion derived graphically",
+        "Deceleration / negative slope",
+        "Distance vs displacement from v–t area"
+      ],
+      "extraFormulas": [
+        {
+          "label": "Kinematic Equations",
+          "expr": "v = u + at  |  s = ut + ½at²  |  v² − u² = 2as"
+        },
+        {
+          "label": "Area Rule",
+          "expr": "Total Distance = Σ |Area|  |  Displacement = Σ (+/− Area)"
+        }
+      ],
+      "deepNotes": [
+        "A straight line sloping DOWNWARD from v = u to v = 0 represents uniform retardation (negative acceleration, e.g., braking car or ball thrown straight up).",
+        "If a v–t curve dips below the time axis (negative velocity), add magnitudes for DISTANCE, subtract below-axis area for DISPLACEMENT."
+      ],
+      "traps": [
+        "Can an object have zero velocity and non-zero acceleration? YES — at the highest point of a vertically thrown ball (v = 0, a = 9.8 m/s² downward!)."
+      ],
+      "viva": [
+        {
+          "q": "A car accelerates uniformly from 0 to 20 m/s in 10 s. Find distance without equations.",
+          "a": "Area of v–t triangle = ½ × base × height = ½ × 10 × 20 = 100 m."
+        }
+      ]
+    }
   },
   {
     "id": 34,
@@ -7152,7 +8072,37 @@ window.EXPERIMENTS = [
         "q": "A spring balance reads 495 g for a 500 g mass. Explain — does it violate Newton's third law?",
         "a": "No. Differences come from calibration error, friction inside the balance, zero error, or local g variation — never a violation of the third law."
       }
-    ]
+    ],
+    "examGuide": {
+      "topics": [
+        "Why action & reaction never cancel",
+        "Recoil velocity (momentum conservation)",
+        "Apparent weight in elevator"
+      ],
+      "extraFormulas": [
+        {
+          "label": "Momentum Conservation",
+          "expr": "m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂"
+        },
+        {
+          "label": "Gun Recoil",
+          "expr": "V_gun = −(m_bullet × v_bullet) / M_gun"
+        }
+      ],
+      "deepNotes": [
+        "Action and reaction are ALWAYS equal in magnitude, opposite in direction, simultaneous, of the same nature, and act on TWO DIFFERENT objects — that is why they NEVER cancel each other out!",
+        "If you connect two identical spring balances in SERIES (one after another) hanging a 10 N weight: BOTH balances read 10 N (NOT 5 N each!). Only in parallel sharing does each read 5 N."
+      ],
+      "traps": [
+        "A book sitting on a table has Weight (gravity) and Normal force — they are EQUAL & OPPOSITE, yet they are NOT an action-reaction pair because both act on the SAME book!"
+      ],
+      "viva": [
+        {
+          "q": "Two identical spring balances hang in series supporting a 2 kg block. What does each read?",
+          "a": "Each reads 2 kg (19.6 N), because tension is transmitted equally through the series chain!"
+        }
+      ]
+    }
   },
   {
     "id": 35,
@@ -7388,7 +8338,38 @@ window.EXPERIMENTS = [
         "q": "Why is a sound heard as the block slides?",
         "a": "Microscopic surface irregularities catch, vibrate, and release rapidly as surfaces rub, converting some kinetic energy into sound waves."
       }
-    ]
+    ],
+    "examGuide": {
+      "topics": [
+        "Static vs Limiting vs Kinetic friction",
+        "Coefficient of friction (μ)",
+        "Angle of repose / friction",
+        "Contact area independence"
+      ],
+      "extraFormulas": [
+        {
+          "label": "Limiting Friction Law",
+          "expr": "f_lim = μ_s × N  (N = mg on flat plane)"
+        },
+        {
+          "label": "Friction Ordering",
+          "expr": "f_static(max) > f_kinetic > f_rolling"
+        }
+      ],
+      "deepNotes": [
+        "Static friction is SELF-ADJUSTING — it equals whatever horizontal push you apply up to μ_s N! Once sliding starts, kinetic friction (μ_k N) is slightly LOWER than limiting friction.",
+        "Does limiting friction depend on the apparent surface area of the block (laying flat vs standing on its edge)? NO! It depends only on Normal Force (N) and nature of the two surfaces!"
+      ],
+      "traps": [
+        "If you stack block B on block A vs tie A and B side-by-side: total weight N is identical → total limiting friction is identical!"
+      ],
+      "viva": [
+        {
+          "q": "A 5 kg block rests on a table with μ_s = 0.4. You push with 12 N. What is the friction force?",
+          "a": "f_lim = 0.4 × 5 × 9.8 = 19.6 N. Since push (12 N) < f_lim, the block does NOT move, and static friction = 12 N (NOT 19.6 N!)."
+        }
+      ]
+    }
   },
   {
     "id": 36,
@@ -7609,7 +8590,38 @@ window.EXPERIMENTS = [
         "q": "What is a fluid? How does it differ from liquids, gases, and solids?",
         "a": "Any substance that can flow — both liquids and gases are fluids. Solids have rigid fixed shape and do not flow."
       }
-    ]
+    ],
+    "examGuide": {
+      "topics": [
+        "Laws of flotation",
+        "Fraction of volume submerged",
+        "Centre of buoyancy",
+        "Ship/submarine/iceberg physics"
+      ],
+      "extraFormulas": [
+        {
+          "label": "Buoyant Force",
+          "expr": "F_B = V_sub × ρ_fluid × g"
+        },
+        {
+          "label": "Floating Fraction",
+          "expr": "V_sub / V_total = ρ_object / ρ_fluid"
+        }
+      ],
+      "deepNotes": [
+        "Iceberg rule (classic VVM question!): ρ_ice ≈ 0.92 g/cm³, ρ_sea ≈ 1.03 g/cm³ → fraction submerged ≈ 0.92/1.03 ≈ 89% underwater, only ~11% visible above!",
+        "Melting floating ice cube in water: water level REMAINS UNCHANGED (the melted water exactly fills the volume previously displaced!)."
+      ],
+      "traps": [
+        "Buoyant force depends on fluid density and SUBMERGED VOLUME — NOT on the mass or material of the submerged solid!"
+      ],
+      "viva": [
+        {
+          "q": "An aluminium block and a lead block of identical volume are fully submerged in water. Which feels greater upthrust?",
+          "a": "EXACTLY EQUAL upthrust, because both displace the same volume of water!"
+        }
+      ]
+    }
   },
   {
     "id": 37,
@@ -7883,7 +8895,33 @@ window.EXPERIMENTS = [
         "q": "How will you select a solid to use with glycerine instead of water?",
         "a": "The solid must be insoluble in glycerine, non-porous, and have density greater than glycerine (> 1.26 g/mL) so it sinks."
       }
-    ]
+    ],
+    "examGuide": {
+      "topics": [
+        "Relative density of unknown liquid via Archimedes",
+        "Dead Sea flotation",
+        "Apparent weight in falling elevator"
+      ],
+      "extraFormulas": [
+        {
+          "label": "Unknown Liquid Density",
+          "expr": "ρ_liquid = (Loss in liquid / Loss in water) × ρ_water"
+        }
+      ],
+      "deepNotes": [
+        "You don't even need the solid's volume to find an unknown liquid's density! Just weigh solid in air (W₀), in water (W_w), and in liquid (W_l). Then RD = (W₀ − W_l) / (W₀ − W_w).",
+        "In a freely falling elevator (g_eff = 0), buoyant force becomes ZERO — nothing floats or sinks relative to the water!"
+      ],
+      "traps": [
+        "Adding salt to water raises density, so a floating ship rises slightly higher (draws less depth) entering ocean water from a freshwater river."
+      ],
+      "viva": [
+        {
+          "q": "A solid loses 40 gf in water and 50 gf in an unknown liquid. Find the liquid's density.",
+          "a": "ρ = (50/40) × 1000 = 1250 kg/m³ (1.25 g/mL)."
+        }
+      ]
+    }
   },
   {
     "id": 38,
@@ -8120,7 +9158,33 @@ window.EXPERIMENTS = [
         "q": "What would a curve parallel to the temperature axis infer?",
         "a": "Instantaneous temperature change in zero time — physically impossible."
       }
-    ]
+    ],
+    "examGuide": {
+      "topics": [
+        "Newton's Law of Cooling",
+        "Modes of heat transfer (conduction, convection, radiation)",
+        "Blackbody emitter/absorber"
+      ],
+      "extraFormulas": [
+        {
+          "label": "Newton's Law of Cooling",
+          "expr": "−dT/dt = k (T − T_surroundings)  (exponential decay!)"
+        }
+      ],
+      "deepNotes": [
+        "Cooling rate depends on EXCESS temperature (T − T₀): a cup cooling from 80→75 °C takes FAR LESS time than from 45→40 °C (assuming T₀ = 25 °C).",
+        "Classic VVM coffee question: Should you pour cold milk into hot coffee NOW or wait 5 minutes before drinking? Wait 5 minutes first! Black hot coffee loses heat faster while hottest, so it cools down more overall."
+      ],
+      "traps": [
+        "Heat transfer inside a vacuum flask (thermos): Vacuum stops conduction & convection; silvered walls reflect radiation!"
+      ],
+      "viva": [
+        {
+          "q": "If water cools from 70 °C to 60 °C in 5 min (room 25 °C), will 60→50 °C take less, equal, or more than 5 min?",
+          "a": "MORE than 5 minutes, because the excess temperature difference is smaller."
+        }
+      ]
+    }
   },
   {
     "id": 39,
@@ -8358,7 +9422,37 @@ window.EXPERIMENTS = [
         "q": "When would the time period of a simple pendulum become infinite?",
         "a": "When g = 0 (free-fall / zero-gravity space) or if length L → ∞."
       }
-    ]
+    ],
+    "examGuide": {
+      "topics": [
+        "SHM restoring force & small-angle approximation",
+        "Energy exchange (KE ↔ PE)",
+        "Large-angle period correction"
+      ],
+      "extraFormulas": [
+        {
+          "label": "SHM Period (small θ)",
+          "expr": "T = 2π √(L/g)"
+        },
+        {
+          "label": "Large-Angle Correction",
+          "expr": "T ≈ T₀ (1 + θ²/16 + ...)   [θ in radians]"
+        }
+      ],
+      "deepNotes": [
+        "Why is T independent of amplitude only for small angles? Because the exact restoring torque is proportional to sin θ, and sin θ ≈ θ holds accurately only when θ ≤ 10° (0.17 rad). At θ = 60°, period increases by ~7.3%!",
+        "During one oscillation, KE and PE exchange TWICE per cycle (frequency of KE/PE = 2 × frequency of pendulum!)."
+      ],
+      "traps": [
+        "Total oscillation = extreme A → mean O → extreme B → mean O → extreme A (4 quarter-swings!)."
+      ],
+      "viva": [
+        {
+          "q": "What is the frequency of kinetic energy oscillation of a pendulum with time period 2 s?",
+          "a": "f_pendulum = 0.5 Hz, so KE peaks twice per cycle → f_KE = 1.0 Hz."
+        }
+      ]
+    }
   },
   {
     "id": 40,
@@ -8493,25 +9587,25 @@ window.EXPERIMENTS = [
           "id": "t2_40",
           "label": "T² at L = 0.40 m",
           "unit": "s²",
-          "formula": "(t_40/10)**2"
+          "formula": "(t_40/10)2"
         },
         {
           "id": "t2_80",
           "label": "T² at L = 0.80 m",
           "unit": "s²",
-          "formula": "(t_80/10)**2"
+          "formula": "(t_80/10)2"
         },
         {
           "id": "t2_100",
           "label": "T² at L = 1.00 m",
           "unit": "s²",
-          "formula": "(t_100/10)**2"
+          "formula": "(t_100/10)2"
         },
         {
           "id": "ratio_100",
           "label": "L/T² at 1.00 m (g ≈ 4π²L/T²)",
           "unit": "m/s²",
-          "formula": "1.0 / ((t_100/10)**2)"
+          "formula": "1.0 / ((t_100/10)2)"
         }
       ],
       "qualitative": [
@@ -8584,7 +9678,37 @@ window.EXPERIMENTS = [
         "q": "When does time period become infinite?",
         "a": "In weightlessness (g = 0) or if length L → ∞."
       }
-    ]
+    ],
+    "examGuide": {
+      "topics": [
+        "Seconds pendulum (L ≈ 0.994 m)",
+        "Measuring g from L–T² slope",
+        "Temperature / thermal expansion effect on clock"
+      ],
+      "extraFormulas": [
+        {
+          "label": "Gravity from Slope",
+          "expr": "g = 4π² × (Slope of L vs T²)  =  4π² / (Slope of T² vs L)"
+        },
+        {
+          "label": "Seconds Pendulum (T = 2 s)",
+          "expr": "L = g / π² ≈ 0.993 m ≈ 1 m"
+        }
+      ],
+      "deepNotes": [
+        "A SECONDS PENDULUM has time period T = 2.0 s (1 second each way — 'tick' and 'tock'!) and length ≈ 99.3 cm on Earth. On the Moon (g/6), a seconds pendulum would only be ~16.5 cm long!",
+        "Summer vs Winter: In summer, a brass pendulum rod expands (L ↑) → T ↑ → clock runs SLOW (loses time!). In winter, it contracts → runs FAST!"
+      ],
+      "traps": [
+        "To DOUBLE the time period T, you must QUADRUPLE the length L (T ∝ √L → 4L gives 2T)."
+      ],
+      "viva": [
+        {
+          "q": "If a pendulum's effective length increases by 4 times, what happens to its time period?",
+          "a": "T doubles (√4 = 2)."
+        }
+      ]
+    }
   },
   {
     "id": 41,
@@ -8781,7 +9905,33 @@ window.EXPERIMENTS = [
         "q": "Compare time periods of two equal-length pendulums of different masses in equal air resistance.",
         "a": "Their time periods are equal (identical L and g)."
       }
-    ]
+    ],
+    "examGuide": {
+      "topics": [
+        "Equivalence principle (inertia cancels gravity)",
+        "Effective centre of mass with hollow/filled bob",
+        "Water leaking from hollow bob"
+      ],
+      "extraFormulas": [
+        {
+          "label": "Why Mass Cancels",
+          "expr": "F = −mg sinθ = ma  ⇒  a = −g sinθ  (NO mass term!)"
+        }
+      ],
+      "deepNotes": [
+        "SUPER FAMOUS OLYMPIAD TRAP: A hollow sphere filled with water swings as a pendulum with a tiny leak at the bottom. As water drains out, the centre of mass FIRST moves DOWN (L ↑ → T ↑!), then when completely empty, CM snaps BACK to the geometric centre (L ↓ → T returns to original value!).",
+        "Same trick: If a child sitting on a swing STANDS UP, CM moves UP → effective length L ↓ → time period T DECREASES (swings faster!)."
+      ],
+      "traps": [
+        "If bob radius changes when swapping bobs, always measure L to the CENTRE of the bob (not the bottom of the thread!)."
+      ],
+      "viva": [
+        {
+          "q": "A girl swinging while seated stands up. Does her swing speed up or slow down?",
+          "a": "Speeds up! Her centre of mass rises, reducing effective length L, so T decreases."
+        }
+      ]
+    }
   },
   {
     "id": 42,
@@ -8983,7 +10133,59 @@ window.EXPERIMENTS = [
         "q": "Why do we NOT average speeds obtained at different string lengths?",
         "a": "Because changing string length changes the stretching tension (and sag), which changes the true physical speed of the pulse for each length."
       }
-    ]
+    ],
+    "examGuide": {
+      "topics": [
+        "Linear mass density (μ = m/L) — HIGH-YIELD PREVIOUS YEAR!",
+        "Wave speed vs tension (v = √(T/μ))",
+        "Diameter & material density scaling",
+        "Fixed-end phase inversion (π rad)",
+        "Standing waves & harmonics"
+      ],
+      "extraFormulas": [
+        {
+          "label": "Linear Mass Density (μ)",
+          "expr": "μ = m / L   [SI unit: kg/m]   =  ρ × A = ρ × πr²"
+        },
+        {
+          "label": "Transverse Wave Speed on String",
+          "expr": "v = √(T / μ)  =  √(T / (m/L))"
+        },
+        {
+          "label": "Fundamental Standing Wave",
+          "expr": "f₁ = v / (2L) = (1/2L) √(T/μ)"
+        },
+        {
+          "label": "Wave Equation",
+          "expr": "v = f × λ   (frequency f is set by source!)"
+        }
+      ],
+      "deepNotes": [
+        "★ LINEAR MASS DENSITY (μ): Defined as mass per unit length of the rope/string: μ = m / L (in kg/m). A thicker or denser rope has HIGHER μ (more inertia per metre), so a pulse travels SLOWER along it!",
+        "★ EXACT SPEED FORMULA: v = √(T / μ), where T is stretching tension (in Newtons) and μ is linear mass density (kg/m). Example: if a 2 m rope weighs 0.2 kg, μ = 0.2/2 = 0.1 kg/m. Under tension T = 10 N, v = √(10/0.1) = √100 = 10 m/s!",
+        "★ SCALING SHORTCUTS (VVM favourites!): (1) Tension × 4 → speed × 2. (2) Mass/length μ × 4 → speed ÷ 2. (3) Same material, rope RADIUS × 2 → area πr² × 4 → μ × 4 → speed ÷ 2! (4) Cut rope in half at same tension → μ stays the SAME (both m and L halve!), so speed v stays UNCHANGED!",
+        "★ FIXED-END REFLECTION: When a transverse crest hits a rigidly tied wall/hook, it reflects INVERTED as a trough (phase change = π radians or 180°). At a FREE end, it reflects UPRIGHT (no phase change!).",
+        "★ Why speed changed with length in the lab manual: Stretching the string longer increased tension T slightly while μ stayed constant — hence v = √(T/μ) increased!"
+      ],
+      "traps": [
+        "Common trap: Does a rope pulse's speed depend on its AMPLITUDE (height of jerk)? No, for small amplitudes v = √(T/μ) is independent of amplitude!",
+        "Don't confuse mass (m, kg) with linear mass density (μ = m/L, kg/m) or volume density (ρ = m/V, kg/m³)."
+      ],
+      "viva": [
+        {
+          "q": "A 4 m rope of mass 0.8 kg is pulled with tension 20 N. Find linear mass density μ and pulse speed v.",
+          "a": "μ = 0.8 / 4 = 0.2 kg/m. v = √(T/μ) = √(20/0.2) = √100 = 10 m/s."
+        },
+        {
+          "q": "Two identical-material strings have diameters 1 mm and 2 mm under the same tension. Find speed ratio v₁ : v₂.",
+          "a": "μ ∝ d², so μ₂ = 4μ₁. Thus v₁/v₂ = √(μ₂/μ₁) = √4 = 2 → ratio is 2 : 1."
+        },
+        {
+          "q": "When a crest pulse on a fixed-end rope hits the rigid wall, what shape reflects back?",
+          "a": "An inverted trough (180° / π phase shift) due to Newton's third law reaction from the wall."
+        }
+      ]
+    }
   },
   {
     "id": 43,
@@ -9192,7 +10394,47 @@ window.EXPERIMENTS = [
         "q": "Why measure time for a larger number of journeys?",
         "a": "Since pulse speed is high, timing multiple journeys increases total measured time and drastically lowers percentage stopwatch error."
       }
-    ]
+    ],
+    "examGuide": {
+      "topics": [
+        "Linear mass density & elastic modulus (Bulk/Young's)",
+        "Speed of sound in solids, liquids & gases",
+        "Compression & rarefaction anatomy",
+        "Slinky constant (k)"
+      ],
+      "extraFormulas": [
+        {
+          "label": "Speed in a Spring / Slinky",
+          "expr": "v = L √(k / m)  =  √(kL / μ)   [k = spring constant]"
+        },
+        {
+          "label": "Longitudinal Sound Speed",
+          "expr": "Solids: √(Y/ρ)  |  Liquids: √(B/ρ)  |  Gases: √(γP/ρ)"
+        },
+        {
+          "label": "Laplace Formula (Air)",
+          "expr": "v_air ≈ 331 + 0.6 T(°C) m/s"
+        }
+      ],
+      "deepNotes": [
+        "For a stretched slinky of spring constant k, mass m, and stretched length L: tension T ≈ kL and linear mass density μ = m/L, so longitudinal pulse speed v ≈ √(kL / μ) = L √(k/m). Notice v increases LINEARLY with stretched length L!",
+        "In sound waves (longitudinal!): Speed is FASTEST in solids (steel ~5100 m/s), slower in liquids (water ~1480 m/s), slowest in gases (air ~343 m/s at 20 °C), and ZERO in vacuum!",
+        "One wavelength (λ) = distance between two consecutive compressions (or two rarefactions). Distance between adjacent compression and rarefaction = λ/2."
+      ],
+      "traps": [
+        "Pressure change at constant temperature does NOT change speed of sound in an ideal gas (because P/ρ stays constant!). Temperature, humidity, and gas molar mass DO change speed."
+      ],
+      "viva": [
+        {
+          "q": "Why does sound travel slightly faster on a humid day than a dry day?",
+          "a": "Water vapour (molar mass 18) is lighter than dry air (avg ~29), lowering air density ρ, so v = √(γP/ρ) increases!"
+        },
+        {
+          "q": "If a slinky of length 4 m has mass 0.4 kg and spring constant k = 10 N/m, estimate longitudinal pulse speed.",
+          "a": "v = L√(k/m) = 4 × √(10/0.4) = 4 × 5 = 20 m/s."
+        }
+      ]
+    }
   },
   {
     "id": 44,
@@ -9420,6 +10662,39 @@ window.EXPERIMENTS = [
         "q": "What alterations make the reflected sound clearer?",
         "a": "Insert rough paper/newspaper lining inside pipes to absorb off-axis echoes, place a cardboard baffle along normal ON, and use a smooth hard reflecting wall."
       }
-    ]
+    ],
+    "examGuide": {
+      "topics": [
+        "Echo minimum distance (17.2 m)",
+        "Reverberation vs echo",
+        "Persistence of hearing (0.1 s)",
+        "Acoustic absorption & SONAR"
+      ],
+      "extraFormulas": [
+        {
+          "label": "Echo Distance",
+          "expr": "d = (v × t) / 2  →  (344 × 0.1)/2 = 17.2 m"
+        },
+        {
+          "label": "SONAR Depth",
+          "expr": "Depth = (v_water × t_echo) / 2"
+        }
+      ],
+      "deepNotes": [
+        "Human persistence of hearing is 0.1 s — so a distinct ECHO is heard only if the reflecting wall is at least 17.2 m away in air at 22 °C (total path 34.4 m). At 0 °C (v = 332 m/s), minimum distance is 16.6 m.",
+        "Reverberation is multiple overlapping reflections persisting in a hall; solved using sound-absorbing curtains, perforated ceiling tiles, carpets, and upholstered seats.",
+        "Applications of sound reflection: megaphone, stethoscope, curved concert-hall ceilings (whispering gallery), bats/dolphins echolocation, and ship SONAR."
+      ],
+      "traps": [
+        "Don't forget to DIVIDE BY 2 in echo/SONAR numericals — sound goes TO the wall and comes BACK!"
+      ],
+      "viva": [
+        {
+          "q": "A ship emits a SONAR pulse and receives the echo after 2.4 s (v_water = 1500 m/s). Find sea depth.",
+          "a": "d = (1500 × 2.4) / 2 = 1800 m."
+        }
+      ]
+    }
   }
 ];
+window.EXPERIMENTS = window.EXPERIMENTS_9;
