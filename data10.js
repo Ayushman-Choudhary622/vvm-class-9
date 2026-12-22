@@ -20,7 +20,7 @@ window.EXPERIMENTS_10 = [
     "formulas": [
       {
         "label": "Reactions",
-        "expr": "Fe + CuSO₄(blue) → FeSO₄(pale green) + Cu(brown)  |  2Mg + O₂ → 2MgO"
+        "expr": "Fe + CuSO₄(blue) → FeSO₄(pale green) + Cu(brown) | 2Mg + O₂ → 2MgO"
       }
     ],
     "materials": [
@@ -116,11 +116,11 @@ window.EXPERIMENTS_10 = [
       "Take two iron nails and clean them with a sand paper.",
       "Take 20 mL of distilled water in a clean test tube and dissolve 1.0 g of copper sulphate in it. Add 2 or 3 drops of dil. sulphuric acid to it to check hydrolysis of CuSO4 in water. Label this test tube as A.",
       "Transfer about 10 mL of copper sulphate solution from tube A to another clean test tube. Label this test tube as B.",
-      "Tie one iron nail with a thread and immerse it carefully in copper sulphate solution in test tube B through a bored cork [as shown in the Fig 1.1(a)] for about 15 minutes [Fig. 1.1(a)]. Keep the another iron nail separately for comparison afterwards.",
-      "After 15 minutes take out the iron nail from the copper sulphate solution. Fig. 1.1 : (a) Iron nail dipped in copper sulphate solution; and (b) Iron nails and copper sulphate solutions are compared Test tube Copper sulphate solution (before experiment) Test tube stand Reaction mixture (after experimnet)",
-      "Compare the intensity of blue colour of copper sulphate solution before and after the experiment in tubes A and B, and also compare the colour of iron nail dipped in copper sulphate solution with the one kept separately [Fig. 1.1(b) and (c)]. Record your observations. (a) (b) Test tube Thread Copper sulphate solution Iron nail Stand Iron nail taken out from copper sulphate solution Iron nail (c) Colour of copper sulphate solution Colour of iron nail",
+      "Tie one iron nail with a thread and immerse it carefully in copper sulphate solution in test tube B through a bored cork [as shown in the Fig 1.1(a)] for about 15 minutes [.1(a)]. Keep the another iron nail separately for comparison afterwards.",
+      "After 15 minutes take out the iron nail from the copper sulphate solution. .1 : (a) Iron nail dipped in copper sulphate solution; and (b) Iron nails and copper sulphate solutions are compared Test tube Copper sulphate solution (before experiment) Test tube stand Reaction mixture (after experimnet)",
+      "Compare the intensity of blue colour of copper sulphate solution before and after the experiment in tubes A and B, and also compare the colour of iron nail dipped in copper sulphate solution with the one kept separately [.1(b) and (c)]. Record your observations. (a) (b) Test tube Thread Copper sulphate solution Iron nail Stand Iron nail taken out from copper sulphate solution Iron nail (c) Colour of copper sulphate solution Colour of iron nail",
       "Take a magnesium ribbon (2 to 3 cm long) and clean it with a sand paper. This will remove the oxide layer deposited over the magnesium ribbon, which makes it passive.",
-      "Hold the magnesium ribbon with a pair of tongs over a watch glass and burn it in air with a burner (Fig. 1.2). Watch the burning of magnesium ribbon using a pair of dark coloured goggles.",
+      "Hold the magnesium ribbon with a pair of tongs over a watch glass and burn it in air with a burner (.2). Watch the burning of magnesium ribbon using a pair of dark coloured goggles.",
       "Collect the white powder obtained on a watch glass.",
       "Transfer and mix the white powder in a beaker containing a little amount of distilled water.",
       "Put drops of this mixture over the red and blue litmus papers and record your observations."
@@ -167,7 +167,7 @@ window.EXPERIMENTS_10 = [
       "extraFormulas": [
         {
           "label": "Reactions",
-          "expr": "Fe + CuSO₄(blue) → FeSO₄(pale green) + Cu(brown)  |  2Mg + O₂ → 2MgO"
+          "expr": "Fe + CuSO₄(blue) → FeSO₄(pale green) + Cu(brown) | 2Mg + O₂ → 2MgO"
         }
       ],
       "deepNotes": [
@@ -276,7 +276,7 @@ window.EXPERIMENTS_10 = [
     "formulas": [
       {
         "label": "Common Gas Tests",
-        "expr": "H₂: pop sound  |  CO₂: lime water milky  |  SO₂: turns K₂Cr₂O₇ green  |  Cl₂: bleaches litmus"
+        "expr": "H₂: pop sound | CO₂: lime water milky | SO₂: turns K₂Cr₂O₇ green | Cl₂: bleaches litmus"
       }
     ],
     "materials": [
@@ -370,7 +370,7 @@ window.EXPERIMENTS_10 = [
     ],
     "procedure": [
       "Take few zinc granules in a test tube.",
-      "Add about 10 mL of dil. sulphuric acid to zinc granule. Effervescence comes out from the reaction mixture, as shown in Fig. 2.1.",
+      "Add about 10 mL of dil. sulphuric acid to zinc granule. Effervescence comes out from the reaction mixture, as shown in .1.",
       "Perform the tests as given in the observation table and record your observations.",
       "Take 3 mL of sodium sulphate solution in a test tube and label it as A.",
       "In another test tube, take 3 mL of barium chloride and label it as B. Sl.No. Experiment Observations",
@@ -427,7 +427,7 @@ window.EXPERIMENTS_10 = [
       "extraFormulas": [
         {
           "label": "Common Gas Tests",
-          "expr": "H₂: pop sound  |  CO₂: lime water milky  |  SO₂: turns K₂Cr₂O₇ green  |  Cl₂: bleaches litmus"
+          "expr": "H₂: pop sound | CO₂: lime water milky | SO₂: turns K₂Cr₂O₇ green | Cl₂: bleaches litmus"
         }
       ],
       "deepNotes": [
@@ -539,7 +539,7 @@ window.EXPERIMENTS_10 = [
     "formulas": [
       {
         "label": "Common Gas Tests",
-        "expr": "H₂: pop sound  |  CO₂: lime water milky  |  SO₂: turns K₂Cr₂O₇ green  |  Cl₂: bleaches litmus"
+        "expr": "H₂: pop sound | CO₂: lime water milky | SO₂: turns K₂Cr₂O₇ green | Cl₂: bleaches litmus"
       }
     ],
     "materials": [
@@ -681,7 +681,7 @@ window.EXPERIMENTS_10 = [
       "extraFormulas": [
         {
           "label": "Common Gas Tests",
-          "expr": "H₂: pop sound  |  CO₂: lime water milky  |  SO₂: turns K₂Cr₂O₇ green  |  Cl₂: bleaches litmus"
+          "expr": "H₂: pop sound | CO₂: lime water milky | SO₂: turns K₂Cr₂O₇ green | Cl₂: bleaches litmus"
         }
       ],
       "deepNotes": [
@@ -739,7 +739,7 @@ window.EXPERIMENTS_10 = [
     "formulas": [
       {
         "label": "Common Gas Tests",
-        "expr": "H₂: pop sound  |  CO₂: lime water milky  |  SO₂: turns K₂Cr₂O₇ green  |  Cl₂: bleaches litmus"
+        "expr": "H₂: pop sound | CO₂: lime water milky | SO₂: turns K₂Cr₂O₇ green | Cl₂: bleaches litmus"
       }
     ],
     "materials": [
@@ -879,7 +879,7 @@ window.EXPERIMENTS_10 = [
       "extraFormulas": [
         {
           "label": "Common Gas Tests",
-          "expr": "H₂: pop sound  |  CO₂: lime water milky  |  SO₂: turns K₂Cr₂O₇ green  |  Cl₂: bleaches litmus"
+          "expr": "H₂: pop sound | CO₂: lime water milky | SO₂: turns K₂Cr₂O₇ green | Cl₂: bleaches litmus"
         }
       ],
       "deepNotes": [
@@ -967,7 +967,7 @@ window.EXPERIMENTS_10 = [
     "formulas": [
       {
         "label": "Common Gas Tests",
-        "expr": "H₂: pop sound  |  CO₂: lime water milky  |  SO₂: turns K₂Cr₂O₇ green  |  Cl₂: bleaches litmus"
+        "expr": "H₂: pop sound | CO₂: lime water milky | SO₂: turns K₂Cr₂O₇ green | Cl₂: bleaches litmus"
       }
     ],
     "materials": [
@@ -1096,7 +1096,7 @@ window.EXPERIMENTS_10 = [
       "extraFormulas": [
         {
           "label": "Common Gas Tests",
-          "expr": "H₂: pop sound  |  CO₂: lime water milky  |  SO₂: turns K₂Cr₂O₇ green  |  Cl₂: bleaches litmus"
+          "expr": "H₂: pop sound | CO₂: lime water milky | SO₂: turns K₂Cr₂O₇ green | Cl₂: bleaches litmus"
         }
       ],
       "deepNotes": [
@@ -1172,7 +1172,7 @@ window.EXPERIMENTS_10 = [
     "formulas": [
       {
         "label": "Common Gas Tests",
-        "expr": "H₂: pop sound  |  CO₂: lime water milky  |  SO₂: turns K₂Cr₂O₇ green  |  Cl₂: bleaches litmus"
+        "expr": "H₂: pop sound | CO₂: lime water milky | SO₂: turns K₂Cr₂O₇ green | Cl₂: bleaches litmus"
       }
     ],
     "materials": [
@@ -1265,9 +1265,9 @@ window.EXPERIMENTS_10 = [
       }
     ],
     "procedure": [
-      "Using a sand paper, clean the insulation layers from the ends of connecting wires. Laboratory Manual Science 36 Fig. 6.1 : Continuity test through an electrolyte",
+      "Using a sand paper, clean the insulation layers from the ends of connecting wires. Laboratory Manual Science 36 .1 : Continuity test through an electrolyte",
       "Take a dry rubber cork and fix two iron nails in it at a distance. The two nails will work as two electrodes. Also connect these two nails, separately, with connecting wires.",
-      "Draw a circuit diagram for performing a continuity test in an clectric circuit that contains either an acid or a base or a salt solution as a part of it (see Fig. 6.1). Observe how different components like the dry cells (or battery or battery eliminator), torch bulb, a plug key, and the solution are connected in the circuit.",
+      "Draw a circuit diagram for performing a continuity test in an clectric circuit that contains either an acid or a base or a salt solution as a part of it (see .1). Observe how different components like the dry cells (or battery or battery eliminator), torch bulb, a plug key, and the solution are connected in the circuit.",
       "Take nearly 100 mL distilled water in each of the four beakers (250 mL). Label them as beakers A, B, C, and D respectively.",
       "Add about five drops of hydrochloric acid in distilled water in beaker A to get an acidic solution; add about 100 mg flakes of sodium hydroxide in beaker B to get a basic solution; and add about 2 - 3 g of sodium chloride salt (about half a teaspoon) in water in beaker C to get a sodium chloride salt solution. Do not add anything in the distilled water in beaker D.",
       "Set up the electric circuit by connecting different components with the help of connecting wires. Do not dip the rubber cork (in which two iron nails are fixed and connected in the circuit) in any beaker. Insert the key into the plug. Check whether the torch bulb glows. It does not. Does it mean that the electric circuit is yet not complete or the dry rubber cork does not conduct electricity? Remove the key from the plug.",
@@ -1323,7 +1323,7 @@ window.EXPERIMENTS_10 = [
       "extraFormulas": [
         {
           "label": "Common Gas Tests",
-          "expr": "H₂: pop sound  |  CO₂: lime water milky  |  SO₂: turns K₂Cr₂O₇ green  |  Cl₂: bleaches litmus"
+          "expr": "H₂: pop sound | CO₂: lime water milky | SO₂: turns K₂Cr₂O₇ green | Cl₂: bleaches litmus"
         }
       ],
       "deepNotes": [
@@ -1388,12 +1388,12 @@ window.EXPERIMENTS_10 = [
     },
     "theory": [
       "The pH is the measure of the acidic (or basic) power of a solution. It is a scale for measuring hydrogen ion concertration in a solution. The pH scale varies from 0 to 14. At 25 °C (298 K), a neutral solution has pH equal to 7.",
-      "A value less than 7 on the pH scale represents an acidic solution. Where as pH value more than 7 represents basic solution. Generally a paper impregnated with the universal indicator is used for finding the approximate pH value. It shows different colour at different pH [Fig. 7.1(b)]."
+      "A value less than 7 on the pH scale represents an acidic solution. Where as pH value more than 7 represents basic solution. Generally a paper impregnated with the universal indicator is used for finding the approximate pH value. It shows different colour at different pH [.1(b)]."
     ],
     "formulas": [
       {
         "label": "pH Definition",
-        "expr": "pH = −log₁₀[H⁺]   |   pH + pOH = 14 (at 25 °C)"
+        "expr": "pH = −log₁₀[H⁺] | pH + pOH = 14 (at 25 °C)"
       }
     ],
     "materials": [
@@ -1429,7 +1429,7 @@ window.EXPERIMENTS_10 = [
       },
       {
         "id": "m7_6",
-        "label": "Saliva (7.4) Ammonia Solution sodium hydroxide solution ( ) Fig. 7.1 : (b) Co...",
+        "label": "Saliva (7.4) Ammonia Solution sodium hydroxide solution ( ) .1 : (b) Co...",
         "kind": "chemical"
       }
     ],
@@ -1466,15 +1466,15 @@ window.EXPERIMENTS_10 = [
       },
       {
         "id": "c7_6",
-        "text": "Set up / prepare Saliva (7.4) Ammonia Solution sodium hydroxide solution ( ) Fig. 7.1 : (b) Co...",
+        "text": "Set up / prepare Saliva (7.4) Ammonia Solution sodium hydroxide solution ( ) .1 : (b) Co...",
         "requires": "m7_6"
       }
     ],
     "procedure": [
       "Place five clean test tubes in a test tube stand.",
       "Take the solutions of a dilute acid (say HCl), dilute base (say NaOH), salt (say NaCl), soil, and a fruit juice separately in five test tubes and label them.",
-      "Put one or two drops of each test solution on different strips of pH papers, using a glass rod [Fig. 7.1(a)]. Glass rod used for one sample must be washed with water before used for the other sample.",
-      "Note the pH by comparing the colour appeared on the pH paper with those on colour chart for pH paper [Fig. 7.1(b)].",
+      "Put one or two drops of each test solution on different strips of pH papers, using a glass rod [.1(a)]. Glass rod used for one sample must be washed with water before used for the other sample.",
+      "Note the pH by comparing the colour appeared on the pH paper with those on colour chart for pH paper [.1(b)].",
       "For determining the pH of a fruit juice, squeeze the fruit and place 1 or 2 drop of the juice on the pH paper. Drop of juice pH paper Glass rod"
     ],
     "observations": {
@@ -1532,7 +1532,7 @@ window.EXPERIMENTS_10 = [
       "extraFormulas": [
         {
           "label": "pH Definition",
-          "expr": "pH = −log₁₀[H⁺]   |   pH + pOH = 14 (at 25 °C)"
+          "expr": "pH = −log₁₀[H⁺] | pH + pOH = 14 (at 25 °C)"
         }
       ],
       "deepNotes": [
@@ -1596,7 +1596,7 @@ window.EXPERIMENTS_10 = [
     "formulas": [
       {
         "label": "Common Gas Tests",
-        "expr": "H₂: pop sound  |  CO₂: lime water milky  |  SO₂: turns K₂Cr₂O₇ green  |  Cl₂: bleaches litmus"
+        "expr": "H₂: pop sound | CO₂: lime water milky | SO₂: turns K₂Cr₂O₇ green | Cl₂: bleaches litmus"
       }
     ],
     "materials": [
@@ -1711,7 +1711,7 @@ window.EXPERIMENTS_10 = [
       "extraFormulas": [
         {
           "label": "Common Gas Tests",
-          "expr": "H₂: pop sound  |  CO₂: lime water milky  |  SO₂: turns K₂Cr₂O₇ green  |  Cl₂: bleaches litmus"
+          "expr": "H₂: pop sound | CO₂: lime water milky | SO₂: turns K₂Cr₂O₇ green | Cl₂: bleaches litmus"
         }
       ],
       "deepNotes": [
@@ -1783,7 +1783,7 @@ window.EXPERIMENTS_10 = [
     "formulas": [
       {
         "label": "Common Gas Tests",
-        "expr": "H₂: pop sound  |  CO₂: lime water milky  |  SO₂: turns K₂Cr₂O₇ green  |  Cl₂: bleaches litmus"
+        "expr": "H₂: pop sound | CO₂: lime water milky | SO₂: turns K₂Cr₂O₇ green | Cl₂: bleaches litmus"
       }
     ],
     "materials": [
@@ -1880,7 +1880,7 @@ window.EXPERIMENTS_10 = [
       "Add about 5 mL distilled water in each boiling tube. Gently shake the contents of the tubes.",
       "Put a drop of every salt’s solution on separate red litmus paper strips, using a glass rod. (Wash the glass rod used for one sample before using it for other sample.) Note the change in colour of the litmus paper, if any in each case.",
       "Add 1 mL of dil. hydrochloric acid in each test tube. Do you see any effervescence from any test tube? If yes, perform the lime water test as detailed below.",
-      "For performing lime water test, take the solution of test tube A in a boiling tube and set up the apparatus (delivery tube, thistle funnel etc.) as shown in Fig. 9.1.",
+      "For performing lime water test, take the solution of test tube A in a boiling tube and set up the apparatus (delivery tube, thistle funnel etc.) as shown in .1.",
       "Add dil. hydrochloric acid drop by drop to the solution through the thistle funnel.",
       "Pass the liberated gas evolved through the lime water in a test tube. Does the lime water turns milky? If yes, then it shows the presence of CO2 gas.",
       "Continue passing the liberated gas through the lime water. Does it again become colourless? This reconfirms that the liberated gas is CO2.",
@@ -1927,7 +1927,7 @@ window.EXPERIMENTS_10 = [
       "extraFormulas": [
         {
           "label": "Common Gas Tests",
-          "expr": "H₂: pop sound  |  CO₂: lime water milky  |  SO₂: turns K₂Cr₂O₇ green  |  Cl₂: bleaches litmus"
+          "expr": "H₂: pop sound | CO₂: lime water milky | SO₂: turns K₂Cr₂O₇ green | Cl₂: bleaches litmus"
         }
       ],
       "deepNotes": [
@@ -1992,7 +1992,7 @@ window.EXPERIMENTS_10 = [
     "formulas": [
       {
         "label": "Common Gas Tests",
-        "expr": "H₂: pop sound  |  CO₂: lime water milky  |  SO₂: turns K₂Cr₂O₇ green  |  Cl₂: bleaches litmus"
+        "expr": "H₂: pop sound | CO₂: lime water milky | SO₂: turns K₂Cr₂O₇ green | Cl₂: bleaches litmus"
       }
     ],
     "materials": [
@@ -2082,7 +2082,7 @@ window.EXPERIMENTS_10 = [
       "extraFormulas": [
         {
           "label": "Common Gas Tests",
-          "expr": "H₂: pop sound  |  CO₂: lime water milky  |  SO₂: turns K₂Cr₂O₇ green  |  Cl₂: bleaches litmus"
+          "expr": "H₂: pop sound | CO₂: lime water milky | SO₂: turns K₂Cr₂O₇ green | Cl₂: bleaches litmus"
         }
       ],
       "deepNotes": [
@@ -2355,7 +2355,7 @@ window.EXPERIMENTS_10 = [
     "formulas": [
       {
         "label": "Common Gas Tests",
-        "expr": "H₂: pop sound  |  CO₂: lime water milky  |  SO₂: turns K₂Cr₂O₇ green  |  Cl₂: bleaches litmus"
+        "expr": "H₂: pop sound | CO₂: lime water milky | SO₂: turns K₂Cr₂O₇ green | Cl₂: bleaches litmus"
       }
     ],
     "materials": [
@@ -2455,7 +2455,7 @@ window.EXPERIMENTS_10 = [
       "Take out the metallic pieces from the test tubes that did not react with cold water in steps 2 and 3.",
       "Put these metallic pieces in test tubes half filled with hot water.",
       "Observe the test tubes to identify the metals that react with hot water. Also observe that which metal reacts fast with hot water? Also compare their order of reactivity by observing the bubbles of liberated hydrogen gas in the test tubes.",
-      "Did you find any metallic substance reacting neither with cold water nor hot water? These may or may not react with steam. Take such samples out from the test tubes. Fig. 12.1 : Action of steam on a metal H2 gas Boiling tube Glass wool Deleivery tube Clamp Burner Stand Gas jar Trough Metal Laboratory Manual Science 56 Sl.No. Metals Reaction conditions cold water hot water steam",
+      "Did you find any metallic substance reacting neither with cold water nor hot water? These may or may not react with steam. Take such samples out from the test tubes. .1 : Action of steam on a metal H2 gas Boiling tube Glass wool Deleivery tube Clamp Burner Stand Gas jar Trough Metal Laboratory Manual Science 56 Sl.No. Metals Reaction conditions cold water hot water steam",
       "To see the reaction of metallic substances (as identified in step 8) with steam, arrange the apparatus as shown in Fig 12.1, and observe their reaction with steam.",
       "Arrange the metals in the decreasing order of reactivity with water under different conditions."
     ],
@@ -2497,7 +2497,7 @@ window.EXPERIMENTS_10 = [
       "extraFormulas": [
         {
           "label": "Common Gas Tests",
-          "expr": "H₂: pop sound  |  CO₂: lime water milky  |  SO₂: turns K₂Cr₂O₇ green  |  Cl₂: bleaches litmus"
+          "expr": "H₂: pop sound | CO₂: lime water milky | SO₂: turns K₂Cr₂O₇ green | Cl₂: bleaches litmus"
         }
       ],
       "deepNotes": [
@@ -2567,7 +2567,7 @@ window.EXPERIMENTS_10 = [
     "formulas": [
       {
         "label": "Common Gas Tests",
-        "expr": "H₂: pop sound  |  CO₂: lime water milky  |  SO₂: turns K₂Cr₂O₇ green  |  Cl₂: bleaches litmus"
+        "expr": "H₂: pop sound | CO₂: lime water milky | SO₂: turns K₂Cr₂O₇ green | Cl₂: bleaches litmus"
       }
     ],
     "materials": [
@@ -2702,7 +2702,7 @@ window.EXPERIMENTS_10 = [
       "extraFormulas": [
         {
           "label": "Common Gas Tests",
-          "expr": "H₂: pop sound  |  CO₂: lime water milky  |  SO₂: turns K₂Cr₂O₇ green  |  Cl₂: bleaches litmus"
+          "expr": "H₂: pop sound | CO₂: lime water milky | SO₂: turns K₂Cr₂O₇ green | Cl₂: bleaches litmus"
         }
       ],
       "deepNotes": [
@@ -2779,7 +2779,7 @@ window.EXPERIMENTS_10 = [
     "formulas": [
       {
         "label": "Common Gas Tests",
-        "expr": "H₂: pop sound  |  CO₂: lime water milky  |  SO₂: turns K₂Cr₂O₇ green  |  Cl₂: bleaches litmus"
+        "expr": "H₂: pop sound | CO₂: lime water milky | SO₂: turns K₂Cr₂O₇ green | Cl₂: bleaches litmus"
       }
     ],
     "materials": [
@@ -2872,10 +2872,10 @@ window.EXPERIMENTS_10 = [
       }
     ],
     "procedure": [
-      "Place few pieces of copper turnings (about 5 g) in a round bottom flask and arrange the apparatus as shown in Fig. 14.1.",
+      "Place few pieces of copper turnings (about 5 g) in a round bottom flask and arrange the apparatus as shown in .1.",
       "Add 15 - 20 mL of conc. sulphuric acid to it through a thistle funnel.",
       "Place the cork in its position on the flask again and heat the contents gently. The gas formation starts after sometime.",
-      "Collect the gas in the gas jar and study its properties as per the steps given in the observation table. Fig. 14.1 : Preparation of sulphur dioxide gas Thistle funnel Conc. sulphuric acid Copper turning Delivery tube Air coming out Sulphur doxide gas Look at the sulphur dioxide filled gas jar. Take a gas jar filled with sulphur dioxide with its mouth closed with a lid. Invert it in water contained in a trough. Remove the lid carefully. Insert damp or wet litmus paper in the jar filled with sulphur dioxide. Take about 2 mL of potassium permaganate solution in a test tube, add about 1 mL of dilute H2SO4 and pass sulphur dioxide gas in this solution. Pass sulphur dioxide through another test tube containing acidified potassium dichromate solution Physical Properties Colour Solublity in water",
+      "Collect the gas in the gas jar and study its properties as per the steps given in the observation table. .1 : Preparation of sulphur dioxide gas Thistle funnel Conc. sulphuric acid Copper turning Delivery tube Air coming out Sulphur doxide gas Look at the sulphur dioxide filled gas jar. Take a gas jar filled with sulphur dioxide with its mouth closed with a lid. Invert it in water contained in a trough. Remove the lid carefully. Insert damp or wet litmus paper in the jar filled with sulphur dioxide. Take about 2 mL of potassium permaganate solution in a test tube, add about 1 mL of dilute H2SO4 and pass sulphur dioxide gas in this solution. Pass sulphur dioxide through another test tube containing acidified potassium dichromate solution Physical Properties Colour Solublity in water",
       "Sl.No. Test Experiment Observation Inference (b) (a) Chemical Properties (b) (a) Acidic or basic nature Reaction with potassium permanganate (KMnO4) solution potassium dichromate (K2Cr2O7) solution"
     ],
     "observations": {
@@ -2920,7 +2920,7 @@ window.EXPERIMENTS_10 = [
       "extraFormulas": [
         {
           "label": "Common Gas Tests",
-          "expr": "H₂: pop sound  |  CO₂: lime water milky  |  SO₂: turns K₂Cr₂O₇ green  |  Cl₂: bleaches litmus"
+          "expr": "H₂: pop sound | CO₂: lime water milky | SO₂: turns K₂Cr₂O₇ green | Cl₂: bleaches litmus"
         }
       ],
       "deepNotes": [
@@ -3005,7 +3005,7 @@ window.EXPERIMENTS_10 = [
     "formulas": [
       {
         "label": "Common Gas Tests",
-        "expr": "H₂: pop sound  |  CO₂: lime water milky  |  SO₂: turns K₂Cr₂O₇ green  |  Cl₂: bleaches litmus"
+        "expr": "H₂: pop sound | CO₂: lime water milky | SO₂: turns K₂Cr₂O₇ green | Cl₂: bleaches litmus"
       }
     ],
     "materials": [
@@ -3098,7 +3098,7 @@ window.EXPERIMENTS_10 = [
       }
     ],
     "procedure": [
-      "Take about 10 g of small pieces of marble chips in a woulfe’s bottle and set up the apparatus as shown in Fig. 15.1.",
+      "Take about 10 g of small pieces of marble chips in a woulfe’s bottle and set up the apparatus as shown in .1.",
       "Add, dropwise, 10 mL of dil. hydrochloric acid to the woulfe’s bottle through the thistle funnel.",
       "Do you see any reaction taking place in the woulfe’s bottle? Do you see any gas formation?",
       "Collect the liberated gas in gas jar to perform the colour, odour, solubility in water, combustibility and acidic tests. Record your observations in the observation table.",
@@ -3147,7 +3147,7 @@ window.EXPERIMENTS_10 = [
       "extraFormulas": [
         {
           "label": "Common Gas Tests",
-          "expr": "H₂: pop sound  |  CO₂: lime water milky  |  SO₂: turns K₂Cr₂O₇ green  |  Cl₂: bleaches litmus"
+          "expr": "H₂: pop sound | CO₂: lime water milky | SO₂: turns K₂Cr₂O₇ green | Cl₂: bleaches litmus"
         }
       ],
       "deepNotes": [
@@ -3248,7 +3248,7 @@ window.EXPERIMENTS_10 = [
     "formulas": [
       {
         "label": "Faraday's First Law",
-        "expr": "m = Z × I × t   (Z = electrochemical equivalent)"
+        "expr": "m = Z × I × t (Z = electrochemical equivalent)"
       }
     ],
     "materials": [
@@ -3344,11 +3344,11 @@ window.EXPERIMENTS_10 = [
       "Take a beaker to use it as an electrolyic cell.",
       "Dissolve about 3 g of copper sulphate crystals in 100 mL distilled water and pour this solution in the electrolytic cell. Add to it about 1 mL of dil. sulphuric acid to make the solution acidified.",
       "Clean the ends of the connecting wires using a sand paper.",
-      "Connect two wires with the two copper strips to be considered as positive electrode (impure copper strip) and negative electrode (pure copper strip). Pass these strips through the two holes of the car dboar d(Fig. 16.1).",
-      "Connect the two copper strips with a combination of two dry cells (in a cell holder) through a plug key as shown in Fig. 16.1. [In place of cells a battery of 3 V or a battery eliminator may also be used.] Do not plug the key.",
+      "Connect two wires with the two copper strips to be considered as positive electrode (impure copper strip) and negative electrode (pure copper strip). Pass these strips through the two holes of the car dboar d(.1).",
+      "Connect the two copper strips with a combination of two dry cells (in a cell holder) through a plug key as shown in .1. [In place of cells a battery of 3 V or a battery eliminator may also be used.] Do not plug the key.",
       "Immerse the two copper strips into the solution and cover the beaker with the cardboard.",
       "Insert the key into the plug to allow the electric current to pass through the electrolytic solution.",
-      "Observe the electrolytic solution after sometime. Do you find any change in the thickness(es) of the two copper strips? Note your observations. If not, allow the current to flow through the electrolyte Cardboard Fig. 16.1 : An electrolysis process Positive electorde Pure copper strip Copper sulphate solution Beaker Impure copper strip mud Negative electorde for more time till you observe a change in the thickness of the two copper strips."
+      "Observe the electrolytic solution after sometime. Do you find any change in the thickness(es) of the two copper strips? Note your observations. If not, allow the current to flow through the electrolyte Cardboard .1 : An electrolysis process Positive electorde Pure copper strip Copper sulphate solution Beaker Impure copper strip mud Negative electorde for more time till you observe a change in the thickness of the two copper strips."
     ],
     "observations": {
       "captureImage": false,
@@ -3394,7 +3394,7 @@ window.EXPERIMENTS_10 = [
       "extraFormulas": [
         {
           "label": "Faraday's First Law",
-          "expr": "m = Z × I × t   (Z = electrochemical equivalent)"
+          "expr": "m = Z × I × t (Z = electrochemical equivalent)"
         }
       ],
       "deepNotes": [
@@ -3471,7 +3471,7 @@ window.EXPERIMENTS_10 = [
     "formulas": [
       {
         "label": "Common Gas Tests",
-        "expr": "H₂: pop sound  |  CO₂: lime water milky  |  SO₂: turns K₂Cr₂O₇ green  |  Cl₂: bleaches litmus"
+        "expr": "H₂: pop sound | CO₂: lime water milky | SO₂: turns K₂Cr₂O₇ green | Cl₂: bleaches litmus"
       }
     ],
     "materials": [
@@ -3603,7 +3603,7 @@ window.EXPERIMENTS_10 = [
       "extraFormulas": [
         {
           "label": "Common Gas Tests",
-          "expr": "H₂: pop sound  |  CO₂: lime water milky  |  SO₂: turns K₂Cr₂O₇ green  |  Cl₂: bleaches litmus"
+          "expr": "H₂: pop sound | CO₂: lime water milky | SO₂: turns K₂Cr₂O₇ green | Cl₂: bleaches litmus"
         }
       ],
       "deepNotes": [
@@ -3679,7 +3679,7 @@ window.EXPERIMENTS_10 = [
     "formulas": [
       {
         "label": "Common Gas Tests",
-        "expr": "H₂: pop sound  |  CO₂: lime water milky  |  SO₂: turns K₂Cr₂O₇ green  |  Cl₂: bleaches litmus"
+        "expr": "H₂: pop sound | CO₂: lime water milky | SO₂: turns K₂Cr₂O₇ green | Cl₂: bleaches litmus"
       }
     ],
     "materials": [
@@ -3821,7 +3821,7 @@ window.EXPERIMENTS_10 = [
       "extraFormulas": [
         {
           "label": "Common Gas Tests",
-          "expr": "H₂: pop sound  |  CO₂: lime water milky  |  SO₂: turns K₂Cr₂O₇ green  |  Cl₂: bleaches litmus"
+          "expr": "H₂: pop sound | CO₂: lime water milky | SO₂: turns K₂Cr₂O₇ green | Cl₂: bleaches litmus"
         }
       ],
       "deepNotes": [
@@ -3893,7 +3893,7 @@ window.EXPERIMENTS_10 = [
     "formulas": [
       {
         "label": "Common Gas Tests",
-        "expr": "H₂: pop sound  |  CO₂: lime water milky  |  SO₂: turns K₂Cr₂O₇ green  |  Cl₂: bleaches litmus"
+        "expr": "H₂: pop sound | CO₂: lime water milky | SO₂: turns K₂Cr₂O₇ green | Cl₂: bleaches litmus"
       }
     ],
     "materials": [
@@ -3987,7 +3987,7 @@ window.EXPERIMENTS_10 = [
     ],
     "procedure": [
       "Perform the reactions as mentioned in the Observation Table. For warming ethanol in a test tube (step 2), adopt the following: (i) Take about 150 mL water in a beaker. Heat it to about 60 °C. (ii) Put the test tube in the warm water. (The reaction mixture would also get heated. This is the warming of mixture on a water bath.)",
-      "Complete combustion: Take ethanol as fuel in a spirit lamp. Burn it as usual and cover the lamp with an inverted funnel (Fig. 19.1). Fix the stem of the inverted funnel with a rubber tubing which is attached to a jet on another end. Pass the evolved vapours through freshly prepared lime water. Do you observe any condensation of water vapours on the inner surface of the inverted funnel?",
+      "Complete combustion: Take ethanol as fuel in a spirit lamp. Burn it as usual and cover the lamp with an inverted funnel (.1). Fix the stem of the inverted funnel with a rubber tubing which is attached to a jet on another end. Pass the evolved vapours through freshly prepared lime water. Do you observe any condensation of water vapours on the inner surface of the inverted funnel?",
       "Oxidation using an oxidising agent: Take 3 mL of ethanol in a boiling tube confined to a water bath. To this add two or three drops of 1% alkaline KMnO4 solution. Warm the tube till the reaction mixture decolourises. Filter it and then add a pinch of sodium hydrogen-carbonate (NaHCO3)."
     ],
     "observations": {
@@ -4031,7 +4031,7 @@ window.EXPERIMENTS_10 = [
       "extraFormulas": [
         {
           "label": "Common Gas Tests",
-          "expr": "H₂: pop sound  |  CO₂: lime water milky  |  SO₂: turns K₂Cr₂O₇ green  |  Cl₂: bleaches litmus"
+          "expr": "H₂: pop sound | CO₂: lime water milky | SO₂: turns K₂Cr₂O₇ green | Cl₂: bleaches litmus"
         }
       ],
       "deepNotes": [
@@ -4307,7 +4307,7 @@ window.EXPERIMENTS_10 = [
     "formulas": [
       {
         "label": "Common Gas Tests",
-        "expr": "H₂: pop sound  |  CO₂: lime water milky  |  SO₂: turns K₂Cr₂O₇ green  |  Cl₂: bleaches litmus"
+        "expr": "H₂: pop sound | CO₂: lime water milky | SO₂: turns K₂Cr₂O₇ green | Cl₂: bleaches litmus"
       }
     ],
     "materials": [
@@ -4401,11 +4401,11 @@ window.EXPERIMENTS_10 = [
     ],
     "procedure": [
       "Take four 100 mL beakers and label them as beakers A, B, C, and D. Weigh 1 g each of the four different soap samples in a physical balance. Put them into four different beakers.",
-      "Add 20 mL of distilled water in all the beakers containing the soap Laboratory Manual Science 86 Fig. 21.1 : (a) Test tubes containing different soap solutions (b) Showing the shaking of the test tube (c) To compare the foaming capacity of different samples of soap (a) (b) (c) samples. Dissolve the soap in water by stirring the mixture with a glass rod. If a soap sample takes longer time to dissolve in distilled water, uniformly heat the contents of the beaker over a wire gauge.",
-      "Take a test tube stand and place the four test tubes in it and label them as tubes A, B, C, and D. Pour 1 mL each of the above-prepared soap solutions in corresponding test tubes. [Fig. 21.1(a)].",
+      "Add 20 mL of distilled water in all the beakers containing the soap Laboratory Manual Science 86 .1 : (a) Test tubes containing different soap solutions (b) Showing the shaking of the test tube (c) To compare the foaming capacity of different samples of soap (a) (b) (c) samples. Dissolve the soap in water by stirring the mixture with a glass rod. If a soap sample takes longer time to dissolve in distilled water, uniformly heat the contents of the beaker over a wire gauge.",
+      "Take a test tube stand and place the four test tubes in it and label them as tubes A, B, C, and D. Pour 1 mL each of the above-prepared soap solutions in corresponding test tubes. [.1(a)].",
       "Add 5 mL of distilled water in each test tube.",
-      "Take test tube labelled as tube A and shake it ten times by placing thumb on its mouth [see Fig. 21.1(b)].",
-      "By shaking the test tube, foam will be formed. Once the foam is formed, measure the length of the foam produced immediately with the help of a measuring scale [Fig. 21.1(c)].",
+      "Take test tube labelled as tube A and shake it ten times by placing thumb on its mouth [see .1(b)].",
+      "By shaking the test tube, foam will be formed. Once the foam is formed, measure the length of the foam produced immediately with the help of a measuring scale [.1(c)].",
       "Repeat steps 5 and 6 with the remaining three samples of soap solutions. Test tube Movement of the test tube Soap solution Soap solution Test tube readings Length of the Initial length Final length foam produced (cm) (cm) (cm)"
     ],
     "observations": {
@@ -4454,7 +4454,7 @@ window.EXPERIMENTS_10 = [
       "extraFormulas": [
         {
           "label": "Common Gas Tests",
-          "expr": "H₂: pop sound  |  CO₂: lime water milky  |  SO₂: turns K₂Cr₂O₇ green  |  Cl₂: bleaches litmus"
+          "expr": "H₂: pop sound | CO₂: lime water milky | SO₂: turns K₂Cr₂O₇ green | Cl₂: bleaches litmus"
         }
       ],
       "deepNotes": [
@@ -4543,7 +4543,7 @@ window.EXPERIMENTS_10 = [
     "formulas": [
       {
         "label": "Common Gas Tests",
-        "expr": "H₂: pop sound  |  CO₂: lime water milky  |  SO₂: turns K₂Cr₂O₇ green  |  Cl₂: bleaches litmus"
+        "expr": "H₂: pop sound | CO₂: lime water milky | SO₂: turns K₂Cr₂O₇ green | Cl₂: bleaches litmus"
       }
     ],
     "materials": [
@@ -4641,10 +4641,10 @@ window.EXPERIMENTS_10 = [
       "Stir the contents of beaker C so that calcium hydrogen carbonate (or calcium sulphate) dissolves in water.",
       "Put 1 g of soap in each beaker A, B, and C (after weighing it using a physical balance).",
       "Stir the contents of these beakers with separate glass rods.",
-      "Place three test tubes in a test tube stand and label them as tube A, B and C [Fig. 22.1(a)].",
-      "Pour 3 mL of the above- prepared soap solution in the corresponding test tubes. Fig. 22.1 :(a) Test tubes containing different soap solutions (b) Showing the shaking of the test tube (c) To compare the foaming capacity of different samples of soap",
-      "Take test tube A and shake it ten times by placing thumb on its mouth [Fig. 22.1(b)].",
-      "Foam or lather will be formed by shaking the test tube. Measure the length of the foam produced immediately with the help of a measuring scale [Fig. 22.1(c)].",
+      "Place three test tubes in a test tube stand and label them as tube A, B and C [.1(a)].",
+      "Pour 3 mL of the above- prepared soap solution in the corresponding test tubes. .1 :(a) Test tubes containing different soap solutions (b) Showing the shaking of the test tube (c) To compare the foaming capacity of different samples of soap",
+      "Take test tube A and shake it ten times by placing thumb on its mouth [.1(b)].",
+      "Foam or lather will be formed by shaking the test tube. Measure the length of the foam produced immediately with the help of a measuring scale [.1(c)].",
       "Similarly, repeat steps 8 and 9 with the remaining two samples."
     ],
     "observations": {
@@ -4692,7 +4692,7 @@ window.EXPERIMENTS_10 = [
       "extraFormulas": [
         {
           "label": "Common Gas Tests",
-          "expr": "H₂: pop sound  |  CO₂: lime water milky  |  SO₂: turns K₂Cr₂O₇ green  |  Cl₂: bleaches litmus"
+          "expr": "H₂: pop sound | CO₂: lime water milky | SO₂: turns K₂Cr₂O₇ green | Cl₂: bleaches litmus"
         }
       ],
       "deepNotes": [
@@ -4774,7 +4774,7 @@ window.EXPERIMENTS_10 = [
     "formulas": [
       {
         "label": "Stomatal Index (SI)",
-        "expr": "SI = [S / (S + E)] × 100  (S = stomata, E = epidermal cells)"
+        "expr": "SI = [S / (S + E)] × 100 (S = stomata, E = epidermal cells)"
       }
     ],
     "materials": [
@@ -4906,7 +4906,7 @@ window.EXPERIMENTS_10 = [
       "extraFormulas": [
         {
           "label": "Stomatal Index (SI)",
-          "expr": "SI = [S / (S + E)] × 100  (S = stomata, E = epidermal cells)"
+          "expr": "SI = [S / (S + E)] × 100 (S = stomata, E = epidermal cells)"
         }
       ],
       "deepNotes": [
@@ -4951,7 +4951,7 @@ window.EXPERIMENTS_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "Do guard cells have rigid or elastic walls? Justify your answer. Fig. 23.2 : An open monocot stoma (grass) Guard cells Stomatal pore Laboratory Manual Science 96",
+        "q": "Do guard cells have rigid or elastic walls? Justify your answer. .2 : An open monocot stoma (grass) Guard cells Stomatal pore Laboratory Manual Science 96",
         "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
       }
     ]
@@ -4975,7 +4975,7 @@ window.EXPERIMENTS_10 = [
     "formulas": [
       {
         "label": "Photosynthesis / Respiration",
-        "expr": "6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂ + 6H₂O  (reverse ≈ respiration)"
+        "expr": "6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂ + 6H₂O (reverse ≈ respiration)"
       }
     ],
     "materials": [
@@ -5068,7 +5068,7 @@ window.EXPERIMENTS_10 = [
       }
     ],
     "procedure": [
-      "Take a de-starched plant (from the list given above). Using strips of thick black paper and paper clips, cover a part of an intact leaf of the plant as shown in Fig. 24.1(a). You may cover several leaves of the same plant with black strips and clips. The World of the Living 97",
+      "Take a de-starched plant (from the list given above). Using strips of thick black paper and paper clips, cover a part of an intact leaf of the plant as shown in .1(a). You may cover several leaves of the same plant with black strips and clips. The World of the Living 97",
       "Place the set-up in bright sunlight for about two hours.",
       "Take about 150 mL water in a beaker and boil it.",
       "Pluck the experimental leaves from the potted plant and remove the black paper strips from them. Keep these leaves in boiling water for some time till the leaves become soft. Stop heating the water. Remove the beaker from the tripod stand. Allow it to cool to about 60 °C.",
@@ -5076,7 +5076,7 @@ window.EXPERIMENTS_10 = [
       "Place the boiling tube (containing experimental leaves in alcohol) in the beaker containing hot water at about 60 °C. Keep the boiling tube in the beaker till the leaves become colourless.",
       "Take some iodine solution in a petri dish.",
       "Wash the leaves in water and dip them in iodine solution in petri dish.",
-      "After about five minutes, remove the leaves from iodine solution, wash them with water and observe the colours of the exposed part and unexposed (covered with black paper) part of the leaf [Fig. 24.1(b)]."
+      "After about five minutes, remove the leaves from iodine solution, wash them with water and observe the colours of the exposed part and unexposed (covered with black paper) part of the leaf [.1(b)]."
     ],
     "observations": {
       "captureImage": false,
@@ -5119,7 +5119,7 @@ window.EXPERIMENTS_10 = [
       "extraFormulas": [
         {
           "label": "Photosynthesis / Respiration",
-          "expr": "6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂ + 6H₂O  (reverse ≈ respiration)"
+          "expr": "6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂ + 6H₂O (reverse ≈ respiration)"
         }
       ],
       "deepNotes": [
@@ -5195,7 +5195,7 @@ window.EXPERIMENTS_10 = [
     "formulas": [
       {
         "label": "Photosynthesis / Respiration",
-        "expr": "6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂ + 6H₂O  (reverse ≈ respiration)"
+        "expr": "6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂ + 6H₂O (reverse ≈ respiration)"
       }
     ],
     "materials": [
@@ -5290,7 +5290,7 @@ window.EXPERIMENTS_10 = [
     "procedure": [
       "Take a de-starched potted plant (from the list given above).",
       "Fill one-fifth of the boiling tube with KOH solution. Laboratory Manual Science 100",
-      "Insert one half of an intact leaf of the de-starched plant into the boiling tube through a split cork as shown in Fig. 25.1. Ensure that the leaf does not touch the solution.",
+      "Insert one half of an intact leaf of the de-starched plant into the boiling tube through a split cork as shown in .1. Ensure that the leaf does not touch the solution.",
       "Fix the tube to the stand with a clamp. Make the boiling tube air tight by applying a thin smear of petroleum jelly.",
       "Keep the set up in bright sunlight for about one and half hours.",
       "Take about 150 mL water in a beaker and boil it.",
@@ -5298,8 +5298,8 @@ window.EXPERIMENTS_10 = [
       "Transfer the leaf to alcohol taken in another boiling tube.",
       "Place the boiling tube (containing experimental leaf in alcohol) in the beaker containing hot water. The leaf will also become warm. Keep the boiling tube in the beaker till the leaf become colourless.",
       "Take some iodine solution in a petri dish.",
-      "Wash the leaf in water and dip it in iodine solution in the petri dish. Fig. 25.1 : A de-starched potted plant with part of a leaf in a boiling tube with KOH solution; (b) An experimental leaf after treatment with iodine (a) (b) KOH Colourless Blue black",
-      "After about five minutes, remove the leaf from the iodine solution, wash it with water and observe (Fig. 25.2)."
+      "Wash the leaf in water and dip it in iodine solution in the petri dish. .1 : A de-starched potted plant with part of a leaf in a boiling tube with KOH solution; (b) An experimental leaf after treatment with iodine (a) (b) KOH Colourless Blue black",
+      "After about five minutes, remove the leaf from the iodine solution, wash it with water and observe (.2)."
     ],
     "observations": {
       "captureImage": false,
@@ -5345,7 +5345,7 @@ window.EXPERIMENTS_10 = [
       "extraFormulas": [
         {
           "label": "Photosynthesis / Respiration",
-          "expr": "6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂ + 6H₂O  (reverse ≈ respiration)"
+          "expr": "6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂ + 6H₂O (reverse ≈ respiration)"
         }
       ],
       "deepNotes": [
@@ -5503,16 +5503,16 @@ window.EXPERIMENTS_10 = [
     ],
     "procedure": [
       "Take about fourty germinating seeds in a conical flask.",
-      "Fix the cork to the mouth of the conical flask and with the help of a thread, suspend the tube containing KOH solution (as shown in Fig. 26.1).",
-      "Insert one end of a clean delivery tube in the conical flask through the cork. Dip the other end of the delivery tube in a beaker filled with water as shown in Fig. 26.1. There will be a rise of water level inside the delivery tube at the end dipped in the water due to capillary action. Mark the position of water level in the tube. This is the initial reading (h1)of water level in the delivery tube. (Mark the initial position of water level on the delivery tube with a sketch pen.)",
+      "Fix the cork to the mouth of the conical flask and with the help of a thread, suspend the tube containing KOH solution (as shown in .1).",
+      "Insert one end of a clean delivery tube in the conical flask through the cork. Dip the other end of the delivery tube in a beaker filled with water as shown in .1. There will be a rise of water level inside the delivery tube at the end dipped in the water due to capillary action. Mark the position of water level in the tube. This is the initial reading (h1)of water level in the delivery tube. (Mark the initial position of water level on the delivery tube with a sketch pen.)",
       "Make the conical flask air-tight by applying a thin smear of petroleum jelly so that the gas evolved during the process of respiration by the germinating seeds does not leak out.",
       "Keep this set-up undisturbed for about forty five minutes in the bright sunlight.",
       "Do you find any change in the water level inside the delivery tube after forty five minutes? Does it increase? Note and record the final water level (h2) in the delivery tube. (Mark the final level of water in the delivery tube with a sketch pen.)",
-      "You have drawn lines on the delivery tube for recording the initial and final water levels in it. As a matter of courtesy to those using this tube later, please clean the tube. Fig. 26.1 : Production of carbon dioxide gas during respiration in a conical flask Delivery tube KOH solution Germinating Seeds water Laboratory Manual Science 104",
+      "You have drawn lines on the delivery tube for recording the initial and final water levels in it. As a matter of courtesy to those using this tube later, please clean the tube. .1 : Production of carbon dioxide gas during respiration in a conical flask Delivery tube KOH solution Germinating Seeds water Laboratory Manual Science 104",
       "Place about twenty germinating seeds in a boiling tube containing some water in it.",
       "Fit a two-bore rubber cork to the mouth of the boiling tube. Make the set up air-tight by applying a thin smear of petroleum jelly so that the gas evolved during the process of respiration by the germinating seeds does not leak out.",
-      "Fix a thistle funnel through one of the bores in the cork (Fig. 26.2). The lower end of thistle funnel must dip in water.",
-      "Pass a delivery tube through the second bore of the cork. Attach a rubber tubing to the delivery tube, fold it backwards and fix a pinch cock. Using a clamp, fix the boiling tube to a stand, as shown in Fig. 26.2.",
+      "Fix a thistle funnel through one of the bores in the cork (.2). The lower end of thistle funnel must dip in water.",
+      "Pass a delivery tube through the second bore of the cork. Attach a rubber tubing to the delivery tube, fold it backwards and fix a pinch cock. Using a clamp, fix the boiling tube to a stand, as shown in .2.",
       "Place the set-up in bright sunlight for about one hour."
     ],
     "observations": {
@@ -5652,7 +5652,7 @@ window.EXPERIMENTS_10 = [
     "formulas": [
       {
         "label": "Photosynthesis / Respiration",
-        "expr": "6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂ + 6H₂O  (reverse ≈ respiration)"
+        "expr": "6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂ + 6H₂O (reverse ≈ respiration)"
       }
     ],
     "materials": [
@@ -5748,9 +5748,9 @@ window.EXPERIMENTS_10 = [
       "Fill a test tube completely with a fruit juice (or sugar solution).",
       "Dissolve the powdered grannules of baker’s yeast in water in another test tube. Using a dropper, add about twenty drops (2 mL) of this suspension in the test tube filled with the fruit juice. Smell the liquid mixture and record its smell.",
       "Fix a cork in the mouth of this completely filled test tube. While fitting cork, some fruit juice may spill over. Make the test tube air-tight by applying a thin smear of petroleum jelly.",
-      "Insert a delivery tube through the single- bore cork in this completely filled test tube through the cork (Fig. 27.1).",
+      "Insert a delivery tube through the single- bore cork in this completely filled test tube through the cork (.1).",
       "Clamp the test tube to a laboratory stand.",
-      "Dip the other end of the delivery tube in the freshly prepared lime water kept in a Fig. 27.1 : Set-up to study liberation of carbon dioxide gas during fermentation beaker, as shown in Fig. 27.1.",
+      "Dip the other end of the delivery tube in the freshly prepared lime water kept in a .1 : Set-up to study liberation of carbon dioxide gas during fermentation beaker, as shown in .1.",
       "Keep the set-up undisturbed in bright sunlight for about sixty minutes.",
       "Do you see any gas bubbles passing through the lime water? Does it turn milky? Record your observations.",
       "Note and record the smell of the fruit juice mixture in the test tube at the end of the experiment."
@@ -5799,7 +5799,7 @@ window.EXPERIMENTS_10 = [
       "extraFormulas": [
         {
           "label": "Photosynthesis / Respiration",
-          "expr": "6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂ + 6H₂O  (reverse ≈ respiration)"
+          "expr": "6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂ + 6H₂O (reverse ≈ respiration)"
         }
       ],
       "deepNotes": [
@@ -5874,7 +5874,7 @@ window.EXPERIMENTS_10 = [
     "formulas": [
       {
         "label": "Photosynthesis / Respiration",
-        "expr": "6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂ + 6H₂O  (reverse ≈ respiration)"
+        "expr": "6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂ + 6H₂O (reverse ≈ respiration)"
       }
     ],
     "materials": [
@@ -6014,7 +6014,7 @@ window.EXPERIMENTS_10 = [
       "extraFormulas": [
         {
           "label": "Photosynthesis / Respiration",
-          "expr": "6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂ + 6H₂O  (reverse ≈ respiration)"
+          "expr": "6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂ + 6H₂O (reverse ≈ respiration)"
         }
       ],
       "deepNotes": [
@@ -6294,7 +6294,7 @@ window.EXPERIMENTS_10 = [
     "formulas": [
       {
         "label": "Photosynthesis / Respiration",
-        "expr": "6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂ + 6H₂O  (reverse ≈ respiration)"
+        "expr": "6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂ + 6H₂O (reverse ≈ respiration)"
       }
     ],
     "materials": [
@@ -6355,8 +6355,8 @@ window.EXPERIMENTS_10 = [
       "Take water in two test tubes to about two-third of their heights. Mark these test tubes as A and B. The World of the Living 119",
       "Insert one plant into each test tube and introduce cotton swabs in such a way that roots dip in water and the stem with leaves project out of the test tube.",
       "Seal the mouth of two test tubes using additional cotton and adhesive tape such that no water trickles out of the test tube even when they are inverted.",
-      "Fix tube A vertically upright in a laboratory stand as shown in Fig. 30.1(a). Fix the other test tube B upside down in another laboratory stand, as shown in Fig. 30.1(b). Ensure that the water in second tube does not trickle down. (a) Fig. 30.1 : The two plants in the begining of the experiment on day 1 (b)",
-      "Place the two laboratory stands near a window such that direct sunlight falls on the two plants. Fig. 30.2 : The two plants at the end of the experiment on day 4 (say) (a) Sunlight Sunlight Sunlight Sunlight (b) Laboratory Manual Science 120",
+      "Fix tube A vertically upright in a laboratory stand as shown in .1(a). Fix the other test tube B upside down in another laboratory stand, as shown in .1(b). Ensure that the water in second tube does not trickle down. (a) .1 : The two plants in the begining of the experiment on day 1 (b)",
+      "Place the two laboratory stands near a window such that direct sunlight falls on the two plants. .2 : The two plants at the end of the experiment on day 4 (say) (a) Sunlight Sunlight Sunlight Sunlight (b) Laboratory Manual Science 120",
       "Observe the plants in each test tube on day 2, day 3, and day 4. Record your observations. Note the direction of growth of stem and primary root. Indicate the features having +ve (or –ve) phototropism and +ve (or –ve) geotropism."
     ],
     "observations": {
@@ -6399,7 +6399,7 @@ window.EXPERIMENTS_10 = [
       "extraFormulas": [
         {
           "label": "Photosynthesis / Respiration",
-          "expr": "6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂ + 6H₂O  (reverse ≈ respiration)"
+          "expr": "6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂ + 6H₂O (reverse ≈ respiration)"
         }
       ],
       "deepNotes": [
@@ -6464,7 +6464,7 @@ window.EXPERIMENTS_10 = [
     "formulas": [
       {
         "label": "Photosynthesis / Respiration",
-        "expr": "6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂ + 6H₂O  (reverse ≈ respiration)"
+        "expr": "6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂ + 6H₂O (reverse ≈ respiration)"
       }
     ],
     "materials": [
@@ -6520,7 +6520,7 @@ window.EXPERIMENTS_10 = [
     "sourcesOfError": [],
     "teacherNotes": [
       "Charts may be used to reinforce the knowledge about different stages in binary fission and budding.",
-      "A few points pertaining to binary fission and budding are given as follows: (a) Binary fission in Amoeba or Paramoecium (i) Amoeba is irregular in outline and possesses a nucleus. (ii) Paramoecium is also a unicellular organism but its shape is like a slipper. (iii) While viewing the permanent slide under high power, it is advised to locate and demonstrate the stages of binary fission. (b) Budding in yeast or Hydra (i) Yeast cells are spherical or oval in shape. (ii) While viewing the permanent slide under high power, it is advised to locate and demonstrate the stages of budding and chain of buds. (iii) In Hydra, buds appear laterally from the parent organism. Fig. 31.1 : Binary fission in Amoeba Fig. 31.2 : Budding in yeast Nucleus Parent cell Daughter cells Nucleus Parent cell Bud Laboratory Manual Science 124"
+      "A few points pertaining to binary fission and budding are given as follows: (a) Binary fission in Amoeba or Paramoecium (i) Amoeba is irregular in outline and possesses a nucleus. (ii) Paramoecium is also a unicellular organism but its shape is like a slipper. (iii) While viewing the permanent slide under high power, it is advised to locate and demonstrate the stages of binary fission. (b) Budding in yeast or Hydra (i) Yeast cells are spherical or oval in shape. (ii) While viewing the permanent slide under high power, it is advised to locate and demonstrate the stages of budding and chain of buds. (iii) In Hydra, buds appear laterally from the parent organism. .1 : Binary fission in Amoeba .2 : Budding in yeast Nucleus Parent cell Daughter cells Nucleus Parent cell Bud Laboratory Manual Science 124"
     ],
     "applications": [],
     "examGuide": {
@@ -6532,7 +6532,7 @@ window.EXPERIMENTS_10 = [
       "extraFormulas": [
         {
           "label": "Photosynthesis / Respiration",
-          "expr": "6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂ + 6H₂O  (reverse ≈ respiration)"
+          "expr": "6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂ + 6H₂O (reverse ≈ respiration)"
         }
       ],
       "deepNotes": [
@@ -6597,7 +6597,7 @@ window.EXPERIMENTS_10 = [
     "formulas": [
       {
         "label": "Photosynthesis / Respiration",
-        "expr": "6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂ + 6H₂O  (reverse ≈ respiration)"
+        "expr": "6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂ + 6H₂O (reverse ≈ respiration)"
       }
     ],
     "materials": [
@@ -6645,13 +6645,13 @@ window.EXPERIMENTS_10 = [
       }
     ],
     "procedure": [
-      "Examine a potato tuber carefully [Fig. 32.1(a)]. You will observe small pots or ‘eyes’ are actually the nodes of the stem. Laboratory Manual Science 126",
+      "Examine a potato tuber carefully [.1(a)]. You will observe small pots or ‘eyes’ are actually the nodes of the stem. Laboratory Manual Science 126",
       "With the help of hand lens (magnifying lens), observe each ‘eye’. You will find a small adventitious bud in each eye.",
       "Observe the origin of shoots from the surface of tuber. Draw sketches of a tuber without shoots and another with shoots.",
-      "Observe the lamina of Bryophyllum leaf, particularly the leaf margins [Fig. 32.1(b)]. Fig. 32.1 : Vegetative propagation in (a) potato; (b) Bryophyllum; and (c) an aquatic plant",
+      "Observe the lamina of Bryophyllum leaf, particularly the leaf margins [.1(b)]. .1 : Vegetative propagation in (a) potato; (b) Bryophyllum; and (c) an aquatic plant",
       "Tiny plants will be seen arising some notches in the margin.",
       "Draw a diagram of Bryophyllum leaf with tiny plants attached to its margins.",
-      "Carefully observe the aquatic plant [Fig. 32.1(c)].",
+      "Carefully observe the aquatic plant [.1(c)].",
       "Note the formation of a new plant and the region of attachment of both plants.",
       "Draw a diagram of the aquatic plant depicting the exact origin of the yound plants. Eyes Germinating eye buds Adventitious buds New plant Parent plant The World of the Living 127"
     ],
@@ -6692,7 +6692,7 @@ window.EXPERIMENTS_10 = [
       "extraFormulas": [
         {
           "label": "Photosynthesis / Respiration",
-          "expr": "6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂ + 6H₂O  (reverse ≈ respiration)"
+          "expr": "6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂ + 6H₂O (reverse ≈ respiration)"
         }
       ],
       "deepNotes": [
@@ -6753,7 +6753,7 @@ window.EXPERIMENTS_10 = [
     "formulas": [
       {
         "label": "Photosynthesis / Respiration",
-        "expr": "6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂ + 6H₂O  (reverse ≈ respiration)"
+        "expr": "6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂ + 6H₂O (reverse ≈ respiration)"
       }
     ],
     "materials": [
@@ -6848,11 +6848,11 @@ window.EXPERIMENTS_10 = [
     "procedure": [
       "To prevent drying of flowers, keep the twigs in a beaker containing water.",
       "Examine the position of flower on the twig. Determine whether it is axillary or terminal; solitary or an inflorescence.",
-      "Study the following characters of the flower and record the features: (a) Flower pedicellate (with stalk) or sessile (without stalk). (b) Complete – a flower with sepals, petals, stamens and carpels. Incomplete – a flower which lacks one or more floral whorls. (c) Unisexual – a flower with only stamens or carpels. bisexual – a flower with both stamens and carpels. (d) Sepals (calyx), Fig. 33.2(a): They form the outer whorl of the flower. They are small, green leaf like structures. In some flowers sepals may be coloured. Count the number of sepals; observe their colour; find out whether the sepals are free (polyseplous) or fused (gamoseplous). (e) Petals (corolla), Fig. 33.2(b): Count the number of petals; observe their colour and shape; find out whether petals are free (polypetalous) or fused (gamopetalous). (f) Stamens (Androecium), Fig. 33.2(c): Mount one stamen on the stage of the dissecting microscope and observe its various parts such as a stalk (short or long) called the filament, and a terminal bi-lobed anther. (g) Pistil (Gynoecium), Fig. 33.2(d): Mount the pistil on the stage of the dissecting microscope and observe its various parts such as the basal swollen portion (ovary), a style and a flattened tip, the stigma. Inside the ovary are one or more ovules attached to a flattenned cellular cushion known as placenta.",
+      "Study the following characters of the flower and record the features: (a) Flower pedicellate (with stalk) or sessile (without stalk). (b) Complete – a flower with sepals, petals, stamens and carpels. Incomplete – a flower which lacks one or more floral whorls. (c) Unisexual – a flower with only stamens or carpels. bisexual – a flower with both stamens and carpels. (d) Sepals (calyx), .2(a): They form the outer whorl of the flower. They are small, green leaf like structures. In some flowers sepals may be coloured. Count the number of sepals; observe their colour; find out whether the sepals are free (polyseplous) or fused (gamoseplous). (e) Petals (corolla), .2(b): Count the number of petals; observe their colour and shape; find out whether petals are free (polypetalous) or fused (gamopetalous). (f) Stamens (Androecium), .2(c): Mount one stamen on the stage of the dissecting microscope and observe its various parts such as a stalk (short or long) called the filament, and a terminal bi-lobed anther. (g) Pistil (Gynoecium), .2(d): Mount the pistil on the stage of the dissecting microscope and observe its various parts such as the basal swollen portion (ovary), a style and a flattened tip, the stigma. Inside the ovary are one or more ovules attached to a flattenned cellular cushion known as placenta.",
       "Cut a cross section of the anther. Mount the section in a drop of water taken on a slide. Observe it under the dissecting microscope. Laboratory Manual Science 130 Locate pollen grains in the slide and the cavities in anther called pollen sacs.",
       "Cut a cross section of ovary, mount the section in a drop of water taken on a slide. Observe it under the dissection microscope. Count the number of chambers (locules) and locate ovules.",
       "Draw diagrams of a flower showing sepal, petal, stamen and pistil.",
-      "Observe the permanent slides of transverse sections of anther and ovary. Identify diferent parts using the charts provided. Draw their diagrams in your notebook. Fig. 33.2 : (a) Sepals (calyx); (b) Petals (corolla); (c) Stamens (Androecium); and (d) Pistil (Gynoecium) (a) (c) (d) Anther Filament Stigma Style Ovary"
+      "Observe the permanent slides of transverse sections of anther and ovary. Identify diferent parts using the charts provided. Draw their diagrams in your notebook. .2 : (a) Sepals (calyx); (b) Petals (corolla); (c) Stamens (Androecium); and (d) Pistil (Gynoecium) (a) (c) (d) Anther Filament Stigma Style Ovary"
     ],
     "observations": {
       "captureImage": true,
@@ -6892,7 +6892,7 @@ window.EXPERIMENTS_10 = [
       "extraFormulas": [
         {
           "label": "Photosynthesis / Respiration",
-          "expr": "6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂ + 6H₂O  (reverse ≈ respiration)"
+          "expr": "6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂ + 6H₂O (reverse ≈ respiration)"
         }
       ],
       "deepNotes": [
@@ -6950,7 +6950,7 @@ window.EXPERIMENTS_10 = [
       "expId": 34
     },
     "theory": [
-      "When light falls on a smooth polished surface, it gets reflected in a definite direction. Fig. 34.1 shows a ray of light PO, incident on a plane polished surface (plane mirror) SS’. Line OQ shows the changed path of the incident ray after reflection at the point O. The ray PO is called incident ray and ray OQ is called reflected ray. The point O where the incident ray strikes the polished surface is called point of incidence. If ON be the normal to the polished surface SS′ at point O, then the angle PON and the angle NOQ are called the angle of incidence (i) and the angle of reflection (r) respectively. The plane containing the incident ray and normal is called plane of incidence.",
+      "When light falls on a smooth polished surface, it gets reflected in a definite direction. .1 shows a ray of light PO, incident on a plane polished surface (plane mirror) SS’. Line OQ shows the changed path of the incident ray after reflection at the point O. The ray PO is called incident ray and ray OQ is called reflected ray. The point O where the incident ray strikes the polished surface is called point of incidence. If ON be the normal to the polished surface SS′ at point O, then the angle PON and the angle NOQ are called the angle of incidence (i) and the angle of reflection (r) respectively. The plane containing the incident ray and normal is called plane of incidence.",
       "The laws of reflection as deduced from the experiments states that the reflected ray lies in the plane of incidence along with the normal at the point of incidence, and ∠i = ∠r.",
       ""
     ],
@@ -6961,7 +6961,7 @@ window.EXPERIMENTS_10 = [
       },
       {
         "label": "Inclined Mirrors Images",
-        "expr": "n = (360°/θ) − 1  (if 360/θ is even)"
+        "expr": "n = (360°/θ) − 1 (if 360/θ is even)"
       }
     ],
     "materials": [
@@ -7040,13 +7040,13 @@ window.EXPERIMENTS_10 = [
     ],
     "procedure": [
       "Fix a white sheet of paper on the drawing board using either adhesive tape or drawing pins.",
-      "Draw a thin line SS′ in the middle of the paper. Also draw a normal ON to the line SS′ at point O as shown in Fig. 34.2.",
+      "Draw a thin line SS′ in the middle of the paper. Also draw a normal ON to the line SS′ at point O as shown in .2.",
       "Draw a thin line PO at any angle to the line SS′. Place the mirror vertically on line SS′ with the help of a support so that its polished surface faces line PO.",
       "Vertically fix two pins P1 and P2 with their tips, separated by a suitable distance of about 5 to 6 cm at two points on line PO. Look at the images P’1 and P’2 of pins P1 and P2 respectively from the same side of the plane mirror.",
-      "Fix two pins P3 and P4, vertically such that their feet appear to be in the same straight line as that of images P’1 and P’2. Look through the feet of pins P1 and P2, whether the feet of images (not shown in the Fig. 34.2 of pins P3 and P4, as seen in the mirror appear to be on the same straight line. If it is so, you have correctly fixed the pins P3 and P4.",
+      "Fix two pins P3 and P4, vertically such that their feet appear to be in the same straight line as that of images P’1 and P’2. Look through the feet of pins P1 and P2, whether the feet of images (not shown in the .2 of pins P3 and P4, as seen in the mirror appear to be on the same straight line. If it is so, you have correctly fixed the pins P3 and P4.",
       "Remove all the pins and the mirror. Mark the positions of feet of pins P3 and P4. Draw a thin line OQ joining the points that mark the position of feet of pins P3 and P4. Also extend this line till it meets the line SS¢. This extended line should meet the surface SS¢ at the point O. The line OQ shows the path of the reflected ray corresponding to the incident ray along the line PO, at the point of incidence.",
       "Measure angles PON (∠i) and NOQ (∠r) and record the values in observation table.",
-      "Repeat the experiment for two more angles of incidence. Fig. 34.2 : Verification of laws of reflection Laboratory Manual Science 134"
+      "Repeat the experiment for two more angles of incidence. .2 : Verification of laws of reflection Laboratory Manual Science 134"
     ],
     "observations": {
       "captureImage": true,
@@ -7114,7 +7114,7 @@ window.EXPERIMENTS_10 = [
         },
         {
           "label": "Inclined Mirrors Images",
-          "expr": "n = (360°/θ) − 1  (if 360/θ is even)"
+          "expr": "n = (360°/θ) − 1 (if 360/θ is even)"
         }
       ],
       "deepNotes": [
@@ -7178,21 +7178,21 @@ window.EXPERIMENTS_10 = [
       "expId": 35
     },
     "theory": [
-      "A concave mirror (a spherical mirror), like a plane mirror obeys the laws of reflection of light. The nature, position and relative size of the images, formed by a concave mirror, of an object placed at various positions depend on the position of the object with respect to the pole of the concave mirror. The formation of images by a concave mirror can also be studied by drawing ray diagrams, using the new cartesian sign convention (Fig. 35.1).",
+      "A concave mirror (a spherical mirror), like a plane mirror obeys the laws of reflection of light. The nature, position and relative size of the images, formed by a concave mirror, of an object placed at various positions depend on the position of the object with respect to the pole of the concave mirror. The formation of images by a concave mirror can also be studied by drawing ray diagrams, using the new cartesian sign convention (.1).",
       "In this convention, the pole (P) of the mirror MN is taken as the origin and its principal axis as the x-axis (X’X) of the coordinate system.",
       "According to this convention: (i) The object is always placed to the left of the mirror. This implies that the light from the object falls on the mirror from the left-hand side; (ii) All distances spherical mirrors parallel to the principal axis are measured from the pole of the mirror; (iii) All distances measured to the right of the origin (that is along the +x-axis) are taken as positive while those measured to the left of the origin (that is along the –x-axis) are taken as negative; (iv) Distances measured perpendicular to and above the principal axis (that is along the +y-axis) are taken as positive; and (v) Distances measured perpendicular to and below the principal axis (that is along the –y-axis) are taken as negative.",
-      "For an extended object AB of finite size, placed in front of a concave mirror, its each small portion is assumed to act like a point source. An infinite number of rays of light originate from each of these point sources which could be considered for drawing the ray diagrams in order to locate the image of object AB. For the sake of clarity of the ray diagram, only two rays are considered and so chosen as to know their directions easily after reflection from the concave mirror. Fig. 35.2 illustrates the ray diagrams for the path of incident rays after reflection from the concave mirror. The intersection of at least two reflected rays give the position of image of the point object. Any two of the following rays can be considered for locating the image by a concave mirror:",
-      "(i) A ray parallel to the principal axis, after reflection, will pass through the principal focus F [Fig. 35.2(a)].",
-      "(ii) A ray passing through the principal focus F of a concave mirror, after reflection, will emerge parallel to the principal axis [Fig. 35.2(b)]."
+      "For an extended object AB of finite size, placed in front of a concave mirror, its each small portion is assumed to act like a point source. An infinite number of rays of light originate from each of these point sources which could be considered for drawing the ray diagrams in order to locate the image of object AB. For the sake of clarity of the ray diagram, only two rays are considered and so chosen as to know their directions easily after reflection from the concave mirror. .2 illustrates the ray diagrams for the path of incident rays after reflection from the concave mirror. The intersection of at least two reflected rays give the position of image of the point object. Any two of the following rays can be considered for locating the image by a concave mirror:",
+      "(i) A ray parallel to the principal axis, after reflection, will pass through the principal focus F [.2(a)].",
+      "(ii) A ray passing through the principal focus F of a concave mirror, after reflection, will emerge parallel to the principal axis [.2(b)]."
     ],
     "formulas": [
       {
         "label": "Lens/Mirror Formula",
-        "expr": "1/f = 1/v − 1/u (Lens)  |  1/f = 1/v + 1/u (Mirror)"
+        "expr": "1/f = 1/v − 1/u (Lens) | 1/f = 1/v + 1/u (Mirror)"
       },
       {
         "label": "Magnification",
-        "expr": "m = h'/h = v/u (Lens)  |  m = −v/u (Mirror)"
+        "expr": "m = h'/h = v/u (Lens) | m = −v/u (Mirror)"
       }
     ],
     "materials": [
@@ -7261,14 +7261,14 @@ window.EXPERIMENTS_10 = [
     ],
     "procedure": [
       "Fix a white sheet of paper on a drawing board with the help of adhesive tape or drawing pins. At the centre of the white sheet, draw a thin line CP of about 10 - 12 cm length.",
-      "Place the tip of the compass at point C and draw an arc to represent a concave mirror MM′ as shown in Fig. 35.3(a). Here, C represents the centre of curvature, point P the pole, and distance CP the radius of curvature R of the concave mirror.",
-      "Draw rays from a distant object AB assumed to be placed at infinity in Fig. 35.3(a). Draw two lines, representing incident rays with arrows (c) (to show the direction of the ray), on the surface of the concave mirror MM′ at points of incidence D and N respectively.",
+      "Place the tip of the compass at point C and draw an arc to represent a concave mirror MM′ as shown in .3(a). Here, C represents the centre of curvature, point P the pole, and distance CP the radius of curvature R of the concave mirror.",
+      "Draw rays from a distant object AB assumed to be placed at infinity in .3(a). Draw two lines, representing incident rays with arrows (c) (to show the direction of the ray), on the surface of the concave mirror MM′ at points of incidence D and N respectively.",
       "Join points D and N to point C by a dotted straight line. Then, lines CD and CN are normal to the curved surface MM′ at the points D and N respectively. Here ∠ADC = ∠BNC = ∠i, the angle of incidence at points D and N. Measure these angles of incidence in each case.",
       "The incident light rays AD and BN will be reflected by the mirror MM′ at angles equal to angles of incidence (= ∠i) at points D and N. For this, draw a line DF with an arrow, meeting the principal axis at F, such that ∠CDF equals to ∠ADC. The ∠CDF is the angle of reflection at the point D (that is, ∠CDF = ∠r). Similarly, draw a line from the point N, meeting the principal axis at a point, such that the angle of reflection for the incident ray BN with the normal CN is equal to ∠BNC (= ∠i). Does this reflected ray from point N also meet the principal axis at point F? If so, draw the line NF (as the reflected ray) and mark ∠CNF = ∠r, the angle of reflection at the point of incidence N. Then, the point F is the principal focus of the concave mirror.",
       "Measure the lengths CF and FP. Is CF = FP? (Ideally, the point F must lie mid-way between the points C and P.)",
       "Draw a line CP with an arrow to represent the incident ray falling normally on the mirror MM′ at the pole of the mirror, P. This ray, after reflection, will pass through the principal focus F. Draw the line PC with an arrow at the point of incidence P. In this situation, the reflected ray PC retraces its path in opposite direction to the incident ray.",
-      "The reflected rays DF, NF, and PC meet at the principal focus F. Thus the image of the distant object AB (placed at infinity) is formed at the point F, as shown in Fig. 35.3(a).",
-      "Repeat the above steps, using the New Cartesian Sign Convention (Fig. 35.1) and considering relevant rays for locating the image. Draw neat ray diagrams for each position of the object placed beyond the centre of curvature C [Fig. 35.3(b)]; at the centre of curvature C [Fig. 35.3(c)]; between the centre of curvature C and principal focus F [Fig. 35.3(d)]; at the principal focus F [Fig. 35.3(e)]; and between the pole P and the principal focus F [Fig. 35.3(f)].",
+      "The reflected rays DF, NF, and PC meet at the principal focus F. Thus the image of the distant object AB (placed at infinity) is formed at the point F, as shown in .3(a).",
+      "Repeat the above steps, using the New Cartesian Sign Convention (.1) and considering relevant rays for locating the image. Draw neat ray diagrams for each position of the object placed beyond the centre of curvature C [.3(b)]; at the centre of curvature C [.3(c)]; between the centre of curvature C and principal focus F [.3(d)]; at the principal focus F [.3(e)]; and between the pole P and the principal focus F [.3(f)].",
       "Measure the height h and h′, using the scale, of the object AB and its image A′B′ respectively, formed by the concave mirror MM′ in the ray diagram drawn in each case of Figs. 35.3(b) to (f). Record them in the observation table.",
       "Describe the nature, postion and relative size of the image, formed Laboratory Manual Science 140 Sl. Ray Position Position Nature Size of Size of Magnifi- No. diagram of the of the of the the object the image cation object image image h (cm) h′ (cm) (h′/h)",
       "(a) At infinity At the Real and focus, F inverted"
@@ -7315,7 +7315,7 @@ window.EXPERIMENTS_10 = [
     ],
     "sourcesOfError": [],
     "teacherNotes": [
-      "The position F of a concave mirror should not be marked mid- way between C and P in a ray diagrams illustrated in Fig. 35.3 (Why?). Its position on the principal axis should be found, using the laws of reflection of light.",
+      "The position F of a concave mirror should not be marked mid- way between C and P in a ray diagrams illustrated in .3 (Why?). Its position on the principal axis should be found, using the laws of reflection of light.",
       "The ray diagrams for the formation of image of an object by a concave mirror can also be drawn on a graph paper. This might facilitate students in making all measurements."
     ],
     "applications": [],
@@ -7329,15 +7329,15 @@ window.EXPERIMENTS_10 = [
       "extraFormulas": [
         {
           "label": "Lens/Mirror Formula",
-          "expr": "1/f = 1/v − 1/u (Lens)  |  1/f = 1/v + 1/u (Mirror)"
+          "expr": "1/f = 1/v − 1/u (Lens) | 1/f = 1/v + 1/u (Mirror)"
         },
         {
           "label": "Magnification",
-          "expr": "m = h'/h = v/u (Lens)  |  m = −v/u (Mirror)"
+          "expr": "m = h'/h = v/u (Lens) | m = −v/u (Mirror)"
         },
         {
           "label": "Power (Lens)",
-          "expr": "P = 1/f(m) = 100/f(cm)  [unit: Dioptre, D]"
+          "expr": "P = 1/f(m) = 100/f(cm) [unit: Dioptre, D]"
         }
       ],
       "deepNotes": [
@@ -7395,16 +7395,16 @@ window.EXPERIMENTS_10 = [
     },
     "theory": [
       "A concave mirror, like a plane mirror, obeys the laws of reflection of light. The rays of light coming from a distant object such as the sun (or a distant (a) incident parallel rays of light are parallel to the principal axis (b) incident parallel rays of light are not parallel to the principal axis tree or a distant building) can be considered to be parallel to each other.",
-      "When parallel rays of light fall on a concave mirror along its axis, the rays a concave mirror meet at a point in front of the mirror after reflection from it. This point is the focus of the mirror. For a parallel beam of light coming from a distant object, a real, inverted and very small image size is formed at the focus of the mirror [Fig. 36.1(a)]. Since the image formed by the mirror is real, it can be obtained on a screen. The distance between the pole O of the concave mirror and the focus F is the focal length of the concave mirror. Thus, the focal length of a concave mirror can be estimated by obtaining a real image of a distant object at its focus."
+      "When parallel rays of light fall on a concave mirror along its axis, the rays a concave mirror meet at a point in front of the mirror after reflection from it. This point is the focus of the mirror. For a parallel beam of light coming from a distant object, a real, inverted and very small image size is formed at the focus of the mirror [.1(a)]. Since the image formed by the mirror is real, it can be obtained on a screen. The distance between the pole O of the concave mirror and the focus F is the focal length of the concave mirror. Thus, the focal length of a concave mirror can be estimated by obtaining a real image of a distant object at its focus."
     ],
     "formulas": [
       {
         "label": "Lens/Mirror Formula",
-        "expr": "1/f = 1/v − 1/u (Lens)  |  1/f = 1/v + 1/u (Mirror)"
+        "expr": "1/f = 1/v − 1/u (Lens) | 1/f = 1/v + 1/u (Mirror)"
       },
       {
         "label": "Magnification",
-        "expr": "m = h'/h = v/u (Lens)  |  m = −v/u (Mirror)"
+        "expr": "m = h'/h = v/u (Lens) | m = −v/u (Mirror)"
       }
     ],
     "materials": [
@@ -7453,7 +7453,7 @@ window.EXPERIMENTS_10 = [
     ],
     "procedure": [
       "Fix a concave mirror in the mirror holder and place it on the table near an open window. Turn the face of mirror towards a distant object (a tree or an electricity pole or a distant building).",
-      "Place the screen fitted to a stand in front of the concave mirror. Move the screen back and forth until a sharp, clear and inverted image of the distant object is formed on it (Fig. 36.2). A clear and bright image could be obtained if the distant object, say a tree or a building, is illuminated with sunlight and the screen is placed in the shade. A bright image of the sun could also be obtained if the sunlight is made to fall directly on the concave mirror.",
+      "Place the screen fitted to a stand in front of the concave mirror. Move the screen back and forth until a sharp, clear and inverted image of the distant object is formed on it (.2). A clear and bright image could be obtained if the distant object, say a tree or a building, is illuminated with sunlight and the screen is placed in the shade. A bright image of the sun could also be obtained if the sunlight is made to fall directly on the concave mirror.",
       "Mark the position of the centre of the stand holding the mirror and the screen when a sharp image of the distant object has been obtained on the screen. Measure the horizontal distance between the centre of the concave mirror and the screen with the help of a measuring scale. Record your observations in the observation table. Principal axis Rays from a distant tree f Laboratory Manual Science 144",
       "Repeat the experiment two more times by obtaining the images of two different distant objects. Measure the distances between the concave mirror and the screen in each case. Record them in the observation table.",
       "Find the mean value of the focal length."
@@ -7517,15 +7517,15 @@ window.EXPERIMENTS_10 = [
       "extraFormulas": [
         {
           "label": "Lens/Mirror Formula",
-          "expr": "1/f = 1/v − 1/u (Lens)  |  1/f = 1/v + 1/u (Mirror)"
+          "expr": "1/f = 1/v − 1/u (Lens) | 1/f = 1/v + 1/u (Mirror)"
         },
         {
           "label": "Magnification",
-          "expr": "m = h'/h = v/u (Lens)  |  m = −v/u (Mirror)"
+          "expr": "m = h'/h = v/u (Lens) | m = −v/u (Mirror)"
         },
         {
           "label": "Power (Lens)",
-          "expr": "P = 1/f(m) = 100/f(cm)  [unit: Dioptre, D]"
+          "expr": "P = 1/f(m) = 100/f(cm) [unit: Dioptre, D]"
         }
       ],
       "deepNotes": [
@@ -7609,11 +7609,11 @@ window.EXPERIMENTS_10 = [
     "formulas": [
       {
         "label": "Lens/Mirror Formula",
-        "expr": "1/f = 1/v − 1/u (Lens)  |  1/f = 1/v + 1/u (Mirror)"
+        "expr": "1/f = 1/v − 1/u (Lens) | 1/f = 1/v + 1/u (Mirror)"
       },
       {
         "label": "Magnification",
-        "expr": "m = h'/h = v/u (Lens)  |  m = −v/u (Mirror)"
+        "expr": "m = h'/h = v/u (Lens) | m = −v/u (Mirror)"
       }
     ],
     "materials": [
@@ -7683,9 +7683,9 @@ window.EXPERIMENTS_10 = [
     "procedure": [
       "Hold concave mirror in hand and determine the approximate focal length f of the concave mirror by obtaining sharp image of a distant object (such as the sun or a tree or an electricity pole or a building) on a wall or a screen and measuring the distance between the image and the concave mirror. (This method is explained in detail in ) Record it in the observation table. The radius of curvature R of the concave mirror may be taken as twice of its focal length f.",
       "Fix the concave mirror vertically in the mirror holder (or stand) and place it on one side edge of the table. Note and record the position of the concave mirror in the observation table.",
-      "Mount a small candle vertically on a stand and light it. Place it in front of the concave mirror on the left hand side (Fig. 37.2). Adjust the height of the centre of the concave mirror nearly equal to the height of the flame of the candle. Here we consider the flame to be the object AB. Measure and record the height h of the candle flame. (It is important that the flame must not flicker. This will ensure the height h of the flame uniform throughout the experiment. Switch off the fans such that wind does not disturb the flame. Perform the experiment at a dark place.) Fig. 37.2 : Locating the image of a lighted candle flame placed beyond the centre of curvature of a concave mirror Laboratory Manual Science 148 Sl. Position of Position of Position of Distance Distance Size Magni- No. the pole the flame, the screen, between between of the fication P of pole P and pole P and image, mirror, flame, screen, c l s x = l - c y = s - c h′ (h′ /h) (cm) (cm) (cm) (cm) (cm) (cm)",
-      "Place the lighted candle in front of the concave mirror MM′ beyond its centre of curvature C (Fig. 37.2). Note and record the position of the candle. Find the distance, x (say) between the pole P of the mirror and candle flame (object). Here x > 2f.",
-      "Place the rice paper (or semi-transparent) screen, fitted to a stand between the centre of curvature C and focus F of the mirror (see Fig. 37.2). The lower level of the screen must be so arranged that it remains just above the principal axis of the mirror. It is suggested to prepare a screen as shown in Fig. 37.2.",
+      "Mount a small candle vertically on a stand and light it. Place it in front of the concave mirror on the left hand side (.2). Adjust the height of the centre of the concave mirror nearly equal to the height of the flame of the candle. Here we consider the flame to be the object AB. Measure and record the height h of the candle flame. (It is important that the flame must not flicker. This will ensure the height h of the flame uniform throughout the experiment. Switch off the fans such that wind does not disturb the flame. Perform the experiment at a dark place.) .2 : Locating the image of a lighted candle flame placed beyond the centre of curvature of a concave mirror Laboratory Manual Science 148 Sl. Position of Position of Position of Distance Distance Size Magni- No. the pole the flame, the screen, between between of the fication P of pole P and pole P and image, mirror, flame, screen, c l s x = l - c y = s - c h′ (h′ /h) (cm) (cm) (cm) (cm) (cm) (cm)",
+      "Place the lighted candle in front of the concave mirror MM′ beyond its centre of curvature C (.2). Note and record the position of the candle. Find the distance, x (say) between the pole P of the mirror and candle flame (object). Here x > 2f.",
+      "Place the rice paper (or semi-transparent) screen, fitted to a stand between the centre of curvature C and focus F of the mirror (see .2). The lower level of the screen must be so arranged that it remains just above the principal axis of the mirror. It is suggested to prepare a screen as shown in .2.",
       "To locate a sharp image A′B′ of candle flame, adjust the position of the screen. Note and record the position of the screen. Find the distance between the pole P of the mirror and the screen, y (say). Here 2f > y > f. Also measure and record the height h′ of the image of the candle flame obtained on the screen.",
       "Repeat the experiment two more times by slightly changing x by changing the position of either the concave mirror or the lighted candle. Locate the sharp image of the flame and record the position and height of the image in each case."
     ],
@@ -7753,15 +7753,15 @@ window.EXPERIMENTS_10 = [
       "extraFormulas": [
         {
           "label": "Lens/Mirror Formula",
-          "expr": "1/f = 1/v − 1/u (Lens)  |  1/f = 1/v + 1/u (Mirror)"
+          "expr": "1/f = 1/v − 1/u (Lens) | 1/f = 1/v + 1/u (Mirror)"
         },
         {
           "label": "Magnification",
-          "expr": "m = h'/h = v/u (Lens)  |  m = −v/u (Mirror)"
+          "expr": "m = h'/h = v/u (Lens) | m = −v/u (Mirror)"
         },
         {
           "label": "Power (Lens)",
-          "expr": "P = 1/f(m) = 100/f(cm)  [unit: Dioptre, D]"
+          "expr": "P = 1/f(m) = 100/f(cm) [unit: Dioptre, D]"
         }
       ],
       "deepNotes": [
@@ -7850,11 +7850,11 @@ window.EXPERIMENTS_10 = [
     "formulas": [
       {
         "label": "Lens/Mirror Formula",
-        "expr": "1/f = 1/v − 1/u (Lens)  |  1/f = 1/v + 1/u (Mirror)"
+        "expr": "1/f = 1/v − 1/u (Lens) | 1/f = 1/v + 1/u (Mirror)"
       },
       {
         "label": "Magnification",
-        "expr": "m = h'/h = v/u (Lens)  |  m = −v/u (Mirror)"
+        "expr": "m = h'/h = v/u (Lens) | m = −v/u (Mirror)"
       }
     ],
     "materials": [
@@ -7924,9 +7924,9 @@ window.EXPERIMENTS_10 = [
     "procedure": [
       "Hold the concave mirror and determine the approximate focal length f of the concave mirror by obtaining sharp image of a distant object (such as the sun or a tree or a building) on a wall or a screen and measuring the distance between the image and the concave mirror. (This method is explained in detail in .) Record it in the observation table. The radius of curvature R of the concave mirror may be taken as twice of its focal length f.",
       "Fix the concave mirror vertically in the mirror holder and place it on one side edge of the table. Note and record the position the concave mirror in the observation table.",
-      "Mount a small candle vertically on a stand and light it. Place it in front of the concave mirror on the left hand side (Fig. 38.2). Adjust the height of the centre of the concave mirror nearly equal to the height of the flame of the candle. Here we consider the flame to be the object AB. Measure and record the height h of the candle flame. (It is important that the flame must not flicker. This will ensure the height h of the flame uniform throughout the experiment. Switch off the fans so that wind does not disturb the flame. Perform the experiment at a dark place.) Fig. 38.2 : Locating the image of a lighted candle flame placed in between the centre of curvature and focus of a concave mirror Sl. Position of Position of Position of Distance Distance Size Magnification No. the pole P the flame, the screen, between between of the mirror, c l s pole P and pole P and image, (h′ /h) flame screen (cm) (cm) (cm) x = l – c (cm) y = s – c (cm) h’ (cm)",
-      "Place the lighted candle in front of the concave mirror between the centre of curvature C and focus F of the concave mirror MM′ (Fig. 38.2). Note and record the position of the candle. Find the distance, x between the pole P of the mirror and candle flame (object). Here 2f > x > f.",
-      "Place the semi transparent rice paper screen beyond the centre of curvature C of the mirror (Fig. 38.2). [The lower level of screen must be so arranged that it remains just above the principal axis of the mirror. It is suggested to prepare a screen as shown in Fig. 35.2.] Locate a sharp image A′B′ of candle flame by adjusting the position of the screen. Note and record the position of the screen. Find the distance between the pole P of the mirror and the screen, y. Here y > 2f. Also measure and record the height h′ of the image of the candle flame obtained on the screen.",
+      "Mount a small candle vertically on a stand and light it. Place it in front of the concave mirror on the left hand side (.2). Adjust the height of the centre of the concave mirror nearly equal to the height of the flame of the candle. Here we consider the flame to be the object AB. Measure and record the height h of the candle flame. (It is important that the flame must not flicker. This will ensure the height h of the flame uniform throughout the experiment. Switch off the fans so that wind does not disturb the flame. Perform the experiment at a dark place.) .2 : Locating the image of a lighted candle flame placed in between the centre of curvature and focus of a concave mirror Sl. Position of Position of Position of Distance Distance Size Magnification No. the pole P the flame, the screen, between between of the mirror, c l s pole P and pole P and image, (h′ /h) flame screen (cm) (cm) (cm) x = l – c (cm) y = s – c (cm) h’ (cm)",
+      "Place the lighted candle in front of the concave mirror between the centre of curvature C and focus F of the concave mirror MM′ (.2). Note and record the position of the candle. Find the distance, x between the pole P of the mirror and candle flame (object). Here 2f > x > f.",
+      "Place the semi transparent rice paper screen beyond the centre of curvature C of the mirror (.2). [The lower level of screen must be so arranged that it remains just above the principal axis of the mirror. It is suggested to prepare a screen as shown in .2.] Locate a sharp image A′B′ of candle flame by adjusting the position of the screen. Note and record the position of the screen. Find the distance between the pole P of the mirror and the screen, y. Here y > 2f. Also measure and record the height h′ of the image of the candle flame obtained on the screen.",
       "Repeat the experiment two more times by slightly changing x, by changing the position of either concave mirror or the lighted candle. Locate the sharp image of the flame and record the position (y) and height h′ of the image in each case."
     ],
     "observations": {
@@ -7993,15 +7993,15 @@ window.EXPERIMENTS_10 = [
       "extraFormulas": [
         {
           "label": "Lens/Mirror Formula",
-          "expr": "1/f = 1/v − 1/u (Lens)  |  1/f = 1/v + 1/u (Mirror)"
+          "expr": "1/f = 1/v − 1/u (Lens) | 1/f = 1/v + 1/u (Mirror)"
         },
         {
           "label": "Magnification",
-          "expr": "m = h'/h = v/u (Lens)  |  m = −v/u (Mirror)"
+          "expr": "m = h'/h = v/u (Lens) | m = −v/u (Mirror)"
         },
         {
           "label": "Power (Lens)",
-          "expr": "P = 1/f(m) = 100/f(cm)  [unit: Dioptre, D]"
+          "expr": "P = 1/f(m) = 100/f(cm) [unit: Dioptre, D]"
         }
       ],
       "deepNotes": [
@@ -8089,11 +8089,11 @@ window.EXPERIMENTS_10 = [
     "formulas": [
       {
         "label": "Lens/Mirror Formula",
-        "expr": "1/f = 1/v − 1/u (Lens)  |  1/f = 1/v + 1/u (Mirror)"
+        "expr": "1/f = 1/v − 1/u (Lens) | 1/f = 1/v + 1/u (Mirror)"
       },
       {
         "label": "Magnification",
-        "expr": "m = h'/h = v/u (Lens)  |  m = −v/u (Mirror)"
+        "expr": "m = h'/h = v/u (Lens) | m = −v/u (Mirror)"
       }
     ],
     "materials": [
@@ -8163,9 +8163,9 @@ window.EXPERIMENTS_10 = [
     "procedure": [
       "Hold concave mirror in hand and determine the approximate focal length fa of the concave mirror by obtaining sharp image of a distant object (such as the sun or a tree or an electricity pole or a building) on a wall or a screen and measuring the distance between the image and the concave mirror. (This method is explained in detail in .) Record it in the observation table. The radius of curvature R of the concave mirror may be taken as twice of its focal length f.",
       "Fix the concave mirror vertically in the mirror holder (or stand) and place it on one side edge of the table. Note and record the position the concave mirror (c) in the observation table.",
-      "Mount a small candle vertically on a stand and light it. Place it in front of the concave mirror on the left hand side (Fig. 39.2). Adjust the centre of the concave mirror at a height which is slightly more than the height of the flame of the candle. Here we consider the flame as object AB. Measure and record the height h of the candle flame. (It is important that the flame must not flicker. Switch off the fans so that wind does not disturb the flame. Perform the experiment at a dark place.) Fig. 39.2 : Image of a lighted candle flame placed at the centre of curvature of a concave mirror is formed at the centre of curvature itself Laboratory Manual Science 158 Sl. Position of Height of Position of Distance Nature Height Magnification No. the pole P the candle the flame/ between of the of the of the flame, screen, pole P and image image, (h′ /h) mirror, flame/ c h s screen h′ (cm) (cm) (cm) R = s - c (cm) (cm)",
-      "Place the lighted candle in front of the concave mirror MM′ at a distance nearly equal to 2f or R from the pole P of the mirror (Fig. 39.2). From , we know that the image of an object placed at the centre of curvature of a concave mirror is also formed at the centre of curvature.",
-      "Place the semi-transparent rice paper screen stand just above the candle flame (Fig. 39.2). The level of screen must be slightly higher than the flame (otherwise the screen may burn). Recall that in this experiment it is suggested to keep the object flame AB below the principal axis of the concave mirror MM′. In this situation, the image of the flame will be formed just above the principal axis of the mirror (Fig. 39.1). Thus you can safely place the candle and screen in the same vertical plane.",
+      "Mount a small candle vertically on a stand and light it. Place it in front of the concave mirror on the left hand side (.2). Adjust the centre of the concave mirror at a height which is slightly more than the height of the flame of the candle. Here we consider the flame as object AB. Measure and record the height h of the candle flame. (It is important that the flame must not flicker. Switch off the fans so that wind does not disturb the flame. Perform the experiment at a dark place.) .2 : Image of a lighted candle flame placed at the centre of curvature of a concave mirror is formed at the centre of curvature itself Laboratory Manual Science 158 Sl. Position of Height of Position of Distance Nature Height Magnification No. the pole P the candle the flame/ between of the of the of the flame, screen, pole P and image image, (h′ /h) mirror, flame/ c h s screen h′ (cm) (cm) (cm) R = s - c (cm) (cm)",
+      "Place the lighted candle in front of the concave mirror MM′ at a distance nearly equal to 2f or R from the pole P of the mirror (.2). From , we know that the image of an object placed at the centre of curvature of a concave mirror is also formed at the centre of curvature.",
+      "Place the semi-transparent rice paper screen stand just above the candle flame (.2). The level of screen must be slightly higher than the flame (otherwise the screen may burn). Recall that in this experiment it is suggested to keep the object flame AB below the principal axis of the concave mirror MM′. In this situation, the image of the flame will be formed just above the principal axis of the mirror (.1). Thus you can safely place the candle and screen in the same vertical plane.",
       "Adjust the position of the candle flame and screen (together) to get a sharp image A′B′ of candle flame on the screen. (Keep the screen and flame in the same vertical plane.) Note and record the position (s) of the candle/screen. This is the position of the centre of curvature of the given concave mirror. Find the radius of curvature R as the distance between the pole P of the mirror and screen/candle flame.",
       "Measure the height h′ of the image of the flame formed on the screen. Is it equal to the height of the object flame h?",
       "Repeat the experiment at least two more times by changing the position of concave mirror. Record observations in the observation table.",
@@ -8221,7 +8221,7 @@ window.EXPERIMENTS_10 = [
       "titled “To draw the images of an object formed by a concave mirror when placed at various positions” aims to learn qualitatively about the formation of images of an object and good to do before this experiment to practise. It is therefore advised that students may be suggested to this activity first.",
       "A rice paper screen is good to use in this experiment. However a semi-transparent sheet may also be used. A screen may be prepared by spreading few drops of an edible oil on a paper.",
       "The focal length of the concave mirror must preferably be between 15 cm and 20 cm.",
-      "Students may find this experiment difficult to perform, as it is quite difficult and cumbersome to mount both the screen and Laboratory Manual Science 160 the lighted candle at the same position on the table. It is advised that the stand of the screen must be so chosen that the lighted candle may be placed in the centre of it (see Fig. 39.2). The candle to be used must also be very small (small candles used for decorating celebration cakes may be used)."
+      "Students may find this experiment difficult to perform, as it is quite difficult and cumbersome to mount both the screen and Laboratory Manual Science 160 the lighted candle at the same position on the table. It is advised that the stand of the screen must be so chosen that the lighted candle may be placed in the centre of it (see .2). The candle to be used must also be very small (small candles used for decorating celebration cakes may be used)."
     ],
     "applications": [],
     "examGuide": {
@@ -8234,15 +8234,15 @@ window.EXPERIMENTS_10 = [
       "extraFormulas": [
         {
           "label": "Lens/Mirror Formula",
-          "expr": "1/f = 1/v − 1/u (Lens)  |  1/f = 1/v + 1/u (Mirror)"
+          "expr": "1/f = 1/v − 1/u (Lens) | 1/f = 1/v + 1/u (Mirror)"
         },
         {
           "label": "Magnification",
-          "expr": "m = h'/h = v/u (Lens)  |  m = −v/u (Mirror)"
+          "expr": "m = h'/h = v/u (Lens) | m = −v/u (Mirror)"
         },
         {
           "label": "Power (Lens)",
-          "expr": "P = 1/f(m) = 100/f(cm)  [unit: Dioptre, D]"
+          "expr": "P = 1/f(m) = 100/f(cm) [unit: Dioptre, D]"
         }
       ],
       "deepNotes": [
@@ -8317,7 +8317,7 @@ window.EXPERIMENTS_10 = [
       "expId": 40
     },
     "theory": [
-      "When a ray of light passes from air to glass through a rectangular glass slab, it bends towards the normal at the surface of the air-glass boundary (AD), as shown in Fig. 40.1. The phenomenon of change in the direction of a ray of light when it enters from one medium to the other is known as refraction. In Fig.",
+      "When a ray of light passes from air to glass through a rectangular glass slab, it bends towards the normal at the surface of the air-glass boundary (AD), as shown in .1. The phenomenon of change in the direction of a ray of light when it enters from one medium to the other is known as refraction. In Fig.",
       "40.1, the angle XON between the incident ray XO and normal NOM at the point of incidence O is the angle of incidence (∠i). The angle MOO′ between the refracted ray OO′ and the normal NOM is the angle of refraction (∠r). Then, the refracted ray OO′ strikes the face BC of the glass slab that forms the glass-air boundary at the opposite face of the glass slab ABCD. It undergoes refraction again. The deviation of the ray of light this time is away from the normal M′O′N′ at the point of incidence O′. The refracted ray O′Y is known as the emergent ray with respect to the incident ray XO incident at the face rays in the case of refraction through a glass slab Laboratory Manual Science 162 AD. The angle between the emergent ray O′Y and the normal M′O′N′ to the face BC (that is angle M′O′Y) is known as angle of emergence (∠e)."
     ],
     "formulas": [
@@ -8327,7 +8327,7 @@ window.EXPERIMENTS_10 = [
       },
       {
         "label": "Emergent Condition",
-        "expr": "∠e = ∠i   (incident & emergent rays are parallel!)"
+        "expr": "∠e = ∠i (incident & emergent rays are parallel!)"
       }
     ],
     "materials": [
@@ -8405,11 +8405,11 @@ window.EXPERIMENTS_10 = [
       }
     ],
     "procedure": [
-      "Fix a white sheet of paper on a drawing board. Place the rectangular glass slab in the middle of the paper and mark its boundary ABCD with a pencil (Fig. 40.2).",
+      "Fix a white sheet of paper on a drawing board. Place the rectangular glass slab in the middle of the paper and mark its boundary ABCD with a pencil (.2).",
       "Remove the rectangular glass slab. Draw a thin line XO (with an arrow) inclined to the face AD of the glass slab at any angle preferably between 30º and 60º. It is advisable to take point O in the middle of the line AD. Replace the glass slab exactly over the boundary mark on the paper.",
-      "Fix two pins P1 and P2 vertically about 5 cm apart, by gently pressing their heads with thumb on the line XO. Observe the images of pins P1 and P2 through the face BC of the rectangular glass slab. While observing the images of the pins P1 and P2 through the face BC of the glass slab, fix two more pins at points P3 and P4 such that feet of all the pins appear to be in a straight line. In other words, the pins P3 and P4 are collinear with the images of pins P1 and P2. Fig. 40.2 : The images of pins P1 and P2 appear to be at I1 and I2 when viewed through the face BC while I3 and I4, show the position of the images of pins P3 and P4 when viewed through the face AD",
+      "Fix two pins P1 and P2 vertically about 5 cm apart, by gently pressing their heads with thumb on the line XO. Observe the images of pins P1 and P2 through the face BC of the rectangular glass slab. While observing the images of the pins P1 and P2 through the face BC of the glass slab, fix two more pins at points P3 and P4 such that feet of all the pins appear to be in a straight line. In other words, the pins P3 and P4 are collinear with the images of pins P1 and P2. .2 : The images of pins P1 and P2 appear to be at I1 and I2 when viewed through the face BC while I3 and I4, show the position of the images of pins P3 and P4 when viewed through the face AD",
       "You can also verify the collinearity of pins P3 and P4 with the images of pins P1 and P2 by looking all four pins through the face AD.",
-      "Remove the pins and the glass slab and mark the positions of the feet of all the four pins. Join points that mark the positions of the pins P3 and P4 and extend the line up to point O’ where it meets the face BC. Also join the points O and O′ as shown in Fig. 40.2, where XOO′Y shows the path of a ray of light passing through the glass slab. The line XP1P2O represents the incident ray. Line OO′ shows the path of refracted ray in glass slab while line O′P3P4Y shows the emergent ray.",
+      "Remove the pins and the glass slab and mark the positions of the feet of all the four pins. Join points that mark the positions of the pins P3 and P4 and extend the line up to point O’ where it meets the face BC. Also join the points O and O′ as shown in .2, where XOO′Y shows the path of a ray of light passing through the glass slab. The line XP1P2O represents the incident ray. Line OO′ shows the path of refracted ray in glass slab while line O′P3P4Y shows the emergent ray.",
       "Draw the normal NOM to the face AD at the point of incidence O and similarly the normal M′O′N′, to the face BC at point O′. Measure the angle of incidence XON (∠i), angle of refraction MOO′ (∠r), and angle of emergence M′O′Y (∠e). Record the values of angles ∠i, ∠r, and ∠e in the observation table.",
       "Repeat the experiment for two more angles of incidence in the range 30º to 60º and record the values of angles ∠i, ∠r, and ∠e in each case."
     ],
@@ -8476,7 +8476,7 @@ window.EXPERIMENTS_10 = [
         },
         {
           "label": "Emergent Condition",
-          "expr": "∠e = ∠i   (incident & emergent rays are parallel!)"
+          "expr": "∠e = ∠i (incident & emergent rays are parallel!)"
         }
       ],
       "deepNotes": [
@@ -8540,11 +8540,11 @@ window.EXPERIMENTS_10 = [
     },
     "theory": [
       "When a ray of light passes from air to glass through a rectangular glass slab, it bends towards the normal to the surface of the air-glass boundary (AD).",
-      "as shown in Fig. 41.1. The phenomenon of change in the direction of a ray of light when it enters form one medium to the other is known as refraction.",
-      "In Fig. 41.1, the angle XON between the incident ray XO and normal NOM at the point of incidence O is the angle of incidence (∠i). The angle MOO¢ between the refracted ray OO′ and the normal NOM is the angle of refraction (∠r). Then, the refracted ray OO′ strikes the face BC of the glass slab that forms the glass-air boundary at the opposite face of the glass slab ABCD. It undergoes refraction again.",
+      "as shown in .1. The phenomenon of change in the direction of a ray of light when it enters form one medium to the other is known as refraction.",
+      "In .1, the angle XON between the incident ray XO and normal NOM at the point of incidence O is the angle of incidence (∠i). The angle MOO¢ between the refracted ray OO′ and the normal NOM is the angle of refraction (∠r). Then, the refracted ray OO′ strikes the face BC of the glass slab that forms the glass-air boundary at the opposite face of the glass slab ABCD. It undergoes refraction again.",
       "The deviation of the ray of light this time is away from the normal M′O′N′ at the point of incidence O′. The refracted ray O′Y is known as the emergent ray with respect to the incident ray XO incident at the face AD. The angle between the emergent ray O′Y and the normal M′O′N′ to the face BC (that is angle rays in case of refraction through a glass slab Laboratory Manual Science 166 M′O′Y) is known as angle of emergence (∠e). Line OO′ represent the path of refracted ray in rectangular glass slab.",
-      "The refractive index n of glass with respect to air is defined as Speedof light in vaccumor air( ) Speedof light in glass( ) c n v = (1) Using Snell’s law of refraciton of light, and from Fig. 41.1, the refractive index (n) of glass can also be expressed as:",
-      "= sin sin i n r The refractive index of the material of a glass slab is constant for a given colour (or wavelength) and for the given media. The speed of light is greater in a rarer medium (air) than a denser medium (glass). Then, a ray of light, travelling from a rarer medium (air) to a denser medium (glass), slows down and bends towards the normal at the air-glass boundary (Fig. 41.1). When it travels from a denser (glass) to rarer medium (air), it speeds up and bends away from the normal at the glass- air boundary. For air-glass boundary AD, the angle of incidence is angle XON (or ∠i ), and the angle of refraction is angle MOO′ (or ∠r). At the glass-air boundary BC, the angle of incidence is the angle OO′N′ (or ∠r′) and angle of refraction (or the angle of emergence, ∠e) is angle M′O′Y."
+      "The refractive index n of glass with respect to air is defined as Speedof light in vaccumor air( ) Speedof light in glass( ) c n v = (1) Using Snell’s law of refraciton of light, and from .1, the refractive index (n) of glass can also be expressed as:",
+      "= sin sin i n r The refractive index of the material of a glass slab is constant for a given colour (or wavelength) and for the given media. The speed of light is greater in a rarer medium (air) than a denser medium (glass). Then, a ray of light, travelling from a rarer medium (air) to a denser medium (glass), slows down and bends towards the normal at the air-glass boundary (.1). When it travels from a denser (glass) to rarer medium (air), it speeds up and bends away from the normal at the glass- air boundary. For air-glass boundary AD, the angle of incidence is angle XON (or ∠i ), and the angle of refraction is angle MOO′ (or ∠r). At the glass-air boundary BC, the angle of incidence is the angle OO′N′ (or ∠r′) and angle of refraction (or the angle of emergence, ∠e) is angle M′O′Y."
     ],
     "formulas": [
       {
@@ -8594,7 +8594,7 @@ window.EXPERIMENTS_10 = [
       },
       {
         "id": "m41_7",
-        "label": "Tables of Natural Sines. Fig. 41.2 : The images of pins P1 and P2 appear to b...",
+        "label": "Tables of Natural Sines. .2 : The images of pins P1 and P2 appear to b...",
         "kind": "chemical"
       },
       {
@@ -8641,7 +8641,7 @@ window.EXPERIMENTS_10 = [
       }
     ],
     "procedure": [
-      "Fix a white sheet of paper on a drawing board. Place the rectangular glass slab in the middle of the paper and mark its boundary ABCD with a pencil (Fig. 41.2).",
+      "Fix a white sheet of paper on a drawing board. Place the rectangular glass slab in the middle of the paper and mark its boundary ABCD with a pencil (.2).",
       "Remove the rectangular glass slab. Draw a thin line XO (with an arrow) inclined to the face AD of the glass slab at any angle preferably between 30º to 60º. It is advisable to take point O in the middle of the line AD. Replace the glass slab exactly over the boundary mark on the paper.",
       "Fix two pins P1 and P2 vertically, by gently pressing their heads with thumb on the line XO. Observe the images of pins P1 and P2 through the face BC of the rectangular glass slab. While observing the images of the pins P1 and P2 through the face BC of the glass slab, fix two more pins at points P3 and P4 such that feet of all the pins appear to be in a straight line. In other words, the pins P3 and P4 are collinear with the images of pins P1 and P2.",
       "You can also verify the collinearity of pins P3 and P4 with the images of pins P1 and P2 by looking all four pins through the face AD.",
@@ -8684,7 +8684,7 @@ window.EXPERIMENTS_10 = [
       ]
     },
     "results": [
-      "• The path of different rays of light through a rectangular glass slab is as shown in Fig. 41.2 (attach all sheets).",
+      "• The path of different rays of light through a rectangular glass slab is as shown in .2 (attach all sheets).",
       "• Are the values of refractive index of glass with respect to air at air- glass boundary AD and glass-air boundary BC same? The mean value of refractive index n is _____ ."
     ],
     "precautions": [
@@ -8788,12 +8788,12 @@ window.EXPERIMENTS_10 = [
       "expId": 42
     },
     "theory": [
-      "When a ray of light (DE) from air strikes on a face AB of a triangular glass prism ABC, it gets refracated and bends towards the normal to the plane of the face AB (Fig. 42.1). The refracted ray EF travels inside the prism until it strikes its other face AC. Here again, the ray from glass gets refracted into air but bends away from the normal towards the face BC. The ray FG is the ray that emerges out of the glass prism at the glass-air boundary face AC. The ray FG that emerges out of the glass prism at the face AC after successive refractions is the emergent ray (Fig, 42.1). Usually the emergent ray is bent towards the base (BC) of the prism as shown. The angle ∠IHG between the incident ray DE (when extended) and the emergent ray FG, when produced backwards to meet at a point H, is known as the angle of deviation (∠δ)."
+      "When a ray of light (DE) from air strikes on a face AB of a triangular glass prism ABC, it gets refracated and bends towards the normal to the plane of the face AB (.1). The refracted ray EF travels inside the prism until it strikes its other face AC. Here again, the ray from glass gets refracted into air but bends away from the normal towards the face BC. The ray FG is the ray that emerges out of the glass prism at the glass-air boundary face AC. The ray FG that emerges out of the glass prism at the face AC after successive refractions is the emergent ray (Fig, 42.1). Usually the emergent ray is bent towards the base (BC) of the prism as shown. The angle ∠IHG between the incident ray DE (when extended) and the emergent ray FG, when produced backwards to meet at a point H, is known as the angle of deviation (∠δ)."
     ],
     "formulas": [
       {
         "label": "Prism Equations",
-        "expr": "i + e = A + δ   |   r₁ + r₂ = A"
+        "expr": "i + e = A + δ | r₁ + r₂ = A"
       },
       {
         "label": "Minimum Deviation",
@@ -8876,12 +8876,12 @@ window.EXPERIMENTS_10 = [
     ],
     "procedure": [
       "Fix a white sheet of paper on a drawing board. Draw a thin line XY at the middle of the paper.",
-      "Draw a thin line NEN’ normal (perpendicular) to the line XY at point of incidence E (say). Also draw a line DE making any angle, preferabaly between 30º and 60º as shown in Fig. 42.2.",
+      "Draw a thin line NEN’ normal (perpendicular) to the line XY at point of incidence E (say). Also draw a line DE making any angle, preferabaly between 30º and 60º as shown in .2.",
       "Place the prism with one of its refracting surfaces (say AB) along the line XY. Mark the boundary ABC of the glass prism holding it firmly with your hand.",
       "Fix two pins P1 and P2 vertically, by gently pressing their heads with thumb, on line DE at a distance of about 6 cm from each other. View the images of pins P1 and P2 from the opposite face AC of the prism.",
-      "Fix two more pins P3 and P4 vertically such that the feet of pins P3 and P4 appear to be on the same straight line as the feet of the images of the pins P1 and P2 as viewed through the face AC of the prism. Fig. 42.2 : The images of pins P1 and P2 appear to be at I1 and I2 when viewes through the face AC of the glass prism. Rays DE, EF, and FG represent the incident, refracted and emergent rays respectively. ∠DEN is the angle of incidence (∠i) and ∠FHI is the angle of deviation (∠d) Y Laboratory Manual Science 172",
+      "Fix two more pins P3 and P4 vertically such that the feet of pins P3 and P4 appear to be on the same straight line as the feet of the images of the pins P1 and P2 as viewed through the face AC of the prism. .2 : The images of pins P1 and P2 appear to be at I1 and I2 when viewes through the face AC of the glass prism. Rays DE, EF, and FG represent the incident, refracted and emergent rays respectively. ∠DEN is the angle of incidence (∠i) and ∠FHI is the angle of deviation (∠d) Y Laboratory Manual Science 172",
       "Remove the pins and prism. Mark the position of feet of pins P3 and P4 on the sheet of paper. Draw a straight line to join the points that mark the position of pins P3 and P4. Extend this line so that it meets the face AC of the prism at point F. The line FG represents the path of the emergent ray.",
-      "Extend the direction of incident ray DE till it meets the face AFC. Also extend (backwards) the emergent ray FG as shown in Fig. 42.2. These two extended lines meet at point H.",
+      "Extend the direction of incident ray DE till it meets the face AFC. Also extend (backwards) the emergent ray FG as shown in .2. These two extended lines meet at point H.",
       "Measure ∠DEN as the angle of incidence (∠i ) and ∠FHM as the angle of deviation (∠d). Record these angles in the observation table.",
       "Repeat the experiment for one more angle of incidence, preferably between 30º and 60º."
     ],
@@ -8941,7 +8941,7 @@ window.EXPERIMENTS_10 = [
       "extraFormulas": [
         {
           "label": "Prism Equations",
-          "expr": "i + e = A + δ   |   r₁ + r₂ = A"
+          "expr": "i + e = A + δ | r₁ + r₂ = A"
         },
         {
           "label": "Minimum Deviation",
@@ -9010,8 +9010,8 @@ window.EXPERIMENTS_10 = [
     },
     "theory": [
       "The light rays when refracted through a convex lens obey the laws of refraction. The formation of images by a convex lens can be studied by drawing ray diagrams, using the New Cartesian Sign Convention.",
-      "In this convention (Fig. 43.1), the optical centre O of a convex lens LL′ is considered as the origin and its principal axis as the x-axis (X′X) of the coordinate system. The principal axis X′X, is an imaginary straight line passing through the two centres of curvature C1 and C2 of the two spherical surfaces of the convex lens LL′. The optical centre O is a point associated with the convex lens such that a ray of light passing through O does not suffer any deviation. Here we consider the convex lens as a thin lens having a small aperture, much less than its radius of curvature.",
-      "The new cartesian sign convention can be summarised as below, and is illustrated in Fig. 43.1: (i) The object is always placed to the left of the lens.",
+      "In this convention (.1), the optical centre O of a convex lens LL′ is considered as the origin and its principal axis as the x-axis (X′X) of the coordinate system. The principal axis X′X, is an imaginary straight line passing through the two centres of curvature C1 and C2 of the two spherical surfaces of the convex lens LL′. The optical centre O is a point associated with the convex lens such that a ray of light passing through O does not suffer any deviation. Here we consider the convex lens as a thin lens having a small aperture, much less than its radius of curvature.",
+      "The new cartesian sign convention can be summarised as below, and is illustrated in .1: (i) The object is always placed to the left of the lens.",
       "This implies that the light from the object falls on the lens from the left- hand side; (ii) All distances parallel to the principal axis are measured from the optical centre of the lens; (iii) All distances measured to the right of the origin (that is along the +x-axis) are taken as positive while those measured to the left of the origin (that is along (x-axis) are taken as negative; (iv) Distances measured perpendicular to and above the principal axis (that is along the +y-axis) are taken as positive; and (v) Distances measured perpendicular to and below the principal axis (that is along -y-axis) are taken as negative.",
       "For an illuminated extended object AB of finite size, placed in front of a convex lens, its each small portion acts like a point source of light. An infinite number of rays of light comes from each of these point sources which could be considred for drawing the ray diagrams in order to locate the image of an object formed by a convex lens.",
       "For the sake of clarity of ray diagrams, only two rays are considered. These are so chosen as to know their directions easily, after refraction from the convex lens LL′. The intersection of at least two refracted rays gives the position of image of the point object. Any two of the following rays can be considered for locating the image:"
@@ -9019,11 +9019,11 @@ window.EXPERIMENTS_10 = [
     "formulas": [
       {
         "label": "Lens/Mirror Formula",
-        "expr": "1/f = 1/v − 1/u (Lens)  |  1/f = 1/v + 1/u (Mirror)"
+        "expr": "1/f = 1/v − 1/u (Lens) | 1/f = 1/v + 1/u (Mirror)"
       },
       {
         "label": "Magnification",
-        "expr": "m = h'/h = v/u (Lens)  |  m = −v/u (Mirror)"
+        "expr": "m = h'/h = v/u (Lens) | m = −v/u (Mirror)"
       }
     ],
     "materials": [
@@ -9081,14 +9081,14 @@ window.EXPERIMENTS_10 = [
       }
     ],
     "procedure": [
-      "Fix a white sheet of paper on a drawing board. Draw a thin line of about 15 - 18 cm length in the middle of the white sheet. Mark a point O at the centre of this line. Make a convex lens LLabout this point O. Assume O as the optical centre of the lens. Mark points F1 and F2 on either side of the lens such that OF1 = OF2. (Let F1 and F2 be two principal focii of the lens.) Also mark points 2F1 and 2F2 on the line at double the distances OF1 and OF2 (Fig. 43.3). Fig. 43.4 : The position, size and the nature of the image formed by a convex lens for various positions of the object",
-      "Draw an object AB of suitable height h, shown to be placed at infinity as shown in Fig. 43.4(a).",
-      "Draw thin lines, representing incident rays coming from the object AB parallel to the pricipal axis F1OF2, striking the surface of the convex lens LL′ at the points of incidence D, E etc. These rays after refraction through the convex lens LL′ emerge as refracted rays DF2, EF2 and so on. These rays intersect at the focus F2 of the lens on the other side and a diminished image of the distant object is formed at the point F2, as shown in Fig. 43.4(a). (a) (b) (C) (d) (e) (f) Laboratory Manual Science 178 Fig. 43.4 At focus F2 At infinity Real (b) Beyond 2F1 Between F2 and 2F2 At 2F1 Real and inverted Sl. Ray Postion of Position of Nature of Size of the Size of Magnifi- No. diagram the object the image the image object, the image, cation h h’ (h’/h) (cm) (cm)",
+      "Fix a white sheet of paper on a drawing board. Draw a thin line of about 15 - 18 cm length in the middle of the white sheet. Mark a point O at the centre of this line. Make a convex lens LLabout this point O. Assume O as the optical centre of the lens. Mark points F1 and F2 on either side of the lens such that OF1 = OF2. (Let F1 and F2 be two principal focii of the lens.) Also mark points 2F1 and 2F2 on the line at double the distances OF1 and OF2 (.3). .4 : The position, size and the nature of the image formed by a convex lens for various positions of the object",
+      "Draw an object AB of suitable height h, shown to be placed at infinity as shown in .4(a).",
+      "Draw thin lines, representing incident rays coming from the object AB parallel to the pricipal axis F1OF2, striking the surface of the convex lens LL′ at the points of incidence D, E etc. These rays after refraction through the convex lens LL′ emerge as refracted rays DF2, EF2 and so on. These rays intersect at the focus F2 of the lens on the other side and a diminished image of the distant object is formed at the point F2, as shown in .4(a). (a) (b) (C) (d) (e) (f) Laboratory Manual Science 178 .4 At focus F2 At infinity Real (b) Beyond 2F1 Between F2 and 2F2 At 2F1 Real and inverted Sl. Ray Postion of Position of Nature of Size of the Size of Magnifi- No. diagram the object the image the image object, the image, cation h h’ (h’/h) (cm) (cm)",
       "Real and inverted",
       "(c) At 2F2 Real and inverted",
       "(d) Between F1 and 2F1 Beyond 2F2",
       "(e) (f) At focus F1 At infinity Real and inverted Between focus F1 and optical centre O On the same side of the convex lens as the object Virtual and erect (a)",
-      "Repeat the above steps, using the New Cartesian Sign convention and considering relevant rays for locating the image. Draw neat ray diagrams for each position of the object, as illustrated in Fig. 43.4(a) - (f).",
+      "Repeat the above steps, using the New Cartesian Sign convention and considering relevant rays for locating the image. Draw neat ray diagrams for each position of the object, as illustrated in .4(a) - (f).",
       "Measure the heights of the object AB (h) and its image A′B′ (h′), respectively in all cases [Figs. 43.4(a) - (f)]. Record them in the observation table.",
       "Desctibe the nature, postion and relative size of the image, formed by the convex lens, of the object placed at various position. Tabulate the results in a convenient format or observation table. OBSERVATIONS, RESULT AND CONCLUSION The characteristics of image formed by a convex lens for various positions of the object [as illustrated in ray diagrams in Figs. 43.4(a) - (f)] are as follows:"
     ],
@@ -9147,15 +9147,15 @@ window.EXPERIMENTS_10 = [
       "extraFormulas": [
         {
           "label": "Lens/Mirror Formula",
-          "expr": "1/f = 1/v − 1/u (Lens)  |  1/f = 1/v + 1/u (Mirror)"
+          "expr": "1/f = 1/v − 1/u (Lens) | 1/f = 1/v + 1/u (Mirror)"
         },
         {
           "label": "Magnification",
-          "expr": "m = h'/h = v/u (Lens)  |  m = −v/u (Mirror)"
+          "expr": "m = h'/h = v/u (Lens) | m = −v/u (Mirror)"
         },
         {
           "label": "Power (Lens)",
-          "expr": "P = 1/f(m) = 100/f(cm)  [unit: Dioptre, D]"
+          "expr": "P = 1/f(m) = 100/f(cm) [unit: Dioptre, D]"
         }
       ],
       "deepNotes": [
@@ -9213,17 +9213,17 @@ window.EXPERIMENTS_10 = [
     },
     "theory": [
       "The rays of light coming from a distant object such as the sun (or a distant tree or a distant building) can be considered to be parallel to each other.",
-      "When a parallel beam of light falls on a convex lens, the rays, after refraction, converge at a point on its other side. This point is one of the two foci of the (a) The beam of light incident on the lens is parallel to the principal axis (b) The beam of light incident on the convex lens is not parallel to the principal axis (a) (b) lens. If the parallel beam of light comes from a distant object, a real, inverted image of very small size is formed at the focus of the lens [Fig. 44.1].",
+      "When a parallel beam of light falls on a convex lens, the rays, after refraction, converge at a point on its other side. This point is one of the two foci of the (a) The beam of light incident on the lens is parallel to the principal axis (b) The beam of light incident on the convex lens is not parallel to the principal axis (a) (b) lens. If the parallel beam of light comes from a distant object, a real, inverted image of very small size is formed at the focus of the lens [.1].",
       "Since the image formed by the lens is real, it can be obtained on a screen. The distance between the optical centre O of the convex lens and the focus point F1 or F2 is its focal length. Thus, the focal length of a convex lens can be estimated by obtaining a real image of a distant object at its focus."
     ],
     "formulas": [
       {
         "label": "Lens/Mirror Formula",
-        "expr": "1/f = 1/v − 1/u (Lens)  |  1/f = 1/v + 1/u (Mirror)"
+        "expr": "1/f = 1/v − 1/u (Lens) | 1/f = 1/v + 1/u (Mirror)"
       },
       {
         "label": "Magnification",
-        "expr": "m = h'/h = v/u (Lens)  |  m = −v/u (Mirror)"
+        "expr": "m = h'/h = v/u (Lens) | m = −v/u (Mirror)"
       }
     ],
     "materials": [
@@ -9272,7 +9272,7 @@ window.EXPERIMENTS_10 = [
     ],
     "procedure": [
       "Fix a thin convex lens on a lens holder and place it on the table or platform near an open window through which sufficient sunlight enters. Turn the face of lens towards a distant object (a tree or an electricity pole or a distant building).",
-      "Place the screen fixed to a stand on the other side of the lens. Adjust the position of screen (by moving it back and forth in front of the convex lens) to get a sharp, clear and inverted image of the distant object on it (Fig. 44.2). A clear and bright image could also be obtained Fig. 44.2 : Determination of focal length of a thin convex lens if the distant object, say a tree or a building, is illuminated with sunlight and the screen is kept in the shade. A bright image of the sun could also be obtained if the sunlight is made to fall directly on the lens. Laboratory Manual Science 182",
+      "Place the screen fixed to a stand on the other side of the lens. Adjust the position of screen (by moving it back and forth in front of the convex lens) to get a sharp, clear and inverted image of the distant object on it (.2). A clear and bright image could also be obtained .2 : Determination of focal length of a thin convex lens if the distant object, say a tree or a building, is illuminated with sunlight and the screen is kept in the shade. A bright image of the sun could also be obtained if the sunlight is made to fall directly on the lens. Laboratory Manual Science 182",
       "Mark the position of the centre of the stands holding the lens and that of the screen when a sharp image of the distant object has been obtained on the screen. Measure the horizontal distance between the centre of the convex lens and the screen with the help of a measuring scale. Record your observations in the observation table.",
       "Repeat the experiment two more times by obtaining the images of two different distant objects. Measure the distance between the convex lens and the screen in each case. Record them in the observation table.",
       "Find the average or mean value of the focal length."
@@ -9337,15 +9337,15 @@ window.EXPERIMENTS_10 = [
       "extraFormulas": [
         {
           "label": "Lens/Mirror Formula",
-          "expr": "1/f = 1/v − 1/u (Lens)  |  1/f = 1/v + 1/u (Mirror)"
+          "expr": "1/f = 1/v − 1/u (Lens) | 1/f = 1/v + 1/u (Mirror)"
         },
         {
           "label": "Magnification",
-          "expr": "m = h'/h = v/u (Lens)  |  m = −v/u (Mirror)"
+          "expr": "m = h'/h = v/u (Lens) | m = −v/u (Mirror)"
         },
         {
           "label": "Power (Lens)",
-          "expr": "P = 1/f(m) = 100/f(cm)  [unit: Dioptre, D]"
+          "expr": "P = 1/f(m) = 100/f(cm) [unit: Dioptre, D]"
         }
       ],
       "deepNotes": [
@@ -9432,11 +9432,11 @@ window.EXPERIMENTS_10 = [
     "formulas": [
       {
         "label": "Lens/Mirror Formula",
-        "expr": "1/f = 1/v − 1/u (Lens)  |  1/f = 1/v + 1/u (Mirror)"
+        "expr": "1/f = 1/v − 1/u (Lens) | 1/f = 1/v + 1/u (Mirror)"
       },
       {
         "label": "Magnification",
-        "expr": "m = h'/h = v/u (Lens)  |  m = −v/u (Mirror)"
+        "expr": "m = h'/h = v/u (Lens) | m = −v/u (Mirror)"
       }
     ],
     "materials": [
@@ -9506,8 +9506,8 @@ window.EXPERIMENTS_10 = [
     "procedure": [
       "Hold a thin convex lens in hand and determine its approximate focal length f by obtaining a sharp image of a distant object (such as the sun, or a tree or an electricity pole or a building) on a wall or a screen and measuring the distance between the image and the thin convex lens.",
       "Fix the thin convex lens LL′ vertically in a lens holder (or stand) and place it near the middle of the table. Note and record the postion (l) of the thin convex lens in the observation table.",
-      "Mount a small candle vertically on a stand and light it. Place it in front of the convex lens (Fig. 45.2). Adjust the height of the centre of lens nearly equal to the height of the flame of the candle. Here the flame is considered as the object AB. Measure and record the height h of the candle flame. (It is important that the flame must not flicker. This will ensure the height h of the flame uniform through out the experiment. (Switch off the fans. Perform the experiment at a dark place). Fig. 45.2 : Locating the image of a lighted candle flame placed beyond twice the focal length of a thin convex lens Laboratory Manual Science 186 Sl. Position of Position of Position of Distance Distance Size Magni- No. the optical of the the screen, between O between O of the fication centre O of flame, on the other and flame and image, image, the lens, l c side of lens, x = l ~ c y = s ~ l h′ (h′/h) (cm) (cm) s (cm) (cm) (cm) (cm)",
-      "Place the lighted candle in front of the convex lens LL′ beyond twice the approximate focal length (2f) of the thin convex lens (Fig. 45.2). Note and record the position of the lighted candle (c). Find the distance, x (say) between the optical centre O of the lens and candle flame (object).",
+      "Mount a small candle vertically on a stand and light it. Place it in front of the convex lens (.2). Adjust the height of the centre of lens nearly equal to the height of the flame of the candle. Here the flame is considered as the object AB. Measure and record the height h of the candle flame. (It is important that the flame must not flicker. This will ensure the height h of the flame uniform through out the experiment. (Switch off the fans. Perform the experiment at a dark place). .2 : Locating the image of a lighted candle flame placed beyond twice the focal length of a thin convex lens Laboratory Manual Science 186 Sl. Position of Position of Position of Distance Distance Size Magni- No. the optical of the the screen, between O between O of the fication centre O of flame, on the other and flame and image, image, the lens, l c side of lens, x = l ~ c y = s ~ l h′ (h′/h) (cm) (cm) s (cm) (cm) (cm) (cm)",
+      "Place the lighted candle in front of the convex lens LL′ beyond twice the approximate focal length (2f) of the thin convex lens (.2). Note and record the position of the lighted candle (c). Find the distance, x (say) between the optical centre O of the lens and candle flame (object).",
       "Place the semi-transparent rice paper screen, fitted to a stand between, at a distance of more than the approximate focal length f on the other side of the LL′.",
       "To locate a sharp image A′B′ of the candle flame AB in the thin convex lens from the other side of the lens, adjust the position of the screen. Note and record the position of the screen, s. Find the distance between the optical centre O of the lens and the screen, y (say). Also measure and record the height h′ of the image of the flame of the lighted candle obtained on the screen.",
       "Repeat the experiment two more times by varying x by changing the position of either the thin convex lens or the lighted candle. Locate the sharp image of the flame and record the position and height of the image in each case."
@@ -9576,15 +9576,15 @@ window.EXPERIMENTS_10 = [
       "extraFormulas": [
         {
           "label": "Lens/Mirror Formula",
-          "expr": "1/f = 1/v − 1/u (Lens)  |  1/f = 1/v + 1/u (Mirror)"
+          "expr": "1/f = 1/v − 1/u (Lens) | 1/f = 1/v + 1/u (Mirror)"
         },
         {
           "label": "Magnification",
-          "expr": "m = h'/h = v/u (Lens)  |  m = −v/u (Mirror)"
+          "expr": "m = h'/h = v/u (Lens) | m = −v/u (Mirror)"
         },
         {
           "label": "Power (Lens)",
-          "expr": "P = 1/f(m) = 100/f(cm)  [unit: Dioptre, D]"
+          "expr": "P = 1/f(m) = 100/f(cm) [unit: Dioptre, D]"
         }
       ],
       "deepNotes": [
@@ -9649,16 +9649,16 @@ window.EXPERIMENTS_10 = [
     "theory": [
       "The position, nature and size of the image of an object formed by a thin convex lens can be studied, using new cartesian sign convention and drawing ray diagrams. The ray diagrams for obtaining image formed by a thin convex lens, of an object when placed at various positions are given in . The position,nature and size of the image formed depend on the position of the object with respect to the optical centre O of the convex lens LL′.",
       "image of an object AB formed by a thin convex lens when the object is placed at a distance of 2f from the optical center O of a thin convex lens.",
-      "A real, inverted image can be obtained on a screen. The image of the flame of a lighted candle formed for the above situation (Fig. 46.1) can also be focused and obtained on a screen on the other side of the lens. The nature, formed by a thin convex lens LL′ (having focal length f) of an object AB when placed at 2F1 at a distance of 2 f of the thin convex lens. A real, inverted and equal size image A′B′ lies at 2F2 on the other side of the lens Laboratory Manual Science 190 position, and size of the image can be noted and measured from the optical centre O of the thin concex lens."
+      "A real, inverted image can be obtained on a screen. The image of the flame of a lighted candle formed for the above situation (.1) can also be focused and obtained on a screen on the other side of the lens. The nature, formed by a thin convex lens LL′ (having focal length f) of an object AB when placed at 2F1 at a distance of 2 f of the thin convex lens. A real, inverted and equal size image A′B′ lies at 2F2 on the other side of the lens Laboratory Manual Science 190 position, and size of the image can be noted and measured from the optical centre O of the thin concex lens."
     ],
     "formulas": [
       {
         "label": "Lens/Mirror Formula",
-        "expr": "1/f = 1/v − 1/u (Lens)  |  1/f = 1/v + 1/u (Mirror)"
+        "expr": "1/f = 1/v − 1/u (Lens) | 1/f = 1/v + 1/u (Mirror)"
       },
       {
         "label": "Magnification",
-        "expr": "m = h'/h = v/u (Lens)  |  m = −v/u (Mirror)"
+        "expr": "m = h'/h = v/u (Lens) | m = −v/u (Mirror)"
       }
     ],
     "materials": [
@@ -9728,10 +9728,10 @@ window.EXPERIMENTS_10 = [
     "procedure": [
       "Hold a thin convex lens in hand and determine its approximate focal length (f ) by obtaining a sharp image of a distant object (such as the sun, or a tree or an electricity pole or a building) on a wall or a screen and measuring the distance between the image and the thin convex lens ().",
       "Fix the thin convex lens LL′ vertically in a lens holder and place it near the middle of the table. Note and record the postion (l) of the optical centre O of the thin convex lens in the observation table.",
-      "Mount a small candle vertically on a stand and light it. Place it in front of the convex lens (Fig. 46.2). Adjust the height of the centre of lens nearly equal to the height of the flame of the candle. Here the flame is considered as the object AB. Measure and record the height h of the candle flame. (It is important that the flame does not flicker. It will ensure the height h of the flame uniform through out the experiment. Switch off the fans and ensure that wind does not disturb the flame. Perform the experiment at a dark place so that the image can be seen on the screen.) Fig. 46.2 : Locating the image A′ B′ of a lighted candle flame AB placed at a distance 2f from the optical centre of a thin convex lens Sl. Position of Height of Position of Position of Distance Distance Size Magnifi No. the optical the candle the candle the screen between O between O of cation centre O of flame, h flame, c on the and flame,and image, the (h′/h) the lens, l other side of x = 2f = y = 2f = image lens, s h′ (cm) (cm) (cm) (cm) l ~ c (cm) s ~ l (cm) (cm)",
+      "Mount a small candle vertically on a stand and light it. Place it in front of the convex lens (.2). Adjust the height of the centre of lens nearly equal to the height of the flame of the candle. Here the flame is considered as the object AB. Measure and record the height h of the candle flame. (It is important that the flame does not flicker. It will ensure the height h of the flame uniform through out the experiment. Switch off the fans and ensure that wind does not disturb the flame. Perform the experiment at a dark place so that the image can be seen on the screen.) .2 : Locating the image A′ B′ of a lighted candle flame AB placed at a distance 2f from the optical centre of a thin convex lens Sl. Position of Height of Position of Position of Distance Distance Size Magnifi No. the optical the candle the candle the screen between O between O of cation centre O of flame, h flame, c on the and flame,and image, the (h′/h) the lens, l other side of x = 2f = y = 2f = image lens, s h′ (cm) (cm) (cm) (cm) l ~ c (cm) s ~ l (cm) (cm)",
       "Place the lighted candle in front of the convex lens LL′ at a distance equal to 2f from its optical centre O.",
-      "Place the rice paper (or semi-transparent) screen fitted to a stand, at a distance equal to 2f from the optical centre O of the convex lens LL′ on the other side of the lens (Fig. 46.2). Recall that f is approximate focal length of the thin lens.",
-      "From Fig. 46.1, it is clear that a convex lens forms an inverted optical centre at a distance equal to 2f but on the other side of the lens. For realising this situation, adjust the positions of the candle flame AB and screen at equal distances from the lens on either sides of it. Now a sharp image A′B′ of the candle flame will form on the screen, only if the flame is placed at a distance equal to 2f from the optical centre O of the lens. Note and record the positions of the candle flame (c) and screen (s). Find the distance (x) between the candle and lens (= 2f ) and the distance (y) between the lens and screen. Is the distance x equal to the distance y ?",
+      "Place the rice paper (or semi-transparent) screen fitted to a stand, at a distance equal to 2f from the optical centre O of the convex lens LL′ on the other side of the lens (.2). Recall that f is approximate focal length of the thin lens.",
+      "From .1, it is clear that a convex lens forms an inverted optical centre at a distance equal to 2f but on the other side of the lens. For realising this situation, adjust the positions of the candle flame AB and screen at equal distances from the lens on either sides of it. Now a sharp image A′B′ of the candle flame will form on the screen, only if the flame is placed at a distance equal to 2f from the optical centre O of the lens. Note and record the positions of the candle flame (c) and screen (s). Find the distance (x) between the candle and lens (= 2f ) and the distance (y) between the lens and screen. Is the distance x equal to the distance y ?",
       "Measure the height h′ of the image of the flame formed on the screen. Is it equal to the height of the object flame h ?",
       "Repeat the experiment at least two more times by changing the position of convex lens. Record observations in the observation table."
     ],
@@ -9800,15 +9800,15 @@ window.EXPERIMENTS_10 = [
       "extraFormulas": [
         {
           "label": "Lens/Mirror Formula",
-          "expr": "1/f = 1/v − 1/u (Lens)  |  1/f = 1/v + 1/u (Mirror)"
+          "expr": "1/f = 1/v − 1/u (Lens) | 1/f = 1/v + 1/u (Mirror)"
         },
         {
           "label": "Magnification",
-          "expr": "m = h'/h = v/u (Lens)  |  m = −v/u (Mirror)"
+          "expr": "m = h'/h = v/u (Lens) | m = −v/u (Mirror)"
         },
         {
           "label": "Power (Lens)",
-          "expr": "P = 1/f(m) = 100/f(cm)  [unit: Dioptre, D]"
+          "expr": "P = 1/f(m) = 100/f(cm) [unit: Dioptre, D]"
         }
       ],
       "deepNotes": [
@@ -9879,16 +9879,16 @@ window.EXPERIMENTS_10 = [
     "theory": [
       "The position, nature and size of the image of an object formed by a thin convex lens can be studied, using new cartesian sign convention and drawing ray diagrams. The ray diagrams for obtaining image formed by a thin convex lens, of an object when placed at various positions are given in . The position, nature and size of the image formed depend on the position of the object with respect to the optical centre O of the convex lens LL′.",
       "formation of image of an object AB formed by a thin convex by a thin convex lens LL′ (having focal length f) of an object AB when placed between F1 and 2F1 (that is at a distance less than 2f and more than f from the optical centre O of the thin convex lens). A real, inverted and magnified image A′B′ lies beyond 2F2 on the other side of the lens lens when the object is placed at a distance less than 2f but more than f from the optical centre O of the convex lens.",
-      "A real, inverted image can be obtained on a screen. The image of the flame of a lighted candle formed for the above situation in Fig. 47.1 can also be focused on a screen on the other side of the lens. The nature, position, and size of the image can be noted and measured from the optical centre O of the thin convex lens."
+      "A real, inverted image can be obtained on a screen. The image of the flame of a lighted candle formed for the above situation in .1 can also be focused on a screen on the other side of the lens. The nature, position, and size of the image can be noted and measured from the optical centre O of the thin convex lens."
     ],
     "formulas": [
       {
         "label": "Lens/Mirror Formula",
-        "expr": "1/f = 1/v − 1/u (Lens)  |  1/f = 1/v + 1/u (Mirror)"
+        "expr": "1/f = 1/v − 1/u (Lens) | 1/f = 1/v + 1/u (Mirror)"
       },
       {
         "label": "Magnification",
-        "expr": "m = h'/h = v/u (Lens)  |  m = −v/u (Mirror)"
+        "expr": "m = h'/h = v/u (Lens) | m = −v/u (Mirror)"
       }
     ],
     "materials": [
@@ -9958,9 +9958,9 @@ window.EXPERIMENTS_10 = [
     "procedure": [
       "Hold a thin convex lens in hand and determine its approximate focal length f by obtaining a sharp image of a distant object (such as the sun, or a tree or an electricity pole or a building) on a wall or a screen and measuring the distance between the image and the thin convex lens.",
       "Fix the thin convex lens LL′ vertically in a lens holder (or stand) and place it near the middle of the table. Note and record the postion (l) of the thin convex lens in the observation table.",
-      "Mount a small candle vertically on a stand and light it. Place it in front of the convex lens (Fig. 47.2). Adjust the height of the centre of lens nearly equal to the height of the flame of the candle. Here the flame is considered as the object AB. Measure and record the height h of the candle flame. (It is important that the flame does not flicker. It will ensure the height h of the flame uniform through out the Fig. 47.2 : Locating the image of a lighted candle flame placed between 2f and f from the optical centre of a thin convex lens Laboratory Manual Science 196 Sl. Position of Position of Position of Distance Distance Size Magni No. the optical of the the screen, between O between O of the fication centre O of flame, on the other and flame and image, image, the lens, l c side of lens, x = l ∼ c y = s ∼ l h′ (h′ /h) (cm) (cm) s (cm) (cm) (cm) (cm)",
+      "Mount a small candle vertically on a stand and light it. Place it in front of the convex lens (.2). Adjust the height of the centre of lens nearly equal to the height of the flame of the candle. Here the flame is considered as the object AB. Measure and record the height h of the candle flame. (It is important that the flame does not flicker. It will ensure the height h of the flame uniform through out the .2 : Locating the image of a lighted candle flame placed between 2f and f from the optical centre of a thin convex lens Laboratory Manual Science 196 Sl. Position of Position of Position of Distance Distance Size Magni No. the optical of the the screen, between O between O of the fication centre O of flame, on the other and flame and image, image, the lens, l c side of lens, x = l ∼ c y = s ∼ l h′ (h′ /h) (cm) (cm) s (cm) (cm) (cm) (cm)",
       "experiment. Switch off the fans and no wind must disturb the flame. Perform the experiment at a dark place so that the image can be seen on the screen.)",
-      "Place the lighted candle in front of the convex lens LL′ at a distance between 2f and f from the optical centre O of the lens (Fig. 47.2). Note and record the position of of the lighted candle (c). Find the distance, x (say) between the optical centre O of the lens and candle flame (object).",
+      "Place the lighted candle in front of the convex lens LL′ at a distance between 2f and f from the optical centre O of the lens (.2). Note and record the position of of the lighted candle (c). Find the distance, x (say) between the optical centre O of the lens and candle flame (object).",
       "Place the rice paper screen, fitted to a stand between, at a distance more than 2f from the optical centre of the lens on the other side of the convex lens LL′ .",
       "To locate a sharp image A′B′ of the candle flame AB in the thin convex lens from the other side of the lens, adjust the position of the screen. Note and record the position, s of the screen. Find the distance between the optical centre O of the lens and the screen, y (say). Also measure and record the height h′ of the image of the lighted candle obtained on the screen.",
       "Repeat the experiment two more times by varying distance x slightly by changing the position of either the thin convex lens or the lighted candle. Locate the sharp image of the flame and record the position and height of the image in each case."
@@ -10029,15 +10029,15 @@ window.EXPERIMENTS_10 = [
       "extraFormulas": [
         {
           "label": "Lens/Mirror Formula",
-          "expr": "1/f = 1/v − 1/u (Lens)  |  1/f = 1/v + 1/u (Mirror)"
+          "expr": "1/f = 1/v − 1/u (Lens) | 1/f = 1/v + 1/u (Mirror)"
         },
         {
           "label": "Magnification",
-          "expr": "m = h'/h = v/u (Lens)  |  m = −v/u (Mirror)"
+          "expr": "m = h'/h = v/u (Lens) | m = −v/u (Mirror)"
         },
         {
           "label": "Power (Lens)",
-          "expr": "P = 1/f(m) = 100/f(cm)  [unit: Dioptre, D]"
+          "expr": "P = 1/f(m) = 100/f(cm) [unit: Dioptre, D]"
         }
       ],
       "deepNotes": [
@@ -10113,7 +10113,7 @@ window.EXPERIMENTS_10 = [
     "formulas": [
       {
         "label": "Ohm's Law & Power",
-        "expr": "V = I R  |  P = VI = I²R = V²/R  |  H = I²Rt"
+        "expr": "V = I R | P = VI = I²R = V²/R | H = I²Rt"
       }
     ],
     "materials": [
@@ -10193,11 +10193,11 @@ window.EXPERIMENTS_10 = [
     "procedure": [
       "Note the range and least count of the given ammeter and the voltmeter.",
       "Fresh connecting wires have an insulating layer on it. Similarly the connecting wires lying unused for some time may also develop an insulating layer. (How?) It is therefore important to clean the ends of connecting wires using a sand paper.",
-      "Draw a circuit diagram for studying the Ohm’s law as shown in Fig. 48.1 in your notebook. Observe how different components like the ammeter, voltmeter, resistor, and the plug key are connected with the cells (or battery eliminator).",
+      "Draw a circuit diagram for studying the Ohm’s law as shown in .1 in your notebook. Observe how different components like the ammeter, voltmeter, resistor, and the plug key are connected with the cells (or battery eliminator).",
       "Set up the circuit by connecting different components with the help of connecting wires. Initially connect only one cell in the circuit (that is make cell connections between points A and B). In case a battery eleminator is used, keep the rating of the eliminator at the minimum (say at 2 V).",
-      "Make sure that the positive and negative terminals of the ammeter and voltmeter are correctly connected in the circuit as shown in Fig. 48.1. Get the circuit set up by you checked by the teacher, before inserting the key into the plug.",
+      "Make sure that the positive and negative terminals of the ammeter and voltmeter are correctly connected in the circuit as shown in .1. Get the circuit set up by you checked by the teacher, before inserting the key into the plug.",
       "Insert the key in the plug to let the current establish in the circuit. Note the readings of the ammeter and voltmeter and record them. The voltmeter measures the potential difference (V) across the two ends X and Y of the resistor, and the ammeter measures the current I through it. Remove the key from the plug to avoid unnecessary heating of wires. (How does it happen? Think it in accordance with the Joule’s law of heating.)",
-      "Now instead of using one cell in the circuit, connect two cells in the circuit (that is make cell connections between points A and C, in case Fig. 48.1 : An electric circuit for studying Ohm’s law Sl. Number of cells Current through Potential difference Resistance of the No. used in the the resistor, I across the ends of resistor, circuit the resistor, V R = V/I (A) (V) (Ω)",
+      "Now instead of using one cell in the circuit, connect two cells in the circuit (that is make cell connections between points A and C, in case .1 : An electric circuit for studying Ohm’s law Sl. Number of cells Current through Potential difference Resistance of the No. used in the the resistor, I across the ends of resistor, circuit the resistor, V R = V/I (A) (V) (Ω)",
       "4 a battery eliminator is used, increase its rating. Insert the key in the circuit. Note and record the voltmeter and ammeter readings.",
       "Repeat the experiment by connecting three and four cells in the circuit."
     ],
@@ -10262,7 +10262,7 @@ window.EXPERIMENTS_10 = [
       "extraFormulas": [
         {
           "label": "Ohm's Law & Power",
-          "expr": "V = I R  |  P = VI = I²R = V²/R  |  H = I²Rt"
+          "expr": "V = I R | P = VI = I²R = V²/R | H = I²Rt"
         }
       ],
       "deepNotes": [
@@ -10332,11 +10332,11 @@ window.EXPERIMENTS_10 = [
     "formulas": [
       {
         "label": "Resistance Formula",
-        "expr": "R = ρ (L / A)   [ρ unit: Ω·m]"
+        "expr": "R = ρ (L / A) [ρ unit: Ω·m]"
       },
       {
         "label": "Wire Stretched n×",
-        "expr": "R_new = n² × R_old  (volume AL stays constant!)"
+        "expr": "R_new = n² × R_old (volume AL stays constant!)"
       }
     ],
     "materials": [
@@ -10426,11 +10426,11 @@ window.EXPERIMENTS_10 = [
     "procedure": [
       "Note the range and least count of the given ammeter and the voltmeter.",
       "Fresh connecting wires have an insulating layer at the top. Similarly the connecting wires lying unused for some time may also develop an insulating layer. (How?) It is therefore important to clean the ends of connecting wires using a sand paper.",
-      "Draw a circuit diagram for studying the factors that affect the resistance of a resistor, as shown in Fig. 49.1 in your notebook. Observe how different components like the ammeter, voltmeter, and the plug key are connected with the cells or battery eliminator. Note that a resistor is to be connected in the circuit between points A and B.",
+      "Draw a circuit diagram for studying the factors that affect the resistance of a resistor, as shown in .1 in your notebook. Observe how different components like the ammeter, voltmeter, and the plug key are connected with the cells or battery eliminator. Note that a resistor is to be connected in the circuit between points A and B.",
       "Set up the circuit by connecting different components with the help of connecting wires. Connect all the four cells in the circuit. In case if a battery eleminator is used, keep the rating of the eliminator at about 6 V.",
-      "Label the given wires (resistors) as following: SWG-20 constantan (or manganin) wire of length 10 cm as wire 1, SWG 20 constantan (or manganin) wire of length 20 cm as wire 2, SWG-24 constantan (or manganin) wire of length 10 cm as wire 3, and SWG-20 (or SWG-24) nichrome wire of length 10 cm as wire 4. Fig. 49.1 : (a) Electric circuit for studying the factors that affects the resistance of a resistor; (b) Different wires to be used as resistor (a) (b) Laboratory Manual Science 206 Sl. Label of the Resistor Current through Potential difference Resistance No. connected between the resistor, I across the ends of of the resistor, points A and B resistor, V R = V/I (mA) (A) (V) (Ω)",
-      "Wire 4 All the wires must be attached to connectors such as crocodile clips, as shown in Fig. 49.1(b). This will ensure that the entire length of the wire will come in the circuit as a resitor.",
-      "Connect wire 1 between points A and B. Make sure that the positive and negative terminals of the ammeter and voltmeter are correctly connected in the circuit as shown in Fig. 49.1. Get the circuit checked by the teacher, before inserting the key into the plug.",
+      "Label the given wires (resistors) as following: SWG-20 constantan (or manganin) wire of length 10 cm as wire 1, SWG 20 constantan (or manganin) wire of length 20 cm as wire 2, SWG-24 constantan (or manganin) wire of length 10 cm as wire 3, and SWG-20 (or SWG-24) nichrome wire of length 10 cm as wire 4. .1 : (a) Electric circuit for studying the factors that affects the resistance of a resistor; (b) Different wires to be used as resistor (a) (b) Laboratory Manual Science 206 Sl. Label of the Resistor Current through Potential difference Resistance No. connected between the resistor, I across the ends of of the resistor, points A and B resistor, V R = V/I (mA) (A) (V) (Ω)",
+      "Wire 4 All the wires must be attached to connectors such as crocodile clips, as shown in .1(b). This will ensure that the entire length of the wire will come in the circuit as a resitor.",
+      "Connect wire 1 between points A and B. Make sure that the positive and negative terminals of the ammeter and voltmeter are correctly connected in the circuit as shown in .1. Get the circuit checked by the teacher, before inserting the key into the plug.",
       "Insert the key in plug to let the current establish in the circuit. Note the readings of the ammeter and voltmeter and record them. Ensure that the key is removed from the plug just after taking the ammeter and voltmeter readings to avoid unnecessary heating of wires.",
       "Now replace the wire 1 by the wire 2. Insert the key in the plug and measure the current through wire 2 and measure the potential difference across the ends of the wire 2. Notice the difference in the values of current and potential difference. Remove the key.",
       "Repeat step 8 for wires 3 and 4."
@@ -10496,11 +10496,11 @@ window.EXPERIMENTS_10 = [
       "extraFormulas": [
         {
           "label": "Resistance Formula",
-          "expr": "R = ρ (L / A)   [ρ unit: Ω·m]"
+          "expr": "R = ρ (L / A) [ρ unit: Ω·m]"
         },
         {
           "label": "Wire Stretched n×",
-          "expr": "R_new = n² × R_old  (volume AL stays constant!)"
+          "expr": "R_new = n² × R_old (volume AL stays constant!)"
         }
       ],
       "deepNotes": [
@@ -10564,13 +10564,13 @@ window.EXPERIMENTS_10 = [
       "expId": 50
     },
     "theory": [
-      "When two resistors of resistance R1 and R2 respectively are connected in a series combination (Fig. 50.1), then their equivalent resistance Rs is given by Rs = R1 + R2.",
-      "(1) (a) Two resistors AB and CD are placed one after the other; (b) Two resistors AB and CD are connected in a series combination combination of two resistors AB and CD Laboratory Manual Science 210 In order to determine the resistance of a combination of resistors in series, the current I flowing through the circuit is measured with an ammeter connected in series with the combination. The potential difference V across the combination of resistors is measured with a voltmeter connected in parallel (Fig. 50.2)."
+      "When two resistors of resistance R1 and R2 respectively are connected in a series combination (.1), then their equivalent resistance Rs is given by Rs = R1 + R2.",
+      "(1) (a) Two resistors AB and CD are placed one after the other; (b) Two resistors AB and CD are connected in a series combination combination of two resistors AB and CD Laboratory Manual Science 210 In order to determine the resistance of a combination of resistors in series, the current I flowing through the circuit is measured with an ammeter connected in series with the combination. The potential difference V across the combination of resistors is measured with a voltmeter connected in parallel (.2)."
     ],
     "formulas": [
       {
         "label": "Series Combination",
-        "expr": "R_s = R₁ + R₂  |  Same I,  V = V₁ + V₂"
+        "expr": "R_s = R₁ + R₂ | Same I, V = V₁ + V₂"
       }
     ],
     "materials": [
@@ -10640,9 +10640,9 @@ window.EXPERIMENTS_10 = [
     "procedure": [
       "Note the range and least count of the given ammeter and the voltmeter.",
       "Fresh connecting wires also have an insulating enamel layer at the top. Similarly the connecting wires lying unused for some time may also develop an insulating layer. (How?) It is therefore important to clean the ends of connecting wires using a sand paper.",
-      "Draw a circuit diagram for the series combination of resistors as shown in Fig. 50.2 in your notebook. Observe how different components like the ammeter, voltmeter, combination of resistors in series (of known resistances R1 and R2) and the plug key are connected with the cell(s) (or battery eliminator).",
-      "Place the given resistors one after the other and join the ends labelled B and C as shown in Fig. 50.1. Set up the circuit by connecting different components with the help of connecting wires as shown in the circuit diagram.",
-      "Make sure that the positive and negative terminals of the ammeter and voltmeter are correctly connected in the circuit as shown in Fig. 50.2. Get the circuit set up by you checked by the teacher, before inserting the key into the plug.",
+      "Draw a circuit diagram for the series combination of resistors as shown in .2 in your notebook. Observe how different components like the ammeter, voltmeter, combination of resistors in series (of known resistances R1 and R2) and the plug key are connected with the cell(s) (or battery eliminator).",
+      "Place the given resistors one after the other and join the ends labelled B and C as shown in .1. Set up the circuit by connecting different components with the help of connecting wires as shown in the circuit diagram.",
+      "Make sure that the positive and negative terminals of the ammeter and voltmeter are correctly connected in the circuit as shown in .2. Get the circuit set up by you checked by the teacher, before inserting the key into the plug.",
       "Insert the key in the plug to let the current establish in the circuit. Note the readings of the ammeter and voltmeter and record them. The voltmeter measures the potential difference (V) across the two ends A and D of the series combination of two resistors, and the ammeter measures the current I through the series combination. Remove the key from the plug to avoid unnecessary heating of wires (How does it happen? Think it in accordance with the Joule’s law of heating.)",
       "Repeat the activity for three different values of current through the circuit and record the readings of the ammeter and voltmeter in each case. The current through the circuit may either be decreased or increased by changing the number of cells in the circuit (or by changing the settings of the battery eliminator terminal)."
     ],
@@ -10705,7 +10705,7 @@ window.EXPERIMENTS_10 = [
       "extraFormulas": [
         {
           "label": "Series Combination",
-          "expr": "R_s = R₁ + R₂  |  Same I,  V = V₁ + V₂"
+          "expr": "R_s = R₁ + R₂ | Same I, V = V₁ + V₂"
         }
       ],
       "deepNotes": [
@@ -10751,14 +10751,14 @@ window.EXPERIMENTS_10 = [
       "expId": 51
     },
     "theory": [
-      "When two resistors of resistance R1 and R2 respectively are connected in a parallel combination (Fig. 51.1), then their equivalent resistance Rp is given by 2 1 p R 1 R 1 R 1 + = or 2 1 2 1 p R R R R R + = (1) In order to determine the resistance of a combination of resistors connected in parallel, the current I flowing through the circuit is measured with an ammeter connected in series with the combination.",
-      "The potential difference V across the combination of resistors is measured with a voltmeter connected in parallel (Fig. 51.2).",
+      "When two resistors of resistance R1 and R2 respectively are connected in a parallel combination (.1), then their equivalent resistance Rp is given by 2 1 p R 1 R 1 R 1 + = or 2 1 2 1 p R R R R R + = (1) In order to determine the resistance of a combination of resistors connected in parallel, the current I flowing through the circuit is measured with an ammeter connected in series with the combination.",
+      "The potential difference V across the combination of resistors is measured with a voltmeter connected in parallel (.2).",
       "CD are placed side by side; (b) Two resistors AB and CD are connected in a parallel combination Laboratory Manual Science 214"
     ],
     "formulas": [
       {
         "label": "Parallel Combination",
-        "expr": "1/R_p = 1/R₁ + 1/R₂  →  R_p = (R₁R₂)/(R₁+R₂)"
+        "expr": "1/R_p = 1/R₁ + 1/R₂ → R_p = (R₁R₂)/(R₁+R₂)"
       },
       {
         "label": "Classic Ratio",
@@ -10842,10 +10842,10 @@ window.EXPERIMENTS_10 = [
     "procedure": [
       "Note the range and least count of the given ammeter and the voltemeter.",
       "Fresh connecting wires also have an insulating enamel layer at the top. Similarly the connecting wires lying unused for some time may also develop an insulating layer. (How?) It is therefore important to clean the ends of connecting wires using a sand paper.",
-      "Draw a circuit diagram for the series combination of resistors as shown in Fig. 51.2 in your notebook. Observe how different components like the ammeter, voltmeter, combination of resistors in parallel (of resistances R1 and R2) and the plug key are connected with the cell(s) (or battery eliminator).",
-      "Place the given resistors side by side and join end A with the end C, and end B with end D (Fig. 51.1). Set up the circuit by connecting different components with the help of connecting wires as shown in the circuit diagram (Fig. 51.2).",
+      "Draw a circuit diagram for the series combination of resistors as shown in .2 in your notebook. Observe how different components like the ammeter, voltmeter, combination of resistors in parallel (of resistances R1 and R2) and the plug key are connected with the cell(s) (or battery eliminator).",
+      "Place the given resistors side by side and join end A with the end C, and end B with end D (.1). Set up the circuit by connecting different components with the help of connecting wires as shown in the circuit diagram (.2).",
       "Make sure that the positive and negative terminals of the ammeter and voltmeter are correctly connected in the circuit. Get the circuit set up checked by the teacher, before inserting the key into the plug.",
-      "Insert the key in the plug to let the current establish in the circuit. Note the readings of the ammeter and voltmeter and record them. The voltmeter measures the potential difference (V) across the two Fig. 51.2 : Circuit diagram for the series combination of two resistors AB and CD Sl. Number Current Potential difference Equivalent Average value of No. of cells in through across the parallel Resistance of Rp the circuit the parallel combination, Vp combination, Rp combination Rp = Vp/Ip Ip (A) (V) (Ω) (Ω)",
+      "Insert the key in the plug to let the current establish in the circuit. Note the readings of the ammeter and voltmeter and record them. The voltmeter measures the potential difference (V) across the two .2 : Circuit diagram for the series combination of two resistors AB and CD Sl. Number Current Potential difference Equivalent Average value of No. of cells in through across the parallel Resistance of Rp the circuit the parallel combination, Vp combination, Rp combination Rp = Vp/Ip Ip (A) (V) (Ω) (Ω)",
       "ends A and D of the series combination of two resistors, and the ammeter measures the current I through the series combination. Remove the key from the plug to avoid unnecessary heating of wires (How does it happen? Think it in accordance with the Joule’s law of heating.)",
       "Repeat the activity for three different values of current through the circuit and record the readings of the ammeter and voltmeter in each case. The current through the circuit may either be decreased or increased by changing the number of cells in the circuit (or by changing the settings of the battery eliminator terminal)."
     ],
@@ -10909,7 +10909,7 @@ window.EXPERIMENTS_10 = [
       "extraFormulas": [
         {
           "label": "Parallel Combination",
-          "expr": "1/R_p = 1/R₁ + 1/R₂  →  R_p = (R₁R₂)/(R₁+R₂)"
+          "expr": "1/R_p = 1/R₁ + 1/R₂ → R_p = (R₁R₂)/(R₁+R₂)"
         },
         {
           "label": "Classic Ratio",
@@ -10971,13 +10971,13 @@ window.EXPERIMENTS_10 = [
       "expId": 52
     },
     "theory": [
-      "A field of force that exists around a bar magnet is called its magnetic field. We see that when iron filings are sprinkled around a bar magnet, they arrange in a particular pattern as shown in Fig. 52.1. The lines along which the iron filings orient themselves represent magnetic field lines. These lines are closed curves and do not intersect each other. These field lines are crowded around the poles of the magnet. The degree of their closeness represent that the magnetic field is stronger at poles.",
+      "A field of force that exists around a bar magnet is called its magnetic field. We see that when iron filings are sprinkled around a bar magnet, they arrange in a particular pattern as shown in .1. The lines along which the iron filings orient themselves represent magnetic field lines. These lines are closed curves and do not intersect each other. These field lines are crowded around the poles of the magnet. The degree of their closeness represent that the magnetic field is stronger at poles.",
       "The magnetic field lines around a bar magnet can be obtained using a compass needle. (A compass needle is a small magent. Its one end, which points towards north is called its north pole and the other end, which points towards south is called south pole.)"
     ],
     "formulas": [
       {
         "label": "Field Lines Rule",
-        "expr": "Outside: N → S  |  Inside: S → N  (closed continuous loops!)"
+        "expr": "Outside: N → S | Inside: S → N (closed continuous loops!)"
       }
     ],
     "materials": [
@@ -11008,7 +11008,7 @@ window.EXPERIMENTS_10 = [
       },
       {
         "id": "m52_5",
-        "label": "white paper sheets. Fig. 52.1 : Iron filings near the bar magnetalign themsel...",
+        "label": "white paper sheets. .1 : Iron filings near the bar magnetalign themsel...",
         "kind": "chemical"
       }
     ],
@@ -11040,7 +11040,7 @@ window.EXPERIMENTS_10 = [
       },
       {
         "id": "c52_5",
-        "text": "Set up / prepare white paper sheets. Fig. 52.1 : Iron filings near the bar magnetalign themsel...",
+        "text": "Set up / prepare white paper sheets. .1 : Iron filings near the bar magnetalign themsel...",
         "requires": "m52_5"
       }
     ],
@@ -11048,7 +11048,7 @@ window.EXPERIMENTS_10 = [
       "(a) To observe the pattern of iron filings around a bar magnet",
       "Fix a sheet of white paper on a drawing board using adhesive tape or drawing pins of brass.",
       "Place a bar magnet on this sheet in the middle of it.",
-      "Sprinkle iron filings around the bar magnet and gently tap the drawing board till a pattern, as shown in Fig. 52.1, is formed.",
+      "Sprinkle iron filings around the bar magnet and gently tap the drawing board till a pattern, as shown in .1, is formed.",
       "Observe the pattern. What does it show? Notice that the iron filings are crowded around the poles of the bar magnet.",
       "Remove the iron filings from the paper. (b) To draw the magnetic field lines around a bar magnet",
       "Identify the north and south poles of the bar magnet. Place the bar magnet in the middle of the paper. Mark the position of north and south poles and also draw the boundary of the bar magnet.",
@@ -11056,7 +11056,7 @@ window.EXPERIMENTS_10 = [
       "You will observe that the south end of the compass needle aligns itself towards the north pole of the bar magnet.",
       "Mark the positions of its two ends of the compass needle.",
       "Move the compass to a new position such that its south end occupies the position previously occupied by its north pole.",
-      "In this way, proceed step-by- step till you reach the south pole of the magnet, as shown in Fig. 52.2."
+      "In this way, proceed step-by- step till you reach the south pole of the magnet, as shown in .2."
     ],
     "observations": {
       "captureImage": true,
@@ -11102,7 +11102,7 @@ window.EXPERIMENTS_10 = [
       "extraFormulas": [
         {
           "label": "Field Lines Rule",
-          "expr": "Outside: N → S  |  Inside: S → N  (closed continuous loops!)"
+          "expr": "Outside: N → S | Inside: S → N (closed continuous loops!)"
         }
       ],
       "deepNotes": [
@@ -11289,9 +11289,9 @@ window.EXPERIMENTS_10 = [
     "procedure": [
       "Note the range and least count of the given ammeter.",
       "Fresh connecting wires also have an insulating enamel layer at the top. Similarly the connecting wires lying unused for some time may Laboratory Manual Science 222 also develop an insulating layer. It is therefore important to clean the ends of connecting wires using a sand paper.",
-      "Draw a circuit diagram connecting a variable resistance (a rheostat), an ammeter, battery (or a battery eliminator), plug key with the thick copper wire XY as shown in Fig. 53.1. Fig. 53.1 : An electric circuit to draw the magnetic field lines of a current carrying straight wire",
+      "Draw a circuit diagram connecting a variable resistance (a rheostat), an ammeter, battery (or a battery eliminator), plug key with the thick copper wire XY as shown in .1. .1 : An electric circuit to draw the magnetic field lines of a current carrying straight wire",
       "Fix a sheet of white paper on a rectangular wooden plank using adhesive tape. Make a small hole O at the centre of the white sheet such that it overlaps the hole on the plank. Insert the thick copper wire XY through the hole O. Place the plank horizontally on the table as shown.",
-      "Set up the circuit, as shown in Fig. 53.1, by connecting different components. The position of the thick copper wire XY must be normal to the plane of the rectangular cardboard. The upper end X of the thick copper wire may be fixed on a laboratory (wooden) stand. This will ensure the position of the wire XY to be vertical.",
+      "Set up the circuit, as shown in .1, by connecting different components. The position of the thick copper wire XY must be normal to the plane of the rectangular cardboard. The upper end X of the thick copper wire may be fixed on a laboratory (wooden) stand. This will ensure the position of the wire XY to be vertical.",
       "Make sure that the positive and negative terminals of the battery (or battery eliminator) and ammeter are correctly connected in the circuit. Get the circuit set up by you checked by the teacher, before inserting the key into the plug.",
       "Insert the key in the plug to let the current flow in the circuit. Change the position of the variable of the rheostat such that a current of about 2 A flows through the thick copper wire XY. Note and record the reading of the ammeter.",
       "Place a compass at a point (say P) over the white sheet placed on the rectangular cardboard. Observe the direction of the compass needle. By convention, the direction of the north pole of the compass needle would give the direction of the magnetic field produced by the electric current through the straight wire at point P.",
@@ -11408,7 +11408,7 @@ window.EXPERIMENTS_10 = [
     "formulas": [
       {
         "label": "Solenoid Interior Field",
-        "expr": "B = μ₀ n I   (n = turns per unit length = N/L)"
+        "expr": "B = μ₀ n I (n = turns per unit length = N/L)"
       }
     ],
     "materials": [
@@ -11493,7 +11493,7 @@ window.EXPERIMENTS_10 = [
     "procedure": [
       "Note the range and least count of the given ammeter.",
       "Clean connecting wires using the sand paper.",
-      "Using connecting wires, set an electric circuit comprising of an elctromagnet, a battery, a variable resistance (a rheostat), plug, and an ammeter such that the axis of electromagnet lies closer and parallel to one of the side edge of the table, as shown in Fig. 54.1. Initally keep the sliding contact of the rheostat around its maximum. In such a situation, the magnitude of current through the coil will be minimum on inserting the key into the plug. Fig. 54.1 : The needle of the compass deflects when placed near an electromagnet",
+      "Using connecting wires, set an electric circuit comprising of an elctromagnet, a battery, a variable resistance (a rheostat), plug, and an ammeter such that the axis of electromagnet lies closer and parallel to one of the side edge of the table, as shown in .1. Initally keep the sliding contact of the rheostat around its maximum. In such a situation, the magnitude of current through the coil will be minimum on inserting the key into the plug. .1 : The needle of the compass deflects when placed near an electromagnet",
       "From one of the end of the electromagnet, draw a line PQ of more than 20 cm on the table along the axis of the electromagnet. Mark the divisons R, S, T, U at a regular inteval of 5 cm (say) on the line PQ.",
       "Place the compass needle on line PQ at point R near an end of the electromagnet such that the centre of compass coincides with the mark of point R. Rotate the compass such that its needle lies at 0°.",
       "Insert the key into the plug to allow the current flow through the coil wound round the soft iron core of the electromagnet. The core will become magnetized and will produce magnetic field around it. This will produce a deflection in the compass needle. By means of changing the position of variable connector on the rheostat, adjust the value of current through the coil such that a deflection of about 30° appears in the compass needle placed at point R. Note and record the value of current through the coil and deflection in the compass needle.",
@@ -11550,7 +11550,7 @@ window.EXPERIMENTS_10 = [
       "extraFormulas": [
         {
           "label": "Solenoid Interior Field",
-          "expr": "B = μ₀ n I   (n = turns per unit length = N/L)"
+          "expr": "B = μ₀ n I (n = turns per unit length = N/L)"
         }
       ],
       "deepNotes": [
@@ -11613,13 +11613,13 @@ window.EXPERIMENTS_10 = [
       "expId": 55
     },
     "theory": [
-      "A current carrying conductor placed in a magnetic field experiences a force (Fig. 55.1). If the direction of the field and that of current are mutually perpendicular to each other, then the force acting on the conductor will be perpendicular to both and that can be determined using the Fleming’s left-hand rule (Fig. 55.2). To study the force on a current-carrying conductor, an alminium rod (AB) can be placed in a magnetic field of a horse shoe magnet, as shown in Fig. 55.1. When current establishes in the conductor (aluminium rod), it gets displaced which verifies the existance of a force on the conductor. In this experiment we shall study the dependence of force on the conductor upon the direction of the magnetic field, and upon the magnitude and direction of the current through the conductor.",
+      "A current carrying conductor placed in a magnetic field experiences a force (.1). If the direction of the field and that of current are mutually perpendicular to each other, then the force acting on the conductor will be perpendicular to both and that can be determined using the Fleming’s left-hand rule (.2). To study the force on a current-carrying conductor, an alminium rod (AB) can be placed in a magnetic field of a horse shoe magnet, as shown in .1. When current establishes in the conductor (aluminium rod), it gets displaced which verifies the existance of a force on the conductor. In this experiment we shall study the dependence of force on the conductor upon the direction of the magnetic field, and upon the magnitude and direction of the current through the conductor.",
       "experiences a force perpendicular to its length and the magnetic field Laboratory Manual Science 232"
     ],
     "formulas": [
       {
         "label": "Conductor Force",
-        "expr": "F = B I L sin θ  (Max at 90°, Zero at 0° or 180°)"
+        "expr": "F = B I L sin θ (Max at 90°, Zero at 0° or 180°)"
       }
     ],
     "materials": [
@@ -11714,10 +11714,10 @@ window.EXPERIMENTS_10 = [
     "procedure": [
       "Using clean connecting wires connect a conductor (a small aluminium rod) in series with dry cell holder (or a battery or a battery eliminator), an ammeter and a plug key. Do not insert the key into the plug.",
       "Suspend the aluminium rod on a wooden laboratory stand such that its length AB remains horizontal. Also place a strong horse shoe magnet on another wooden laboratory stand such that its north and south poles lie in the same vertical plane.",
-      "Align the two laboratory stands such that the aluminium rod lies between the two poles of the magnet with the magnetic field directed upwards, as shown in Fig. 55.1. Hold a cardboard just behind the magnet and aluminium rod assembly. Fix a graph paper on it to mark the deflection in aluminium rod. For this mark the initial position of the aluminium rod on the graph paper.",
+      "Align the two laboratory stands such that the aluminium rod lies between the two poles of the magnet with the magnetic field directed upwards, as shown in .1. Hold a cardboard just behind the magnet and aluminium rod assembly. Fix a graph paper on it to mark the deflection in aluminium rod. For this mark the initial position of the aluminium rod on the graph paper.",
       "Connect the aluminum rod in series with one cell (or set the battery eliminator on 2 V terminals) and insert the key into the plug to allow the current flow through the conductor. (Let the current flow through point B to A in the conductor.) Note and record the ammeter reading.",
-      "Do you see any displacement in the conductor? In which direction it moves? Does it move towards the left? Examine that this displacement is in accordance with the fleming’s left-hand rule. For this stretch the thumb, fore finger and middle finger of your left hand such that they Fig. 55.2 : Fleming’s left-hand rule Thumb - Motion Field Current Force Field Current Sl. No. of cells Voltage of Current Displacement of aluminium rod (mm) No. cells used supply (V) through when current flows through it along the rod AB BA (deflection AB (deflection towards left) towards right)",
-      "4 6.0 are mutually perpenducular (Fig. 55.2). Adjust your fore finger in such a way that it points in the direction of magnetic field (upwards), and the middle finger points in the direction of current (B to A) then your thumb must point towards the left direction. Measure the displacement of the aluminium rod AB, using the graph paper placed behind (step 3).",
+      "Do you see any displacement in the conductor? In which direction it moves? Does it move towards the left? Examine that this displacement is in accordance with the fleming’s left-hand rule. For this stretch the thumb, fore finger and middle finger of your left hand such that they .2 : Fleming’s left-hand rule Thumb - Motion Field Current Force Field Current Sl. No. of cells Voltage of Current Displacement of aluminium rod (mm) No. cells used supply (V) through when current flows through it along the rod AB BA (deflection AB (deflection towards left) towards right)",
+      "4 6.0 are mutually perpenducular (.2). Adjust your fore finger in such a way that it points in the direction of magnetic field (upwards), and the middle finger points in the direction of current (B to A) then your thumb must point towards the left direction. Measure the displacement of the aluminium rod AB, using the graph paper placed behind (step 3).",
       "Reverse the direction of electric current passing through the aluminum rod by interchanging the connections of cell (or battery or battery eliminator) and ammeter. (Always ensure that the poistive terminal of ammeter is connected with the positive terminal.) Observe the direction of displacement of conductor. Does it moves in opposite direction? Mark and record it.",
       "Repeat steps 4 to 6 for different values of current through the conductor. Use two cell dry cells for 3 V supply, three cells for 4.5 V supply and four cells for 6 V supply. (Change the battery eliminator settings accordingly if a battery eliminator is used.) Note and record the current through the rod AB, its displacemnet (for both the directions of current)."
     ],
@@ -11752,7 +11752,7 @@ window.EXPERIMENTS_10 = [
     ],
     "sourcesOfError": [],
     "teacherNotes": [
-      "If a strong horse shoe magnet is not available then a U-shaped magnet can be improvised with the help of two strong bar magnets (Fig. 55.3). Fig. 55.3 : Improvising a U-shaped magnet",
+      "If a strong horse shoe magnet is not available then a U-shaped magnet can be improvised with the help of two strong bar magnets (.3). .3 : Improvising a U-shaped magnet",
       "Conductor through which current is passed, should be light in mass so that displacement of the condutor can be noticed easily.",
       "Fix the graph paper behind the assembly in such a manner that the displacement of the conductor can be measured in both (left and right) directions.",
       "This method can also be used to show that for a given magnitude of the current, the displacement of the rod is largest (or the magnitude of the force is the highest) when the direction of current is at right angles to the direction of the magnetic field."
@@ -11767,7 +11767,7 @@ window.EXPERIMENTS_10 = [
       "extraFormulas": [
         {
           "label": "Conductor Force",
-          "expr": "F = B I L sin θ  (Max at 90°, Zero at 0° or 180°)"
+          "expr": "F = B I L sin θ (Max at 90°, Zero at 0° or 180°)"
         }
       ],
       "deepNotes": [
@@ -11820,13 +11820,13 @@ window.EXPERIMENTS_10 = [
     },
     "theory": [
       "The phenomenon of electromagnetic induction is the existence of an induced current in a circuit (such as a coil) placed in a region where the magnetic field changes with time. The magnetic field may change due to a relative motion between the coil and a magnet placed near to the coil. We know that a current-carrying conductor also produces magnetic field that changes with a change in the current flowing through it. Thus if a coil is placed near to a current-carrying conductor, an induced current in the coil may set-up due to a change in the current through the current- carrying conductor.",
-      "In this experiment we first see the effect of moving a magnet in a coil connected with a galvanometer (Fig. 56.1). We will then see the effect of varying current in a coil (coil-1) on another coil (coil-2) connected with a galvanometer (Fig. 56.2).",
+      "In this experiment we first see the effect of moving a magnet in a coil connected with a galvanometer (.1). We will then see the effect of varying current in a coil (coil-1) on another coil (coil-2) connected with a galvanometer (.2).",
       "current in the coil circuit, as indicated by deflection in the galvanometer needle"
     ],
     "formulas": [
       {
         "label": "Faraday's Law",
-        "expr": "ε = −N (dΦ / dt)   [minus sign = Lenz's Law!]"
+        "expr": "ε = −N (dΦ / dt) [minus sign = Lenz's Law!]"
       }
     ],
     "materials": [
@@ -11910,14 +11910,14 @@ window.EXPERIMENTS_10 = [
     ],
     "procedure": [
       "A. Existance of induced current in a coil due to the relative motion between a coil and magnet",
-      "Take a coil AB and connect it with a galvanometer as shown in Fig. 56.1.",
+      "Take a coil AB and connect it with a galvanometer as shown in .1.",
       "Take a strong bar magnet and move its north pole (or south pole) towards an end (say B) of the coil. Observe the position of needle of galvanometer. Is there any deflection in it? There is a momentary deflection in the galvanometer needle in one direction (say in right direction). What does this indicate? This indicates the presence of a current in the coil AB.",
       "Stop moving the bar magnet. What do you observe now? Does the galvanometer shows any reading? No. The deflection of the galvanometer becomes zero when the motion of the bar magnet stops. What does it mean?",
       "Now withdraw the north pole of the magnet away from the coil and observe the deflection in galvanometer. The galvanometer needle now deflects in the opposite side (that is in left side), depicting that the current is now set up in the direction opposite to the first.",
-      "Move South Pole of the magnet towards the end B of the coil and observe the deflection in the galvanometer needle. Fig. 56.2 : Current is induced in coil-2 when current in coil-1 is changed Laboratory Manual Science 238",
+      "Move South Pole of the magnet towards the end B of the coil and observe the deflection in the galvanometer needle. .2 : Current is induced in coil-2 when current in coil-1 is changed Laboratory Manual Science 238",
       "Place the magnet stationary at a point near to the coil retaining its north pole towards the end B of the coil and observe it. The galvanometer needle deflects towards the right when the coil is moved towards the north pole of the magnet. Similarly, the needle moves towards the left when the coil is moved away. Deflection of galvanometer drops to zero when coil is kept stationary.",
       "Finally keep the coil and the magnet both stationery and observe the deflection. There is no deflection in the galvanometer. It is thus clear that motion of a magnet with respect to the coil produces an induced potential difference which sets up an induced electric current in the circuit as has been noticed by the deflection of galvanometer in above steps. Record your observations. B. Existance of induced current in a coil due to a change in the current through another coil placed close to it",
-      "Connect a coil (coil-1, say) of copper wire with a source (a cell or a battery), through a rheostat, an ammeter and a plug key, as shown in Fig. 56.2. Use clean connecting wires to make the circuit.",
+      "Connect a coil (coil-1, say) of copper wire with a source (a cell or a battery), through a rheostat, an ammeter and a plug key, as shown in .2. Use clean connecting wires to make the circuit.",
       "Bring another coil (coil-2) connected with a galvanometer close to the coil-1 circuit.",
       "Plug the key and allow a current to flow through coil-1. What do you observe? Does the galvanometer needle connected with coil-2 deflects. Yes it momentarily deflects. It stops at the zero mark as soon as the current in coil-1 becomes steady. (Adjust the variable connector of the rheostat to allow an appreciable current to flow through the coil-",
       "Note that a rheostat is basically a resistor of variable resistance. It is connected in series in a circuit to change the resistance in the circuit.)"
@@ -11962,7 +11962,7 @@ window.EXPERIMENTS_10 = [
       "extraFormulas": [
         {
           "label": "Faraday's Law",
-          "expr": "ε = −N (dΦ / dt)   [minus sign = Lenz's Law!]"
+          "expr": "ε = −N (dΦ / dt) [minus sign = Lenz's Law!]"
         }
       ],
       "deepNotes": [

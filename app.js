@@ -4,10 +4,14 @@
    ===================================================================== */
 
 (() => {
-  const EXPS_9 = window.EXPERIMENTS_9 || window.EXPERIMENTS || [];
-  const EXPS_10 = window.EXPERIMENTS_10 || [];
-  let currentClass = 9;
-  let EXPS = EXPS_9;
+  const TRACKS = {
+    sci9: { label: 'Class 9 Science', short: 'V9', sub: 'NCERT Science · 44 Experiments', data: window.EXPERIMENTS_9 || window.EXPERIMENTS || [], lsDone: 'vvm_class9_completed_v1', lsStar: 'vvm_class9_starred_v1' },
+    sci10: { label: 'Class 10 Science', short: 'V10', sub: 'NCERT Science · 56 Experiments', data: window.EXPERIMENTS_10 || [], lsDone: 'vvm_class10_completed_v1', lsStar: 'vvm_class10_starred_v1' },
+    math9: { label: 'Class 9 Maths', short: 'M9', sub: 'NCERT Maths Lab · 34 Activities', data: window.MATH_9 || [], lsDone: 'vvm_math9_completed_v1', lsStar: 'vvm_math9_starred_v1' },
+    math10: { label: 'Class 10 Maths', short: 'M10', sub: 'NCERT Maths Lab · 32 Activities', data: window.MATH_10 || [], lsDone: 'vvm_math10_completed_v1', lsStar: 'vvm_math10_starred_v1' }
+  };
+  let currentTrack = 'sci9';
+  let EXPS = TRACKS.sci9.data;
 
   const STAGES = [
     { key: 'theory', label: 'Theory' },
@@ -26,11 +30,20 @@
       return new Set(Array.isArray(s) ? s : []);
     } catch { return new Set(); }
   };
-  const completedByClass = {
-    9: loadSet('vvm_class9_completed_v1'),
-    10: loadSet('vvm_class10_completed_v1')
+  const completedByTrack = {
+    sci9: loadSet(TRACKS.sci9.lsDone),
+    sci10: loadSet(TRACKS.sci10.lsDone),
+    math9: loadSet(TRACKS.math9.lsDone),
+    math10: loadSet(TRACKS.math10.lsDone)
   };
-  let completedSet = completedByClass[9];
+  const starredByTrack = {
+    sci9: loadSet(TRACKS.sci9.lsStar),
+    sci10: loadSet(TRACKS.sci10.lsStar),
+    math9: loadSet(TRACKS.math9.lsStar),
+    math10: loadSet(TRACKS.math10.lsStar)
+  };
+  let completedSet = completedByTrack.sci9;
+  let starredSet = starredByTrack.sci9;
 
   let state = {
     unitFilter: 'all',
@@ -139,35 +152,64 @@
   };
 
   function saveCompleted() {
-    try {
-      const key = currentClass === 10 ? 'vvm_class10_completed_v1' : 'vvm_class9_completed_v1';
-      localStorage.setItem(key, JSON.stringify([...completedSet]));
-    } catch {}
+    try { localStorage.setItem(TRACKS[currentTrack].lsDone, JSON.stringify([...completedSet])); } catch {}
   }
+  function saveStarred() {
+    try { localStorage.setItem(TRACKS[currentTrack].lsStar, JSON.stringify([...starredSet])); } catch {}
+  }
+  window.toggleStar = function (id, ev) {
+    if (ev) ev.stopPropagation();
+    if (starredSet.has(id)) starredSet.delete(id);
+    else { starredSet.add(id); playChime(880, 0.08); toast('★ Added to Starred!'); }
+    saveStarred();
+    renderUnitTabs();
+    renderDashboard();
+  };
+  window.resetCurrentProgress = function () {
+    const tr = TRACKS[currentTrack];
+    if (!confirm(`Reset all completed progress for ${tr.label}? (Your starred items will stay safe.)`)) return;
+    completedSet.clear();
+    saveCompleted();
+    playChime(320, 0.14);
+    toast(`↻ Progress reset for ${tr.label}.`);
+    renderDashboard();
+  };
 
   function updateClassCards() {
-    if ($('#csProg9')) $('#csProg9').textContent = `${completedByClass[9].size} / ${EXPS_9.length} completed`;
-    if ($('#csProg10')) $('#csProg10').textContent = `${completedByClass[10].size} / ${EXPS_10.length} completed`;
+    if ($('#csProg9')) $('#csProg9').textContent = `${completedByTrack.sci9.size} / ${TRACKS.sci9.data.length} completed`;
+    if ($('#csProg10')) $('#csProg10').textContent = `${completedByTrack.sci10.size} / ${TRACKS.sci10.data.length} completed`;
+    if ($('#csProgM')) $('#csProgM').textContent = `${completedByTrack.math9.size + completedByTrack.math10.size} / ${TRACKS.math9.data.length + TRACKS.math10.data.length} completed`;
   }
 
   function renderUnitTabs() {
     const tabsEl = $('#unitTabs');
     if (!tabsEl) return;
     const c = u => EXPS.filter(e => e.unit === u).length;
-    if (currentClass === 9) {
+    const stCnt = starredSet.size;
+    if (currentTrack === 'sci9') {
       tabsEl.innerHTML = `
-        <button class="tab active" data-unit="all">All Experiments <span class="tab-count">${EXPS.length}</span></button>
-        <button class="tab t1" data-unit="1">Unit I · Materials <span class="tab-count">${c(1)}</span></button>
-        <button class="tab t2" data-unit="2">Unit II · Biology <span class="tab-count">${c(2)}</span></button>
-        <button class="tab t3" data-unit="3">Unit III · Physics <span class="tab-count">${c(3)}</span></button>
+        <button class="tab ${state.unitFilter==='all'?'active':''}" data-unit="all">All <span class="tab-count">${EXPS.length}</span></button>
+        <button class="tab ${state.unitFilter==='star'?'active':''}" data-unit="star">★ Starred <span class="tab-count">${stCnt}</span></button>
+        <button class="tab t1 ${state.unitFilter==='1'?'active':''}" data-unit="1">Unit I · Materials <span class="tab-count">${c(1)}</span></button>
+        <button class="tab t2 ${state.unitFilter==='2'?'active':''}" data-unit="2">Unit II · Biology <span class="tab-count">${c(2)}</span></button>
+        <button class="tab t3 ${state.unitFilter==='3'?'active':''}" data-unit="3">Unit III · Physics <span class="tab-count">${c(3)}</span></button>
+      `;
+    } else if (currentTrack === 'sci10') {
+      tabsEl.innerHTML = `
+        <button class="tab ${state.unitFilter==='all'?'active':''}" data-unit="all">All <span class="tab-count">${EXPS.length}</span></button>
+        <button class="tab ${state.unitFilter==='star'?'active':''}" data-unit="star">★ Starred <span class="tab-count">${stCnt}</span></button>
+        <button class="tab t1 ${state.unitFilter==='1'?'active':''}" data-unit="1">Unit I · Chemistry <span class="tab-count">${c(1)}</span></button>
+        <button class="tab t2 ${state.unitFilter==='2'?'active':''}" data-unit="2">Unit II · Biology <span class="tab-count">${c(2)}</span></button>
+        <button class="tab t3 ${state.unitFilter==='3'?'active':''}" data-unit="3">Unit III · Optics <span class="tab-count">${c(3)}</span></button>
+        <button class="tab t4 ${state.unitFilter==='4'?'active':''}" data-unit="4">Unit IV · Elec &amp; Mag <span class="tab-count">${c(4)}</span></button>
       `;
     } else {
       tabsEl.innerHTML = `
-        <button class="tab active" data-unit="all">All Experiments <span class="tab-count">${EXPS.length}</span></button>
-        <button class="tab t1" data-unit="1">Unit I · Chemistry <span class="tab-count">${c(1)}</span></button>
-        <button class="tab t2" data-unit="2">Unit II · Biology <span class="tab-count">${c(2)}</span></button>
-        <button class="tab t3" data-unit="3">Unit III · Optics <span class="tab-count">${c(3)}</span></button>
-        <button class="tab t4" data-unit="4">Unit IV · Electricity &amp; Mag <span class="tab-count">${c(4)}</span></button>
+        <button class="tab ${state.unitFilter==='all'?'active':''}" data-unit="all">All <span class="tab-count">${EXPS.length}</span></button>
+        <button class="tab ${state.unitFilter==='star'?'active':''}" data-unit="star">★ Starred <span class="tab-count">${stCnt}</span></button>
+        <button class="tab t1 ${state.unitFilter==='1'?'active':''}" data-unit="1">Part 1 · Algebra <span class="tab-count">${c(1)}</span></button>
+        <button class="tab t2 ${state.unitFilter==='2'?'active':''}" data-unit="2">Part 2 · Geometry <span class="tab-count">${c(2)}</span></button>
+        <button class="tab t3 ${state.unitFilter==='3'?'active':''}" data-unit="3">Part 3 · Mensur. &amp; Stats <span class="tab-count">${c(3)}</span></button>
       `;
     }
   }
@@ -191,26 +233,29 @@
     window.scrollTo(0, 0);
   };
 
-  window.selectClass = function (cls) {
-    currentClass = cls === 10 ? 10 : 9;
-    EXPS = currentClass === 10 ? EXPS_10 : EXPS_9;
-    completedSet = completedByClass[currentClass];
+  window.selectTrack = function (trKey) {
+    currentTrack = TRACKS[trKey] ? trKey : 'sci9';
+    const tr = TRACKS[currentTrack];
+    EXPS = tr.data;
+    completedSet = completedByTrack[currentTrack];
+    starredSet = starredByTrack[currentTrack];
     state.unitFilter = 'all';
     state.search = '';
     if ($('#searchInput')) $('#searchInput').value = '';
-    if ($('#brandMark')) $('#brandMark').textContent = currentClass === 10 ? 'V10' : 'V9';
-    if ($('#brandTitle')) $('#brandTitle').textContent = `VVM Class ${currentClass} Lab`;
-    if ($('#brandSub')) $('#brandSub').textContent = `NCERT Science · ${EXPS.length} Experiments`;
-    if ($('#dashHeading')) $('#dashHeading').innerHTML = `Class ${currentClass} Interactive<br />Science Laboratory`;
-    document.title = `VVM Class ${currentClass} Virtual Science Lab`;
+    if ($('#brandMark')) $('#brandMark').textContent = tr.short;
+    if ($('#brandTitle')) $('#brandTitle').textContent = `VVM ${tr.label}`;
+    if ($('#brandSub')) $('#brandSub').textContent = tr.sub;
+    if ($('#dashHeading')) $('#dashHeading').innerHTML = `${tr.label}<br />Interactive Lab`;
+    document.title = `VVM ${tr.label} — Virtual Lab`;
     $('#classSelectView').classList.remove('active');
     $('#dashboardView').classList.remove('hidden');
     $('#dashTopbar').style.display = 'flex';
     renderUnitTabs();
     renderDashboard();
-    playChime(currentClass === 10 ? 740 : 620, 0.12);
+    playChime(700, 0.12);
     window.scrollTo(0, 0);
   };
+  window.selectClass = cls => window.selectTrack(cls === 10 ? 'sci10' : 'sci9');
 
   function updateGlobalProgress() {
     const done = completedSet.size;
@@ -281,20 +326,23 @@
     const grid = $('#expGrid');
     const q = state.search.trim().toLowerCase();
     const list = EXPS.filter(e => {
-      if (state.unitFilter !== 'all' && String(e.unit) !== state.unitFilter) return false;
+      if (state.unitFilter === 'star' && !starredSet.has(e.id)) return false;
+      else if (state.unitFilter !== 'all' && state.unitFilter !== 'star' && String(e.unit) !== state.unitFilter) return false;
       if (!q) return true;
       const hay = `${e.id} ${e.title} ${e.shortTitle} ${e.aim} ${e.subject} ${e.unitName} ${(e.materials||[]).map(m=>m.label).join(' ')}`.toLowerCase();
       return hay.includes(q);
     });
 
     if (!list.length) {
-      grid.innerHTML = `<div class="card" style="grid-column:1/-1;text-align:center;"><h3>No experiments match "${esc(state.search)}"</h3><p style="color:var(--ink-muted)">Try clearing your search or switching unit tabs.</p></div>`;
+      grid.innerHTML = `<div class="card" style="grid-column:1/-1;text-align:center;"><h3>${state.unitFilter==='star'?'No starred experiments yet!':'No matches found'}</h3><p style="color:var(--ink-muted)">${state.unitFilter==='star'?'Click ☆ on any card to bookmark important experiments.':'Try clearing your search or switching tabs.'}</p></div>`;
       return;
     }
 
     grid.innerHTML = list.map(e => {
       const uc = unitColor(e.unit);
       const isDone = completedSet.has(e.id);
+      const isStar = starredSet.has(e.id);
+      const prefix = currentTrack.startsWith('math') ? 'ACT' : 'EXP';
       const tags = [
         e.subject,
         `${(e.questions || []).length} Qs`,
@@ -304,8 +352,11 @@
         <article class="exp-card ${isDone ? 'is-done' : ''}" style="--card-accent:${uc.accent};--card-soft:${uc.soft}" onclick="openExperiment(${e.id})">
           <div>
             <div class="exp-card-head">
-              <span class="exp-num">EXP ${e.id} · UNIT ${e.unit}</span>
-              ${isDone ? `<span class="done-badge">✓ Done</span>` : ''}
+              <span class="exp-num">${prefix} ${e.id} · UNIT ${e.unit}</span>
+              <div style="display:flex;align-items:center;gap:6px;">
+                ${isDone ? `<span class="done-badge">✓ Done</span>` : ''}
+                <button class="star-btn ${isStar ? 'starred' : ''}" title="${isStar?'Remove bookmark':'Star experiment'}" onclick="toggleStar(${e.id}, event)">${isStar ? '★' : '☆'}</button>
+              </div>
             </div>
             <h3>${esc(e.shortTitle)}</h3>
             <p>${esc(e.aim)}</p>
@@ -449,59 +500,125 @@
     `;
   }
 
-  /* ---------- STAGE 2: SETUP + AUTO-GREEN CHECKLIST ---------- */
+  /* ---------- Realistic 2D SVG Apparatus Illustrations ---------- */
+  function realisticToolSvg(item) {
+    const t = (item.id + ' ' + item.label).toLowerCase();
+    if (t.includes('microscope') || t.includes('scope')) {
+      return `<svg viewBox="0 0 80 80"><rect x="18" y="64" width="44" height="8" rx="3" fill="#1e293b"/><path d="M52,64 C62,48 62,24 44,18" stroke="#334155" stroke-width="6" fill="none"/><rect x="26" y="46" width="28" height="4" rx="2" fill="#475569"/><rect x="30" y="14" width="12" height="24" rx="3" fill="#cbd5e1" stroke="#334155" stroke-width="2" transform="rotate(-12 36 26)"/><circle cx="36" cy="57" r="5" fill="#93c5fd" stroke="#1e293b" stroke-width="1.5"/></svg>`;
+    }
+    if (t.includes('burner') || t.includes('lamp')) {
+      return `<svg viewBox="0 0 80 80"><ellipse cx="40" cy="66" rx="20" ry="6" fill="#475569"/><rect x="34" y="34" width="12" height="32" rx="2" fill="#64748b" stroke="#1e293b" stroke-width="1.5"/><path d="M40,8 C28,22 30,36 40,36 C50,36 52,22 40,8 Z" fill="#f97316"/><path d="M40,18 C34,26 35,34 40,34 C45,34 46,26 40,18 Z" fill="#fde047"/></svg>`;
+    }
+    if (t.includes('tripod') || t.includes('gauze')) {
+      return `<svg viewBox="0 0 80 80"><rect x="14" y="24" width="52" height="6" rx="2" fill="#475569"/><line x1="18" y1="30" x2="10" y2="70" stroke="#1e293b" stroke-width="4"/><line x1="62" y1="30" x2="70" y2="70" stroke="#1e293b" stroke-width="4"/><line x1="40" y1="30" x2="40" y2="72" stroke="#334155" stroke-width="3.5"/></svg>`;
+    }
+    if (t.includes('funnel')) {
+      const inv = t.includes('inverted');
+      return `<svg viewBox="0 0 80 80"><polygon points="${inv?'14,62 66,62 45,32 45,12 35,12 35,32':'14,18 66,18 45,48 45,68 35,68 35,48'}" fill="rgba(186,230,253,0.58)" stroke="#334155" stroke-width="2.5"/></svg>`;
+    }
+    if (t.includes('cotton')) {
+      return `<svg viewBox="0 0 80 80"><path d="M22,52 C14,52 14,36 26,35 C28,22 44,20 50,30 C64,28 68,48 56,52 Z" fill="#f8fafc" stroke="#64748b" stroke-width="2.5"/><path d="M28,44 Q40,38 52,44" stroke="#cbd5e1" stroke-width="2" fill="none"/></svg>`;
+    }
+    if (t.includes('dish')) {
+      return `<svg viewBox="0 0 80 80"><path d="M12,38 Q40,68 68,38 Z" fill="#f8fafc" stroke="#334155" stroke-width="2.5"/><ellipse cx="40" cy="38" rx="28" ry="6" fill="#e2e8f0" stroke="#334155" stroke-width="2"/></svg>`;
+    }
+    if (t.includes('cylinder')) {
+      return `<svg viewBox="0 0 80 80"><rect x="28" y="10" width="24" height="58" rx="3" fill="rgba(186,230,253,0.35)" stroke="#334155" stroke-width="2.5"/><rect x="30" y="34" width="20" height="32" fill="#38bdf8" opacity="0.6"/><rect x="20" y="66" width="40" height="6" rx="2" fill="#475569"/></svg>`;
+    }
+    if (t.includes('beaker') || t.includes('flask')) {
+      return `<svg viewBox="0 0 80 80"><rect x="20" y="20" width="40" height="48" rx="5" fill="rgba(186,230,253,0.32)" stroke="#334155" stroke-width="2.5"/><rect x="22" y="42" width="36" height="24" rx="3" fill="#60a5fa" opacity="0.65"/></svg>`;
+    }
+    if (t.includes('spring') || t.includes('balance')) {
+      return `<svg viewBox="0 0 80 80"><rect x="28" y="8" width="24" height="48" rx="6" fill="#e2e8f0" stroke="#334155" stroke-width="2.5"/><rect x="35" y="16" width="10" height="32" fill="#fff" stroke="#64748b"/><line x1="34" y1="30" x2="46" y2="30" stroke="#dc2626" stroke-width="3"/><path d="M40,56 C40,66 48,66 48,60" stroke="#1e293b" stroke-width="3" fill="none"/></svg>`;
+    }
+    if (t.includes('slide') || t.includes('cover')) {
+      return `<svg viewBox="0 0 80 80"><rect x="10" y="30" width="60" height="20" rx="2" fill="rgba(186,230,253,0.65)" stroke="#0284c7" stroke-width="2"/><rect x="30" y="32" width="20" height="16" fill="#fda4af" opacity="0.7" stroke="#be123c" stroke-width="1"/></svg>`;
+    }
+    if (t.includes('thermo')) {
+      return `<svg viewBox="0 0 80 80"><rect x="35" y="10" width="10" height="46" rx="5" fill="#fff" stroke="#334155" stroke-width="2"/><rect x="38" y="28" width="4" height="28" fill="#dc2626"/><circle cx="40" cy="62" r="9" fill="#dc2626"/></svg>`;
+    }
+    if (t.includes('magnet')) {
+      return `<svg viewBox="0 0 80 80"><rect x="14" y="28" width="26" height="24" rx="3" fill="#dc2626"/><rect x="40" y="28" width="26" height="24" rx="3" fill="#1d4ed8"/><text x="27" y="45" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">N</text><text x="53" y="45" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">S</text></svg>`;
+    }
+    if (t.includes('watch') || t.includes('clock')) {
+      return `<svg viewBox="0 0 80 80"><circle cx="40" cy="44" r="24" fill="#fff" stroke="#1e293b" stroke-width="3"/><rect x="34" y="12" width="12" height="8" rx="2" fill="#dc2626"/><line x1="40" y1="44" x2="40" y2="28" stroke="#1e293b" stroke-width="3"/><line x1="40" y1="44" x2="52" y2="48" stroke="#dc2626" stroke-width="2"/></svg>`;
+    }
+    if (t.includes('acid') || t.includes('hcl') || t.includes('stain') || t.includes('iodine') || t.includes('hno') || t.includes('solution') || t.includes('safranin') || t.includes('methylene')) {
+      return `<svg viewBox="0 0 80 80"><rect x="26" y="26" width="28" height="42" rx="6" fill="#fef08a" stroke="#78350f" stroke-width="2.5"/><rect x="33" y="14" width="14" height="12" fill="#334155"/><rect x="29" y="40" width="22" height="14" rx="2" fill="#fff"/><text x="40" y="51" text-anchor="middle" font-size="8" font-weight="700" fill="#1e293b">REAG</text></svg>`;
+    }
+    if (t.includes('compass') || t.includes('protractor')) {
+      return `<svg viewBox="0 0 80 80"><path d="M12,56 A28,28 0 0,1 68,56 Z" fill="rgba(254,243,199,0.85)" stroke="#b45309" stroke-width="2.5"/><line x1="40" y1="56" x2="40" y2="30" stroke="#92400e" stroke-width="1.5"/></svg>`;
+    }
+    return `<svg viewBox="0 0 80 80"><rect x="16" y="18" width="48" height="44" rx="12" fill="${item.kind==='chemical'?'#fef3c7':item.kind==='specimen'?'#dcfce7':'#e0f2fe'}" stroke="#334155" stroke-width="2.5"/><text x="40" y="49" text-anchor="middle" font-size="26">${itemIcon(item)}</text></svg>`;
+  }
+
+  function slotCoords(i, total) {
+    const cols = Math.min(4, Math.max(2, Math.ceil(Math.sqrt(total * 1.6))));
+    const row = Math.floor(i / cols);
+    const col = i % cols;
+    const rows = Math.ceil(total / cols);
+    const xPct = cols === 1 ? 50 : 18 + (col / (cols - 1)) * 64;
+    const yPct = rows === 1 ? 52 : 30 + (row / (rows - 1)) * 38;
+    return { x: xPct, y: yPct };
+  }
+
+  /* ---------- STAGE 2: REALISTIC 2D DRAG & MAGNETIC SNAP BENCH ---------- */
   function renderSetup(body, exp) {
     const allOk = setupComplete();
     const doneCount = exp.setupChecklist.filter(c => state.placedItems.has(c.requires)).length;
+    const slots = exp.materials.map((m, i) => ({ m, ...slotCoords(i, exp.materials.length) }));
 
     body.innerHTML = `
-      <div class="stage-eyebrow">Stage 2 of 8 · Hands-On Lab Preparation</div>
-      <h1 class="stage-title">Assemble Your Experiment Setup</h1>
-      <p style="font-size:19px;color:var(--ink-soft);margin:0 0 22px;max-width:780px;">
-        Click or drag each required apparatus, chemical, or specimen from the tray onto your lab bench. Each checklist item turns <strong style="color:var(--green)">green automatically</strong> when placed!
+      <div class="stage-eyebrow">Stage 2 of 8 · Real 2D Interactive Setup Bench</div>
+      <h1 class="stage-title">Drag Apparatus Into Place</h1>
+      <p style="font-size:18px;color:var(--ink-soft);margin:0 0 18px;max-width:860px;">
+        Drag each realistic 2D apparatus/chemical near its matching dashed slot on the workbench — it will <strong>magnetically snap into position</strong> and turn your checklist <strong style="color:var(--green)">green</strong> automatically! (Or click a tool to place quickly.)
       </p>
 
-      <div class="setup-layout">
-        <div class="bench">
-          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
-            <strong style="font-family:var(--font-mono);font-size:13px;text-transform:uppercase;letter-spacing:0.06em;color:var(--ink-soft);">Workbench Area</strong>
+      <div class="bench-2d-wrap">
+        <div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;flex-wrap:wrap;gap:8px;">
+            <strong style="font-family:var(--font-mono);font-size:13px;text-transform:uppercase;color:var(--ink-soft);">2D Lab Tabletop · ${state.placedItems.size}/${exp.materials.length} snapped</strong>
             <div style="display:flex;gap:8px;">
-              ${!allOk ? `<button class="btn-secondary" style="padding:7px 14px;font-size:13.5px;" onclick="placeAllItems()">Quick-Place All</button>` : ''}
-              ${state.placedItems.size ? `<button class="btn-secondary" style="padding:7px 14px;font-size:13.5px;" onclick="resetSetup()">Clear Bench</button>` : ''}
+              ${!allOk ? `<button class="btn-secondary" style="padding:7px 14px;font-size:13px;" onclick="placeAllItems()">Quick-Assemble All</button>` : ''}
+              ${state.placedItems.size ? `<button class="btn-secondary" style="padding:7px 14px;font-size:13px;" onclick="resetSetup()">Clear Bench</button>` : ''}
             </div>
           </div>
-          <div class="bench-surface" id="benchDropzone">
-            ${state.placedItems.size === 0 ? `<div class="bench-placeholder">Click any item below — or drag it right here — to set up your experiment bench.</div>` :
-              exp.materials.filter(m => state.placedItems.has(m.id)).map(m => `
-                <div class="bench-item">
-                  <span class="bi-icon">${itemIcon(m)}</span>
-                  <div>
-                    <span class="bi-kind">✓ ${esc(m.kind)}</span>
-                    ${esc(m.label)}
-                  </div>
-                </div>
-              `).join('')}
+
+          <div class="bench-2d-canvas" id="bench2d">
+            <div class="bench-wall-grid"></div>
+            <div class="bench-table-line"></div>
+            ${slots.map(s => {
+              const placed = state.placedItems.has(s.m.id);
+              return `<div class="snap-slot ${placed?'filled':''}" data-slot="${esc(s.m.id)}" style="left:${s.x}%;top:${s.y}%;width:104px;height:104px;">
+                ${placed ? realisticToolSvg(s.m) : `<span style="font-size:11px;font-family:var(--font-mono);color:#64748b;">DROP HERE</span>`}
+                <small>${esc(s.m.label.split('(')[0].trim())}</small>
+              </div>`;
+            }).join('')}
           </div>
 
-          <div class="tray-title">
-            <span>Materials Required (from NCERT Book)</span>
-            <span>${state.placedItems.size} / ${exp.materials.length} placed</span>
-          </div>
-          <div class="tray">
+          <div class="tray-title"><span>Apparatus, Chemicals &amp; Specimens Tray</span><span>Drag onto bench →</span></div>
+          <div class="tool-dock">
             ${exp.materials.map(m => {
               const placed = state.placedItems.has(m.id);
-              return `<div class="app-chip ${placed ? 'placed' : ''}" draggable="${!placed}" data-mid="${esc(m.id)}" onclick="placeItem('${esc(m.id)}')">
-                <span class="ac-ico">${itemIcon(m)}</span>
-                <div>
-                  <strong>${esc(m.label)}</strong>
-                  <small>${placed ? '✓ Placed on bench' : esc(m.kind) + ' · click / drag'}</small>
-                </div>
+              return `<div class="tool-card ${placed?'placed':''}" data-mid="${esc(m.id)}">
+                ${realisticToolSvg(m)}
+                <strong>${esc(m.label)}</strong>
+                <span style="font-family:var(--font-mono);font-size:10.5px;color:${placed?'var(--green)':'var(--ink-muted)'};">${placed?'✓ Snapped':'Drag or click'}</span>
               </div>`;
             }).join('')}
           </div>
         </div>
 
         <aside class="checklist-panel">
+          <div class="ref-blueprint">
+            <small>📐 Reference Setup Layout</small>
+            <svg viewBox="0 0 260 110" style="width:100%;height:auto;background:#0b1220;border-radius:10px;">
+              ${slots.map(s => `<circle cx="${(s.x/100)*260}" cy="${(s.y/100)*110}" r="8" fill="${state.placedItems.has(s.m.id)?'#22c55e':'#38bdf8'}" opacity="0.85"/>
+                <text x="${(s.x/100)*260}" y="${(s.y/100)*110+18}" text-anchor="middle" font-size="6.8" fill="#cbd5e1" font-family="monospace">${esc(s.m.label.slice(0,11))}</text>`).join('')}
+            </svg>
+          </div>
+
           <div class="checklist-head">
             <h3>Setup Checklist</h3>
             <span class="cl-score ${allOk ? 'all-ok' : ''}">${doneCount} / ${exp.setupChecklist.length}</span>
@@ -526,17 +643,51 @@
       </div>
     `;
 
-    // Wire drag-and-drop
-    const dz = $('#benchDropzone');
-    dz.addEventListener('dragover', e => { e.preventDefault(); dz.classList.add('drag-over'); });
-    dz.addEventListener('dragleave', () => dz.classList.remove('drag-over'));
-    dz.addEventListener('drop', e => {
-      e.preventDefault(); dz.classList.remove('drag-over');
-      const mid = e.dataTransfer.getData('text/plain');
-      if (mid) placeItem(mid);
-    });
-    body.querySelectorAll('.app-chip[draggable="true"]').forEach(el => {
-      el.addEventListener('dragstart', e => e.dataTransfer.setData('text/plain', el.dataset.mid));
+    // Wire smooth pointer-based drag with magnetic snap!
+    const canvas = $('#bench2d');
+    body.querySelectorAll('.tool-card').forEach(card => {
+      const mid = card.dataset.mid;
+      if (state.placedItems.has(mid)) return;
+      const mat = exp.materials.find(x => x.id === mid);
+      card.addEventListener('pointerdown', ev => {
+        ev.preventDefault();
+        const startX = ev.clientX, startY = ev.clientY;
+        let moved = false;
+        const ghost = document.createElement('div');
+        ghost.className = 'drag-ghost';
+        ghost.innerHTML = realisticToolSvg(mat);
+        ghost.style.width = '84px'; ghost.style.height = '84px';
+        ghost.style.left = startX + 'px'; ghost.style.top = startY + 'px';
+        document.body.appendChild(ghost);
+
+        const slotEl = canvas.querySelector(`.snap-slot[data-slot="${CSS.escape(mid)}"]`);
+        const onMove = me => {
+          if (Math.hypot(me.clientX - startX, me.clientY - startY) > 6) moved = true;
+          ghost.style.left = me.clientX + 'px'; ghost.style.top = me.clientY + 'px';
+          if (slotEl) {
+            const sr = slotEl.getBoundingClientRect();
+            const d = Math.hypot(me.clientX - (sr.left + sr.width/2), me.clientY - (sr.top + sr.height/2));
+            slotEl.classList.toggle('near', d < 110);
+          }
+        };
+        const onUp = ue => {
+          document.removeEventListener('pointermove', onMove);
+          document.removeEventListener('pointerup', onUp);
+          ghost.remove();
+          if (slotEl) {
+            slotEl.classList.remove('near');
+            const sr = slotEl.getBoundingClientRect();
+            const d = Math.hypot(ue.clientX - (sr.left + sr.width/2), ue.clientY - (sr.top + sr.height/2));
+            const cr = canvas.getBoundingClientRect();
+            const insideBench = ue.clientX >= cr.left && ue.clientX <= cr.right && ue.clientY >= cr.top && ue.clientY <= cr.bottom;
+            if (!moved || d < 120 || insideBench) {
+              placeItem(mid);
+            }
+          }
+        };
+        document.addEventListener('pointermove', onMove);
+        document.addEventListener('pointerup', onUp);
+      });
     });
   }
 
@@ -706,6 +857,7 @@
       case 'optics_prism': return simOpticsPrism(box, exp);
       case 'electric10': return simElectric10(box, exp);
       case 'magnet10': return simMagnet10(box, exp);
+      case 'math_lab': return simMathLab(box, exp);
     }
   }
 
@@ -1943,37 +2095,37 @@
   }
 
   /* =====================================================================
-     SIMULATION 28: WAVE PULSE — STRING (TRANSVERSE) & SLINKY (LONGITUDINAL)
+     SIMULATION 28: REALISTIC MANUAL-STOP WAVE PULSE (NO AUTO-STOP!)
      ===================================================================== */
   function simWavePulse(box, exp) {
     const trans = exp.simConfig.mode === 'transverse';
-    let lIdx = 0, running = false, tSim = 0, lastTs = 0;
+    let lIdx = 0, running = false, tSim = 0, lastTs = 0, feedback = '';
     const drawWave = () => {
       const cfg = exp.simConfig.lengths[lIdx];
       const dist = tSim * cfg.speed;
       const journeys = Math.floor(dist / cfg.l);
       let pos = (dist % cfg.l) / cfg.l;
       if (journeys % 2 === 1) pos = 1 - pos;
-      const amp = Math.max(0.18, 1 - journeys * 0.14);
+      // Natural slow damping — DOES NOT auto-stop at 4 journeys!
+      const amp = Math.max(0.09, Math.exp(-journeys * 0.085));
       const px = 40 + pos * 500;
       const host = $('#waveHost');
       if (!host) return;
       if (trans) {
         const sign = journeys % 2 === 1 ? 1 : -1;
-        host.innerHTML = `<path d="M40,120 L${Math.max(40,px-45)},120 Q${px},${120+sign*68*amp} ${Math.min(540,px+45)},120 L540,120" stroke="#1d4ed8" stroke-width="5" fill="none" stroke-linecap="round"/>`;
+        host.innerHTML = `<path d="M40,120 L${Math.max(40,px-45)},120 Q${px},${120+sign*72*amp} ${Math.min(540,px+45)},120 L540,120" stroke="#1d4ed8" stroke-width="5" fill="none" stroke-linecap="round"/>`;
       } else {
         let coils = '';
         for (let i = 0; i <= 32; i++) {
           const base = 40 + (i / 32) * 500;
           const d = Math.abs(base - px);
-          const shift = d < 46 ? ((base - px) / 46) * -14 * amp : 0;
+          const shift = d < 46 ? ((base - px) / 46) * -15 * amp : 0;
           coils += `<ellipse cx="${base+shift}" cy="120" rx="8" ry="34" fill="none" stroke="#0f766e" stroke-width="3"/>`;
         }
         host.innerHTML = coils;
       }
       if ($('#wvT')) $('#wvT').textContent = `${tSim.toFixed(2)} s`;
       if ($('#wvN')) $('#wvN').textContent = `${journeys}`;
-      if (journeys >= 4) { running = false; }
     };
     const tick = (ts) => {
       if (!running) return;
@@ -1981,32 +2133,51 @@
       tSim += (ts - lastTs) / 1000;
       lastTs = ts;
       drawWave();
-      if (running) state.animId = requestAnimationFrame(tick);
+      state.animId = requestAnimationFrame(tick);
     };
     const render = () => {
       const cfg = exp.simConfig.lengths[lIdx];
       box.innerHTML = `
         <svg viewBox="0 0 580 230" style="width:100%;background:#faf8f3;border-radius:16px;border:1px solid var(--border)">
-          <rect x="26" y="75" width="14" height="90" fill="#334155"/>
-          <rect x="540" y="75" width="14" height="90" fill="#334155"/>
+          <rect x="24" y="68" width="16" height="104" rx="3" fill="#334155"/>
+          <rect x="540" y="68" width="16" height="104" rx="3" fill="#334155"/>
           <g id="waveHost"></g>
-          <text x="290" y="210" text-anchor="middle" font-family="monospace" font-size="13" fill="#475569">Length l = ${cfg.l} m · Pulse Speed v = ${cfg.speed} m/s · Stops after 4 journeys</text>
+          <text x="290" y="210" text-anchor="middle" font-family="monospace" font-size="12.5" fill="#475569">Length l = ${cfg.l} m · Watch carefully &amp; click STOP manually after 4 journeys!</text>
         </svg>
         <div class="sim-controls">
           <div class="seg-btns">${exp.simConfig.lengths.map((x,i)=>`<button class="seg-btn ${i===lIdx?'active':''}" onclick="window._wvL(${i})">l = ${x.l} m</button>`).join('')}</div>
-          <button class="btn-primary" style="padding:10px 18px;font-size:15px;" onclick="window._wvGo()">▶ ${trans?'Jerk String (Send Pulse)':'Compress & Release Coils'}</button>
+          ${running
+            ? `<button class="btn-primary" style="background:#be123c;padding:11px 22px;font-size:15.5px;" onclick="window._wvStop()">⏹ Stop Stopwatch (Manual)</button>`
+            : `<button class="btn-primary" style="padding:11px 22px;font-size:15.5px;" onclick="window._wvGo()">▶ ${trans?'Jerk String &amp; Start Timer':'Compress &amp; Start Timer'}</button>`
+          }
+          <button class="btn-secondary" style="padding:9px 14px;" onclick="window._wvRes()">Reset</button>
         </div>
         <div class="readout-row">
-          <div class="readout"><small>Time (t)</small><strong id="wvT">0.00 s</strong></div>
-          <div class="readout"><small>Journeys (n)</small><strong id="wvN">0</strong></div>
-          <div class="readout"><small>4-Journey Time</small><strong>${(4*cfg.l/cfg.speed).toFixed(2)} s</strong></div>
-          <div class="readout"><small>Speed (v = l/T)</small><strong>${cfg.speed} m/s</strong></div>
+          <div class="readout"><small>Your Timer (t)</small><strong id="wvT">${tSim.toFixed(2)} s</strong></div>
+          <div class="readout"><small>Bounces / Journeys</small><strong id="wvN">${Math.floor(tSim*cfg.speed/cfg.l)}</strong></div>
+          <div class="readout"><small>Target (n = 4)</small><strong>Manual Stop!</strong></div>
         </div>
+        ${feedback ? `<div class="diag-box" style="margin-top:14px;">${feedback}</div>` : ''}
       `;
       drawWave();
     };
-    window._wvL = i => { lIdx = i; running = false; tSim = 0; lastTs = 0; render(); };
-    window._wvGo = () => { running = true; tSim = 0; lastTs = 0; state.animId = requestAnimationFrame(tick); };
+    window._wvL = i => { lIdx = i; running = false; stopAnimations(); tSim = 0; lastTs = 0; feedback = ''; render(); };
+    window._wvGo = () => { running = true; feedback = ''; tSim = 0; lastTs = 0; render(); state.animId = requestAnimationFrame(tick); };
+    window._wvStop = () => {
+      running = false; stopAnimations();
+      const cfg = exp.simConfig.lengths[lIdx];
+      const ideal4 = 4 * cfg.l / cfg.speed;
+      const dt = tSim - ideal4;
+      const pct = Math.abs(dt / ideal4) * 100;
+      const vUser = tSim > 0.1 ? (4 * cfg.l / tSim) : 0;
+      const cls = pct <= 6 ? 'good' : pct <= 18 ? 'warn' : 'bad';
+      feedback = `<div class="diag-row ${cls}"><span><strong>Your stop time:</strong> ${tSim.toFixed(2)} s · <strong>True 4-journey time:</strong> ${ideal4.toFixed(2)} s (${dt>=0?'+':''}${dt.toFixed(2)} s reaction error, <strong>${pct.toFixed(1)}%</strong>)<br/><small>${pct<=6?'🎯 Excellent stopwatch timing!':(dt>0?'You stopped slightly LATE — human reaction lag inflated t and lowered calculated speed v!':'You stopped slightly EARLY — make sure all 4 complete journeys finish before hitting stop!')}</small></span><strong>Your v = ${vUser.toFixed(2)} m/s</strong></div>`;
+      state.simReadings[`t${lIdx+1}`] = +tSim.toFixed(2);
+      state.simReadings[`l${lIdx+1}`] = cfg.l;
+      playChime(pct<=6?840:520, 0.12);
+      render();
+    };
+    window._wvRes = () => { running = false; stopAnimations(); tSim = 0; lastTs = 0; feedback = ''; render(); };
     render();
   }
 
@@ -2085,7 +2256,10 @@
         <div class="card">
           <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:16px;">
             <h3 style="margin:0;">Numerical Readings (Type Your Values)</h3>
-            <button class="btn-secondary" style="padding:8px 14px;font-size:14px;" onclick="fillSampleNumbers()">Use Reference Readings</button>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <button class="btn-primary" style="padding:8px 16px;font-size:14px;" onclick="diagnoseReadings()">🔍 Check &amp; Diagnose Errors</button>
+              <button class="btn-secondary" style="padding:8px 14px;font-size:14px;" onclick="fillSampleNumbers()">Use Reference Readings</button>
+            </div>
           </div>
           <div class="obs-grid">
             ${obs.numeric.map(n => `
@@ -2098,6 +2272,7 @@
               </div>
             `).join('')}
           </div>
+          <div id="diagResultHost"></div>
           ${(obs.calculations && obs.calculations.length) ? `
             <h4 style="font-family:var(--font-mono);text-transform:uppercase;font-size:12.5px;color:var(--ink-muted);letter-spacing:0.08em;margin:22px 0 10px;">Live Auto-Calculated Values</h4>
             <div class="obs-grid" id="calcOutGrid"></div>
@@ -2148,6 +2323,23 @@
   window.updateNumObs = function (id, val) {
     state.numericVals[id] = val;
     updateCalcGrid();
+  };
+  window.diagnoseReadings = function () {
+    const host = $('#diagResultHost');
+    if (!host || !state.exp) return;
+    const nums = state.exp.observations?.numeric || [];
+    const rows = nums.map(n => {
+      const raw = state.numericVals[n.id];
+      if (raw === undefined || raw === '') return `<div class="diag-row warn"><span><strong>${esc(n.label)}</strong>: Not entered yet — measure in Stage 3 and type your value!</span><span>—</span></div>`;
+      const val = Number(raw);
+      const ref = Number(n.sample);
+      const err = ref ? Math.abs((val - ref) / ref) * 100 : Math.abs(val - ref) * 10;
+      const cls = err <= 5 ? 'good' : err <= 15 ? 'warn' : 'bad';
+      let hint = err <= 5 ? 'Accurate reading!' : (val > ref ? 'Higher than expected — check stopwatch lag, parallax, air bubbles, or zero error.' : 'Lower than expected — check if stopped early, partial immersion, or leakage.');
+      return `<div class="diag-row ${cls}"><span><strong>${esc(n.label)}</strong>: You entered <code>${val} ${esc(n.unit)}</code> (Expected ≈ ${ref} ${esc(n.unit)})<br/><small>${hint}</small></span><strong>${err.toFixed(1)}% error</strong></div>`;
+    }).join('');
+    host.innerHTML = `<div class="diag-box"><strong style="font-family:var(--font-display);font-size:18px;display:block;margin-bottom:10px;">Accuracy &amp; Error Diagnosis</strong>${rows}</div>`;
+    playChime(690, 0.1);
   };
   window.fillSampleNumbers = function () {
     (state.exp.observations?.numeric || []).forEach(n => {
@@ -2465,21 +2657,85 @@
   }
 
   function simChem10(box, exp) {
-    let done = false;
+    const palettes = {
+      1: { before: '#3b82f6', after: '#86efac', ppt: '#b45309', label: 'CuSO₄ (Blue) → FeSO₄ (Pale Green) + Brown Cu deposit!' },
+      2: { before: '#f1f5f9', after: '#ffffff', ppt: '#e2e8f0', label: 'Clear solutions → Thick WHITE BaSO₄ precipitate!' },
+      3: { before: '#e0f2fe', after: '#fecaca', ppt: '', label: 'Exothermic heat released — thermometer rises!' },
+      4: { before: '#f8fafc', after: '#f472b6', ppt: '', label: 'Neutralisation / H₂ bubbles / Phenolphthalein colour shift!' },
+      5: { before: '#f472b6', after: '#f8fafc', ppt: '', label: 'NaOH turns pink → neutralised to colourless with HCl!' },
+      8: { before: '#fef9c3', after: '#dbeafe', ppt: '', label: 'Bleaching powder releases Cl₂ — bleaches moist litmus!' },
+      10: { before: '#2563eb', after: '#f8fafc', ppt: '', label: 'Blue CuSO₄·5H₂O → White anhydrous CuSO₄ + water drops!' },
+      14: { before: '#fb923c', after: '#4ade80', ppt: '', label: 'SO₂ turns orange K₂Cr₂O₇ paper bright GREEN!' },
+      15: { before: '#f1f5f9', after: '#f8fafc', ppt: '#cbd5e1', label: 'CO₂ turns clear lime water MILKY (CaCO₃↓)!' }
+    };
+    const p = palettes[exp.id] || { before: '#bae6fd', after: '#86efac', ppt: '#fef08a', label: (exp.results || [exp.aim])[0] };
+    let progress = 0;
     const render = () => {
+      const col = progress > 50 ? p.after : p.before;
       box.innerHTML = `
-        <div style="padding:30px;border-radius:18px;background:linear-gradient(135deg,#fff,${done?'#ecfdf5':'#f8fafc'});border:2px solid ${done?'#4ade80':'var(--border)'};text-align:center;">
-          <div style="font-size:52px;margin-bottom:10px;">${done ? '⚗️✨' : '🧪'}</div>
-          <h3 style="font-family:var(--font-display);font-size:26px;margin:0 0 10px;">${esc(exp.shortTitle)}</h3>
-          <p style="font-size:18px;color:var(--ink-soft);max-width:680px;margin:0 auto 18px;">
-            ${done ? esc((exp.results || [exp.aim])[0]) : esc(exp.aim)}
-          </p>
-          ${(exp.formulas||[]).length ? `<div class="formula-box" style="max-width:620px;margin:0 auto 18px;"><code>${esc(exp.formulas[0].expr)}</code></div>` : ''}
-          <button class="btn-primary" onclick="window._c10Run()">${done ? '↺ Reset Reaction' : '▶ Mix Reactants & Observe'}</button>
+        <svg viewBox="0 0 560 250" style="width:100%;max-height:250px;background:#faf8f3;border-radius:16px;border:1px solid var(--border)">
+          <rect x="200" y="60" width="160" height="145" rx="14" fill="${col}" fill-opacity="0.78" stroke="#334155" stroke-width="3.5" style="transition:fill 0.55s ease"/>
+          ${progress>30 && p.ppt ? `<rect x="206" y="176" width="148" height="24" rx="6" fill="${p.ppt}"/>` : ''}
+          ${progress>30 ? [225,255,285,315,335].map((x,i)=>`<circle cx="${x}" cy="${160-(i%3)*24-progress*0.25}" r="5" fill="#fff" opacity="0.8"/>`).join('') : ''}
+          <text x="280" y="232" text-anchor="middle" font-family="monospace" font-size="12.5" font-weight="700" fill="#1e293b">${progress>50 ? esc(p.label.slice(0,72)) : 'Add reagent / slide reaction forward to see colour change!'}</text>
+        </svg>
+        <div class="sim-controls">
+          <div class="ctrl-group"><label>Reaction Progress (${progress}%)</label><input type="range" min="0" max="100" value="${progress}" oninput="window._c10P(this.value)"/></div>
+          <button class="btn-primary" style="padding:10px 18px;font-size:15px;" onclick="window._c10P(${progress>50?0:100})">${progress>50?'↺ Reset':'▶ Mix &amp; Watch Colour Change'}</button>
         </div>
       `;
     };
-    window._c10Run = () => { done = !done; playChime(done?740:440); render(); };
+    window._c10P = v => { progress = Number(v); playChime(progress>50?740:460, 0.08); render(); };
+    render();
+  }
+
+  /* =====================================================================
+     INTERACTIVE MATHEMATICS ACTIVITY LAB (ALL 66 CLASS 9 & 10 ACTIVITIES)
+     ===================================================================== */
+  function simMathLab(box, exp) {
+    let param = 5;
+    const render = () => {
+      let visual = '';
+      const t = (exp.shortTitle + ' ' + exp.aim).toLowerCase();
+      if (t.includes('spiral')) {
+        let ang = 0, unit = 32, prevX = 250 + unit, prevY = 150;
+        visual += `<line x1="250" y1="150" x2="${prevX}" y2="${prevY}" stroke="#1e293b" stroke-width="2.5"/>`;
+        for (let i = 1; i <= param; i++) {
+          const r = unit * Math.sqrt(i + 1);
+          ang += Math.atan(1 / Math.sqrt(i));
+          const nx = 250 + Math.cos(-ang) * r, ny = 150 + Math.sin(-ang) * r;
+          visual += `<line x1="${prevX}" y1="${prevY}" x2="${nx}" y2="${ny}" stroke="#0f766e" stroke-width="2.2"/>`;
+          visual += `<line x1="250" y1="150" x2="${nx}" y2="${ny}" stroke="#1d4ed8" stroke-width="2.2"/>`;
+          visual += `<text x="${(250+nx)/2+3}" y="${(150+ny)/2-3}" font-size="10.5" font-family="monospace" font-weight="700" fill="#be123c">√${i+1}</text>`;
+          prevX = nx; prevY = ny;
+        }
+        visual += `<text x="250" y="266" text-anchor="middle" font-family="monospace" font-size="12" font-weight="700">Theodorus Spiral: Hₙ = √(n + 1) up to √${param+1}</text>`;
+      } else if (t.includes('parabola') || t.includes('quadratic')) {
+        const a = (param - 5) * 0.12 || 0.25;
+        let pts = '';
+        for (let gx = -10; gx <= 10; gx += 0.5) pts += `${250+gx*18},${180 - a*gx*gx*10} `;
+        visual = `<line x1="30" y1="180" x2="470" y2="180" stroke="#475569" stroke-width="2"/><line x1="250" y1="20" x2="250" y2="250" stroke="#475569" stroke-width="2"/><polyline points="${pts}" fill="none" stroke="#7c3aed" stroke-width="4"/><text x="250" y="268" text-anchor="middle" font-family="monospace" font-size="12" font-weight="700">y = ${a.toFixed(2)}x² (${a>=0?'Opens UP':'Opens DOWN'})</text>`;
+      } else if (t.includes('circle') || t.includes('cyclic') || t.includes('tangent')) {
+        const deg = 40 + param * 10;
+        const r = 82, rad = (deg * Math.PI) / 180;
+        visual = `<circle cx="250" cy="145" r="${r}" fill="#eff6ff" stroke="#1d4ed8" stroke-width="3"/><line x1="250" y1="145" x2="${250-r*Math.sin(rad/2)}" y2="${145+r*Math.cos(rad/2)}" stroke="#dc2626" stroke-width="2.5"/><line x1="250" y1="145" x2="${250+r*Math.sin(rad/2)}" y2="${145+r*Math.cos(rad/2)}" stroke="#dc2626" stroke-width="2.5"/><line x1="250" y1="63" x2="${250-r*Math.sin(rad/2)}" y2="${145+r*Math.cos(rad/2)}" stroke="#15803d" stroke-width="2.5"/><line x1="250" y1="63" x2="${250+r*Math.sin(rad/2)}" y2="${145+r*Math.cos(rad/2)}" stroke="#15803d" stroke-width="2.5"/><text x="250" y="256" text-anchor="middle" font-family="monospace" font-size="13" font-weight="700">Centre ∠ = ${deg}°  =  2 × Circumference ∠ (${deg/2}°)</text>`;
+      } else {
+        // Dynamic interactive bar/geometry visual
+        const bars = Array.from({length: 6}).map((_,i) => {
+          const h = 30 + ((i*23 + param*14) % 130);
+          return `<rect x="${75+i*60}" y="${215-h}" width="42" height="${h}" rx="5" fill="${['#0f766e','#1d4ed8','#15803d','#7c3aed','#d97706','#be123c'][i]}"/>`;
+        }).join('');
+        visual = `${bars}<line x1="55" y1="215" x2="445" y2="215" stroke="#1e293b" stroke-width="3"/><text x="250" y="248" text-anchor="middle" font-family="monospace" font-size="13" font-weight="700">Interactive Visual Model — Adjust Parameter (${param})</text>`;
+      }
+      box.innerHTML = `
+        <svg id="mathSvg" viewBox="0 0 500 280" style="width:100%;max-height:280px;background:#fffef9;border-radius:16px;border:2px solid var(--border)">${visual}</svg>
+        <div class="sim-controls">
+          <div class="ctrl-group"><label>Adjust Parameter / Steps (${param})</label><input type="range" min="1" max="10" value="${param}" oninput="window._mPar(this.value)"/></div>
+          <button class="btn-primary" style="padding:10px 18px;font-size:15px;" onclick="captureSvgElement(document.getElementById('mathSvg'), '${esc(exp.shortTitle)}')">📷 Capture Construction</button>
+        </div>
+      `;
+    };
+    window._mPar = v => { param = Number(v); render(); };
     render();
   }
 

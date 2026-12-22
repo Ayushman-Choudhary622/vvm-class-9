@@ -264,7 +264,7 @@ window.EXPERIMENTS_9 = [
       "extraFormulas": [
         {
           "label": "Simple Microscope Magnification",
-          "expr": "M = 1 + D/f  (image at D = 25 cm)  |  M = D/f (relaxed eye)"
+          "expr": "M = 1 + D/f (image at D = 25 cm) | M = D/f (relaxed eye)"
         }
       ],
       "deepNotes": [
@@ -605,7 +605,7 @@ window.EXPERIMENTS_9 = [
       "extraFormulas": [
         {
           "label": "Compound Magnification",
-          "expr": "M = M_obj × M_eye  |  M_obj ≈ L/f_o,  M_eye ≈ 1 + D/f_e"
+          "expr": "M = M_obj × M_eye | M_obj ≈ L/f_o, M_eye ≈ 1 + D/f_e"
         }
       ],
       "deepNotes": [
@@ -678,7 +678,7 @@ window.EXPERIMENTS_9 = [
       },
       {
         "label": "Unit Conversion",
-        "expr": "1 g/mL = 1000 kg/m³  (1 kg/m³ = 0.001 g/mL)"
+        "expr": "1 g/mL = 1000 kg/m³ (1 kg/m³ = 0.001 g/mL)"
       },
       {
         "label": "Least Count",
@@ -1465,11 +1465,11 @@ window.EXPERIMENTS_9 = [
       "extraFormulas": [
         {
           "label": "Boyle's Law (constant T)",
-          "expr": "P₁V₁ = P₂V₂  →  PV = constant"
+          "expr": "P₁V₁ = P₂V₂ → PV = constant"
         },
         {
           "label": "Compressibility (β)",
-          "expr": "β = −(1/V)(ΔV/ΔP)  (Gases ≫ Liquids > Solids)"
+          "expr": "β = −(1/V)(ΔV/ΔP) (Gases ≫ Liquids > Solids)"
         }
       ],
       "deepNotes": [
@@ -1535,7 +1535,7 @@ window.EXPERIMENTS_9 = [
     "formulas": [
       {
         "label": "Sublimation Equilibrium",
-        "expr": "Solid  ⇌ (heat / cool)  Vapour (Gas)"
+        "expr": "Solid ⇌ (heat / cool) Vapour (Gas)"
       }
     ],
     "materials": [
@@ -2019,7 +2019,7 @@ window.EXPERIMENTS_9 = [
     "formulas": [
       {
         "label": "Standard Pure Water (1 atm)",
-        "expr": "Melting Point = 0 °C (273 K)  |  Boiling Point = 100 °C (373 K)"
+        "expr": "Melting Point = 0 °C (273 K) | Boiling Point = 100 °C (373 K)"
       }
     ],
     "materials": [
@@ -2194,11 +2194,11 @@ window.EXPERIMENTS_9 = [
       "extraFormulas": [
         {
           "label": "Latent Heat Values (water)",
-          "expr": "L_fusion = 3.34×10⁵ J/kg  |  L_vap = 2.26×10⁶ J/kg"
+          "expr": "L_fusion = 3.34×10⁵ J/kg | L_vap = 2.26×10⁶ J/kg"
         },
         {
           "label": "Sensible Heat",
-          "expr": "Q = m c ΔT   |   Phase change: Q = m L"
+          "expr": "Q = m c ΔT | Phase change: Q = m L"
         }
       ],
       "deepNotes": [
@@ -2240,11 +2240,11 @@ window.EXPERIMENTS_9 = [
     "formulas": [
       {
         "label": "Density Method (100 mL water)",
-        "expr": "Solubility = (m₂ − m₁) − 100  g per 100 g water"
+        "expr": "Solubility = (m₂ − m₁) − 100 g per 100 g water"
       },
       {
         "label": "Evaporation Method (25 mL water)",
-        "expr": "Solubility = (m₃ / 25) × 100  g per 100 g water"
+        "expr": "Solubility = (m₃ / 25) × 100 g per 100 g water"
       }
     ],
     "materials": [
@@ -2506,7 +2506,7 @@ window.EXPERIMENTS_9 = [
       },
       {
         "label": "For 100 g of 10% Solution",
-        "expr": "Salt = 10 g  +  Water = 90 g (90 mL)"
+        "expr": "Salt = 10 g + Water = 90 g (90 mL)"
       }
     ],
     "materials": [
@@ -2680,7 +2680,7 @@ window.EXPERIMENTS_9 = [
         },
         {
           "label": "Dilution Equation",
-          "expr": "C₁m₁ = C₂m₂  (solute mass stays conserved!)"
+          "expr": "C₁m₁ = C₂m₂ (solute mass stays conserved!)"
         }
       ],
       "deepNotes": [
@@ -2963,7 +2963,7 @@ window.EXPERIMENTS_9 = [
     "formulas": [
       {
         "label": "Particle Size Comparison",
-        "expr": "True Solution ≈ 1 nm  |  Colloid 1–1000 nm  |  Suspension > 0.1 mm"
+        "expr": "True Solution ≈ 1 nm | Colloid 1–1000 nm | Suspension > 0.1 mm"
       }
     ],
     "materials": [
@@ -3135,7 +3135,7 @@ window.EXPERIMENTS_9 = [
       "extraFormulas": [
         {
           "label": "Size Thresholds",
-          "expr": "True < 1 nm  |  Colloid 1–1000 nm  |  Suspension > 1000 nm"
+          "expr": "True < 1 nm | Colloid 1–1000 nm | Suspension > 1000 nm"
         }
       ],
       "deepNotes": [
@@ -3604,7 +3604,7 @@ window.EXPERIMENTS_9 = [
       },
       {
         "label": "Acetone vs Water",
-        "expr": "56 °C (329 K)  vs  100 °C (373 K)  → ΔT = 44 K"
+        "expr": "56 °C (329 K) vs 100 °C (373 K) → ΔT = 44 K"
       }
     ],
     "materials": [
@@ -3776,7 +3776,7 @@ window.EXPERIMENTS_9 = [
       "extraFormulas": [
         {
           "label": "Rule of Thumb",
-          "expr": "ΔT ≥ 25 K → Simple  |  ΔT < 25 K → Fractional Distillation"
+          "expr": "ΔT ≥ 25 K → Simple | ΔT < 25 K → Fractional Distillation"
         }
       ],
       "deepNotes": [
@@ -3815,7 +3815,7 @@ window.EXPERIMENTS_9 = [
     "formulas": [
       {
         "label": "Formation of Compound",
-        "expr": "Fe(s) + S(s)  —(heat)→  FeS(s) [Black Iron Sulphide]"
+        "expr": "Fe(s) + S(s) —(heat)→ FeS(s) [Black Iron Sulphide]"
       },
       {
         "label": "Mixture + Acid",
@@ -4009,7 +4009,7 @@ window.EXPERIMENTS_9 = [
       "extraFormulas": [
         {
           "label": "Fixed Mass Ratio (FeS)",
-          "expr": "Fe : S = 56 : 32 = 7 : 4  (e.g. 5.6 g : 3.2 g)"
+          "expr": "Fe : S = 56 : 32 = 7 : 4 (e.g. 5.6 g : 3.2 g)"
         }
       ],
       "deepNotes": [
@@ -4228,11 +4228,11 @@ window.EXPERIMENTS_9 = [
       "extraFormulas": [
         {
           "label": "Mass Conservation",
-          "expr": "Σ m(reactants) = Σ m(products)   (closed system)"
+          "expr": "Σ m(reactants) = Σ m(products) (closed system)"
         },
         {
           "label": "Einstein's Note (advanced)",
-          "expr": "E = Δm c²  (chemical Δm is ~10⁻¹¹ g, undetectable!)"
+          "expr": "E = Δm c² (chemical Δm is ~10⁻¹¹ g, undetectable!)"
         }
       ],
       "deepNotes": [
@@ -5374,7 +5374,7 @@ window.EXPERIMENTS_9 = [
       "extraFormulas": [
         {
           "label": "Quick Adulterant Table",
-          "expr": "Starch + I₂ → Blue-black  |  Metanil yellow + HCl → Pink/Magenta"
+          "expr": "Starch + I₂ → Blue-black | Metanil yellow + HCl → Pink/Magenta"
         }
       ],
       "deepNotes": [
@@ -5601,7 +5601,7 @@ window.EXPERIMENTS_9 = [
       "extraFormulas": [
         {
           "label": "Wall Composition",
-          "expr": "Parenchyma: Cellulose  |  Collenchyma: Pectin+Cellulose (corners)  |  Sclerenchyma: Lignin"
+          "expr": "Parenchyma: Cellulose | Collenchyma: Pectin+Cellulose (corners) | Sclerenchyma: Lignin"
         }
       ],
       "deepNotes": [
@@ -6223,7 +6223,7 @@ window.EXPERIMENTS_9 = [
       "extraFormulas": [
         {
           "label": "Binomial Naming",
-          "expr": "Genus species  (e.g. Mangifera indica — italics/underlined)"
+          "expr": "Genus species (e.g. Mangifera indica — italics/underlined)"
         }
       ],
       "deepNotes": [
@@ -6439,7 +6439,7 @@ window.EXPERIMENTS_9 = [
       "extraFormulas": [
         {
           "label": "Heart Chambers",
-          "expr": "Fish: 2  |  Amphibian/Reptile: 3 (Croc: 4)  |  Bird/Mammal: 4"
+          "expr": "Fish: 2 | Amphibian/Reptile: 3 (Croc: 4) | Bird/Mammal: 4"
         }
       ],
       "deepNotes": [
@@ -6632,7 +6632,7 @@ window.EXPERIMENTS_9 = [
       "extraFormulas": [
         {
           "label": "5-Second Diagnostic",
-          "expr": "Monocot: 1 cot, fibrous, parallel, 3s  |  Dicot: 2 cot, tap, reticulate, 4s/5s"
+          "expr": "Monocot: 1 cot, fibrous, parallel, 3s | Dicot: 2 cot, tap, reticulate, 4s/5s"
         }
       ],
       "deepNotes": [
@@ -6821,7 +6821,7 @@ window.EXPERIMENTS_9 = [
       "extraFormulas": [
         {
           "label": "Disease Vectors",
-          "expr": "Anopheles → Malaria  |  Aedes → Dengue/Chikungunya/Zika  |  Culex → Filariasis"
+          "expr": "Anopheles → Malaria | Aedes → Dengue/Chikungunya/Zika | Culex → Filariasis"
         }
       ],
       "deepNotes": [
@@ -7037,7 +7037,7 @@ window.EXPERIMENTS_9 = [
       "extraFormulas": [
         {
           "label": "Cycle Locations",
-          "expr": "Human: Liver → RBC (Chills)  |  Mosquito: Midgut → Salivary Glands"
+          "expr": "Human: Liver → RBC (Chills) | Mosquito: Midgut → Salivary Glands"
         }
       ],
       "deepNotes": [
@@ -7546,11 +7546,11 @@ window.EXPERIMENTS_9 = [
       "extraFormulas": [
         {
           "label": "Slope & Angle",
-          "expr": "Speed v = Δs/Δt = tan θ  (θ = angle with time axis)"
+          "expr": "Speed v = Δs/Δt = tan θ (θ = angle with time axis)"
         },
         {
           "label": "Average Speed (equal distances)",
-          "expr": "v_avg = 2v₁v₂ / (v₁ + v₂)  [Harmonic mean!]"
+          "expr": "v_avg = 2v₁v₂ / (v₁ + v₂) [Harmonic mean!]"
         }
       ],
       "deepNotes": [
@@ -7833,11 +7833,11 @@ window.EXPERIMENTS_9 = [
       "extraFormulas": [
         {
           "label": "Kinematic Equations",
-          "expr": "v = u + at  |  s = ut + ½at²  |  v² − u² = 2as"
+          "expr": "v = u + at | s = ut + ½at² | v² − u² = 2as"
         },
         {
           "label": "Area Rule",
-          "expr": "Total Distance = Σ |Area|  |  Displacement = Σ (+/− Area)"
+          "expr": "Total Distance = Σ |Area| | Displacement = Σ (+/− Area)"
         }
       ],
       "deepNotes": [
@@ -7884,11 +7884,11 @@ window.EXPERIMENTS_9 = [
     "formulas": [
       {
         "label": "Third Law",
-        "expr": "F(A on B) = −F(B on A)   →   |FA| = |FB|"
+        "expr": "F(A on B) = −F(B on A) → |FA| = |FB|"
       },
       {
         "label": "Total Weight",
-        "expr": "W = (M + m) × g   (in kg × 9.8 m/s²)"
+        "expr": "W = (M + m) × g (in kg × 9.8 m/s²)"
       }
     ],
     "materials": [
@@ -8140,7 +8140,7 @@ window.EXPERIMENTS_9 = [
     "formulas": [
       {
         "label": "Limiting Friction",
-        "expr": "F(lim) = (m + p) × g   [in Newtons]"
+        "expr": "F(lim) = (m + p) × g [in Newtons]"
       }
     ],
     "materials": [
@@ -8286,7 +8286,7 @@ window.EXPERIMENTS_9 = [
     "sourcesOfError": [],
     "teacherNotes": [
       "Choose block and pan mass judiciously — if the empty pan exceeds limiting friction, observations with block alone are impossible.",
-      "Alternative improvised setup (Fig. 35.2): pull the block horizontally directly with a spring balance and record the peak force just before sliding."
+      "Alternative improvised setup (.2): pull the block horizontally directly with a spring balance and record the peak force just before sliding."
     ],
     "applications": [],
     "questions": [
@@ -8349,7 +8349,7 @@ window.EXPERIMENTS_9 = [
       "extraFormulas": [
         {
           "label": "Limiting Friction Law",
-          "expr": "f_lim = μ_s × N  (N = mg on flat plane)"
+          "expr": "f_lim = μ_s × N (N = mg on flat plane)"
         },
         {
           "label": "Friction Ordering",
@@ -8411,7 +8411,7 @@ window.EXPERIMENTS_9 = [
       },
       {
         "label": "Weight of Displaced Water",
-        "expr": "Ww = V × ρ × g   (ρ = 1000 kg/m³)"
+        "expr": "Ww = V × ρ × g (ρ = 1000 kg/m³)"
       }
     ],
     "materials": [
@@ -9168,7 +9168,7 @@ window.EXPERIMENTS_9 = [
       "extraFormulas": [
         {
           "label": "Newton's Law of Cooling",
-          "expr": "−dT/dt = k (T − T_surroundings)  (exponential decay!)"
+          "expr": "−dT/dt = k (T − T_surroundings) (exponential decay!)"
         }
       ],
       "deepNotes": [
@@ -9221,7 +9221,7 @@ window.EXPERIMENTS_9 = [
       },
       {
         "label": "Time Period",
-        "expr": "T = t / n   (for n = 10 oscillations)"
+        "expr": "T = t / n (for n = 10 oscillations)"
       }
     ],
     "materials": [
@@ -9436,7 +9436,7 @@ window.EXPERIMENTS_9 = [
         },
         {
           "label": "Large-Angle Correction",
-          "expr": "T ≈ T₀ (1 + θ²/16 + ...)   [θ in radians]"
+          "expr": "T ≈ T₀ (1 + θ²/16 + ...) [θ in radians]"
         }
       ],
       "deepNotes": [
@@ -9482,7 +9482,7 @@ window.EXPERIMENTS_9 = [
     "formulas": [
       {
         "label": "Time Period Relation",
-        "expr": "T ∝ √L   ⇒   T² ∝ L   (straight line through origin)"
+        "expr": "T ∝ √L ⇒ T² ∝ L (straight line through origin)"
       },
       {
         "label": "Exact Formula",
@@ -9688,7 +9688,7 @@ window.EXPERIMENTS_9 = [
       "extraFormulas": [
         {
           "label": "Gravity from Slope",
-          "expr": "g = 4π² × (Slope of L vs T²)  =  4π² / (Slope of T² vs L)"
+          "expr": "g = 4π² × (Slope of L vs T²) = 4π² / (Slope of T² vs L)"
         },
         {
           "label": "Seconds Pendulum (T = 2 s)",
@@ -9758,7 +9758,7 @@ window.EXPERIMENTS_9 = [
       },
       {
         "label": "Time Period",
-        "expr": "T = t / n  (independent of bob mass m)"
+        "expr": "T = t / n (independent of bob mass m)"
       }
     ],
     "materials": [
@@ -9915,7 +9915,7 @@ window.EXPERIMENTS_9 = [
       "extraFormulas": [
         {
           "label": "Why Mass Cancels",
-          "expr": "F = −mg sinθ = ma  ⇒  a = −g sinθ  (NO mass term!)"
+          "expr": "F = −mg sinθ = ma ⇒ a = −g sinθ (NO mass term!)"
         }
       ],
       "deepNotes": [
@@ -9967,7 +9967,7 @@ window.EXPERIMENTS_9 = [
     "formulas": [
       {
         "label": "Pulse Speed",
-        "expr": "v = l / T   where   T = t / n"
+        "expr": "v = l / T where T = t / n"
       }
     ],
     "materials": [
@@ -10145,11 +10145,11 @@ window.EXPERIMENTS_9 = [
       "extraFormulas": [
         {
           "label": "Linear Mass Density (μ)",
-          "expr": "μ = m / L   [SI unit: kg/m]   =  ρ × A = ρ × πr²"
+          "expr": "μ = m / L [SI unit: kg/m] = ρ × A = ρ × πr²"
         },
         {
           "label": "Transverse Wave Speed on String",
-          "expr": "v = √(T / μ)  =  √(T / (m/L))"
+          "expr": "v = √(T / μ) = √(T / (m/L))"
         },
         {
           "label": "Fundamental Standing Wave",
@@ -10157,7 +10157,7 @@ window.EXPERIMENTS_9 = [
         },
         {
           "label": "Wave Equation",
-          "expr": "v = f × λ   (frequency f is set by source!)"
+          "expr": "v = f × λ (frequency f is set by source!)"
         }
       ],
       "deepNotes": [
@@ -10221,7 +10221,7 @@ window.EXPERIMENTS_9 = [
     "formulas": [
       {
         "label": "Pulse Speed",
-        "expr": "v = l / T   where   T = t / n"
+        "expr": "v = l / T where T = t / n"
       }
     ],
     "materials": [
@@ -10353,7 +10353,7 @@ window.EXPERIMENTS_9 = [
     "sourcesOfError": [],
     "teacherNotes": [
       "Metallic slinky sustains pulses much longer than plastic slinky.",
-      "Large sagging can be supported using light elastic threads (Fig. 43.5).",
+      "Large sagging can be supported using light elastic threads (.5).",
       "Switch off fans to reduce air disturbance."
     ],
     "applications": [],
@@ -10405,11 +10405,11 @@ window.EXPERIMENTS_9 = [
       "extraFormulas": [
         {
           "label": "Speed in a Spring / Slinky",
-          "expr": "v = L √(k / m)  =  √(kL / μ)   [k = spring constant]"
+          "expr": "v = L √(k / m) = √(kL / μ) [k = spring constant]"
         },
         {
           "label": "Longitudinal Sound Speed",
-          "expr": "Solids: √(Y/ρ)  |  Liquids: √(B/ρ)  |  Gases: √(γP/ρ)"
+          "expr": "Solids: √(Y/ρ) | Liquids: √(B/ρ) | Gases: √(γP/ρ)"
         },
         {
           "label": "Laplace Formula (Air)",
@@ -10462,7 +10462,7 @@ window.EXPERIMENTS_9 = [
     "formulas": [
       {
         "label": "Laws of Reflection",
-        "expr": "∠i = ∠r    (in the same plane)"
+        "expr": "∠i = ∠r (in the same plane)"
       }
     ],
     "materials": [
@@ -10673,7 +10673,7 @@ window.EXPERIMENTS_9 = [
       "extraFormulas": [
         {
           "label": "Echo Distance",
-          "expr": "d = (v × t) / 2  →  (344 × 0.1)/2 = 17.2 m"
+          "expr": "d = (v × t) / 2 → (344 × 0.1)/2 = 17.2 m"
         },
         {
           "label": "SONAR Depth",

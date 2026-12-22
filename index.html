@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>VVM Science Laboratory — Class 9 &amp; Class 10</title>
+<title>VVM Science &amp; Mathematics Laboratory — Class 9 &amp; 10</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -391,13 +391,13 @@
   }
   .step-btn {
     border: 1px solid transparent; background: transparent; color: var(--ink-muted);
-    padding: 7px 12px; border-radius: 999px; font-size: 13px; font-weight: 700;
-    cursor: pointer; display: inline-flex; align-items: center; gap: 6px;
-    transition: all 0.15s;
+    padding: 5px 9px; border-radius: 999px; font-size: 12px; font-weight: 700;
+    cursor: pointer; display: inline-flex; align-items: center; gap: 5px;
+    transition: all 0.15s; white-space: nowrap;
   }
   .step-btn .step-i {
-    width: 22px; height: 22px; border-radius: 50%;
-    display: grid; place-items: center; font-family: var(--font-mono); font-size: 11.5px;
+    width: 20px; height: 20px; border-radius: 50%;
+    display: grid; place-items: center; font-family: var(--font-mono); font-size: 10.5px;
     background: #ebe6dc; color: var(--ink-soft);
   }
   .step-btn:hover:not(:disabled) { background: var(--surface-soft); color: var(--ink); }
@@ -496,7 +496,112 @@
   }
   .btn-secondary:hover { background: var(--surface-soft); border-color: var(--ink); }
 
-  /* ---------- Stage 2: Setup Workbench + Sticky Side Checklist ---------- */
+  /* ---------- Realistic 2D Pointer Drag & Magnetic Snap Workbench ---------- */
+  .bench-2d-wrap {
+    display: grid; grid-template-columns: minmax(0, 1fr) 390px; gap: 22px; align-items: start;
+  }
+  .bench-2d-canvas {
+    position: relative; width: 100%; height: 420px; border-radius: 22px; overflow: hidden;
+    background:
+      linear-gradient(180deg, #e7f0f5 0%, #f1f5f9 68%, #d6cab8 68%, #b8a68e 100%);
+    border: 2.5px solid #94a3b8;
+    box-shadow: inset 0 4px 20px rgba(15,23,42,0.08), var(--shadow);
+    touch-action: none; user-select: none;
+  }
+  .bench-wall-grid {
+    position: absolute; inset: 0 0 32% 0; opacity: 0.35;
+    background-image: linear-gradient(to right, #cbd5e1 1px, transparent 1px),
+                      linear-gradient(to bottom, #cbd5e1 1px, transparent 1px);
+    background-size: 32px 32px; pointer-events: none;
+  }
+  .bench-table-line {
+    position: absolute; left: 0; right: 0; top: 68%; height: 6px;
+    background: linear-gradient(180deg, #8c775c, #6b5942); box-shadow: 0 3px 8px rgba(0,0,0,0.18);
+  }
+  .snap-slot {
+    position: absolute; border-radius: 16px;
+    border: 2.5px dashed rgba(15, 118, 110, 0.45);
+    background: rgba(255,255,255,0.42);
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    text-align: center; padding: 6px; transition: all 0.2s ease; pointer-events: none;
+    transform: translate(-50%, -50%);
+  }
+  .snap-slot small {
+    font-family: var(--font-mono); font-size: 10.5px; font-weight: 700; color: #334155;
+    background: rgba(255,255,255,0.86); padding: 2px 6px; border-radius: 6px; max-width: 112px;
+    white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  }
+  .snap-slot.near {
+    border-color: #16a34a; background: rgba(74, 222, 128, 0.32);
+    transform: translate(-50%, -50%) scale(1.08);
+    box-shadow: 0 0 0 6px rgba(34, 197, 94, 0.22);
+  }
+  .snap-slot.filled {
+    border: 2.5px solid #16a34a; background: rgba(220, 252, 231, 0.65);
+  }
+  .placed-svg-obj {
+    position: absolute; transform: translate(-50%, -50%);
+    pointer-events: none; filter: drop-shadow(0 8px 10px rgba(15,23,42,0.18));
+    animation: popIn 0.28s cubic-bezier(.22,1,.36,1);
+  }
+  .drag-ghost {
+    position: fixed; z-index: 999; pointer-events: none;
+    transform: translate(-50%, -50%) scale(1.08);
+    filter: drop-shadow(0 14px 20px rgba(15,23,42,0.32));
+  }
+  .tool-dock {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 11px; margin-top: 14px;
+  }
+  .tool-card {
+    background: #fff; border: 2px solid var(--border); border-radius: 16px; padding: 10px 10px 11px;
+    display: flex; flex-direction: column; align-items: center; text-align: center; gap: 6px;
+    cursor: grab; touch-action: none; transition: all 0.16s ease; box-shadow: var(--shadow-sm);
+  }
+  .tool-card:hover:not(.placed) { border-color: var(--accent); transform: translateY(-3px); box-shadow: var(--shadow); }
+  .tool-card.placed { opacity: 0.45; border-color: var(--green); background: var(--green-soft); cursor: default; }
+  .tool-card svg { width: 64px; height: 64px; }
+  .tool-card strong { font-size: 12.5px; line-height: 1.25; }
+  .ref-blueprint {
+    background: #0f172a; color: #e2e8f0; border-radius: 16px; padding: 12px; margin-bottom: 14px;
+    border: 1px solid #334155;
+  }
+  .ref-blueprint small { display: block; font-family: var(--font-mono); font-size: 10.5px; color: #7dd3fc; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 6px; }
+
+  /* ---------- Star Bookmark & Reset Button ---------- */
+  .star-btn {
+    border: 1px solid var(--border); background: #fff; color: #94a3b8;
+    width: 34px; height: 34px; border-radius: 10px; font-size: 18px; line-height: 1;
+    cursor: pointer; display: grid; place-items: center; transition: all 0.16s;
+  }
+  .star-btn:hover { border-color: #f59e0b; color: #f59e0b; transform: scale(1.08); }
+  .star-btn.starred { background: #fef3c7; border-color: #f59e0b; color: #d97706; }
+  .btn-reset {
+    border: 1px solid #fecdd3; background: #fff1f2; color: #be123c;
+    padding: 8px 14px; border-radius: 999px; font-size: 13px; font-weight: 700; cursor: pointer;
+    transition: all 0.15s; white-space: nowrap;
+  }
+  .btn-reset:hover { background: #be123c; color: #fff; }
+
+  /* ---------- Smart Error Diagnosis ---------- */
+  .diag-box {
+    margin-top: 18px; padding: 18px 22px; border-radius: 16px; border: 1.5px solid var(--border);
+    background: #fff;
+  }
+  .diag-row {
+    padding: 12px 14px; border-radius: 12px; margin-bottom: 9px; font-size: 15px; line-height: 1.5;
+    display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap;
+  }
+  .diag-row.good { background: #dcfce7; border: 1px solid #86efac; color: #14532d; }
+  .diag-row.warn { background: #fef3c7; border: 1px solid #fcd34d; color: #78350f; }
+  .diag-row.bad { background: #ffe4e6; border: 1px solid #fda4af; color: #881337; }
+  .cs-grid-3 {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(295px, 1fr));
+    gap: 24px; width: 100%; max-width: 1180px;
+  }
+  .cs-split-btns { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: auto; }
+  @media (max-width: 1080px) { .bench-2d-wrap { grid-template-columns: 1fr; } }
+
+  /* ---------- Realistic 2D Pointer Drag End ---------- */
   .setup-layout {
     display: grid; grid-template-columns: minmax(0, 1fr) 390px; gap: 24px; align-items: start;
   }
@@ -824,36 +929,51 @@
   <!-- CLASS 9 / CLASS 10 SELECTOR -->
   <section class="class-select" id="classSelectView">
     <div class="cs-head">
-      <div class="eyebrow">100 Interactive NCERT Experiments</div>
+      <div class="eyebrow">166 Interactive NCERT Labs &amp; Activities</div>
       <h1>Choose Your Laboratory</h1>
-      <p>Pick your class to jump straight into a distraction-free, computer-first practical bench with complete deep exam guides.</p>
+      <p>Pick Science or Mathematics for Class 9 or Class 10 — realistic draggable 2D apparatus, live experiments, deep exam guides &amp; every book question.</p>
     </div>
-    <div class="cs-grid">
-      <article class="cs-card" style="--cs-accent:#0f766e;--cs-soft:#e6f5f3;--cs-grad:linear-gradient(135deg,#0f766e,#1d4ed8);" onclick="selectClass(9)">
-        <span class="cs-badge">CLASS IX · 44 EXPERIMENTS</span>
-        <h2>Class 9<br />Science Lab</h2>
-        <p>Complete NCERT Class 9 Lab Manual with microscopes, chemistry separation, osmosis, graphs, pendulums, wave pulses (with linear mass density guide!) &amp; sound reflection.</p>
+    <div class="cs-grid-3">
+      <article class="cs-card" style="--cs-accent:#0f766e;--cs-soft:#e6f5f3;--cs-grad:linear-gradient(135deg,#0f766e,#1d4ed8);" onclick="selectTrack('sci9')">
+        <span class="cs-badge">CLASS IX · SCIENCE · 44</span>
+        <h2>Class 9<br />Science</h2>
+        <p>Microscopes, chemistry separation, osmosis, graphs, pendulums, wave pulses (with linear mass density guide!) &amp; sound reflection.</p>
         <div class="cs-units">
-          <span class="chip">Unit I · Materials (17)</span>
-          <span class="chip">Unit II · Biology (14)</span>
-          <span class="chip">Unit III · Physics (13)</span>
+          <span class="chip">Materials (17)</span>
+          <span class="chip">Biology (14)</span>
+          <span class="chip">Physics (13)</span>
         </div>
         <div id="csProg9" style="font-family:var(--font-mono);font-size:13px;color:var(--ink-muted);">0 / 44 completed</div>
-        <button class="cs-cta">Open Class 9 Lab →</button>
+        <button class="cs-cta">Open Class 9 Science →</button>
       </article>
 
-      <article class="cs-card" style="--cs-accent:#7c3aed;--cs-soft:#f3eefe;--cs-grad:linear-gradient(135deg,#7c3aed,#1d4ed8);" onclick="selectClass(10)">
-        <span class="cs-badge">CLASS X · 56 EXPERIMENTS</span>
-        <h2>Class 10<br />Science Lab</h2>
-        <p>Complete NCERT Class 10 Lab Manual covering chemical reactions, pH, soaps, stomata, photosynthesis, respiration, optics ray diagrams, Ohm's law, circuits &amp; electromagnetism.</p>
+      <article class="cs-card" style="--cs-accent:#7c3aed;--cs-soft:#f3eefe;--cs-grad:linear-gradient(135deg,#7c3aed,#1d4ed8);" onclick="selectTrack('sci10')">
+        <span class="cs-badge">CLASS X · SCIENCE · 56</span>
+        <h2>Class 10<br />Science</h2>
+        <p>Reactions, pH, soaps, stomata, photosynthesis, respiration, optics ray diagrams, Ohm's law, circuits &amp; electromagnetism.</p>
         <div class="cs-units">
-          <span class="chip">Unit I · Chemistry (22)</span>
-          <span class="chip">Unit II · Biology (11)</span>
-          <span class="chip">Unit III · Optics (14)</span>
-          <span class="chip">Unit IV · Electricity &amp; Mag (9)</span>
+          <span class="chip">Chemistry (22)</span>
+          <span class="chip">Biology (11)</span>
+          <span class="chip">Optics (14)</span>
+          <span class="chip">Elec &amp; Mag (9)</span>
         </div>
         <div id="csProg10" style="font-family:var(--font-mono);font-size:13px;color:var(--ink-muted);">0 / 56 completed</div>
-        <button class="cs-cta">Open Class 10 Lab →</button>
+        <button class="cs-cta">Open Class 10 Science →</button>
+      </article>
+
+      <article class="cs-card" style="--cs-accent:#b45309;--cs-soft:#fef3c7;--cs-grad:linear-gradient(135deg,#d97706,#15803d);cursor:default;">
+        <span class="cs-badge">CLASS IX &amp; X · MATHS · 66</span>
+        <h2>Mathematics<br />Activity Lab</h2>
+        <p>All NCERT Maths lab manuals — square-root spiral, identities, circle theorems, cones/spheres/frustums, Euclid, quadratics, BPT, tangents, ogives &amp; probability.</p>
+        <div class="cs-units">
+          <span class="chip">Class 9 (34 Acts)</span>
+          <span class="chip">Class 10 (32 Acts)</span>
+        </div>
+        <div id="csProgM" style="font-family:var(--font-mono);font-size:13px;color:var(--ink-muted);">0 / 66 completed</div>
+        <div class="cs-split-btns">
+          <button class="cs-cta" style="font-size:15px;padding:13px 10px;" onclick="selectTrack('math9')">9th Maths →</button>
+          <button class="cs-cta" style="font-size:15px;padding:13px 10px;background:linear-gradient(135deg,#15803d,#0f766e);" onclick="selectTrack('math10')">10th Maths →</button>
+        </div>
       </article>
     </div>
   </section>
@@ -898,6 +1018,7 @@
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
         <input id="searchInput" type="search" placeholder="Search experiment, topic, apparatus..." />
       </div>
+      <button class="btn-reset" onclick="resetCurrentProgress()" title="Reset all completed experiments for this class">↻ Reset Progress</button>
     </div>
 
     <div class="exp-grid" id="expGrid"></div>
@@ -921,6 +1042,7 @@
 
   <script src="data.js"></script>
   <script src="data10.js"></script>
+  <script src="datamath.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
