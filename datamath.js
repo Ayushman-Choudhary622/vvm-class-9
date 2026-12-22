@@ -156,8 +156,8 @@ window.MATH_9 = [
       ],
       "viva": [
         {
-          "q": "In the spiral of Theodorus, what is the hypotenuse at the 8th right triangle?",
-          "a": "√9 = 3 units (exact integer!)."
+          "q": "What is the hypotenuse of the 8th right triangle in the Theodorus spiral?",
+          "a": "H₈ = √(8 + 1) = √9 = 3 units (an exact integer!)."
         }
       ]
     },
@@ -165,20 +165,20 @@ window.MATH_9 = [
       {
         "type": "short",
         "source": "end",
-        "q": "State the objective and mathematical principle verified in Activity 1.",
-        "a": "Square Root Spiral (Theodorus Spiral)"
+        "q": "State the objective and mathematical principle verified in Activity 1 (Square Root Spiral (√2, √3, √4...)).",
+        "a": "To construct a square root spiral (Theodorus spiral) representing √2, √3, √4, ... using repeated right triangles with perpendicular side = 1 unit."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Explain the real-life or chapter application of 'Square Root Spiral (Theodorus Spiral)'.",
-        "a": "Through this activity, existence of irrational numbers can be illustrated."
+        "q": "Explain a real-life or chapter application of 'Square Root Spiral (√2, √3, √4...)'.",
+        "a": "Generates irrational lengths geometrically without approximation; used to illustrate Pythagoras theorem sequentially."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "In the spiral of Theodorus, what is the hypotenuse at the 8th right triangle?",
-        "a": "√9 = 3 units (exact integer!)."
+        "q": "What is the hypotenuse of the 8th right triangle in the Theodorus spiral?",
+        "a": "H₈ = √(8 + 1) = √9 = 3 units (an exact integer!)."
       }
     ]
   },
@@ -337,8 +337,8 @@ window.MATH_9 = [
       ],
       "viva": [
         {
-          "q": "How do you construct √29 in a single right triangle?",
-          "a": "Base = 5, perpendicular = 2 → √(5² + 2²) = √29."
+          "q": "How do you represent √29 on the number line in one right triangle?",
+          "a": "Split 29 = 5² + 2². Take base = 5 units, perpendicular = 2 units; the hypotenuse √29 is dropped to the number line with compass centered at O(0)."
         }
       ]
     },
@@ -346,20 +346,20 @@ window.MATH_9 = [
       {
         "type": "short",
         "source": "end",
-        "q": "State the objective and mathematical principle verified in Activity 2.",
-        "a": "Represent √n on Number Line"
+        "q": "State the objective and mathematical principle verified in Activity 2 (Represent √n on Number Line).",
+        "a": "To locate irrational square roots √n (like √2, √5, √10, √13) on the real number line by splitting n = a² + b² and transferring the hypotenuse via compass arc."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Explain the real-life or chapter application of 'Represent √n on Number Line'.",
-        "a": "The activity may help in representing some\nirrational numbers such as 2 , \n3 , \n4 ,\n5 , \n6 , \n7 , .... on the number line."
+        "q": "Explain a real-life or chapter application of 'Represent √n on Number Line'.",
+        "a": "Establishes that every irrational number corresponds to a unique point on the real number line."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "How do you construct √29 in a single right triangle?",
-        "a": "Base = 5, perpendicular = 2 → √(5² + 2²) = √29."
+        "q": "How do you represent √29 on the number line in one right triangle?",
+        "a": "Split 29 = 5² + 2². Take base = 5 units, perpendicular = 2 units; the hypotenuse √29 is dropped to the number line with compass centered at O(0)."
       }
     ]
   },
@@ -489,8 +489,8 @@ window.MATH_9 = [
       ],
       "viva": [
         {
-          "q": "Use the identity to compute 103² mentally.",
-          "a": "(100 + 3)² = 10000 + 600 + 9 = 10609."
+          "q": "Compute 103² using (a + b)².",
+          "a": "(100 + 3)² = 100² + 2(100)(3) + 3² = 10000 + 600 + 9 = 10609."
         }
       ]
     },
@@ -498,20 +498,20 @@ window.MATH_9 = [
       {
         "type": "short",
         "source": "end",
-        "q": "State the objective and mathematical principle verified in Activity 3.",
-        "a": "Algebraic Identity (a+b)²"
+        "q": "State the objective and mathematical principle verified in Activity 3 (Identity: (a + b)²).",
+        "a": "To verify geometrically that (a + b)² = a² + 2ab + b² by dividing a square of side (a+b) into squares a², b² and two rectangles ab."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Explain the real-life or chapter application of 'Algebraic Identity (a+b)²'.",
-        "a": "The identity may be used for\n1. calculating the square of a number expressed as the sum of two convenient\nnumbers.\n2. simplifications/factorisation of some algebraic expressions.\n\n20\nLaboratory Manual"
+        "q": "Explain a real-life or chapter application of 'Identity: (a + b)²'.",
+        "a": "Used for fast mental squaring (e.g., 103² = 10000 + 600 + 9 = 10609), factoring quadratics, and algebraic simplifications."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Use the identity to compute 103² mentally.",
-        "a": "(100 + 3)² = 10000 + 600 + 9 = 10609."
+        "q": "Compute 103² using (a + b)².",
+        "a": "(100 + 3)² = 100² + 2(100)(3) + 3² = 10000 + 600 + 9 = 10609."
       }
     ]
   },
@@ -646,8 +646,8 @@ window.MATH_9 = [
       ],
       "viva": [
         {
-          "q": "What principle or theorem is verified in Activity 4?",
-          "a": "Maths Activity 4"
+          "q": "Evaluate 98² using (a − b)².",
+          "a": "(100 − 2)² = 10000 − 400 + 4 = 9604."
         }
       ]
     },
@@ -655,20 +655,20 @@ window.MATH_9 = [
       {
         "type": "short",
         "source": "end",
-        "q": "State the objective and mathematical principle verified in Activity 4.",
-        "a": "Maths Activity 4"
+        "q": "State the objective and mathematical principle verified in Activity 4 (Identity: (a − b)²).",
+        "a": "To verify geometrically that (a − b)² = a² − 2ab + b² by removing two rectangles of area ab and adding back the overlapping square b²."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Explain the real-life or chapter application of 'Maths Activity 4'.",
-        "a": "The identity may be used for\n1. calculating the square of a number expressed as a difference of two\nconvenient numbers.\n2. simplifying/factorisation of some algebraic expressions.\n22\nLaboratory Manual"
+        "q": "Explain a real-life or chapter application of 'Identity: (a − b)²'.",
+        "a": "Simplifies squaring numbers near a round base (e.g., 98² = (100−2)² = 9604) and completing the square."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "What principle or theorem is verified in Activity 4?",
-        "a": "Maths Activity 4"
+        "q": "Evaluate 98² using (a − b)².",
+        "a": "(100 − 2)² = 10000 − 400 + 4 = 9604."
       }
     ]
   },
@@ -822,8 +822,8 @@ window.MATH_9 = [
       ],
       "viva": [
         {
-          "q": "What principle or theorem is verified in Activity 5?",
-          "a": "Maths Activity 5"
+          "q": "Evaluate 105 × 95 using a² − b².",
+          "a": "(100 + 5)(100 − 5) = 100² − 5² = 10000 − 25 = 9975."
         }
       ]
     },
@@ -831,20 +831,20 @@ window.MATH_9 = [
       {
         "type": "short",
         "source": "end",
-        "q": "State the objective and mathematical principle verified in Activity 5.",
-        "a": "Maths Activity 5"
+        "q": "State the objective and mathematical principle verified in Activity 5 (Identity: a² − b²).",
+        "a": "To verify geometrically that a² − b² = (a + b)(a − b) by cutting out square b² from square a² and rearranging into a rectangle of sides (a+b) and (a−b)."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Explain the real-life or chapter application of 'Maths Activity 5'.",
-        "a": "The identity may be used for\n1. difference of two squares\n2. some products involving two numbers\n3. simplification and factorisation of algebraic expressions."
+        "q": "Explain a real-life or chapter application of 'Identity: a² − b²'.",
+        "a": "Fast mental multiplication of symmetric pairs (e.g., 53 × 47 = 50² − 3² = 2491) and algebraic factorisation."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "What principle or theorem is verified in Activity 5?",
-        "a": "Maths Activity 5"
+        "q": "Evaluate 105 × 95 using a² − b².",
+        "a": "(100 + 5)(100 − 5) = 100² − 5² = 10000 − 25 = 9975."
       }
     ]
   },
@@ -970,8 +970,8 @@ window.MATH_9 = [
       ],
       "viva": [
         {
-          "q": "What principle or theorem is verified in Activity 6?",
-          "a": "Maths Activity 6"
+          "q": "Expand (2x + y + 3)².",
+          "a": "4x² + y² + 9 + 4xy + 6y + 12x."
         }
       ]
     },
@@ -979,20 +979,20 @@ window.MATH_9 = [
       {
         "type": "short",
         "source": "end",
-        "q": "State the objective and mathematical principle verified in Activity 6.",
-        "a": "Maths Activity 6"
+        "q": "State the objective and mathematical principle verified in Activity 6 (Identity: (a + b + c)²).",
+        "a": "To verify geometrically that (a + b + c)² = a² + b² + c² + 2ab + 2bc + 2ca using a 3×3 partitioned square of side (a+b+c)."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Explain the real-life or chapter application of 'Maths Activity 6'.",
-        "a": "The identity may be used for\n1. simiplification/factorisation of algebraic expressions\n2. calculating the square of a number expressed as a sum of three convenient\nnumbers."
+        "q": "Explain a real-life or chapter application of 'Identity: (a + b + c)²'.",
+        "a": "Used in trinomial expansions, quadratic forms, and vector magnitude computations."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "What principle or theorem is verified in Activity 6?",
-        "a": "Maths Activity 6"
+        "q": "Expand (2x + y + 3)².",
+        "a": "4x² + y² + 9 + 4xy + 6y + 12x."
       }
     ]
   },
@@ -1145,8 +1145,8 @@ window.MATH_9 = [
       ],
       "viva": [
         {
-          "q": "What principle or theorem is verified in Activity 7?",
-          "a": "Maths Activity 7"
+          "q": "Evaluate 11³ using (a + b)³.",
+          "a": "(10 + 1)³ = 1000 + 1 + 3(100)(1) + 3(10)(1) = 1331."
         }
       ]
     },
@@ -1154,20 +1154,20 @@ window.MATH_9 = [
       {
         "type": "short",
         "source": "end",
-        "q": "State the objective and mathematical principle verified in Activity 7.",
-        "a": "Maths Activity 7"
+        "q": "State the objective and mathematical principle verified in Activity 7 (Identity: (a + b)³).",
+        "a": "To verify that (a + b)³ = a³ + b³ + 3a²b + 3ab² using 3D unit blocks: one cube a³, one cube b³, three slabs a²b, and three bars ab²."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Explain the real-life or chapter application of 'Maths Activity 7'.",
-        "a": "The identity may be used for\n1. calculating cube of a number expressed as the sum of two convenient\nnumbers\n2. simplification and factorisation of algebraic expressions.\n\n30\nLaboratory Manual"
+        "q": "Explain a real-life or chapter application of 'Identity: (a + b)³'.",
+        "a": "Used in cubic expansions, mental cubes (11³ = 1331), and volume scaling calculations."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "What principle or theorem is verified in Activity 7?",
-        "a": "Maths Activity 7"
+        "q": "Evaluate 11³ using (a + b)³.",
+        "a": "(10 + 1)³ = 1000 + 1 + 3(100)(1) + 3(10)(1) = 1331."
       }
     ]
   },
@@ -1311,8 +1311,8 @@ window.MATH_9 = [
       ],
       "viva": [
         {
-          "q": "What principle or theorem is verified in Activity 8?",
-          "a": "Maths Activity 8"
+          "q": "Evaluate 9³ using (10 − 1)³.",
+          "a": "1000 − 1 − 3(100)(1) + 3(10)(1) = 1000 − 1 − 300 + 30 = 729."
         }
       ]
     },
@@ -1320,20 +1320,20 @@ window.MATH_9 = [
       {
         "type": "short",
         "source": "end",
-        "q": "State the objective and mathematical principle verified in Activity 8.",
-        "a": "Maths Activity 8"
+        "q": "State the objective and mathematical principle verified in Activity 8 (Identity: (a − b)³).",
+        "a": "To verify that (a − b)³ = a³ − b³ − 3a²b + 3ab² using 3D subtraction of cube b³ and cuboids from cube a³."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Explain the real-life or chapter application of 'Maths Activity 8'.",
-        "a": "The identity may be used for\n1. calculating cube of a number\nexpressed as a difference of two\nconvenient numbers\n2. simplification and factorisation of\nalgebraic expressions."
+        "q": "Explain a real-life or chapter application of 'Identity: (a − b)³'.",
+        "a": "Used to calculate cubes like 99³ = (100−1)³ = 970299 and simplify cubic polynomials."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "What principle or theorem is verified in Activity 8?",
-        "a": "Maths Activity 8"
+        "q": "Evaluate 9³ using (10 − 1)³.",
+        "a": "1000 − 1 − 3(100)(1) + 3(10)(1) = 1000 − 1 − 300 + 30 = 729."
       }
     ]
   },
@@ -1493,8 +1493,8 @@ window.MATH_9 = [
       ],
       "viva": [
         {
-          "q": "What principle or theorem is verified in Activity 9?",
-          "a": "Maths Activity 9"
+          "q": "Factorise 8x³ + 27.",
+          "a": "(2x)³ + 3³ = (2x + 3)(4x² − 6x + 9)."
         }
       ]
     },
@@ -1502,20 +1502,20 @@ window.MATH_9 = [
       {
         "type": "short",
         "source": "end",
-        "q": "State the objective and mathematical principle verified in Activity 9.",
-        "a": "Maths Activity 9"
+        "q": "State the objective and mathematical principle verified in Activity 9 (Identity: a³ + b³).",
+        "a": "To verify the factorisation identity a³ + b³ = (a + b)(a² − ab + b²) by rearranging two cubes into cuboids."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Explain the real-life or chapter application of 'Maths Activity 9'.",
-        "a": "The identity may be used in simplification and factorisation of algebraic\nexpressions."
+        "q": "Explain a real-life or chapter application of 'Identity: a³ + b³'.",
+        "a": "Used in factoring cubic polynomials and simplifying rational algebraic expressions."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "What principle or theorem is verified in Activity 9?",
-        "a": "Maths Activity 9"
+        "q": "Factorise 8x³ + 27.",
+        "a": "(2x)³ + 3³ = (2x + 3)(4x² − 6x + 9)."
       }
     ]
   },
@@ -1675,8 +1675,8 @@ window.MATH_9 = [
       ],
       "viva": [
         {
-          "q": "What principle or theorem is verified in Activity 10?",
-          "a": "Maths Activity 10"
+          "q": "Factorise x³ − 64.",
+          "a": "x³ − 4³ = (x − 4)(x² + 4x + 16)."
         }
       ]
     },
@@ -1684,20 +1684,20 @@ window.MATH_9 = [
       {
         "type": "short",
         "source": "end",
-        "q": "State the objective and mathematical principle verified in Activity 10.",
-        "a": "Maths Activity 10"
+        "q": "State the objective and mathematical principle verified in Activity 10 (Identity: a³ − b³).",
+        "a": "To verify the factorisation identity a³ − b³ = (a − b)(a² + ab + b²) by slicing cube b³ out of cube a³ into three cuboids of common thickness (a − b)."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Explain the real-life or chapter application of 'Maths Activity 10'.",
-        "a": "The identity may be used in simplification/factorisation of algebraic expressions."
+        "q": "Explain a real-life or chapter application of 'Identity: a³ − b³'.",
+        "a": "Used in factoring differences of cubes and simplifying algebraic fractions."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "What principle or theorem is verified in Activity 10?",
-        "a": "Maths Activity 10"
+        "q": "Factorise x³ − 64.",
+        "a": "x³ − 4³ = (x − 4)(x² + 4x + 16)."
       }
     ]
   },
@@ -1831,8 +1831,8 @@ window.MATH_9 = [
       ],
       "viva": [
         {
-          "q": "What principle or theorem is verified in Activity 11?",
-          "a": "Maths Activity 11"
+          "q": "Which quadrant contains the point (−4, 3)? What is its distance from the y-axis?",
+          "a": "Quadrant II (x < 0, y > 0); distance from the y-axis is |x| = 4 units."
         }
       ]
     },
@@ -1840,20 +1840,20 @@ window.MATH_9 = [
       {
         "type": "short",
         "source": "end",
-        "q": "State the objective and mathematical principle verified in Activity 11.",
-        "a": "Maths Activity 11"
+        "q": "State the objective and mathematical principle verified in Activity 11 (Abscissa & Ordinate (Coordinates)).",
+        "a": "To identify the abscissa (x-coordinate, distance from y-axis) and ordinate (y-coordinate, distance from x-axis) of points on the Cartesian plane."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Explain the real-life or chapter application of 'Maths Activity 11'.",
-        "a": "This activity is helpful in locating the position\nof a particular city/place or country on map.\nPRECAUTION\nThe students should be careful\nwhile reading the coordinates,\notherwise the location of the\nobject will differ.\n40\nLaboratory Manual"
+        "q": "Explain a real-life or chapter application of 'Abscissa & Ordinate (Coordinates)'.",
+        "a": "Forms the foundation of GPS navigation, computer graphics, CAD design, and graphing equations."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "What principle or theorem is verified in Activity 11?",
-        "a": "Maths Activity 11"
+        "q": "Which quadrant contains the point (−4, 3)? What is its distance from the y-axis?",
+        "a": "Quadrant II (x < 0, y > 0); distance from the y-axis is |x| = 4 units."
       }
     ]
   },
@@ -2009,8 +2009,8 @@ window.MATH_9 = [
       ],
       "viva": [
         {
-          "q": "What principle or theorem is verified in Activity 12?",
-          "a": "Maths Activity 12"
+          "q": "What are the coordinates of the origin, and where does (0, −5) lie?",
+          "a": "Origin is (0, 0); (0, −5) lies on the negative y-axis (not in any quadrant)."
         }
       ]
     },
@@ -2018,20 +2018,20 @@ window.MATH_9 = [
       {
         "type": "short",
         "source": "end",
-        "q": "State the objective and mathematical principle verified in Activity 12.",
-        "a": "Maths Activity 12"
+        "q": "State the objective and mathematical principle verified in Activity 12 (Hidden Picture by Plotting Points).",
+        "a": "To plot ordered pairs (x, y) accurately across all four quadrants and join them sequentially to reveal a hidden geometric picture."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Explain the real-life or chapter application of 'Maths Activity 12'.",
-        "a": "This activity is useful in understanding the plotting of points in a cartesian plane\nwhich in turn may be useful in preparing the road maps, seating plan in the\nclassroom, etc.\n42\nLaboratory Manual"
+        "q": "Explain a real-life or chapter application of 'Hidden Picture by Plotting Points'.",
+        "a": "Builds fluency in reading maps, radar screens, pixel coordinates, and plotting experimental curves."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "What principle or theorem is verified in Activity 12?",
-        "a": "Maths Activity 12"
+        "q": "What are the coordinates of the origin, and where does (0, −5) lie?",
+        "a": "Origin is (0, 0); (0, −5) lies on the negative y-axis (not in any quadrant)."
       }
     ]
   },
@@ -2182,8 +2182,8 @@ window.MATH_9 = [
       ],
       "viva": [
         {
-          "q": "What principle or theorem is verified in Activity 13?",
-          "a": "Maths Activity 13"
+          "q": "If two lines intersect and one angle is 65°, find the other three angles.",
+          "a": "Vertically opposite angle = 65°; the adjacent linear-pair angles are 180° − 65° = 115° each."
         }
       ]
     },
@@ -2191,20 +2191,20 @@ window.MATH_9 = [
       {
         "type": "short",
         "source": "end",
-        "q": "State the objective and mathematical principle verified in Activity 13.",
-        "a": "Maths Activity 13"
+        "q": "State the objective and mathematical principle verified in Activity 13 (Vertically Opposite Angles).",
+        "a": "To verify that when two lines intersect, the vertically opposite angles formed are always equal (∠1 = ∠3 and ∠2 = ∠4)."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Explain the real-life or chapter application of 'Maths Activity 13'.",
-        "a": "These properties are used in solving many geometrical problems.\n\n44\nLaboratory Manual"
+        "q": "Explain a real-life or chapter application of 'Vertically Opposite Angles'.",
+        "a": "Used in structural trusses, scissor mechanisms, optical reflections, and geometry angle-chasing proofs."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "What principle or theorem is verified in Activity 13?",
-        "a": "Maths Activity 13"
+        "q": "If two lines intersect and one angle is 65°, find the other three angles.",
+        "a": "Vertically opposite angle = 65°; the adjacent linear-pair angles are 180° − 65° = 115° each."
       }
     ]
   },
@@ -2361,8 +2361,8 @@ window.MATH_9 = [
       ],
       "viva": [
         {
-          "q": "What principle or theorem is verified in Activity 14?",
-          "a": "Maths Activity 14"
+          "q": "If a transversal makes an interior angle of 72° with one parallel line, find its co-interior angle.",
+          "a": "Co-interior angles are supplementary: 180° − 72° = 108°."
         }
       ]
     },
@@ -2370,20 +2370,20 @@ window.MATH_9 = [
       {
         "type": "short",
         "source": "end",
-        "q": "State the objective and mathematical principle verified in Activity 14.",
-        "a": "Maths Activity 14"
+        "q": "State the objective and mathematical principle verified in Activity 14 (Parallel Lines & Transversal Angles).",
+        "a": "To verify that when a transversal intersects two parallel lines, corresponding angles are equal, alternate interior angles are equal, and co-interior angles sum to 180°."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Explain the real-life or chapter application of 'Maths Activity 14'.",
-        "a": "These criteria are useful in solving a number of problems in geometry.\nThese criteria are also useful in solving some practical problems such as finding\nwidth of a river without crossing it.\n\n48\nLaboratory Manual"
+        "q": "Explain a real-life or chapter application of 'Parallel Lines & Transversal Angles'.",
+        "a": "Essential in railway tracks, architecture, bridge engineering, and parallel-ray proofs in optics."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "What principle or theorem is verified in Activity 14?",
-        "a": "Maths Activity 14"
+        "q": "If a transversal makes an interior angle of 72° with one parallel line, find its co-interior angle.",
+        "a": "Co-interior angles are supplementary: 180° − 72° = 108°."
       }
     ]
   },
@@ -2541,7 +2541,7 @@ window.MATH_9 = [
       "viva": [
         {
           "q": "Find the sum of interior angles of a hexagon (n = 6).",
-          "a": "(6 − 2) × 180° = 720°."
+          "a": "(n − 2) × 180° = (6 − 2) × 180° = 720°."
         }
       ]
     },
@@ -2549,20 +2549,20 @@ window.MATH_9 = [
       {
         "type": "short",
         "source": "end",
-        "q": "State the objective and mathematical principle verified in Activity 15.",
-        "a": "Angle Sum Property of Triangle"
+        "q": "State the objective and mathematical principle verified in Activity 15 (Angle Sum of a Triangle (180°)).",
+        "a": "To verify that the sum of the three interior angles of any triangle is always 180° (by aligning torn corners onto a straight line)."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Explain the real-life or chapter application of 'Angle Sum Property of Triangle'.",
-        "a": "This result may be used in a number of geometrical problems such as to find the\nsum of the angles of a quadrilateral, pentagon, etc.\n50\nLaboratory Manual"
+        "q": "Explain a real-life or chapter application of 'Angle Sum of a Triangle (180°)'.",
+        "a": "Used in surveying, navigation triangulation, structural engineering, and finding missing angles in polygons."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Find the sum of interior angles of a hexagon (n = 6).",
-        "a": "(6 − 2) × 180° = 720°."
+        "a": "(n − 2) × 180° = (6 − 2) × 180° = 720°."
       }
     ]
   },
@@ -2721,8 +2721,8 @@ window.MATH_9 = [
       ],
       "viva": [
         {
-          "q": "What principle or theorem is verified in Activity 16?",
-          "a": "Maths Activity 16"
+          "q": "If two interior opposite angles of a triangle are 48° and 67°, find the exterior angle.",
+          "a": "Exterior angle = 48° + 67° = 115°."
         }
       ]
     },
@@ -2730,20 +2730,20 @@ window.MATH_9 = [
       {
         "type": "short",
         "source": "end",
-        "q": "State the objective and mathematical principle verified in Activity 16.",
-        "a": "Maths Activity 16"
+        "q": "State the objective and mathematical principle verified in Activity 16 (Exterior Angle Property of Triangle).",
+        "a": "To verify that an exterior angle of a triangle equals the sum of its two interior opposite angles (∠ACD = ∠A + ∠B)."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Explain the real-life or chapter application of 'Maths Activity 16'.",
-        "a": "This property is useful in solving many geometrical problems.\n\n52\nLaboratory Manual"
+        "q": "Explain a real-life or chapter application of 'Exterior Angle Property of Triangle'.",
+        "a": "Used in rapid angle calculations in polygons, optics deviation proofs, and Olympiad geometry."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "What principle or theorem is verified in Activity 16?",
-        "a": "Maths Activity 16"
+        "q": "If two interior opposite angles of a triangle are 48° and 67°, find the exterior angle.",
+        "a": "Exterior angle = 48° + 67° = 115°."
       }
     ]
   },
@@ -2903,8 +2903,8 @@ window.MATH_9 = [
       ],
       "viva": [
         {
-          "q": "What principle or theorem is verified in Activity 17?",
-          "a": "Maths Activity 17"
+          "q": "Three angles of a quadrilateral are 85°, 95°, and 70°. Find the fourth angle.",
+          "a": "360° − (85° + 95° + 70°) = 360° − 250° = 110°."
         }
       ]
     },
@@ -2912,20 +2912,20 @@ window.MATH_9 = [
       {
         "type": "short",
         "source": "end",
-        "q": "State the objective and mathematical principle verified in Activity 17.",
-        "a": "Maths Activity 17"
+        "q": "State the objective and mathematical principle verified in Activity 17 (Angle Sum of a Quadrilateral (360°)).",
+        "a": "To verify that the sum of the four interior angles of any quadrilateral is 360° (splitting it along a diagonal into two 180° triangles)."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Explain the real-life or chapter application of 'Maths Activity 17'.",
-        "a": "This property can be used in solving problems relating to special types of\nquadrilaterals, such as trapeziums, parallelograms, rhombuses, etc.\n54\nLaboratory Manual"
+        "q": "Explain a real-life or chapter application of 'Angle Sum of a Quadrilateral (360°)'.",
+        "a": "Used in land surveying, architecture, tiling/tessellations, and polygon geometry."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "What principle or theorem is verified in Activity 17?",
-        "a": "Maths Activity 17"
+        "q": "Three angles of a quadrilateral are 85°, 95°, and 70°. Find the fourth angle.",
+        "a": "360° − (85° + 95° + 70°) = 360° − 250° = 110°."
       }
     ]
   },
@@ -3081,8 +3081,8 @@ window.MATH_9 = [
       ],
       "viva": [
         {
-          "q": "What principle or theorem is verified in Activity 18?",
-          "a": "Maths Activity 18"
+          "q": "Does shearing a parallelogram sideways along its top parallel line change its area?",
+          "a": "No — base and perpendicular height stay unchanged, so Area = b × h stays constant."
         }
       ]
     },
@@ -3090,20 +3090,20 @@ window.MATH_9 = [
       {
         "type": "short",
         "source": "end",
-        "q": "State the objective and mathematical principle verified in Activity 18.",
-        "a": "Maths Activity 18"
+        "q": "State the objective and mathematical principle verified in Activity 18 (Parallelograms on Same Base).",
+        "a": "To verify that parallelograms on the same base and between the same parallels are equal in area (Area = base × height)."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Explain the real-life or chapter application of 'Maths Activity 18'.",
-        "a": "The result may be used in solving different geometrical problems.\n56\nLaboratory Manual"
+        "q": "Explain a real-life or chapter application of 'Parallelograms on Same Base'.",
+        "a": "Used in deriving area formulas of triangles/trapeziums and understanding Cavalieri's shear invariance."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "What principle or theorem is verified in Activity 18?",
-        "a": "Maths Activity 18"
+        "q": "Does shearing a parallelogram sideways along its top parallel line change its area?",
+        "a": "No — base and perpendicular height stay unchanged, so Area = b × h stays constant."
       }
     ]
   },
@@ -3238,8 +3238,8 @@ window.MATH_9 = [
       ],
       "viva": [
         {
-          "q": "What principle or theorem is verified in Activity 19?",
-          "a": "Maths Activity 19"
+          "q": "In parallelogram ABCD, if diagonal AC = 14 cm, find OA.",
+          "a": "Diagonals bisect each other: OA = AC / 2 = 7 cm."
         }
       ]
     },
@@ -3247,20 +3247,20 @@ window.MATH_9 = [
       {
         "type": "short",
         "source": "end",
-        "q": "State the objective and mathematical principle verified in Activity 19.",
-        "a": "Maths Activity 19"
+        "q": "State the objective and mathematical principle verified in Activity 19 (Parallelogram Diagonal Bisection).",
+        "a": "To verify that the diagonals of a parallelogram bisect each other (OA = OC and OB = OD) and each diagonal divides it into two congruent triangles of equal area."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Explain the real-life or chapter application of 'Maths Activity 19'.",
-        "a": "This result helps in solving various\ngeometrical problems. It also helps in\nderiving the formula for the area of a\nparalleogram."
+        "q": "Explain a real-life or chapter application of 'Parallelogram Diagonal Bisection'.",
+        "a": "Used in engineering pantographs, structural cross-bracing, and vector addition (parallelogram law)."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "What principle or theorem is verified in Activity 19?",
-        "a": "Maths Activity 19"
+        "q": "In parallelogram ABCD, if diagonal AC = 14 cm, find OA.",
+        "a": "Diagonals bisect each other: OA = AC / 2 = 7 cm."
       }
     ]
   },
@@ -3423,8 +3423,8 @@ window.MATH_9 = [
       ],
       "viva": [
         {
-          "q": "What principle or theorem is verified in Activity 20?",
-          "a": "Maths Activity 20"
+          "q": "Two triangles share base 10 cm between parallels 6 cm apart. What is the area of each?",
+          "a": "Area = ½ × 10 × 6 = 30 cm² (equal for both regardless of vertex shift)."
         }
       ]
     },
@@ -3432,20 +3432,20 @@ window.MATH_9 = [
       {
         "type": "short",
         "source": "end",
-        "q": "State the objective and mathematical principle verified in Activity 20.",
-        "a": "Maths Activity 20"
+        "q": "State the objective and mathematical principle verified in Activity 20 (Triangles on Same Base & Parallels).",
+        "a": "To verify that triangles on the same base and between the same parallels have equal area (Area = ½ × base × height)."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Explain the real-life or chapter application of 'Maths Activity 20'.",
-        "a": "This result helps in solving various geometric problems. It also helps in finding\nthe formula for area of a triangle."
+        "q": "Explain a real-life or chapter application of 'Triangles on Same Base & Parallels'.",
+        "a": "Used in land-area redistribution proofs and physics impulse/work triangle area graphs."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "What principle or theorem is verified in Activity 20?",
-        "a": "Maths Activity 20"
+        "q": "Two triangles share base 10 cm between parallels 6 cm apart. What is the area of each?",
+        "a": "Area = ½ × 10 × 6 = 30 cm² (equal for both regardless of vertex shift)."
       }
     ]
   },
@@ -3609,8 +3609,8 @@ window.MATH_9 = [
       ],
       "viva": [
         {
-          "q": "What principle or theorem is verified in Activity 21?",
-          "a": "Maths Activity 21"
+          "q": "A parallelogram on the same base and parallels as a triangle has area 48 cm². Find the triangle's area.",
+          "a": "Area(△) = ½ × 48 = 24 cm²."
         }
       ]
     },
@@ -3618,20 +3618,20 @@ window.MATH_9 = [
       {
         "type": "short",
         "source": "end",
-        "q": "State the objective and mathematical principle verified in Activity 21.",
-        "a": "Maths Activity 21"
+        "q": "State the objective and mathematical principle verified in Activity 21 (Ratio of Areas: Triangle & Parallelogram).",
+        "a": "To verify that if a triangle and a parallelogram lie on the same base and between the same parallels, Area(△) = ½ × Area(▱)."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Explain the real-life or chapter application of 'Maths Activity 21'.",
-        "a": "This activity is useful in deriving formula\nfor the area of a triangle and also in solving\nproblems on mensuration.\nOne should study Mathematics because it is only through\nMathematics that nature can be conceived in hormonious\nform.\n– Birkhoff"
+        "q": "Explain a real-life or chapter application of 'Ratio of Areas: Triangle & Parallelogram'.",
+        "a": "Connects triangle area directly to parallelogram/rectangle area across mensuration and physics."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "What principle or theorem is verified in Activity 21?",
-        "a": "Maths Activity 21"
+        "q": "A parallelogram on the same base and parallels as a triangle has area 48 cm². Find the triangle's area.",
+        "a": "Area(△) = ½ × 48 = 24 cm²."
       }
     ]
   },
@@ -3794,14 +3794,14 @@ window.MATH_9 = [
       {
         "type": "short",
         "source": "end",
-        "q": "State the objective and mathematical principle verified in Activity 22.",
-        "a": "Angle at Centre = 2 × Angle at Circle"
+        "q": "State the objective and mathematical principle verified in Activity 22 (Angle at Centre = 2 × Angle at Circle).",
+        "a": "To verify that the angle subtended by an arc at the centre of a circle is double the angle subtended by it at any point on the remaining circumference (∠AOB = 2∠ACB)."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Explain the real-life or chapter application of 'Angle at Centre = 2 × Angle at Circle'.",
-        "a": "This property is used in proving many other important results such as angles in\nthe same segment of a circle are equal, opposite angles of a cyclic quadrilateral\nare supplementary, etc."
+        "q": "Explain a real-life or chapter application of 'Angle at Centre = 2 × Angle at Circle'.",
+        "a": "Directly proves Thales's theorem (angle in a semicircle = 90°); used in surveying and optics."
       },
       {
         "type": "short",
@@ -3944,8 +3944,8 @@ window.MATH_9 = [
       ],
       "viva": [
         {
-          "q": "What principle or theorem is verified in Activity 23?",
-          "a": "Maths Activity 23"
+          "q": "In a circle, ∠ACB = 42° where A, B, C, D lie on the circle with C, D on the same side of AB. Find ∠ADB.",
+          "a": "Angles in the same segment are equal, so ∠ADB = 42°."
         }
       ]
     },
@@ -3953,20 +3953,20 @@ window.MATH_9 = [
       {
         "type": "short",
         "source": "end",
-        "q": "State the objective and mathematical principle verified in Activity 23.",
-        "a": "Maths Activity 23"
+        "q": "State the objective and mathematical principle verified in Activity 23 (Angles in Same Segment of Circle).",
+        "a": "To verify that angles subtended by the same chord/arc in the same segment of a circle are always equal (∠ACB = ∠ADB)."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Explain the real-life or chapter application of 'Maths Activity 23'.",
-        "a": "This result may be used in proving other theorems/riders of geometry related to\ncircles."
+        "q": "Explain a real-life or chapter application of 'Angles in Same Segment of Circle'.",
+        "a": "Used in maritime navigation (danger angle), camera optics, and circle-theorem proofs."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "What principle or theorem is verified in Activity 23?",
-        "a": "Maths Activity 23"
+        "q": "In a circle, ∠ACB = 42° where A, B, C, D lie on the circle with C, D on the same side of AB. Find ∠ADB.",
+        "a": "Angles in the same segment are equal, so ∠ADB = 42°."
       }
     ]
   },
@@ -4107,7 +4107,7 @@ window.MATH_9 = [
       ],
       "viva": [
         {
-          "q": "In a cyclic quadrilateral ABCD, ∠A = 78°. Find ∠C.",
+          "q": "In cyclic quadrilateral ABCD, ∠A = 78°. Find ∠C.",
           "a": "∠C = 180° − 78° = 102°."
         }
       ]
@@ -4116,19 +4116,19 @@ window.MATH_9 = [
       {
         "type": "short",
         "source": "end",
-        "q": "State the objective and mathematical principle verified in Activity 24.",
-        "a": "Cyclic Quadrilateral Opposite Angles"
+        "q": "State the objective and mathematical principle verified in Activity 24 (Cyclic Quadrilateral Opposite Angles).",
+        "a": "To verify that opposite angles of a cyclic quadrilateral are supplementary (∠A + ∠C = 180° and ∠B + ∠D = 180°)."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Explain the real-life or chapter application of 'Cyclic Quadrilateral Opposite Angles'.",
-        "a": "The concept may be used in solving various problems in geometry."
+        "q": "Explain a real-life or chapter application of 'Cyclic Quadrilateral Opposite Angles'.",
+        "a": "Used to test whether four points lie on a single circle (concyclic points) and in architectural arches."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "In a cyclic quadrilateral ABCD, ∠A = 78°. Find ∠C.",
+        "q": "In cyclic quadrilateral ABCD, ∠A = 78°. Find ∠C.",
         "a": "∠C = 180° − 78° = 102°."
       }
     ]
@@ -4265,8 +4265,8 @@ window.MATH_9 = [
       ],
       "viva": [
         {
-          "q": "What principle or theorem is verified in Activity 25?",
-          "a": "Maths Activity 25"
+          "q": "If a circle's radius doubles, how does its area change?",
+          "a": "Area = πr² increases by a factor of 2² = 4 times."
         }
       ]
     },
@@ -4274,20 +4274,20 @@ window.MATH_9 = [
       {
         "type": "short",
         "source": "end",
-        "q": "State the objective and mathematical principle verified in Activity 25.",
-        "a": "Maths Activity 25"
+        "q": "State the objective and mathematical principle verified in Activity 25 (Area of Circle (πr²)).",
+        "a": "To derive the area of a circle (A = πr²) by slicing it into equal sectors and arranging them alternately into a rectangle of length πr and breadth r."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Explain the real-life or chapter application of 'Maths Activity 25'.",
-        "a": "This concept is used for finding the formula for area of a triangle in coordinate\ngeometry. This may also be used in finding the area of a field which can be split\ninto different trapeziums and right triangles."
+        "q": "Explain a real-life or chapter application of 'Area of Circle (πr²)'.",
+        "a": "Used everywhere from pizza/pipe sizing and agricultural irrigation to satellite dish cross-sections."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "What principle or theorem is verified in Activity 25?",
-        "a": "Maths Activity 25"
+        "q": "If a circle's radius doubles, how does its area change?",
+        "a": "Area = πr² increases by a factor of 2² = 4 times."
       }
     ]
   },
@@ -4421,8 +4421,8 @@ window.MATH_9 = [
       ],
       "viva": [
         {
-          "q": "What principle or theorem is verified in Activity 26?",
-          "a": "Maths Activity 26"
+          "q": "Find the TSA and LSA of a cube of edge 5 cm.",
+          "a": "TSA = 6 × 5² = 150 cm²; LSA (4 walls) = 4 × 5² = 100 cm²."
         }
       ]
     },
@@ -4430,20 +4430,20 @@ window.MATH_9 = [
       {
         "type": "short",
         "source": "end",
-        "q": "State the objective and mathematical principle verified in Activity 26.",
-        "a": "Maths Activity 26"
+        "q": "State the objective and mathematical principle verified in Activity 26 (Surface Area of a Cube (6a²)).",
+        "a": "To derive the total surface area of a cube (TSA = 6a²) by unfolding its net into six congruent square faces each of area a²."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Explain the real-life or chapter application of 'Maths Activity 26'.",
-        "a": "This result is useful in estimating\nmaterials required for making cubical\nboxes needed for packing."
+        "q": "Explain a real-life or chapter application of 'Surface Area of a Cube (6a²)'.",
+        "a": "Used in packaging design, gift-wrapping calculations, and material estimation."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "What principle or theorem is verified in Activity 26?",
-        "a": "Maths Activity 26"
+        "q": "Find the TSA and LSA of a cube of edge 5 cm.",
+        "a": "TSA = 6 × 5² = 150 cm²; LSA (4 walls) = 4 × 5² = 100 cm²."
       }
     ]
   },
@@ -4577,8 +4577,8 @@ window.MATH_9 = [
       ],
       "viva": [
         {
-          "q": "What principle or theorem is verified in Activity 27?",
-          "a": "Maths Activity 27"
+          "q": "Find the TSA of a cuboid measuring 5 cm × 4 cm × 3 cm.",
+          "a": "2(5×4 + 4×3 + 3×5) = 2(20 + 12 + 15) = 94 cm²."
         }
       ]
     },
@@ -4586,20 +4586,20 @@ window.MATH_9 = [
       {
         "type": "short",
         "source": "end",
-        "q": "State the objective and mathematical principle verified in Activity 27.",
-        "a": "Maths Activity 27"
+        "q": "State the objective and mathematical principle verified in Activity 27 (Surface Area of a Cuboid).",
+        "a": "To derive the total surface area of a cuboid (TSA = 2(lb + bh + hl)) by unfolding its net into three pairs of congruent rectangles."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Explain the real-life or chapter application of 'Maths Activity 27'.",
-        "a": "This result is useful in estimating\nmaterials required for making cuboidal\nboxes/almirahs, etc."
+        "q": "Explain a real-life or chapter application of 'Surface Area of a Cuboid'.",
+        "a": "Used in room painting, carton manufacturing, HVAC duct sizing, and shipping box optimisation."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "What principle or theorem is verified in Activity 27?",
-        "a": "Maths Activity 27"
+        "q": "Find the TSA of a cuboid measuring 5 cm × 4 cm × 3 cm.",
+        "a": "2(5×4 + 4×3 + 3×5) = 2(20 + 12 + 15) = 94 cm²."
       }
     ]
   },
@@ -4759,8 +4759,8 @@ window.MATH_9 = [
       ],
       "viva": [
         {
-          "q": "A semicircular sheet (θ=180°) of radius 14 cm is rolled into a cone. Find base radius r.",
-          "a": "r = 14 × (180/360) = 7 cm!"
+          "q": "A semicircular sheet (θ = 180°) of radius 14 cm is rolled into a cone. Find base radius r.",
+          "a": "r = 14 × (180/360) = 7 cm."
         }
       ]
     },
@@ -4768,20 +4768,20 @@ window.MATH_9 = [
       {
         "type": "short",
         "source": "end",
-        "q": "State the objective and mathematical principle verified in Activity 28.",
-        "a": "Cone from Sector of a Circle"
+        "q": "State the objective and mathematical principle verified in Activity 28 (Cone from a Circular Sector).",
+        "a": "To form a right circular cone by rolling a circular sector of radius R and central angle θ, proving slant height l = R and base radius r = Rθ/360°."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Explain the real-life or chapter application of 'Cone from Sector of a Circle'.",
-        "a": "The result is useful in\n1. estimating canvas required to make a conical tent\n2. estimating material required to make Joker’s cap, ice cream cone, etc."
+        "q": "Explain a real-life or chapter application of 'Cone from a Circular Sector'.",
+        "a": "Used in making conical funnels, party hats, tents, lamp shades, and sheet-metal ducts."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "A semicircular sheet (θ=180°) of radius 14 cm is rolled into a cone. Find base radius r.",
-        "a": "r = 14 × (180/360) = 7 cm!"
+        "q": "A semicircular sheet (θ = 180°) of radius 14 cm is rolled into a cone. Find base radius r.",
+        "a": "r = 14 × (180/360) = 7 cm."
       }
     ]
   },
@@ -4942,8 +4942,8 @@ window.MATH_9 = [
       ],
       "viva": [
         {
-          "q": "What principle or theorem is verified in Activity 29?",
-          "a": "Maths Activity 29"
+          "q": "A cylinder has volume 90 cm³. Find the volume of a cone of the same base and height.",
+          "a": "Volume(Cone) = 90 / 3 = 30 cm³."
         }
       ]
     },
@@ -4951,20 +4951,20 @@ window.MATH_9 = [
       {
         "type": "short",
         "source": "end",
-        "q": "State the objective and mathematical principle verified in Activity 29.",
-        "a": "Maths Activity 29"
+        "q": "State the objective and mathematical principle verified in Activity 29 (Volume of Cylinder vs Cone & Sphere).",
+        "a": "To verify experimentally that Volume(Cone) = ⅓ Volume(Cylinder) (3 cone fills fill 1 identical cylinder) and Volume(Hemisphere) = ⅔ Volume(Cylinder)."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Explain the real-life or chapter application of 'Maths Activity 29'.",
-        "a": "1. This relationship is useful in obtaining the formula for the volume of a cone\nand that of a hemisphere/sphere from the formula of volume of a cylinder.\n2. This relationship among the volumes can be used in making packages of the\nsame material in containers of different shapes such as cone, hemisp"
+        "q": "Explain a real-life or chapter application of 'Volume of Cylinder vs Cone & Sphere'.",
+        "a": "Connects volume formulas of cones, spheres, and cylinders used in grain silos, storage tanks, and fluid vessels."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "What principle or theorem is verified in Activity 29?",
-        "a": "Maths Activity 29"
+        "q": "A cylinder has volume 90 cm³. Find the volume of a cone of the same base and height.",
+        "a": "Volume(Cone) = 90 / 3 = 30 cm³."
       }
     ]
   },
@@ -5089,8 +5089,8 @@ window.MATH_9 = [
       ],
       "viva": [
         {
-          "q": "What principle or theorem is verified in Activity 30?",
-          "a": "Maths Activity 30"
+          "q": "Find the CSA of a cylinder with radius 7 cm and height 10 cm (π = 22/7).",
+          "a": "CSA = 2 × (22/7) × 7 × 10 = 440 cm²."
         }
       ]
     },
@@ -5098,20 +5098,20 @@ window.MATH_9 = [
       {
         "type": "short",
         "source": "end",
-        "q": "State the objective and mathematical principle verified in Activity 30.",
-        "a": "Maths Activity 30"
+        "q": "State the objective and mathematical principle verified in Activity 30 (CSA of Right Circular Cylinder (2πrh)).",
+        "a": "To derive the curved surface area of a right circular cylinder (CSA = 2πrh) by unrolling its lateral surface into a rectangle of width 2πr and height h."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Explain the real-life or chapter application of 'Maths Activity 30'.",
-        "a": "This result can be used in finding the material used in making cylindrical\ncontainers, i.e., powder tins, drums, oil tanks used in industrial units, overhead\nwater tanks, etc."
+        "q": "Explain a real-life or chapter application of 'CSA of Right Circular Cylinder (2πrh)'.",
+        "a": "Used in label printing for cans, painting cylindrical pillars/tanks, and calculating pipe sheet metal."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "What principle or theorem is verified in Activity 30?",
-        "a": "Maths Activity 30"
+        "q": "Find the CSA of a cylinder with radius 7 cm and height 10 cm (π = 22/7).",
+        "a": "CSA = 2 × (22/7) × 7 × 10 = 440 cm²."
       }
     ]
   },
@@ -5271,7 +5271,7 @@ window.MATH_9 = [
       "viva": [
         {
           "q": "If a sphere's radius doubles, by what factor do its surface area and volume grow?",
-          "a": "Surface area × 4 (r²); Volume × 8 (r³)!"
+          "a": "Surface area grows × 4 (r²); Volume grows × 8 (r³)."
         }
       ]
     },
@@ -5279,20 +5279,20 @@ window.MATH_9 = [
       {
         "type": "short",
         "source": "end",
-        "q": "State the objective and mathematical principle verified in Activity 31.",
-        "a": "Surface Area of Sphere = 4πr²"
+        "q": "State the objective and mathematical principle verified in Activity 31 (Surface Area of a Sphere (4πr²)).",
+        "a": "To verify that the surface area of a sphere equals exactly 4 identical circles of the same radius (SA = 4πr²)."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Explain the real-life or chapter application of 'Surface Area of Sphere = 4πr²'.",
-        "a": "This result is useful in finding the cost\nof painting, repairing, constructing\nspherical and hemispherical objects.\nPRECAUTIONS\n• Measure diameter of ball\ncarefully.\n• Wrap the ball completely so\nthat no space is left uncovered.\n• Thinner the string more is the\naccuracy.\n\n84\nLaboratory Manual"
+        "q": "Explain a real-life or chapter application of 'Surface Area of a Sphere (4πr²)'.",
+        "a": "Used in planetary science, ball manufacturing, pressure vessels, and heat-transfer engineering."
       },
       {
         "type": "short",
         "source": "end",
         "q": "If a sphere's radius doubles, by what factor do its surface area and volume grow?",
-        "a": "Surface area × 4 (r²); Volume × 8 (r³)!"
+        "a": "Surface area grows × 4 (r²); Volume grows × 8 (r³)."
       }
     ]
   },
@@ -5433,7 +5433,7 @@ window.MATH_9 = [
       ],
       "viva": [
         {
-          "q": "A class 30–50 (width 20) has frequency 16, min class width is 10. Find adjusted bar height.",
+          "q": "A class 30–50 (width 20) has frequency 16, minimum class width is 10. Find adjusted bar height.",
           "a": "(16 / 20) × 10 = 8."
         }
       ]
@@ -5442,19 +5442,19 @@ window.MATH_9 = [
       {
         "type": "short",
         "source": "end",
-        "q": "State the objective and mathematical principle verified in Activity 32.",
-        "a": "Histogram (Equal & Varying Widths)"
+        "q": "State the objective and mathematical principle verified in Activity 32 (Histograms (Equal & Varying Widths)).",
+        "a": "To construct continuous histograms for both equal and unequal class widths (for unequal widths, Bar Height = (Frequency / Class Width) × Minimum Width so Area ∝ Frequency)."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Explain the real-life or chapter application of 'Histogram (Equal & Varying Widths)'.",
-        "a": "Histograms are used in presenting large data in a concise form pictorially.\n\n88\nLaboratory Manual"
+        "q": "Explain a real-life or chapter application of 'Histograms (Equal & Varying Widths)'.",
+        "a": "Used in analysing exam score distributions, population age pyramids, rainfall data, and quality control."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "A class 30–50 (width 20) has frequency 16, min class width is 10. Find adjusted bar height.",
+        "q": "A class 30–50 (width 20) has frequency 16, minimum class width is 10. Find adjusted bar height.",
         "a": "(16 / 20) × 10 = 8."
       }
     ]
@@ -5588,14 +5588,14 @@ window.MATH_9 = [
       {
         "type": "short",
         "source": "end",
-        "q": "State the objective and mathematical principle verified in Activity 33.",
-        "a": "Experimental vs Theoretical Probability"
+        "q": "State the objective and mathematical principle verified in Activity 33 (Experimental Probability (Spinner/Digits)).",
+        "a": "To compare experimental (empirical) probability from repeated random trials against theoretical probability P(E) = favourable / total."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Explain the real-life or chapter application of 'Experimental vs Theoretical Probability'.",
-        "a": "Concept of experimental probability is used for deciding premium tables by\ninsurance companies, by metreological department to forecast weather, for\nforecasting the performance of a company in stock market.\nThe mathematics experience of the students is incomplete\nif he never had the opportunity to s"
+        "q": "Explain a real-life or chapter application of 'Experimental Probability (Spinner/Digits)'.",
+        "a": "Demonstrates the Law of Large Numbers — used in insurance, weather forecasting, and quality sampling."
       },
       {
         "type": "short",
@@ -5717,8 +5717,8 @@ window.MATH_9 = [
       ],
       "viva": [
         {
-          "q": "What principle or theorem is verified in Activity 34?",
-          "a": "Maths Activity 34"
+          "q": "In 1000 throws of a fair die, about how many times should a '6' appear?",
+          "a": "Approximately 1000 × (1/6) ≈ 167 times."
         }
       ]
     },
@@ -5726,20 +5726,20 @@ window.MATH_9 = [
       {
         "type": "short",
         "source": "end",
-        "q": "State the objective and mathematical principle verified in Activity 34.",
-        "a": "Maths Activity 34"
+        "q": "State the objective and mathematical principle verified in Activity 34 (Experimental Probability of Coin/Dice).",
+        "a": "To verify experimentally with large numbers of coin/dice trials that empirical frequency ratio approaches the true theoretical probability (½ for coin, ⅙ for die)."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Explain the real-life or chapter application of 'Maths Activity 34'.",
-        "a": "Concept of probability is used by several statistical institutions to estimate/\npredict next action based on available data.\nOutcome\\\nGroup\nNumber of times a number comes up on a die\nTotal\n1\n2\n3\n4\n5\n6\nG1\n----\n----\n----\n----\n----\n----\n100\nG2\n----\n----\n----\n----\n----\n----\n100\nG3\n----\n----\n----\n----\n--"
+        "q": "Explain a real-life or chapter application of 'Experimental Probability of Coin/Dice'.",
+        "a": "Models real statistical simulations, Monte Carlo methods, and reliability testing."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "What principle or theorem is verified in Activity 34?",
-        "a": "Maths Activity 34"
+        "q": "In 1000 throws of a fair die, about how many times should a '6' appear?",
+        "a": "Approximately 1000 × (1/6) ≈ 167 times."
       }
     ]
   }
@@ -5882,7 +5882,7 @@ window.MATH_10 = [
       "viva": [
         {
           "q": "Find HCF(48, 18) using Euclid's steps.",
-          "a": "48 = 18×2 + 12; 18 = 12×1 + 6; 12 = 6×2 + 0 → HCF = 6!"
+          "a": "48 = 18×2 + 12; 18 = 12×1 + 6; 12 = 6×2 + 0 ⇒ HCF = 6."
         }
       ]
     },
@@ -5890,20 +5890,20 @@ window.MATH_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "State the objective and mathematical principle verified in Activity 1.",
-        "a": "HCF by Euclid's Division Lemma"
+        "q": "State the objective and mathematical principle verified in Activity 1 (HCF by Euclid's Division Lemma).",
+        "a": "To find the HCF of two positive integers using Euclid's Division Lemma (a = bq + r, 0 ≤ r < b), visualised as tiling an a×b rectangle with largest possible squares."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Explain the real-life or chapter application of 'HCF by Euclid's Division Lemma'.",
-        "a": "The process depicted can be used for finding the HCF of two or more numbers,\nwhich is known as finding HCF of numbers by Division Method.\n\n98\nLaboratory Manual"
+        "q": "Explain a real-life or chapter application of 'HCF by Euclid's Division Lemma'.",
+        "a": "Used in cryptography (RSA/modular arithmetic), tiling/flooring problems, and simplifying fractions."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Find HCF(48, 18) using Euclid's steps.",
-        "a": "48 = 18×2 + 12; 18 = 12×1 + 6; 12 = 6×2 + 0 → HCF = 6!"
+        "a": "48 = 18×2 + 12; 18 = 12×1 + 6; 12 = 6×2 + 0 ⇒ HCF = 6."
       }
     ]
   },
@@ -6058,8 +6058,8 @@ window.MATH_10 = [
       ],
       "viva": [
         {
-          "q": "If a quadratic has D = −12, how many times does its graph intersect the x-axis?",
-          "a": "Zero times (no real roots)."
+          "q": "If a quadratic has discriminant D = −12, how many times does its parabola cross the x-axis?",
+          "a": "Zero times (no real zeroes, since D < 0)."
         }
       ]
     },
@@ -6067,20 +6067,20 @@ window.MATH_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "State the objective and mathematical principle verified in Activity 2.",
-        "a": "Quadratic Polynomial Graph (Parabola)"
+        "q": "State the objective and mathematical principle verified in Activity 2 (Quadratic Polynomial Graph (Parabola)).",
+        "a": "To plot a quadratic polynomial y = ax² + bx + c as a parabola, relate sign of a to opening direction, and read real zeroes as x-intercepts."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Explain the real-life or chapter application of 'Quadratic Polynomial Graph (Parabola)'.",
-        "a": "This activity helps in\n1. understanding the geometrical\nrepresentation of a quadratic\npolynomial\n2. finding the number of zeroes of a\nquadratic polynomial."
+        "q": "Explain a real-life or chapter application of 'Quadratic Polynomial Graph (Parabola)'.",
+        "a": "Models projectile trajectories, satellite dishes, bridge cables, and profit/loss optimisation curves."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "If a quadratic has D = −12, how many times does its graph intersect the x-axis?",
-        "a": "Zero times (no real roots)."
+        "q": "If a quadratic has discriminant D = −12, how many times does its parabola cross the x-axis?",
+        "a": "Zero times (no real zeroes, since D < 0)."
       }
     ]
   },
@@ -6212,7 +6212,7 @@ window.MATH_10 = [
       "viva": [
         {
           "q": "For what k do kx + 2y = 5 and 3x + y = 1 have no solution?",
-          "a": "k/3 = 2/1 ≠ 5/1 → k = 6."
+          "a": "Parallel condition k/3 = 2/1 ≠ 5/1 ⇒ k = 6."
         }
       ]
     },
@@ -6220,20 +6220,20 @@ window.MATH_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "State the objective and mathematical principle verified in Activity 3.",
-        "a": "Consistency of Linear Pair"
+        "q": "State the objective and mathematical principle verified in Activity 3 (Consistency of Linear Equations Pair).",
+        "a": "To check consistency of a pair of linear equations graphically and via coefficient ratios a₁/a₂, b₁/b₂, c₁/c₂ (intersecting = unique, coincident = infinite, parallel = none)."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Explain the real-life or chapter application of 'Consistency of Linear Pair'.",
-        "a": "Conditions of consistency help to check whether a pair of linear equations have\nsolution (s) or not.\nIn case, solutions/solution exist/exists, to find whether the solution is unique\nor the solutions are infinitely many.\n1\n2\na\na\n1\n2\nb\nb\n1\n2\nc\nc\nCase I, II or III\nType of lines\nNumber of\nsolution\nConcl"
+        "q": "Explain a real-life or chapter application of 'Consistency of Linear Equations Pair'.",
+        "a": "Used in break-even business analysis, mixture problems, and systems of constraints."
       },
       {
         "type": "short",
         "source": "end",
         "q": "For what k do kx + 2y = 5 and 3x + y = 1 have no solution?",
-        "a": "k/3 = 2/1 ≠ 5/1 → k = 6."
+        "a": "Parallel condition k/3 = 2/1 ≠ 5/1 ⇒ k = 6."
       }
     ]
   },
@@ -6379,8 +6379,8 @@ window.MATH_10 = [
       ],
       "viva": [
         {
-          "q": "What principle or theorem is verified in Activity 4?",
-          "a": "Maths Activity 4"
+          "q": "What must be added to x² + 6x to make it a perfect square?",
+          "a": "(6/2)² = 9 → (x + 3)²."
         }
       ]
     },
@@ -6388,20 +6388,20 @@ window.MATH_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "State the objective and mathematical principle verified in Activity 4.",
-        "a": "Maths Activity 4"
+        "q": "State the objective and mathematical principle verified in Activity 4 (Quadratic Formula / Completing Square).",
+        "a": "To solve a quadratic equation geometrically by completing the square (transforming x² + bx into a square plus leftover area)."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Explain the real-life or chapter application of 'Maths Activity 4'.",
-        "a": "Quadratic equations are useful in understanding parabolic paths of projectiles\nprojected in the space in any direction."
+        "q": "Explain a real-life or chapter application of 'Quadratic Formula / Completing Square'.",
+        "a": "Underpins the quadratic formula and vertex form of parabolas across physics kinematics and engineering."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "What principle or theorem is verified in Activity 4?",
-        "a": "Maths Activity 4"
+        "q": "What must be added to x² + 6x to make it a perfect square?",
+        "a": "(6/2)² = 9 → (x + 3)²."
       }
     ]
   },
@@ -6557,8 +6557,8 @@ window.MATH_10 = [
       ],
       "viva": [
         {
-          "q": "What principle or theorem is verified in Activity 5?",
-          "a": "Maths Activity 5"
+          "q": "Is 3, 7, 11, 15, ... an AP? Find its 10th term.",
+          "a": "Yes (d = +4 constant). a₁₀ = 3 + 9×4 = 39."
         }
       ]
     },
@@ -6566,20 +6566,20 @@ window.MATH_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "State the objective and mathematical principle verified in Activity 5.",
-        "a": "Maths Activity 5"
+        "q": "State the objective and mathematical principle verified in Activity 5 (Identify Arithmetic Progressions (AP)).",
+        "a": "To identify whether a given sequence is an Arithmetic Progression (AP) by checking if consecutive terms have a constant common difference d."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Explain the real-life or chapter application of 'Maths Activity 5'.",
-        "a": "This activity helps in understanding the\nconcept of arithmetic progression."
+        "q": "Explain a real-life or chapter application of 'Identify Arithmetic Progressions (AP)'.",
+        "a": "Models linear growth, simple interest, seat counts per stadium row, and uniform acceleration."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "What principle or theorem is verified in Activity 5?",
-        "a": "Maths Activity 5"
+        "q": "Is 3, 7, 11, 15, ... an AP? Find its 10th term.",
+        "a": "Yes (d = +4 constant). a₁₀ = 3 + 9×4 = 39."
       }
     ]
   },
@@ -6719,14 +6719,14 @@ window.MATH_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "State the objective and mathematical principle verified in Activity 6.",
-        "a": "Sum of First n Natural Numbers"
+        "q": "State the objective and mathematical principle verified in Activity 6 (Sum of First n Natural Numbers).",
+        "a": "To derive the sum of the first n natural numbers (1 + 2 + … + n = n(n+1)/2) by combining two identical staircases into an n × (n+1) rectangle."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Explain the real-life or chapter application of 'Sum of First n Natural Numbers'.",
-        "a": "Result (2) may be used to find the sum of first n terms of the list of numbers:\n1. 12, 22, 32, ...\n2. 13, 23, 33, ...\nto be studied in Class XI."
+        "q": "Explain a real-life or chapter application of 'Sum of First n Natural Numbers'.",
+        "a": "Used in counting handshakes, series sums, triangular numbers, and algorithm complexity analysis."
       },
       {
         "type": "short",
@@ -6888,8 +6888,8 @@ window.MATH_10 = [
       ],
       "viva": [
         {
-          "q": "What principle or theorem is verified in Activity 7?",
-          "a": "Maths Activity 7"
+          "q": "Find the sum 1 + 3 + 5 + … + 19 (10 terms).",
+          "a": "10² = 100."
         }
       ]
     },
@@ -6897,20 +6897,20 @@ window.MATH_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "State the objective and mathematical principle verified in Activity 7.",
-        "a": "Maths Activity 7"
+        "q": "State the objective and mathematical principle verified in Activity 7 (Sum of First n Odd Natural Numbers).",
+        "a": "To verify visually that the sum of the first n odd natural numbers equals n² (concentric L-shaped layers assemble into an n × n square)."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Explain the real-life or chapter application of 'Maths Activity 7'.",
-        "a": "The activity is useful in determining formula for the sum of the first n odd\nnatural numbers."
+        "q": "Explain a real-life or chapter application of 'Sum of First n Odd Natural Numbers'.",
+        "a": "Demonstrates Galileo's odd-number distance law for free-falling bodies (1 : 3 : 5 : 7...)."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "What principle or theorem is verified in Activity 7?",
-        "a": "Maths Activity 7"
+        "q": "Find the sum 1 + 3 + 5 + … + 19 (10 terms).",
+        "a": "10² = 100."
       }
     ]
   },
@@ -7071,8 +7071,8 @@ window.MATH_10 = [
       ],
       "viva": [
         {
-          "q": "What principle or theorem is verified in Activity 8?",
-          "a": "Maths Activity 8"
+          "q": "Find the sum of the first 20 even natural numbers (2 + 4 + … + 40).",
+          "a": "20 × 21 = 420."
         }
       ]
     },
@@ -7080,20 +7080,20 @@ window.MATH_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "State the objective and mathematical principle verified in Activity 8.",
-        "a": "Maths Activity 8"
+        "q": "State the objective and mathematical principle verified in Activity 8 (Sum of First n Even Natural Numbers).",
+        "a": "To verify visually that the sum of the first n even natural numbers equals n(n+1) by arranging paired tiles into an n × (n+1) rectangle."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Explain the real-life or chapter application of 'Maths Activity 8'.",
-        "a": "The formula Sn = n (n+1) is useful in finding out the sum of the first n even\nnumbers."
+        "q": "Explain a real-life or chapter application of 'Sum of First n Even Natural Numbers'.",
+        "a": "Used in discrete math, seating/grid counting, and pairing algorithms."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "What principle or theorem is verified in Activity 8?",
-        "a": "Maths Activity 8"
+        "q": "Find the sum of the first 20 even natural numbers (2 + 4 + … + 40).",
+        "a": "20 × 21 = 420."
       }
     ]
   },
@@ -7231,8 +7231,8 @@ window.MATH_10 = [
       ],
       "viva": [
         {
-          "q": "What principle or theorem is verified in Activity 9?",
-          "a": "Maths Activity 9"
+          "q": "Find 1² + 2² + 3² + 4² + 5².",
+          "a": "5 × 6 × 11 / 6 = 55."
         }
       ]
     },
@@ -7240,20 +7240,20 @@ window.MATH_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "State the objective and mathematical principle verified in Activity 9.",
-        "a": "Maths Activity 9"
+        "q": "State the objective and mathematical principle verified in Activity 9 (Sum of First n Squares (n(n+1)(2n+1)/6)).",
+        "a": "To verify the sum of squares of the first n natural numbers: Σn² = n(n+1)(2n+1)/6 using stacked unit-square pyramids."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Explain the real-life or chapter application of 'Maths Activity 9'.",
-        "a": "This result may be used to find the sum of first n terms of the list of numbers :\n1. 12, 22, 32, ...\n2.\n13, 23, 33, ...\nto be studied in Class XI.\n \n[\n]\n \n[\n]\n \n[\n]"
+        "q": "Explain a real-life or chapter application of 'Sum of First n Squares (n(n+1)(2n+1)/6)'.",
+        "a": "Used in statistics (variance), physics (moment of inertia), and pyramid cannonball counting."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "What principle or theorem is verified in Activity 9?",
-        "a": "Maths Activity 9"
+        "q": "Find 1² + 2² + 3² + 4² + 5².",
+        "a": "5 × 6 × 11 / 6 = 55."
       }
     ]
   },
@@ -7387,8 +7387,8 @@ window.MATH_10 = [
       ],
       "viva": [
         {
-          "q": "Find distance between (−3, 4) and (0, 0).",
-          "a": "√(9 + 16) = √25 = 5 units."
+          "q": "Find the distance between (−3, 4) and the origin (0, 0).",
+          "a": "√((−3)² + 4²) = √(9 + 16) = √25 = 5 units."
         }
       ]
     },
@@ -7396,20 +7396,20 @@ window.MATH_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "State the objective and mathematical principle verified in Activity 10.",
-        "a": "Distance Formula"
+        "q": "State the objective and mathematical principle verified in Activity 10 (Distance Formula (Coordinate Plane)).",
+        "a": "To verify the Distance Formula d = √[(x₂ − x₁)² + (y₂ − y₁)²] using Pythagoras theorem on a Cartesian right triangle."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Explain the real-life or chapter application of 'Distance Formula'.",
-        "a": "The distance formula is used in proving a number of results in geometry."
+        "q": "Explain a real-life or chapter application of 'Distance Formula (Coordinate Plane)'.",
+        "a": "Used in GPS routing, Euclidean geometry classification, robotics, and physics displacements."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Find distance between (−3, 4) and (0, 0).",
-        "a": "√(9 + 16) = √25 = 5 units."
+        "q": "Find the distance between (−3, 4) and the origin (0, 0).",
+        "a": "√((−3)² + 4²) = √(9 + 16) = √25 = 5 units."
       }
     ]
   },
@@ -7543,7 +7543,7 @@ window.MATH_10 = [
       ],
       "viva": [
         {
-          "q": "Find midpoint of (2, −6) and (8, 4).",
+          "q": "Find the midpoint of (2, −6) and (8, 4).",
           "a": "((2+8)/2, (−6+4)/2) = (5, −1)."
         }
       ]
@@ -7552,19 +7552,19 @@ window.MATH_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "State the objective and mathematical principle verified in Activity 11.",
-        "a": "Section Formula & Midpoint"
+        "q": "State the objective and mathematical principle verified in Activity 11 (Section Formula (Internal Division)).",
+        "a": "To verify the Section Formula P = ((mx₂+nx₁)/(m+n), (my₂+ny₁)/(m+n)) for internal division of a line segment in ratio m:n."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Explain the real-life or chapter application of 'Section Formula & Midpoint'.",
-        "a": "This formula is used to find the centroid of a triangle in geometry, vector algebra\nand 3–dimensional geometry."
+        "q": "Explain a real-life or chapter application of 'Section Formula (Internal Division)'.",
+        "a": "Used in computing centres of mass, midpoints, centroids, and 2D/3D computer graphics interpolation."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Find midpoint of (2, −6) and (8, 4).",
+        "q": "Find the midpoint of (2, −6) and (8, 4).",
         "a": "((2+8)/2, (−6+4)/2) = (5, −1)."
       }
     ]
@@ -7701,8 +7701,8 @@ window.MATH_10 = [
       ],
       "viva": [
         {
-          "q": "What principle or theorem is verified in Activity 12?",
-          "a": "Maths Activity 12"
+          "q": "When are three points A, B, C collinear using the area formula?",
+          "a": "When the computed area of △ABC equals exactly 0."
         }
       ]
     },
@@ -7710,20 +7710,20 @@ window.MATH_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "State the objective and mathematical principle verified in Activity 12.",
-        "a": "Maths Activity 12"
+        "q": "State the objective and mathematical principle verified in Activity 12 (Area of Triangle (Coordinates)).",
+        "a": "To verify the coordinate formula for Area of a Triangle = ½|x₁(y₂−y₃)+x₂(y₃−y₁)+x₃(y₁−y₂)| and test collinearity (Area = 0)."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Explain the real-life or chapter application of 'Maths Activity 12'.",
-        "a": "The formula for the area of the triangle is useful in various results in geometry\nsuch as checking collinearity of three points, calculating area of a triangle/\nquadrilateral/polygon.\n\n124\nLaboratory Manual"
+        "q": "Explain a real-life or chapter application of 'Area of Triangle (Coordinates)'.",
+        "a": "Used in GIS/surveying land area calculation from GPS polygon vertices."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "What principle or theorem is verified in Activity 12?",
-        "a": "Maths Activity 12"
+        "q": "When are three points A, B, C collinear using the area formula?",
+        "a": "When the computed area of △ABC equals exactly 0."
       }
     ]
   },
@@ -7855,8 +7855,8 @@ window.MATH_10 = [
       ],
       "viva": [
         {
-          "q": "What principle or theorem is verified in Activity 13?",
-          "a": "Maths Activity 13"
+          "q": "If △ABC ∼ △DEF with AB/DE = 2/3 and BC = 8 cm, find EF.",
+          "a": "8 / EF = 2 / 3 ⇒ EF = 12 cm."
         }
       ]
     },
@@ -7864,20 +7864,20 @@ window.MATH_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "State the objective and mathematical principle verified in Activity 13.",
-        "a": "Maths Activity 13"
+        "q": "State the objective and mathematical principle verified in Activity 13 (Similarity Criteria of Triangles).",
+        "a": "To verify the similarity criteria of triangles (AAA/AA, SSS, SAS) showing matching angles give proportional corresponding sides."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Explain the real-life or chapter application of 'Maths Activity 13'.",
-        "a": "The concept of similarity is useful in reducing or enlarging images or pictures\nof objects.\n\n130\nLaboratory Manual"
+        "q": "Explain a real-life or chapter application of 'Similarity Criteria of Triangles'.",
+        "a": "Used in scale models, shadow-height estimation, photography, and architectural blueprints."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "What principle or theorem is verified in Activity 13?",
-        "a": "Maths Activity 13"
+        "q": "If △ABC ∼ △DEF with AB/DE = 2/3 and BC = 8 cm, find EF.",
+        "a": "8 / EF = 2 / 3 ⇒ EF = 12 cm."
       }
     ]
   },
@@ -8003,8 +8003,8 @@ window.MATH_10 = [
       ],
       "viva": [
         {
-          "q": "What principle or theorem is verified in Activity 14?",
-          "a": "Maths Activity 14"
+          "q": "If a square's side increases by scale factor k = 3, how do its perimeter and area change?",
+          "a": "Perimeter × 3; Area × 3² = 9."
         }
       ]
     },
@@ -8012,20 +8012,20 @@ window.MATH_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "State the objective and mathematical principle verified in Activity 14.",
-        "a": "Maths Activity 14"
+        "q": "State the objective and mathematical principle verified in Activity 14 (System of Similar Squares).",
+        "a": "To verify that all squares are always similar to each other regardless of side length (equal 90° angles, all sides scale by the same factor k)."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Explain the real-life or chapter application of 'Maths Activity 14'.",
-        "a": "Concept of similarity can be used\nin enlargement or reduction of\nimages like maps in atlas and also in\nmaking photographs of different\nsizes from the same negative."
+        "q": "Explain a real-life or chapter application of 'System of Similar Squares'.",
+        "a": "Explains zooming/scaling in digital images, tiles, and pixel grids."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "What principle or theorem is verified in Activity 14?",
-        "a": "Maths Activity 14"
+        "q": "If a square's side increases by scale factor k = 3, how do its perimeter and area change?",
+        "a": "Perimeter × 3; Area × 3² = 9."
       }
     ]
   },
@@ -8163,8 +8163,8 @@ window.MATH_10 = [
       ],
       "viva": [
         {
-          "q": "What principle or theorem is verified in Activity 15?",
-          "a": "Maths Activity 15"
+          "q": "In a system of similar triangles, if the scale factor is k = 0.5 and the larger side is 14 cm, find the smaller side.",
+          "a": "0.5 × 14 = 7 cm."
         }
       ]
     },
@@ -8172,20 +8172,20 @@ window.MATH_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "State the objective and mathematical principle verified in Activity 15.",
-        "a": "Maths Activity 15"
+        "q": "State the objective and mathematical principle verified in Activity 15 (System of Similar Triangles).",
+        "a": "To study a system of nested/overlapping similar triangles formed by parallel lines, confirming all ratios of corresponding sides remain identical."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Explain the real-life or chapter application of 'Maths Activity 15'.",
-        "a": "1. Concept of similarity can be used in\nreducing or enlarging images (like maps\nin atlas) and also in making photographs\nof different sizes from the same negative.\n2. Using the concept of similarity, unknown\ndimensions of an object can be determined\nusing a similar object with known\ndimensions.\n3. U"
+        "q": "Explain a real-life or chapter application of 'System of Similar Triangles'.",
+        "a": "Used in optical projection, pinhole cameras, and perspective drawing."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "What principle or theorem is verified in Activity 15?",
-        "a": "Maths Activity 15"
+        "q": "In a system of similar triangles, if the scale factor is k = 0.5 and the larger side is 14 cm, find the smaller side.",
+        "a": "0.5 × 14 = 7 cm."
       }
     ]
   },
@@ -8340,8 +8340,8 @@ window.MATH_10 = [
       ],
       "viva": [
         {
-          "q": "In △ABC, DE∥BC with AD=3, DB=6, AE=2. Find EC.",
-          "a": "3/6 = 2/EC → EC = 4."
+          "q": "In △ABC, DE ∥ BC with AD = 3, DB = 6, AE = 2. Find EC.",
+          "a": "3 / 6 = 2 / EC ⇒ EC = 4."
         }
       ]
     },
@@ -8349,20 +8349,20 @@ window.MATH_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "State the objective and mathematical principle verified in Activity 16.",
-        "a": "Basic Proportionality Theorem (Thales)"
+        "q": "State the objective and mathematical principle verified in Activity 16 (Basic Proportionality Theorem (Thales)).",
+        "a": "To verify Basic Proportionality Theorem (Thales Theorem): a line drawn parallel to one side of a triangle divides the other two sides in the same ratio (AD/DB = AE/EC)."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Explain the real-life or chapter application of 'Basic Proportionality Theorem (Thales)'.",
-        "a": "The theorem can be used to establish various criteria of similarity of triangles.\nIt can also be used for constructing a polygon similar to a given polygon with a\ngiven scale factor."
+        "q": "Explain a real-life or chapter application of 'Basic Proportionality Theorem (Thales)'.",
+        "a": "Foundation of scale-drawing instruments, similar triangles, and perspective engineering."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "In △ABC, DE∥BC with AD=3, DB=6, AE=2. Find EC.",
-        "a": "3/6 = 2/EC → EC = 4."
+        "q": "In △ABC, DE ∥ BC with AD = 3, DB = 6, AE = 2. Find EC.",
+        "a": "3 / 6 = 2 / EC ⇒ EC = 4."
       }
     ]
   },
@@ -8501,8 +8501,8 @@ window.MATH_10 = [
       ],
       "viva": [
         {
-          "q": "What principle or theorem is verified in Activity 17?",
-          "a": "Maths Activity 17"
+          "q": "Two similar triangles have corresponding sides in ratio 2:5. Find the ratio of their areas.",
+          "a": "2² : 5² = 4 : 25."
         }
       ]
     },
@@ -8510,20 +8510,20 @@ window.MATH_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "State the objective and mathematical principle verified in Activity 17.",
-        "a": "Maths Activity 17"
+        "q": "State the objective and mathematical principle verified in Activity 17 (Ratio of Areas of Similar Triangles).",
+        "a": "To verify that the ratio of areas of two similar triangles equals the square of the ratio of their corresponding sides (Area₁/Area₂ = k²)."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Explain the real-life or chapter application of 'Maths Activity 17'.",
-        "a": "This result is useful in comparing the areas of two similar figures.\n \n⎛\n⎝⎜\n⎞\n⎠⎟\n \n⎛\n⎝⎜\n⎞\n⎠⎟\n \n⎛\n⎝⎜\n⎞\n⎠⎟\n\n142\nLaboratory Manual"
+        "q": "Explain a real-life or chapter application of 'Ratio of Areas of Similar Triangles'.",
+        "a": "Used in map-area scaling, structural strength estimation, and photography enlargements."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "What principle or theorem is verified in Activity 17?",
-        "a": "Maths Activity 17"
+        "q": "Two similar triangles have corresponding sides in ratio 2:5. Find the ratio of their areas.",
+        "a": "2² : 5² = 4 : 25."
       }
     ]
   },
@@ -8657,8 +8657,8 @@ window.MATH_10 = [
       ],
       "viva": [
         {
-          "q": "What principle or theorem is verified in Activity 18?",
-          "a": "Maths Activity 18"
+          "q": "Two similar polygons have perimeters in ratio 3:4. Find their area ratio.",
+          "a": "3² : 4² = 9 : 16."
         }
       ]
     },
@@ -8666,20 +8666,20 @@ window.MATH_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "State the objective and mathematical principle verified in Activity 18.",
-        "a": "Maths Activity 18"
+        "q": "State the objective and mathematical principle verified in Activity 18 (Ratio of Sides & Perimeters (Similar)).",
+        "a": "To verify that for similar polygons, corresponding sides and perimeters scale by k, while areas scale by k²."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Explain the real-life or chapter application of 'Maths Activity 18'.",
-        "a": "This result can be used for similar figures other\nthan triangles also, which in turn helps in\npreparing maps for plots etc."
+        "q": "Explain a real-life or chapter application of 'Ratio of Sides & Perimeters (Similar)'.",
+        "a": "Used in architectural floor plans and manufacturing scale-ups."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "What principle or theorem is verified in Activity 18?",
-        "a": "Maths Activity 18"
+        "q": "Two similar polygons have perimeters in ratio 3:4. Find their area ratio.",
+        "a": "3² : 4² = 9 : 16."
       }
     ]
   },
@@ -8841,8 +8841,8 @@ window.MATH_10 = [
       ],
       "viva": [
         {
-          "q": "What principle or theorem is verified in Activity 19?",
-          "a": "Maths Activity 19"
+          "q": "If a scale factor is k = 3/4, is the constructed similar figure enlarged or reduced?",
+          "a": "Reduced (smaller than the original, since 3/4 < 1)."
         }
       ]
     },
@@ -8850,20 +8850,20 @@ window.MATH_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "State the objective and mathematical principle verified in Activity 19.",
-        "a": "Maths Activity 19"
+        "q": "State the objective and mathematical principle verified in Activity 19 (Construct Similar Quadrilateral).",
+        "a": "To construct a quadrilateral similar to a given one by a chosen scale factor k using parallel lines through proportional division points."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Explain the real-life or chapter application of 'Maths Activity 19'.",
-        "a": "This activity can be used in day to day life in making pictures (photographs) of\nsame object in different sizes.\n\n148\nLaboratory Manual"
+        "q": "Explain a real-life or chapter application of 'Construct Similar Quadrilateral'.",
+        "a": "Direct CAD/drafting application for resizing mechanical parts and building plans."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "What principle or theorem is verified in Activity 19?",
-        "a": "Maths Activity 19"
+        "q": "If a scale factor is k = 3/4, is the constructed similar figure enlarged or reduced?",
+        "a": "Reduced (smaller than the original, since 3/4 < 1)."
       }
     ]
   },
@@ -8996,8 +8996,8 @@ window.MATH_10 = [
       ],
       "viva": [
         {
-          "q": "Is (7, 24, 25) a right triangle?",
-          "a": "7² + 24² = 49 + 576 = 625 = 25² → Yes!"
+          "q": "Is (7, 24, 25) a right-angled triangle?",
+          "a": "7² + 24² = 49 + 576 = 625 = 25² ⇒ Yes!"
         }
       ]
     },
@@ -9005,20 +9005,20 @@ window.MATH_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "State the objective and mathematical principle verified in Activity 20.",
-        "a": "Pythagoras Theorem"
+        "q": "State the objective and mathematical principle verified in Activity 20 (Pythagoras Theorem (Cut-Out Proof)).",
+        "a": "To verify Pythagoras Theorem (a² + b² = c²) by cutting out squares on the two legs and rearranging them exactly onto the square on the hypotenuse."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Explain the real-life or chapter application of 'Pythagoras Theorem'.",
-        "a": "Whenever two, out of the three sides, of a right triangle are given, the third side\ncan be found out by using Pythagoras theorem."
+        "q": "Explain a real-life or chapter application of 'Pythagoras Theorem (Cut-Out Proof)'.",
+        "a": "Fundamental in construction right-angles, navigation, physics vectors, and trigonometry."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Is (7, 24, 25) a right triangle?",
-        "a": "7² + 24² = 49 + 576 = 625 = 25² → Yes!"
+        "q": "Is (7, 24, 25) a right-angled triangle?",
+        "a": "7² + 24² = 49 + 576 = 625 = 25² ⇒ Yes!"
       }
     ]
   },
@@ -9154,8 +9154,8 @@ window.MATH_10 = [
       ],
       "viva": [
         {
-          "q": "What principle or theorem is verified in Activity 21?",
-          "a": "Maths Activity 21"
+          "q": "A right triangle has hypotenuse 13 cm and one leg 5 cm. Find the other leg.",
+          "a": "√(13² − 5²) = √(169 − 25) = √144 = 12 cm."
         }
       ]
     },
@@ -9163,20 +9163,20 @@ window.MATH_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "State the objective and mathematical principle verified in Activity 21.",
-        "a": "Maths Activity 21"
+        "q": "State the objective and mathematical principle verified in Activity 21 (Pythagoras Theorem (Alternative Proof)).",
+        "a": "To verify Pythagoras Theorem using an alternative dissection/rearrangement proof (matching right-triangle cut-outs inside a larger square)."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Explain the real-life or chapter application of 'Maths Activity 21'.",
-        "a": "Whenever two, out of the three sides of a right triangle are given, the third side\ncan be found out by using Pythagoras theorem."
+        "q": "Explain a real-life or chapter application of 'Pythagoras Theorem (Alternative Proof)'.",
+        "a": "Confirms algebraic equivalence (a+b)² = c² + 4(½ab) ⇒ a² + b² = c²."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "What principle or theorem is verified in Activity 21?",
-        "a": "Maths Activity 21"
+        "q": "A right triangle has hypotenuse 13 cm and one leg 5 cm. Find the other leg.",
+        "a": "√(13² − 5²) = √(169 − 25) = √144 = 12 cm."
       }
     ]
   },
@@ -9310,8 +9310,8 @@ window.MATH_10 = [
       ],
       "viva": [
         {
-          "q": "What principle or theorem is verified in Activity 22?",
-          "a": "Maths Activity 22"
+          "q": "What angle does a tangent make with the radius at the point of contact?",
+          "a": "Always exactly 90° (perpendicular)."
         }
       ]
     },
@@ -9319,20 +9319,20 @@ window.MATH_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "State the objective and mathematical principle verified in Activity 22.",
-        "a": "Maths Activity 22"
+        "q": "State the objective and mathematical principle verified in Activity 22 (Tangent ⊥ Radius at Point of Contact).",
+        "a": "To verify that the tangent at any point of a circle is perpendicular to the radius drawn through the point of contact (OA ⊥ PA, ∠OAP = 90°)."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Explain the real-life or chapter application of 'Maths Activity 22'.",
-        "a": "This result can be used in proving various other results of geometry."
+        "q": "Explain a real-life or chapter application of 'Tangent ⊥ Radius at Point of Contact'.",
+        "a": "Used in road curves, gear teeth, pulley belts, and physics centripetal-motion velocity vectors."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "What principle or theorem is verified in Activity 22?",
-        "a": "Maths Activity 22"
+        "q": "What angle does a tangent make with the radius at the point of contact?",
+        "a": "Always exactly 90° (perpendicular)."
       }
     ]
   },
@@ -9467,8 +9467,8 @@ window.MATH_10 = [
       ],
       "viva": [
         {
-          "q": "What principle or theorem is verified in Activity 23?",
-          "a": "Maths Activity 23"
+          "q": "How many tangents can be drawn to a circle from a point strictly inside it?",
+          "a": "Zero (every line through an interior point cuts the circle at two points — a secant)."
         }
       ]
     },
@@ -9476,20 +9476,20 @@ window.MATH_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "State the objective and mathematical principle verified in Activity 23.",
-        "a": "Maths Activity 23"
+        "q": "State the objective and mathematical principle verified in Activity 23 (Number of Tangents from a Point).",
+        "a": "To verify the number of tangents from a point P: 0 if P is inside the circle, 1 if P is on the circle, and 2 if P is outside the circle."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Explain the real-life or chapter application of 'Maths Activity 23'.",
-        "a": "This activity is useful in verifying the property that the lengths of the two tangents\ndrawn from an external point are equal."
+        "q": "Explain a real-life or chapter application of 'Number of Tangents from a Point'.",
+        "a": "Helps analyse sightlines, horizon geometry from space, and belt-drive contact points."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "What principle or theorem is verified in Activity 23?",
-        "a": "Maths Activity 23"
+        "q": "How many tangents can be drawn to a circle from a point strictly inside it?",
+        "a": "Zero (every line through an interior point cuts the circle at two points — a secant)."
       }
     ]
   },
@@ -9621,8 +9621,8 @@ window.MATH_10 = [
       ],
       "viva": [
         {
-          "q": "Circle radius 5 cm, point P is 13 cm from centre. Find tangent length PA.",
-          "a": "√(13² − 5²) = √144 = 12 cm."
+          "q": "Circle radius = 5 cm, external point P is 13 cm from centre O. Find tangent PA.",
+          "a": "PA = √(13² − 5²) = √144 = 12 cm."
         }
       ]
     },
@@ -9630,20 +9630,20 @@ window.MATH_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "State the objective and mathematical principle verified in Activity 24.",
-        "a": "Lengths of Two Tangents from External Point"
+        "q": "State the objective and mathematical principle verified in Activity 24 (Equal Lengths of External Tangents).",
+        "a": "To verify that the two tangents drawn from an external point P to a circle are always equal in length (PA = PB = √(OP² − r²))."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Explain the real-life or chapter application of 'Lengths of Two Tangents from External Point'.",
-        "a": "This result is useful in solving problems in geometry and mensuration.\n\n160\nLaboratory Manual"
+        "q": "Explain a real-life or chapter application of 'Equal Lengths of External Tangents'.",
+        "a": "Used in satellite horizon range, circle-inscribed triangle lengths, and symmetric pulley drives."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Circle radius 5 cm, point P is 13 cm from centre. Find tangent length PA.",
-        "a": "√(13² − 5²) = √144 = 12 cm."
+        "q": "Circle radius = 5 cm, external point P is 13 cm from centre O. Find tangent PA.",
+        "a": "PA = √(13² − 5²) = √144 = 12 cm."
       }
     ]
   },
@@ -9755,8 +9755,8 @@ window.MATH_10 = [
       ],
       "viva": [
         {
-          "q": "Standing 20 m from a tower, elevation is 45° (eye height 1.5 m). Find tower height.",
-          "a": "20 × tan 45° + 1.5 = 21.5 m."
+          "q": "Standing 20 m from a tower, angle of elevation is 45° and eye height is 1.5 m. Find tower height.",
+          "a": "H = 20 × tan 45° + 1.5 = 20 + 1.5 = 21.5 m."
         }
       ]
     },
@@ -9764,20 +9764,20 @@ window.MATH_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "State the objective and mathematical principle verified in Activity 25.",
-        "a": "Clinometer — Heights & Distances"
+        "q": "State the objective and mathematical principle verified in Activity 25 (Clinometer — Height of a Building).",
+        "a": "To construct a clinometer and use trigonometry (H = d·tan θ + h_eye) to measure the height of tall buildings/trees indirectly."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Explain the real-life or chapter application of 'Clinometer — Heights & Distances'.",
-        "a": "1. A clinometer can be used in measuring an angle of elevation and an angle of\ndepression.\n2. It can be used in measuring the heights of distant (inaccessible) objects,\nwhere it is difficult to measure the height directly.\n\n162\nLaboratory Manual"
+        "q": "Explain a real-life or chapter application of 'Clinometer — Height of a Building'.",
+        "a": "Used by surveyors, civil engineers, foresters, and astronomers to measure inaccessible heights."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Standing 20 m from a tower, elevation is 45° (eye height 1.5 m). Find tower height.",
-        "a": "20 × tan 45° + 1.5 = 21.5 m."
+        "q": "Standing 20 m from a tower, angle of elevation is 45° and eye height is 1.5 m. Find tower height.",
+        "a": "H = 20 × tan 45° + 1.5 = 20 + 1.5 = 21.5 m."
       }
     ]
   },
@@ -9926,8 +9926,8 @@ window.MATH_10 = [
       ],
       "viva": [
         {
-          "q": "What principle or theorem is verified in Activity 26?",
-          "a": "Maths Activity 26"
+          "q": "Find the area of a circle of radius 7 cm (π = 22/7).",
+          "a": "(22/7) × 7² = 154 cm²."
         }
       ]
     },
@@ -9935,20 +9935,20 @@ window.MATH_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "State the objective and mathematical principle verified in Activity 26.",
-        "a": "Maths Activity 26"
+        "q": "State the objective and mathematical principle verified in Activity 26 (Area of a Circle (Sector Cut-Out)).",
+        "a": "To derive the area of a circle (A = πr²) by arranging equal sectors alternately into an approximate rectangle of length πr and width r."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Explain the real-life or chapter application of 'Maths Activity 26'.",
-        "a": "This result can be used in finding areas of\nflower beds of circular and semi-circular\nshapes and also for making circular designs and\nin estimating the number of circular tiles\nrequired to cover a floor."
+        "q": "Explain a real-life or chapter application of 'Area of a Circle (Sector Cut-Out)'.",
+        "a": "Used across engineering cross-sections, circular gardens, pipes, and rotational physics."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "What principle or theorem is verified in Activity 26?",
-        "a": "Maths Activity 26"
+        "q": "Find the area of a circle of radius 7 cm (π = 22/7).",
+        "a": "(22/7) × 7² = 154 cm²."
       }
     ]
   },
@@ -10082,8 +10082,8 @@ window.MATH_10 = [
       ],
       "viva": [
         {
-          "q": "What principle or theorem is verified in Activity 27?",
-          "a": "Maths Activity 27"
+          "q": "What two flat shapes bound the top and bottom of a frustum of a cone?",
+          "a": "Two parallel circles of different radii (smaller top radius r, larger base radius R)."
         }
       ]
     },
@@ -10091,20 +10091,20 @@ window.MATH_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "State the objective and mathematical principle verified in Activity 27.",
-        "a": "Maths Activity 27"
+        "q": "State the objective and mathematical principle verified in Activity 27 (Form a Frustum of a Cone).",
+        "a": "To construct a frustum of a cone by cutting off a smaller cone parallel to the base of a larger right circular cone."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Explain the real-life or chapter application of 'Maths Activity 27'.",
-        "a": "1. This activity may be used to\nexplain the concepts related to a\nfrustum of a cone.\n2. Frustum like shapes are very much\nin use in daily life such as buckets,\ntumblers, lamp shades, etc."
+        "q": "Explain a real-life or chapter application of 'Form a Frustum of a Cone'.",
+        "a": "Models buckets, tumblers, funnels, lamp shades, and loudspeaker cones."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "What principle or theorem is verified in Activity 27?",
-        "a": "Maths Activity 27"
+        "q": "What two flat shapes bound the top and bottom of a frustum of a cone?",
+        "a": "Two parallel circles of different radii (smaller top radius r, larger base radius R)."
       }
     ]
   },
@@ -10224,8 +10224,8 @@ window.MATH_10 = [
       ],
       "viva": [
         {
-          "q": "What does the frustum volume formula give when R = r?",
-          "a": "(πh/3)(3r²) = πr²h — a cylinder!"
+          "q": "What does the frustum volume formula reduce to when R = r?",
+          "a": "(πh/3)(r² + r² + r²) = πr²h — the volume of a cylinder!"
         }
       ]
     },
@@ -10233,20 +10233,20 @@ window.MATH_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "State the objective and mathematical principle verified in Activity 28.",
-        "a": "Frustum of a Cone (SA & Volume)"
+        "q": "State the objective and mathematical principle verified in Activity 28 (Surface Area & Volume of Frustum).",
+        "a": "To derive and apply frustum formulas: slant height l = √[h²+(R−r)²], CSA = π(R+r)l, and Volume = (πh/3)(R² + r² + Rr)."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Explain the real-life or chapter application of 'Frustum of a Cone (SA & Volume)'.",
-        "a": "These results may be used in finding the material required in making containers/\nobjects in the shape of a frustum of a cone and also to find their capacities.\n\n168\nLaboratory Manual"
+        "q": "Explain a real-life or chapter application of 'Surface Area & Volume of Frustum'.",
+        "a": "Used to compute capacity and sheet material for buckets, conical hoppers, and glasses."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "What does the frustum volume formula give when R = r?",
-        "a": "(πh/3)(3r²) = πr²h — a cylinder!"
+        "q": "What does the frustum volume formula reduce to when R = r?",
+        "a": "(πh/3)(r² + r² + r²) = πr²h — the volume of a cylinder!"
       }
     ]
   },
@@ -10396,8 +10396,8 @@ window.MATH_10 = [
       ],
       "viva": [
         {
-          "q": "At what y-value do Less-than and More-than ogives intersect?",
-          "a": "At y = N/2 (half of total frequency)."
+          "q": "Which class limit is plotted on the x-axis for a Less-Than Ogive?",
+          "a": "Upper class limits (with cumulative frequency rising upward from left to right)."
         }
       ]
     },
@@ -10405,20 +10405,20 @@ window.MATH_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "State the objective and mathematical principle verified in Activity 29.",
-        "a": "Cumulative Frequency Curve (Ogive)"
+        "q": "State the objective and mathematical principle verified in Activity 29 (Less-Than Ogive Curve).",
+        "a": "To construct a Less-Than Cumulative Frequency Curve (Ogive) by plotting cumulative frequencies against UPPER class limits and reading the median at y = N/2."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Explain the real-life or chapter application of 'Cumulative Frequency Curve (Ogive)'.",
-        "a": "This ogive can be used to find median of the data."
+        "q": "Explain a real-life or chapter application of 'Less-Than Ogive Curve'.",
+        "a": "Used in exam percentiles, income distribution curves, and statistical median estimation."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "At what y-value do Less-than and More-than ogives intersect?",
-        "a": "At y = N/2 (half of total frequency)."
+        "q": "Which class limit is plotted on the x-axis for a Less-Than Ogive?",
+        "a": "Upper class limits (with cumulative frequency rising upward from left to right)."
       }
     ]
   },
@@ -10571,8 +10571,8 @@ window.MATH_10 = [
       ],
       "viva": [
         {
-          "q": "What principle or theorem is verified in Activity 30?",
-          "a": "Maths Activity 30"
+          "q": "At what point do Less-Than and More-Than Ogives intersect?",
+          "a": "At (Median, N/2)."
         }
       ]
     },
@@ -10580,20 +10580,20 @@ window.MATH_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "State the objective and mathematical principle verified in Activity 30.",
-        "a": "Maths Activity 30"
+        "q": "State the objective and mathematical principle verified in Activity 30 (More-Than Ogive Curve).",
+        "a": "To construct a More-Than Cumulative Frequency Curve (Ogive) by plotting cumulative frequencies against LOWER class limits and finding median where Less-Than & More-Than curves intersect."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Explain the real-life or chapter application of 'Maths Activity 30'.",
-        "a": "On the same squared paper, if for a given frequency distribution, “less than type\nogive” and “more than type ogive” are drawn, then the x-coordinate of the point\nof intersection of these ogives will give the “median” of the data.\n\n174\nLaboratory Manual"
+        "q": "Explain a real-life or chapter application of 'More-Than Ogive Curve'.",
+        "a": "Allows rapid reading of quartiles, percentiles, and median in large grouped datasets."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "What principle or theorem is verified in Activity 30?",
-        "a": "Maths Activity 30"
+        "q": "At what point do Less-Than and More-Than Ogives intersect?",
+        "a": "At (Median, N/2)."
       }
     ]
   },
@@ -10723,8 +10723,8 @@ window.MATH_10 = [
       ],
       "viva": [
         {
-          "q": "What principle or theorem is verified in Activity 31?",
-          "a": "Maths Activity 31"
+          "q": "From a well-shuffled 52-card deck, what is the probability of drawing a red face card?",
+          "a": "6 red face cards (J, Q, K of Hearts & Diamonds) / 52 = 3/26."
         }
       ]
     },
@@ -10732,20 +10732,20 @@ window.MATH_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "State the objective and mathematical principle verified in Activity 31.",
-        "a": "Maths Activity 31"
+        "q": "State the objective and mathematical principle verified in Activity 31 (Experimental Probability (Cards/Coins)).",
+        "a": "To compare experimental probability of drawing cards/coins from repeated group trials against theoretical probability (e.g., P(suit) = 13/52 = ¼)."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Explain the real-life or chapter application of 'Maths Activity 31'.",
-        "a": "Probability is used extensively in the fields like physical sciences, commerce,\nbiological sciences, medical sciences, weather forecasting, etc.\n∑\n∑\n∑\n∑\n∑\n∑\n∑\n∑\n∑"
+        "q": "Explain a real-life or chapter application of 'Experimental Probability (Cards/Coins)'.",
+        "a": "Demonstrates empirical convergence toward theoretical values in games, surveys, and genetics."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "What principle or theorem is verified in Activity 31?",
-        "a": "Maths Activity 31"
+        "q": "From a well-shuffled 52-card deck, what is the probability of drawing a red face card?",
+        "a": "6 red face cards (J, Q, K of Hearts & Diamonds) / 52 = 3/26."
       }
     ]
   },
@@ -10861,8 +10861,8 @@ window.MATH_10 = [
       ],
       "viva": [
         {
-          "q": "What principle or theorem is verified in Activity 32?",
-          "a": "Maths Activity 32"
+          "q": "What is the theoretical probability of rolling a sum of 7 with two fair dice?",
+          "a": "6 favourable pairs {(1,6),(2,5),(3,4),(4,3),(5,2),(6,1)} out of 36 = 6/36 = 1/6 ≈ 16.7%."
         }
       ]
     },
@@ -10870,20 +10870,20 @@ window.MATH_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "State the objective and mathematical principle verified in Activity 32.",
-        "a": "Maths Activity 32"
+        "q": "State the objective and mathematical principle verified in Activity 32 (Experimental Probability (Two Dice)).",
+        "a": "To study experimental probability of sums when throwing two dice (sample space = 6 × 6 = 36 equally likely outcomes) and compare with theoretical fractions."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Explain the real-life or chapter application of 'Maths Activity 32'.",
-        "a": "Probability is used extensively in the fields like physical sciences, commerce,\nbiological sciences, medical sciences, weather forecasting, etc."
+        "q": "Explain a real-life or chapter application of 'Experimental Probability (Two Dice)'.",
+        "a": "Explains why sum = 7 (6/36 = 1/6) occurs most frequently in board games and probability distributions."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "What principle or theorem is verified in Activity 32?",
-        "a": "Maths Activity 32"
+        "q": "What is the theoretical probability of rolling a sum of 7 with two fair dice?",
+        "a": "6 favourable pairs {(1,6),(2,5),(3,4),(4,3),(5,2),(6,1)} out of 36 = 6/36 = 1/6 ≈ 16.7%."
       }
     ]
   }

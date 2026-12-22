@@ -2738,7 +2738,7 @@
               <span class="q-tag ${q.source==='intext'?'intext':'end'}">${q.source==='intext'?'In-Text Question':'End Question'} · Q${i+1}</span>
               ${isMcq ? `<span class="q-tag mcq">MCQ</span>` : ''}
             </div>
-            <p class="q-text">${esc(q.q)}</p>
+            <p class="q-text">${fmtMath(q.q)}</p>
 
             ${isMcq ? `
               <div class="mcq-opts">
@@ -2759,7 +2759,7 @@
               ${revealed ? 'Hide Model Answer' : 'Show Model Answer'}
             </button>
             <div class="q-ans ${revealed || chosen !== undefined ? 'show' : ''}">
-              <strong>Answer:</strong> ${esc(q.a)}
+              <strong>Answer:</strong> ${fmtMath(q.a)}
             </div>
           </div>
         `;

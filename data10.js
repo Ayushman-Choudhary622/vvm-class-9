@@ -189,67 +189,67 @@ window.EXPERIMENTS_10 = [
         "type": "short",
         "source": "end",
         "q": "Why does the colour of copper sulphate solution change, when an iron nail is dipped in it?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Iron (Fe) is more reactive than copper (Cu), so it displaces Cu²⁺ ions from aqueous CuSO₄ solution: Fe(s) + CuSO₄(aq) → FeSO₄(aq) + Cu(s). The blue colour of CuSO₄ fades to pale green due to FeSO₄, and reddish-brown copper deposits on the nail."
       },
       {
         "type": "short",
         "source": "end",
         "q": "How would you devise the procedure to show that Mg > Fe > Cu in reactivity series?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Dip a clean Mg ribbon into FeSO₄ solution (Mg displaces Fe, pale green fades → Mg > Fe) and an Fe nail into CuSO₄ solution (Fe displaces Cu, blue fades to green → Fe > Cu). Combining gives Mg > Fe > Cu."
       },
       {
         "type": "short",
         "source": "end",
         "q": "What is the basic principle involved in this experiment?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Single displacement reaction based on the reactivity series: a more reactive metal displaces a less reactive metal from its aqueous salt solution."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Why does the following reaction takes place? 2I (aq) + Cl (aq) 2Cl (aq) + I (solvated) - 2 CCl - 2 4  →  . (b) Chemical reaction of burning of magnesium ribbon in air.",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Chlorine (Cl₂) is a stronger oxidising agent (more reactive halogen) than iodine (I₂), so it displaces iodide ions: 2I⁻(aq) + Cl₂(aq) → 2Cl⁻(aq) + I₂(solvated in CCl₄, giving a violet layer)."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Why should magnesium ribbon be cleaned before burning it in air?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "To remove the dull protective layer of magnesium oxide (MgO) formed on its surface by reaction with atmospheric oxygen, so the ribbon burns easily and smoothly."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Which reaction that takes place when magnesium burns in air? Why is it called a combination reaction?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "2Mg(s) + O₂(g) → 2MgO(s) (with dazzling white flame). It is a combination reaction because two reactants (Mg and O₂) combine to form a single product (MgO)."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Why does the red litmus paper turn blue when touched with aqueous solution of magnesium oxide?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "MgO dissolves slightly in water to form magnesium hydroxide, Mg(OH)₂, which is basic/alkaline and therefore turns red litmus paper blue."
       },
       {
         "type": "short",
         "source": "end",
         "q": "What is the total electron content of the species Mg2+ and O₂– ? Name 5 more such species?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Both Mg²⁺ (12 − 2 = 10) and O²⁻ (8 + 2 = 10) contain 10 electrons (isoelectronic). Five other 10-electron species: Na⁺, Al³⁺, F⁻, N³⁻, and Ne."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Is there a possibility of a compound other than MgO formed in the above reaction?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Yes — magnesium burns so hotly in air that it also reacts slightly with nitrogen (N₂) to form magnesium nitride, Mg₃N₂ (3Mg + N₂ → Mg₃N₂)."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Is there any similarity between compounds LiH, MgO, and K2S?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Yes — all three are ionic compounds composed of a reactive metal cation (Li⁺, Mg²⁺, K⁺) and a non-metal anion (H⁻, O²⁻, S²⁻), forming white crystalline solids with high melting points."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Why is it suggested to wear dark coloured goggles while watching the burning of magnesium ribbon in air?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Burning magnesium emits intense UV radiation and a dazzling white glare that can temporarily blind or damage the eyes; dark/protective goggles shield the retina."
       }
     ]
   },
@@ -449,73 +449,73 @@ window.EXPERIMENTS_10 = [
         "type": "short",
         "source": "end",
         "q": "Write the chemical reaction of zinc with dil. sulphuric acid.",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Zn(s) + H₂SO₄(aq) → ZnSO₄(aq) + H₂(g)↑"
       },
       {
         "type": "short",
         "source": "end",
         "q": "How does the combustion of hydrogen gas produce water?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Hydrogen burns in air/oxygen with a 'pop' sound combining exothermically to form water vapour: 2H₂(g) + O₂(g) → 2H₂O(g)."
       },
       {
         "type": "short",
         "source": "end",
         "q": "How will you show that the hydrogen gas is neutral in behaviour?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Test hydrogen gas with both moist red and moist blue litmus papers — neither changes colour, proving H₂ is neutral."
       },
       {
         "type": "short",
         "source": "end",
         "q": "What are the others metals among the species Mg, Al, Fe, Sn, Pb, Cu, Ag metals which react with dil. sulphuric acid to produce hydrogen gas?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Mg, Al, Fe, Sn, and Pb (all lie above hydrogen in the reactivity series) react with dilute H₂SO₄ to evolve hydrogen gas."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Which of the above metal(s) would not evolve hydrogen gas from dilute hydrochloric acid? (b) Precipitation reation between aqueous solution of barium chloride with aqueous solution of sodium sulphate.",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "q": "Which of the above metal(s) would not evolve hydrogen gas from dilute hydrochloric acid? (b) Precipitation reaction between aqueous solution of barium chloride with aqueous solution of sodium sulphate.",
+        "a": "Cu and Ag lie below hydrogen in the reactivity series, so they do not displace H₂ from dilute HCl."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Fill in the blanks: (a) Sodium sulphate and barium chloride are _______ (ionic/ covalent) compounds. (b) As the white precipitate of barium sulphate is formed __________ (immediately/sometime after mixing the two solutions), the reaction between ___________ (ionic/ covalent) compounds is ______________ (instantaneous/ slow).",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "(a) ionic; (b) immediately, ionic, instantaneous."
       },
       {
         "type": "short",
         "source": "end",
         "q": "What may happen on mixing Pb(NO₃)₂ and KCl solutions? Predict (you may try to experimentally verify).",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "A white precipitate of lead(II) chloride (PbCl₂) forms immediately by double displacement: Pb(NO₃)₂(aq) + 2KCl(aq) → PbCl₂(s)↓ + 2KNO₃(aq)."
       },
       {
         "type": "short",
         "source": "end",
         "q": "What are the industrial applications of the type of the reaction being studied?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Precipitation / double displacement reactions are used in water treatment (removing heavy metal ions), analytical chemistry (qualitative ion testing), pigment manufacture, and pharmaceutical synthesis."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Why do the persons suffering from the ailment of stone formation advised not to take too much milk and tomato juice? (c) Thermal decomposition of ammonium chloride in an open container.",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Milk is rich in calcium ions and tomato juice contains oxalate ions; together they precipitate insoluble calcium oxalate (kidney stones) in the body."
       },
       {
         "type": "short",
         "source": "end",
         "q": "What gases are liberated on heating ammonium chloride?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Ammonia gas (NH₃) and hydrogen chloride gas (HCl): NH₄Cl(s) ⇌ NH₃(g) + HCl(g)."
       },
       {
         "type": "short",
         "source": "end",
         "q": "How will you distinguish between hydrogen chloride and ammonia gases in a laboratory?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Hold moist red litmus paper (turns blue with basic NH₃) and moist blue litmus paper (turns red with acidic HCl). NH₃ also has a pungent smell; HCl gives white fumes with NH₃."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Can you think of decomposing water into its elemental components H₂ and O₂, using this method?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "No — water is thermally very stable and does not decompose into H₂ and O₂ over an ordinary Bunsen burner flame. Electrolytic decomposition (electrolysis) is used instead."
       }
     ]
   },
@@ -702,20 +702,20 @@ window.EXPERIMENTS_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "The reaction between HCl and NaOH in its simplified version is H+ (aq) + OH– (aq) → H₂O (l) (from acid) (from base) Can you assign a plausible explanation as to why the reaction should be exothermic?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "q": "The reaction between HCl and NaOH in its simplified version is H+ (aq) + OH– (aq) → H₂O (l) (from acid) (from base) Can you assign a plausible explanation as to why the reaction should be exothermic?",
+        "a": "Strong H–O covalent bonds are formed when H⁺ and OH⁻ combine to form liquid H₂O, releasing more energy than is absorbed to separate the ions — hence net heat is evolved (exothermic, ΔH ≈ −57.3 kJ/mol)."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Consider the changes; 2HCl (g) → H₂ (g) + Cl₂ (g); 2Mg (s) + O₂ (g) → 2MgO (s). Which according to you is exothermic change?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "q": "Consider the changes; 2HCl (g) → H₂ (g) + Cl₂ (g); 2Mg (s) + O₂ (g) → 2MgO (s). Which according to you is exothermic change?",
+        "a": "2Mg(s) + O₂(g) → 2MgO(s) is exothermic (releases intense heat and light). The decomposition 2HCl → H₂ + Cl₂ is endothermic (requires energy to break H–Cl bonds)."
       },
       {
         "type": "short",
         "source": "end",
         "q": "What precautions did you take while measuring the temperature of a reaction mixture?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Do not let the thermometer bulb touch the bottom or sides of the beaker; stir gently with a glass rod before reading; read the scale at eye level (avoid parallax) and record initial & peak/minimum temperatures accurately."
       }
     ]
   },
@@ -901,49 +901,49 @@ window.EXPERIMENTS_10 = [
         "type": "short",
         "source": "end",
         "q": "What will be the colour of a blue litmus paper on bringing it in contact with a drop of dil. hydrochloric acid?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Blue litmus paper turns red because dil. HCl is acidic (produces H⁺/H₃O⁺ ions in water)."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Explain why hydrogen gas is not collected by the downward displacement of air?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Hydrogen gas is much lighter (less dense) than air, so it rises upward immediately — it is collected by the downward displacement of water (or upward delivery / inverted jar), not downward displacement of air."
       },
       {
         "type": "short",
         "source": "end",
         "q": "What will happen to a lighted candle if it is brought near the mouth of a gas jar containing hydrogen gas?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Hydrogen burns immediately with a sharp 'pop' sound and the candle flame is extinguished inside pure H₂ (since H₂ does not support combustion)."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Which gas is produced when zinc metal reacts with hydrochloric acid?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Hydrogen gas (H₂): Zn + 2HCl → ZnCl₂ + H₂↑."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Which gas is liberated when sodium carbonate reacts with hydrochloric acid?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Carbon dioxide gas (CO₂): Na₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂↑."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Hydrogen gas is neutral to litmus paper. Explain how?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Hydrogen gas is neither acidic nor basic — it does not furnish H⁺ or OH⁻ ions in water, so it causes zero colour change on either red or blue litmus paper."
       },
       {
         "type": "short",
         "source": "end",
         "q": "What is the utility of the reaction between NaHCO₃ and HCl in daily life situation?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "As an antacid (NaHCO₃ neutralises excess stomach acid HCl to relieve acidity) and in soda-acid fire extinguishers (generates CO₂ foam to smother flames)."
       },
       {
         "type": "short",
         "source": "end",
         "q": "How can the deposits of carbonates and hydrogencarbonates on the metal surface be cleaned?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "By washing gently with a mild/dilute acid (like dilute HCl, vinegar, or lemon juice), which dissolves insoluble carbonates/bicarbonates into soluble salts while liberating CO₂."
       }
     ]
   },
@@ -1118,37 +1118,37 @@ window.EXPERIMENTS_10 = [
         "type": "short",
         "source": "end",
         "q": "What will be the colour of a blue litmus paper on bringing it in contact with a drop of dil. NaOH?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Blue litmus paper remains blue (no change) because NaOH is a base; red litmus paper turns blue."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Explain why hydrogen gas is not collected by the downward displacement of air?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Hydrogen gas is far lighter (less dense) than air, so it escapes upward instead of settling down at the bottom of a gas jar."
       },
       {
         "type": "short",
         "source": "end",
         "q": "What will happen to a lighted candle if it is brought near the mouth of a gas jar containing hydrogen gas?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Hydrogen burns with a characteristic 'pop' sound and extinguishes the burning candle flame."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Which gas is produced when aluminium metal reacts with sodium hydroxide?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Hydrogen gas (H₂), along with sodium aluminate: 2Al + 2NaOH + 2H₂O → 2NaAlO₂ + 3H₂↑."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Hydrogen gas is neutral to litmus paper. Explain how?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Hydrogen (H₂) is covalently bonded and produces no H⁺ or OH⁻ ions in water, so it is neutral to litmus paper."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "What are the metals (other than Al) which react with alkalies to produce hydrogen gas? What are these metals called? Materials 35",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "q": "What are the metals (other than Al) which react with alkalies to produce hydrogen gas? What are these metals called?",
+        "a": "Zinc (Zn), tin (Sn), and lead (Pb) also react with strong alkalies to give H₂. Metals whose oxides/hydroxides react with both acids and bases are called amphoteric metals."
       }
     ]
   },
@@ -1345,31 +1345,31 @@ window.EXPERIMENTS_10 = [
         "type": "short",
         "source": "end",
         "q": "Though sodium chloride and potassium chloride crystals are composed of ions. Why do they not conduct electricity?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "In solid crystalline NaCl and KCl, the ions (Na⁺/K⁺ and Cl⁻) are rigidly locked in the crystal lattice and cannot move freely to carry electric current."
       },
       {
         "type": "short",
         "source": "end",
         "q": "How does an alcoholic solution of potassium hydroxide conduct electricity?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "KOH dissociates in alcohol (and water) into mobile K⁺ and OH⁻ ions that migrate toward opposite electrodes, conducting electricity."
       },
       {
         "type": "short",
         "source": "end",
         "q": "How does the hydrochloric acid solution proves to be a better conductor of electricity than acetic acid solution (CH₃COOH)?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "HCl is a strong acid that ionises almost completely (~100%) in water, producing far more free H⁺ and Cl⁻ ions than weak acetic acid (CH₃COOH), which only partially ionises."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Which substance is used as an electrolyte in lead storage battery and which one in dry cells.",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Lead storage battery: dilute sulphuric acid (H₂SO₄). Dry cell (Leclanché cell): moist paste of ammonium chloride (NH₄Cl) and zinc chloride (ZnCl₂)."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "What are the current carriers in electrolytes? Materials 39",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "q": "What are the current carriers in electrolytes?",
+        "a": "Mobile positive ions (cations) and negative ions (anions) are the charge carriers in electrolytes."
       }
     ]
   },
@@ -1554,25 +1554,25 @@ window.EXPERIMENTS_10 = [
         "type": "short",
         "source": "end",
         "q": "What do you mean by pH?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "pH is the negative logarithm (base 10) of hydrogen ion concentration: pH = −log₁₀[H⁺]. It measures how acidic (pH < 7), neutral (pH = 7), or basic (pH > 7) a solution is on a 0–14 scale."
       },
       {
         "type": "short",
         "source": "end",
         "q": "What is the pH of pure water at 25 °C (298 K)?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Pure water at 25 °C (298 K) is neutral and has a pH of 7."
       },
       {
         "type": "short",
         "source": "end",
         "q": "What according to you should be the pH of dil. HCl and dil. NaOH solutions? Observe and explain your findings.",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Dilute HCl is a strong acid so its pH is strongly acidic (~1–2). Dilute NaOH is a strong base so its pH is strongly basic (~12–14)."
       },
       {
         "type": "short",
         "source": "end",
         "q": "On opening the soda water bottle the dissolved CO₂ comes out, would the pH of the solution increase or decrease as the gas comes out? Explain your answer either way.",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "The pH INCREASES (becomes less acidic/closer to 7). Dissolved CO₂ forms weak carbonic acid (H₂CO₃); when CO₂ escapes, [H⁺] decreases and therefore pH rises."
       }
     ]
   },
@@ -1733,31 +1733,31 @@ window.EXPERIMENTS_10 = [
         "type": "short",
         "source": "end",
         "q": "Name the substance which on treating with chlorine yields bleaching powder.",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Dry slaked lime — calcium hydroxide, Ca(OH)₂: Ca(OH)₂ + Cl₂ → CaOCl₂ + H₂O."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Why does the bleaching powder known as a mixture?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Commercial bleaching powder is not a single pure compound; it is a mixture containing Ca(OCl)₂, CaCl₂, Ca(OH)₂, and CaOCl₂·H₂O."
       },
       {
         "type": "short",
         "source": "end",
         "q": "What happens when bleaching powder is exposed to air?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "It absorbs moisture and atmospheric CO₂, slowly decomposing to release chlorine gas (giving a pungent bleach odour) and forming calcium carbonate (CaCO₃)."
       },
       {
         "type": "short",
         "source": "end",
         "q": "How does the bleaching powder help in the purification of water?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "It reacts with water/CO₂ to release chlorine (and nascent oxygen [O] via HOCl), which kills harmful bacteria, germs, and microbes — disinfecting drinking water."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "What is the chemical name of bleaching powder? Materials 45",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "q": "What is the chemical name of bleaching powder?",
+        "a": "Calcium oxychloride (chemical formula commonly written as CaOCl₂; IUPAC: calcium hypochlorite chloride)."
       }
     ]
   },
@@ -1949,25 +1949,25 @@ window.EXPERIMENTS_10 = [
         "type": "short",
         "source": "end",
         "q": "Explain why should dil. hydrochloric acid be added dropwise to the salt solution while performing lime water test?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Adding dil. HCl dropwise prevents violent foaming/overflow of the reaction mixture and gives a steady, controlled stream of CO₂ gas that reacts cleanly with lime water without forcing excess CO₂ through all at once (which would turn milky CaCO₃ clear again!)."
       },
       {
         "type": "short",
         "source": "end",
         "q": "What will happen if crystalline washing soda is left open in air?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Crystalline washing soda (Na₂CO₃·10H₂O) undergoes efflorescence: it loses 9 molecules of water of crystallisation to dry air, turning into a white powder of Na₂CO₃·H₂O."
       },
       {
         "type": "short",
         "source": "end",
         "q": "CO₂ and SO₂ both turn lime water milky and their aqueous solutions turn blue litmus paper red. How can you then distinguish between these?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Pass each gas through acidified orange potassium dichromate (K₂Cr₂O₇) paper or purple KMnO₄ solution: SO₂ turns K₂Cr₂O₇ GREEN (and decolourises KMnO₄), while CO₂ causes NO colour change."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Why should carbon dioxide be soluble in aqueous solution of potassium carbonate? Materials 49",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "q": "Why should carbon dioxide be soluble in aqueous solution of potassium carbonate?",
+        "a": "CO₂ reacts with aqueous K₂CO₃ and water to form soluble potassium hydrogencarbonate (KHCO₃): K₂CO₃ + H₂O + CO₂ → 2KHCO₃."
       }
     ]
   },
@@ -2104,19 +2104,19 @@ window.EXPERIMENTS_10 = [
         "type": "short",
         "source": "end",
         "q": "How can you test that a given sample contains water or not?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Add a few drops of the sample to white anhydrous copper(II) sulphate (CuSO₄) — if water is present, it turns blue. Alternatively, blue cobalt chloride paper turns pink."
       },
       {
         "type": "short",
         "source": "end",
         "q": "What shall be the total action of heat on copper sulphate?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "On gentle heating, blue crystalline CuSO₄·5H₂O loses its 5 water molecules and becomes white anhydrous CuSO₄ powder (steam condenses on the cooler tube wall). On adding water back, the blue colour returns; on very strong heating above ~650 °C, CuSO₄ decomposes to black CuO + SO₃."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "It is regarded that each molecule of copper suphate crystals at room temperature contains five water molecules as water of crystallisation. Do you see any difference in them? (Hint: Look at the dehydration reaction of copper sulphate) Materials 51",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "q": "It is regarded that each molecule of copper sulphate crystals at room temperature contains five water molecules as water of crystallisation. Do you see any difference in them? (Hint: Look at the dehydration reaction of copper sulphate)",
+        "a": "Yes — 4 of the 5 water molecules are coordinated directly to the Cu²⁺ ion, while the 5th water molecule is hydrogen-bonded to the SO₄²⁻ ion and coordinated water; during stepwise heating they are lost in stages (4 at ~110 °C, the last 1 around ~250 °C)."
       }
     ]
   },
@@ -2298,38 +2298,38 @@ window.EXPERIMENTS_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "In the following reaction, A and B are metals. BX is a salt of metal B. A + BX →  AX + B Which one of the two metals is more reactive? Give reason.",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "q": "In the following reaction, A and B are metals. BX is a salt of metal B. A + BX → AX + B Which one of the two metals is more reactive? Give reason.",
+        "a": "Metal A is more reactive than metal B because A displaces B from its salt solution BX."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Name any two metals that are more reactive than iron?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Magnesium (Mg), aluminium (Al), and zinc (Zn) are all more reactive than iron."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Why did the colour of copper (II) sulphate solution, change, when zinc metal was dipped in it?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Zinc is more reactive than copper and displaces Cu²⁺ ions: Zn + CuSO₄(blue) → ZnSO₄(colourless) + Cu(reddish-brown deposit). Thus the blue colour fades to colourless."
       },
       {
         "type": "short",
         "source": "end",
         "q": "What is your observation when copper is added in iron (II) sulphate solution?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "No reaction occurs (solution stays pale green) because copper is less reactive than iron and cannot displace Fe²⁺ from FeSO₄."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Which is the most and the least reactive metal in the above experiment?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Most reactive: Magnesium (Mg) or Aluminium (Al) / Zinc (Zn) depending on the 4 chosen. Least reactive: Copper (Cu)."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Why can we safely preserve iron (II) sulphate in a copper vessel whereas the same can’t be safely preserved in zinc vessel?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Copper is less reactive than iron, so FeSO₄ does not react with a copper vessel. Zinc is more reactive than iron, so Zn displaces Fe from FeSO₄, corroding/perforating the zinc vessel."
       }
     ]
   },
@@ -2519,31 +2519,31 @@ window.EXPERIMENTS_10 = [
         "type": "short",
         "source": "end",
         "q": "Which gas is produced when an active metal reacts with water?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Hydrogen gas (H₂): Metal + Water → Metal hydroxide/oxide + H₂↑."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Did any metal produce fire in water?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Yes — sodium (Na) and potassium (K) react violently and exothermically with cold water, igniting the evolved hydrogen gas into a flame."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Which metals did not react with cold water at all?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Magnesium (reacts with hot water/steam), aluminium, zinc, iron, lead, and copper do not react with cold water."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Why should we use glass-wool soaked in water for action of sodium on cold water?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Sodium reacts explosively if dropped directly into excess water; soaked glass wool slows contact and helps collect the evolved H₂ safely."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Which metal did not react with water even in the form of steam?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Copper (Cu) (as well as Ag, Au, and Pb) does not react with water even as steam."
       }
     ]
   },
@@ -2724,37 +2724,37 @@ window.EXPERIMENTS_10 = [
         "type": "short",
         "source": "end",
         "q": "What was your observation when zinc was dipped in dil. hydrochloric acid?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Zinc granules reacted briskly with dil. HCl, producing colourless gas bubbles (H₂) that extinguished a splint with a 'pop' sound, and the test tube became warm (exothermic)."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Which metals reacted vigorously with dil. hydrochloric acid?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Magnesium (Mg) reacted most vigorously, followed by aluminium (Al) and zinc (Zn)."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Which metal did not react with dil. hydrochloric acid?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Copper (Cu) (below hydrogen in the reactivity series) did not react with dil. HCl."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Metal reacts with dil. hydrochloric acid to give metal salt and hydrogen gas. Can you suggest any test to verify that evolved gas, if any, is hydrogen?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Bring a burning matchstick or splint near the mouth of the test tube — if the gas burns with a sharp 'pop' sound, it confirms hydrogen (H₂)."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Can we use dil. nitric acid in place of dil. HCl in this experiment?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "No — dilute HNO₃ is a strong oxidising agent; it oxidises the produced H₂ to water (H₂O) and gets reduced itself to nitrogen oxides (NO, NO₂, N₂O), except with very dilute HNO₃ + Mg/Mn."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Why would iron dust reacts vigorously as compared to iron filings with dil. HCl? Materials 61",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "q": "Why would iron dust reacts vigorously as compared to iron filings with dil. HCl?",
+        "a": "Iron dust has a much greater exposed surface area per unit mass than coarse iron filings, giving far more frequent effective collisions with HCl molecules and a much faster reaction rate."
       }
     ]
   },
@@ -2942,43 +2942,43 @@ window.EXPERIMENTS_10 = [
         "type": "short",
         "source": "end",
         "q": "What type of reaction (oxidation or reduction) does sulphuric acid undergo during the laboratory preparation of sulphur dioxide?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Reduction — conc. H₂SO₄ is reduced to SO₂ (oxidation state of S drops from +6 to +4) while oxidising copper."
       },
       {
         "type": "short",
         "source": "end",
         "q": "What happens when sulphur dioxide is passed through acidified potassium permanganate solution?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "The purple/pink colour of acidified KMnO₄ is decolourised (turns colourless) because SO₂ acts as a reducing agent."
       },
       {
         "type": "short",
         "source": "end",
         "q": "How will you prove that sulphur dioxide is acidic in nature?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Hold moist blue litmus paper at the jar mouth — it turns red because SO₂ dissolves in moisture to form sulphurous acid (H₂SO₃)."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Why is sulphur dioxide collected by upward displacement of air?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "SO₂ is heavier (denser) than air (molar mass 64 g/mol vs air ~29 g/mol), so it settles downward and pushes air upward out of the jar."
       },
       {
         "type": "short",
         "source": "end",
         "q": "What are the different roles of H₂SO₄ in chemical reactions? Justify your answer with an example of each?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "(1) Acid: Zn + H₂SO₄ → ZnSO₄ + H₂; (2) Oxidising agent: Cu + 2H₂SO₄(conc.) → CuSO₄ + SO₂ + 2H₂O; (3) Dehydrating agent: C₁₂H₂₂O₁₁ + conc. H₂SO₄ → 12C + 11H₂O."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Identify the role (oxidant or reductant) of each gas in the following reaction: 2H2S (g) + SO₂ (g) → 3S (s) + 2H₂O (l)",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "q": "Identify the role (oxidant or reductant) of each gas in the following reaction: 2H2S (g) + SO₂ (g) → 3S (s) + 2H₂O (l)",
+        "a": "SO₂ is the oxidising agent (oxidant — S goes from +4 to 0); H₂S is the reducing agent (reductant — S goes from −2 to 0)."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Compare the reactions: (i) Cu(s) + 2H2SO4 (l) → CuSO₄ (aq) + SO₂ (g) + 2H₂O (l) (ii) 4Zn (s) + 5H2SO4 (l) → 4ZnSO4 (aq) + H₂S + 4H2O (l) What conclusion do you draw about the two metals here? Materials 65",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "q": "Compare the reactions: (i) Cu(s) + 2H2SO4 (l) → CuSO₄ (aq) + SO₂ (g) + 2H₂O (l) (ii) 4Zn (s) + 5H2SO4 (l) → 4ZnSO4 (aq) + H₂S + 4H2O (l) What conclusion do you draw about the two metals here?",
+        "a": "Zinc (Zn) is a much stronger reducing agent than copper (Cu): Cu only reduces H₂SO₄ from +6 to +4 (SO₂), whereas Zn reduces it all the way down from +6 to −2 (H₂S)."
       }
     ]
   },
@@ -3169,61 +3169,61 @@ window.EXPERIMENTS_10 = [
         "type": "short",
         "source": "end",
         "q": "Why is carbon dioxide collected by upward displacement of air?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "CO₂ is about 1.5× denser than air (molar mass 44 g/mol vs air ~29 g/mol), so it sinks to the bottom and displaces air upward."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Sulphuric acid is not used for preparing the carbon dioxide gas in the laboratory. Why?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "H₂SO₄ reacts with marble (CaCO₃) to form sparingly soluble calcium sulphate (CaSO₄), which coats the marble chips and stops further reaction."
       },
       {
         "type": "short",
         "source": "end",
         "q": "What happens to the burning magnesium strip when introduced in the jar filled with carbon dioxide?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "A burning magnesium ribbon continues to burn brightly inside CO₂, reducing CO₂ to black carbon specks and forming white MgO: 2Mg + CO₂ → 2MgO + C."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Why is lighted candle put off when inserted in the jar of carbon dioxide?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "CO₂ is non-combustible and does not support combustion; being denser than air, it blankets the flame and cuts off the oxygen supply."
       },
       {
         "type": "short",
         "source": "end",
         "q": "What is the chemical name of the compound formed when carbon dioxide gas is passed through limewater?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Calcium carbonate (CaCO₃) — an insoluble white precipitate that makes lime water milky."
       },
       {
         "type": "short",
         "source": "end",
         "q": "What is the effect of carbon dioxide gas on moist blue litmus paper?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Moist blue litmus paper turns faint red because CO₂ dissolves in water to form weak carbonic acid (H₂CO₃)."
       },
       {
         "type": "short",
         "source": "end",
         "q": "How can you prove that we exhale (breathe out) carbon dioxide?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Exhale through a straw into clear lime water [Ca(OH)₂] — it turns milky due to formation of insoluble calcium carbonate (CaCO₃)."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Can the reaction Ca(OH)₂ (aq) + CO₂ (g) → CaCO₃ (s) + H₂O (l) be called acid-base reaction?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "q": "Can the reaction Ca(OH)₂ (aq) + CO₂ (g) → CaCO₃ (s) + H₂O (l) be called acid-base reaction?",
+        "a": "Yes — Ca(OH)₂ is a base and CO₂ is an acidic (non-metallic) oxide, so they neutralise each other to form a salt (CaCO₃) and water."
       },
       {
         "type": "short",
         "source": "end",
         "q": "What happens when excess of CO₂ is passed through lime water? Write the chemical equation for the reaction involved.",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "The milkiness disappears and the solution turns clear again because insoluble CaCO₃ converts into soluble calcium hydrogencarbonate: CaCO₃(s) + H₂O(l) + CO₂(g) → Ca(HCO₃)₂(aq)."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Why can’t you introduce the dil. HCl in Woulfe’s bottle at a faster rate? Materials 69",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "q": "Why can’t you introduce the dil. HCl in Woulfe’s bottle at a faster rate?",
+        "a": "Fast addition of acid causes violent foaming/frothing inside Woulfe's bottle, blowing liquid out through the thistle funnel and causing unsafe pressure buildup."
       }
     ]
   },
@@ -3416,37 +3416,37 @@ window.EXPERIMENTS_10 = [
         "type": "short",
         "source": "end",
         "q": "What is electrolysis?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Electrolysis is the chemical decomposition of a molten or aqueous electrolyte into its constituent elements/ions by passing a direct electric current (DC) through it."
       },
       {
         "type": "short",
         "source": "end",
         "q": "How will you come to know that copper is deposited on cathode at the end of the experiment?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "A fresh reddish-brown coating of pure copper appears on the cathode, and the cathode strip increases in mass after drying and weighing."
       },
       {
         "type": "short",
         "source": "end",
         "q": "What will happen to the impurities present in the impure copper strip (positive electrode)?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Soluble impurities dissolve into the electrolyte as ions, while insoluble noble-metal impurities (like Au, Ag, Pt) settle directly below the anode as 'anode mud'."
       },
       {
         "type": "short",
         "source": "end",
         "q": "How gold plated or silver plated articles are prepared?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "By electroplating: the article to be plated is made the cathode, pure gold/silver is the anode, and a suitable soluble salt solution (like AgNO₃ or a gold salt) serves as the electrolyte."
       },
       {
         "type": "short",
         "source": "end",
         "q": "These days aluminium vessels by the name of ‘anodised aluminium’ are available in the market. How are these prepared?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "By anodising: an aluminium article is made the anode during electrolysis of dilute H₂SO₄; oxygen evolved at the anode forms a thick, uniform, corrosion-resistant layer of Al₂O₃ on the surface."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "What is the role of electricity in the process of electrolysis. Materials 73",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "q": "What is the role of electricity in the process of electrolysis.",
+        "a": "Direct electric current supplies the electrical energy required to drive non-spontaneous redox reactions (oxidation at the anode and reduction at the cathode)."
       }
     ]
   },
@@ -3625,37 +3625,37 @@ window.EXPERIMENTS_10 = [
         "type": "short",
         "source": "end",
         "q": "Which gas is evolved when ethanoic acid reacts with sodium hydrogencarbonate?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Carbon dioxide gas (CO₂): CH₃COOH + NaHCO₃ → CH₃COONa + H₂O + CO₂↑."
       },
       {
         "type": "short",
         "source": "end",
         "q": "How will you test that the liberated gas is carbon dioxide?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Pass the liberated gas through freshly prepared clear lime water — it turns milky due to CaCO₃ formation."
       },
       {
         "type": "short",
         "source": "end",
         "q": "How will you show that ethanoic acid is acidic in nature?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "It turns blue litmus paper red, has pH ~3–4, and reacts with NaHCO₃ with brisk effervescence of CO₂."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Where do you find the use of ethanoic acid in day-to-day food products?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "In vinegar (5–8% aqueous acetic acid), widely used as a food preservative in pickles, chutneys, sauces, and salad dressings."
       },
       {
         "type": "short",
         "source": "end",
         "q": "What is the common name of ethanoic acid as sold in the market in the form of its dilute solution?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Vinegar (dilute solution of ethanoic acid in water)."
       },
       {
         "type": "short",
         "source": "end",
         "q": "What type of reaction takes place between ethanoic acid and sodium hydroxide solution?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Neutralisation reaction (acid + base → salt + water): CH₃COOH + NaOH → CH₃COONa + H₂O."
       }
     ]
   },
@@ -3843,31 +3843,31 @@ window.EXPERIMENTS_10 = [
         "type": "short",
         "source": "end",
         "q": "What will be the ester formed when propanoic acid reacts with propanol?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Propyl propanoate (sweet-smelling ester) + water: CH₃CH₂COOH + CH₃CH₂CH₂OH → CH₃CH₂COOCH₂CH₂CH₃ + H₂O."
       },
       {
         "type": "short",
         "source": "end",
         "q": "What is the function of conc. sulphuric acid in this experiment?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Conc. H₂SO₄ acts as both a catalyst (speeds up the reaction) and a dehydrating agent (removes water to push the equilibrium toward ester formation)."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Will the ester formed, turn blue litmus to red?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "No — esters are neutral organic compounds, so they do not change the colour of blue or red litmus paper."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Name any subsatnce other than conc. H₂SO₄ that can be used as a catalyst.",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "q": "Name any substance other than conc. H₂SO₄ that can be used as a catalyst.",
+        "a": "Dry hydrogen chloride (HCl) gas (or acidic ion-exchange resin / phosphoric acid) can also catalyse esterification."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Why do you use a water bath in this experiment? Materials 79",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "q": "Why do you use a water bath in this experiment?",
+        "a": "Because alcohol (ethanol) is highly flammable with a low boiling point (~78 °C); heating directly over a flame risks ignition and sudden boiling."
       }
     ]
   },
@@ -4053,19 +4053,19 @@ window.EXPERIMENTS_10 = [
         "type": "short",
         "source": "end",
         "q": "On adding diluted potassium permanganate solution to an alcohol, it decolourises initially and then on its excess addition, the colour of KMnO₄ persists. How?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Initially, ethanol reduces the added purple KMnO₄ into colourless Mn²⁺/MnO₂ while itself being oxidised to ethanoic acid. Once ALL the ethanol is consumed, any extra KMnO₄ remains unreacted, so its purple colour persists."
       },
       {
         "type": "short",
         "source": "end",
         "q": "What are the species oxidised, reduced acting as an oxidising agent or as a reducing agent in the reaction.",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Ethanol (CH₃CH₂OH) is oxidised to ethanoic acid (CH₃COOH) — it acts as the reducing agent. KMnO₄ is reduced — it acts as the oxidising agent."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Why should the reaction of alcohol with potassium permaganate be considered as an oxidation reaction for an alcohol?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "q": "Why should the reaction of alcohol with potassium permanganate be considered as an oxidation reaction for an alcohol?",
+        "a": "Because oxygen is added to ethanol (and hydrogen atoms are removed): CH₃CH₂OH + 2[O] → CH₃COOH + H₂O — conversion of –CH₂OH to –COOH."
       }
     ]
   },
@@ -4254,37 +4254,37 @@ window.EXPERIMENTS_10 = [
         "type": "short",
         "source": "end",
         "q": "Why does a red litmus paper changes its colour when dipped in soap solution? Explain your observation.",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Soap is the sodium/potassium salt of a weak fatty acid and a strong base (NaOH); on hydrolysis in water it forms excess OH⁻ ions, making the solution mildly alkaline, which turns red litmus blue."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Why is it advised to add common salt while preparing the soap?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Common salt (NaCl) decreases the solubility of soap in water ('salting out'), precipitating the soap cleanly as a solid cake floating at the top so it can be filtered easily."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Can we use Na₂CO₃ instead of NaOH? Explain.",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "No — Na₂CO₃ is too weak a base to hydrolyse fats/oils effectively into soap (unlike strong alkali NaOH/KOH)."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Was heat evolved or absorbed when sodium hydroxide was added to oil?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Heat is evolved (the saponification / NaOH dissolution mixture becomes noticeably warm — exothermic)."
       },
       {
         "type": "short",
         "source": "end",
         "q": "What is the chemical reaction involved in the manufacture of soap?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Fat/Oil (ester) + 3NaOH → 3RCOONa (Soap) + Glycerol (C₃H₅(OH)₃)."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Can you devise a method to separate glycerine from the reaction mixture? Materials 85",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "q": "Can you devise a method to separate glycerine from the reaction mixture?",
+        "a": "After salting out and filtering off the solid soap cake, the remaining aqueous filtrate contains glycerol + salt + water; glycerol can be separated by distillation (or fractional/vacuum distillation)."
       }
     ]
   },
@@ -4476,49 +4476,49 @@ window.EXPERIMENTS_10 = [
         "type": "short",
         "source": "end",
         "q": "What is the name of the chemical reaction which takes place during the alkaline hydrolysis of oils and fats?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Saponification (alkaline hydrolysis of esters/fats/oils)."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Why is it necessary to shake every test tube for equal number of times and in a similar manner?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "To ensure every soap sample receives identical mechanical agitation so the foam height comparison is a fair test."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Why does the concentration of every soap solutions be same?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "So that any difference in foam height comes from the nature of the soap itself, not from using a more concentrated or diluted solution."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Was the length of foam formed same in each of the test tube containing soap solution?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "No — different soap brands/samples produce different heights of foam depending on their fatty-acid composition and additives."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Which soap sample formed maximum foam?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "The sample made with high-lathering fatty acids (or the one containing synthetic detergent/sodium lauryl sulphate) produced maximum foam in the test."
       },
       {
         "type": "short",
         "source": "end",
         "q": "If distilled water had not been taken and salts of Mg2+ and Ca2+ were present in water sample. What would have been your observation?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Foam height would decrease sharply and an insoluble white curdy precipitate (scum) would form because Ca²⁺ and Mg²⁺ ions precipitate soap anions."
       },
       {
         "type": "short",
         "source": "end",
         "q": "In hard water, which will form more foam - a soap or a detergent?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "A detergent forms far more foam in hard water because its calcium/magnesium sulphonate salts remain soluble (no scum forms)."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "In this experiment it is advised that the length of the foam produced should be measured immediately after its production. Why? Materials 89",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "q": "In this experiment it is advised that the length of the foam produced should be measured immediately after its production. Why?",
+        "a": "Because soap bubbles gradually burst and collapse on standing, lowering the foam column height and introducing measurement error."
       }
     ]
   },
@@ -4714,43 +4714,43 @@ window.EXPERIMENTS_10 = [
         "type": "short",
         "source": "end",
         "q": "Do both hard water and soft water produce foam with soap?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Soft water produces rich, lasting lather/foam easily; hard water produces very little foam along with a white curdy precipitate (scum)."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Why is scum formed when hard water is treated with soap?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Calcium (Ca²⁺) and magnesium (Mg²⁺) ions in hard water react with soap (sodium stearate) to form insoluble calcium/magnesium stearate (scum)."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Why did we add calcium hydrogencarbonate (or calcium sulphate) to beaker C?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "To artificially prepare a standard sample of hard water (Ca(HCO₃)₂ produces temporary hardness; CaSO₄ produces permanent hardness) as a reference."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Was there any difference in the length of the foam formed in test tube C having water containing calcium hydrogencarbonate (or calcium sulphate) and test tube B containing well water or underground water?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Both hard-water tubes show significantly less foam and curdy scum compared with soft/distilled water; exact foam height depends on the dissolved Ca²⁺/Mg²⁺ concentration in the local well water."
       },
       {
         "type": "short",
         "source": "end",
         "q": "With their prolong use, white scales get deposited in the interior of boilers and electric kettles. What is the reason for this observation? How can these scales be removed?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Boiling hard water decomposes soluble bicarbonates into insoluble CaCO₃/MgCO₃ white scale deposits. Scales can be removed by rinsing with weak acids like vinegar (acetic acid) or lemon juice (citric acid)."
       },
       {
         "type": "short",
         "source": "end",
         "q": "What do you understand by temporary and permanent hardness of water?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Temporary hardness is caused by dissolved bicarbonates Ca(HCO₃)₂ and Mg(HCO₃)₂ (removed by boiling). Permanent hardness is caused by chlorides and sulphates CaCl₂, MgCl₂, CaSO₄, MgSO₄ (not removed by boiling; removed by washing soda or ion-exchange)."
       },
       {
         "type": "short",
         "source": "end",
         "q": "What is the reaction between soap molecules and ions present in hard water?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "2C₁₇H₃₅COONa (soap) + Ca²⁺/Mg²⁺ → (C₁₇H₃₅COO)₂Ca/Mg↓ (insoluble scum) + 2Na⁺."
       }
     ]
   },
@@ -4928,31 +4928,31 @@ window.EXPERIMENTS_10 = [
         "type": "short",
         "source": "end",
         "q": "What is the function of guard cells in stomata?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Guard cells regulate the opening and closing of the stomatal pore by changing turgor pressure (swelling opens the pore, losing water closes it), controlling gas exchange (CO₂/O₂) and transpiration."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Why is the number of stomata greater on the lower surface of a leaf?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "To minimise excessive water loss (transpiration), since the lower leaf surface is shaded from direct sunlight and stays cooler."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Why are stomata absent in roots?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Roots are underground and do not perform photosynthesis; they absorb water and minerals directly across thin-walled root hairs rather than exchanging atmospheric gases through stomata."
       },
       {
         "type": "short",
         "source": "end",
         "q": "What is the shape of guard cells in stoma of grass leaf?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Dumbbell-shaped guard cells (characteristic of monocot grass leaves; dicot guard cells are kidney/bean-shaped)."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Do guard cells have rigid or elastic walls? Justify your answer. .2 : An open monocot stoma (grass) Guard cells Stomatal pore",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "q": "Do guard cells have rigid or elastic walls? Justify your answer.",
+        "a": "Guard cells have unevenly thick elastic walls — the inner wall facing the pore is thick and inelastic while the outer wall is thin and elastic, causing them to bow outward when turgid to open the pore."
       }
     ]
   },
@@ -5141,37 +5141,37 @@ window.EXPERIMENTS_10 = [
         "type": "short",
         "source": "end",
         "q": "What is meant by de-starching? Why do plants get de-starched when kept in continuous darkness for about forty eight hours?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "De-starching is removing previously stored starch from a leaf. In continuous darkness (~48 h), photosynthesis stops while cellular respiration consumes all existing starch reserves."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Will you get the same result if you perform the experiment without de-starching the plant? Give reason.",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "No — pre-existing starch stored before the experiment would turn blue-black even under the covered dark strip, ruining the control comparison."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Why do we warm the leaves in alcohol?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Warming in ethanol (alcohol) inside a water bath dissolves and removes the green chlorophyll pigment so the brown/blue-black iodine colour change becomes clearly visible."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Arrange the following steps in correct sequence: (i) de-starching the plant; (ii) treatment with iodine; (iii) attaching black paper strips to the leaf; (iv) keeping the set-up in sunlight;",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Correct sequence: (i) de-starching the plant → (iii) attaching black paper strips → (iv) keeping in bright sunlight → (ii) treatment with iodine (after boiling in water & alcohol)."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Why do we keep the experimental plant in bright sunlight?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "To ensure bright light triggers active photosynthesis quickly so fresh starch accumulates in the exposed leaf areas."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Can this experiment be performed with a de-starched leaf detached from the plant? Give reasons.",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Not ideally — a detached leaf lacks a continuous water/mineral supply from roots and wilts/dries quickly in bright sun, disrupting normal stomatal opening and photosynthesis."
       }
     ]
   },
@@ -5367,25 +5367,25 @@ window.EXPERIMENTS_10 = [
         "type": "short",
         "source": "end",
         "q": "Why do we de-starch the leaves before the experiment?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "So that any starch detected later with iodine was freshly synthesised during the experiment, not leftover from before."
       },
       {
         "type": "short",
         "source": "end",
         "q": "What is the role of KOH in the experiment? Can you suggest any other substance that can be used in place of KOH?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "KOH (potassium hydroxide) absorbs all CO₂ gas inside the bell jar (2KOH + CO₂ → K₂CO₃ + H₂O). NaOH (sodium hydroxide) or soda lime can be used as a substitute."
       },
       {
         "type": "short",
         "source": "end",
         "q": "How does the carbon dioxide gas enter the leaves?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "By diffusion through tiny stomatal pores on the leaf epidermis."
       },
       {
         "type": "short",
         "source": "end",
         "q": "If carbon dioxide gas is essential for photosynthesis, do you think that plants growing in places with high CO₂ concentration have an advantage over plants growing in less polluted areas?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Only up to a certain limit — CO₂ increases photosynthesis rate until light intensity, water, or temperature becomes the limiting factor. Very polluted air also carries soot/SO₂/NO₂ that block light and damage stomata."
       }
     ]
   },
@@ -5581,55 +5581,55 @@ window.EXPERIMENTS_10 = [
         "type": "short",
         "source": "end",
         "q": "What is the role of KOH in this experiment?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "KOH absorbs the CO₂ liberated by respiring seeds (creating a partial vacuum that pulls water up the delivery tube) — proving CO₂ is released during respiration."
       },
       {
         "type": "short",
         "source": "end",
         "q": "When we say that plants and animals respire, where exactly is the process occurring?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Inside every living cell — specifically in the cytoplasm (glycolysis) and mitochondria (aerobic Krebs cycle & oxidative phosphorylation)."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Why do we use germinating seeds in this experiment?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Because germinating seeds are actively growing, have a very high rate of respiration, and do NOT photosynthesise (no green chlorophyll to re-absorb the evolved CO₂)."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Why germinating seeds or flower buds are ideal materials for this experiment?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Both germinating seeds and flower buds have high metabolic activity (rapid cell division) and zero/minimal chlorophyll, giving a crisp, measurable CO₂ output."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Why is the experimental set-up kept in sun-light?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "They are actually kept in dim/dark or warm conditions to prevent any green tissue from photosynthesising (if green tissue were used); sunlight only accelerates seed warmth if shaded from photosynthesis."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Why do we pour water into the boiling tube containing germinating seeds through a thistle funnel?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Pouring water through the thistle funnel displaces the accumulated CO₂ gas out through the bent delivery tube into the lime water / indicator tube cleanly without letting gas escape."
       },
       {
         "type": "short",
         "source": "end",
         "q": "What is the gas that reacts with the phenol red indicator (or with the lime water)?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Carbon dioxide (CO₂) — it forms weak carbonic acid turning phenol red pale yellow, and forms insoluble CaCO₃ turning lime water milky."
       },
       {
         "type": "short",
         "source": "end",
         "q": "How do germinating seeds respire - aerobically or anaerobically? Analyse.",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Aerobically — germinating seeds use atmospheric O₂ to break down stored food (glucose) into CO₂, H₂O, and large amounts of ATP energy."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Drop a NaOH (or KOH) pellet into the pale yellow phenol red indicator and observe? Reason out the cause of the change.",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Pale yellow phenol red turns back to pink/red because NaOH/KOH neutralises the acidic dissolved CO₂ (carbonic acid) and makes the indicator alkaline."
       }
     ]
   },
@@ -5821,37 +5821,37 @@ window.EXPERIMENTS_10 = [
         "type": "short",
         "source": "end",
         "q": "Why do we take a fruit juice (or a sugar solution) for this experiment? Can we use any other food material in place of fruit juice or sugar solution?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Fruit juice/sugar solution provides glucose/sucrose as the respiratory substrate for yeast to ferment. Any carbohydrate-rich solution (molasses, starch hydrolysate, barley malt, jaggery solution) works."
       },
       {
         "type": "short",
         "source": "end",
         "q": "How does the lime water turn milky in this experiment?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "CO₂ released by yeast fermentation passes through the delivery tube into clear lime water [Ca(OH)₂], precipitating insoluble white calcium carbonate (CaCO₃)."
       },
       {
         "type": "short",
         "source": "end",
         "q": "What are the industrial products that are manufactured by the process of fermentation?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Ethanol (alcohol), bread/baked goods, wine, beer, cider, vinegar (subsequent oxidation), curd/cheese, and industrial biofuels."
       },
       {
         "type": "short",
         "source": "end",
         "q": "What are the end products of fermentation?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "In yeast (alcoholic) fermentation: ethanol (C₂H₅OH), carbon dioxide (CO₂), and a small amount of energy (ATP)."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Which by-product of the fermentation process is useful in baking industry?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Carbon dioxide (CO₂) — trapped CO₂ bubbles make bread dough rise and become soft/spongy."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Which by-product of fermentation is useful in brewing industry?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Ethanol (ethyl alcohol, C₂H₅OH) — produced in breweries and distilleries."
       }
     ]
   },
@@ -6036,43 +6036,43 @@ window.EXPERIMENTS_10 = [
         "type": "short",
         "source": "end",
         "q": "Name the enzyme present in saliva.",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Salivary amylase (also called ptyalin)."
       },
       {
         "type": "short",
         "source": "end",
         "q": "What is the role of iodine solution in the experiment?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Iodine solution is the chemical indicator for starch — it turns blue-black if starch is present, and remains yellow-brown if starch has been digested."
       },
       {
         "type": "short",
         "source": "end",
         "q": "What is an enzyme?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "An enzyme is a biological protein catalyst that speeds up specific biochemical reactions inside living organisms without being consumed."
       },
       {
         "type": "short",
         "source": "end",
         "q": "What is the substance formed when iodine reacts with starch.",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "A deep blue-black starch–iodine complex (iodine molecules trapped inside helical amylose chains)."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Name the substrate and enzyme in this experiment.",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Substrate: Starch. Enzyme: Salivary amylase (present in saliva)."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Why does chewing food thoroughly in our mouth helps the digestive process?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Chewing breaks food into smaller pieces (increasing surface area) and mixes it thoroughly with saliva, letting salivary amylase begin digesting starch into maltose faster."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Which one of the following is an indicator in the experiment? (i) starch solution; (ii) amylase; (iii) saliva; (iv) iodine solution.",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "(iv) Iodine solution."
       }
     ]
   },
@@ -6240,37 +6240,37 @@ window.EXPERIMENTS_10 = [
         "type": "short",
         "source": "end",
         "q": "Will a piece of iron also swell when it is kept in water? Justify your answer.",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "No — iron is a non-porous metal without hydrophilic colloidal substances (like cellulose/proteins/starch), so it cannot imbibe water or swell."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Have you experienced difficulty in closing wooden doors or win- dows during rainy seasons? Give a suitable explanation.",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "During the rainy season, high humidity causes dry wooden doors/windows (rich in cellulose and lignin) to absorb moisture by imbibition and swell, making them jam."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Suggest an experiment by which the swollen raisins can be shrunk again.",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Place the swollen raisins in a concentrated (hypertonic) sugar or salt solution — water moves out by exosmosis, shrinking the raisins again."
       },
       {
         "type": "short",
         "source": "end",
         "q": "In some plants seed coats are very hard and thick. How do they break before seeds germinate.",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Hard seed coats absorb water by imbibition and swell/soften; the tremendous imbibition pressure generated inside the seed ruptures the seed coat during germination."
       },
       {
         "type": "short",
         "source": "end",
         "q": "What will happen to the shape of a grape when it is placed in a viscous sugar solution?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "It shrinks and wrinkles (exosmosis) because water moves from higher water potential (inside the grape) to lower water potential (concentrated hypertonic sugar solution)."
       },
       {
         "type": "short",
         "source": "end",
         "q": "What is the effect of temperature on rate of imbibition?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Imbibition rate increases with a rise in temperature (within biological limits) because water molecules gain greater kinetic energy and diffuse faster."
       }
     ]
   },
@@ -6421,25 +6421,25 @@ window.EXPERIMENTS_10 = [
         "type": "short",
         "source": "end",
         "q": "Can a plant part be both +vely phototropic and +vely geotropic?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "No — shoot tips are positively phototropic & negatively geotropic, while primary roots are negatively phototropic & positively geotropic (opposite responses to light vs gravity)."
       },
       {
         "type": "short",
         "source": "end",
         "q": "What is the response of rhizome of ginger to light stimulus?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Ginger rhizome is an underground stem that is negatively phototropic (grows horizontally underground, away from light) and diageotropic."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Look at a banyan tree. Structures hang from aerial branches and grow towards the soil. Should we call these structures stem branches or roots? Explore.",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "They are prop roots (adventitious roots) — even though they arise from aerial stem branches, they grow vertically downward into soil (+ve geotropism) to anchor and supply water/minerals."
       },
       {
         "type": "short",
         "source": "end",
         "q": "In what way does +ve geotropic response of roots help plants?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "It directs roots downward into deeper soil layers where they anchor the plant firmly and absorb water and dissolved mineral nutrients."
       }
     ]
   },
@@ -6554,25 +6554,25 @@ window.EXPERIMENTS_10 = [
         "type": "short",
         "source": "end",
         "q": "Which type of cell division is involved in binary fission?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Simple mitotic cell division (amitosis / binary fission in prokaryotes; mitosis in protists like Amoeba/Paramoecium)."
       },
       {
         "type": "short",
         "source": "end",
         "q": "How many daughter cells are formed in binary fission?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Exactly two identical daughter cells from one parent cell."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Why binary fission and budding are included under asexual reproduction?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Because only a single parent is involved and no fusion of gametes (fertilisation) occurs; offspring are genetically identical to the parent."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Are binary fission and budding faster processes of reproduction when compared to sexual reproduction. Justify.",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Yes — no mate-finding, gamete production, pollination, or fertilisation is required, so one parent divides rapidly into many offspring in very short time."
       }
     ]
   },
@@ -6714,19 +6714,19 @@ window.EXPERIMENTS_10 = [
         "type": "short",
         "source": "end",
         "q": "Both potato tuber and radish are underground organs. Why is the former called a stem but later called a root?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "A potato tuber bears nodes, internodes, scale leaves, and axillary buds ('eyes') that sprout into new shoots — defining features of a stem. Radish lacks nodes/buds and absorbs water/minerals, so it is a modified tap root."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Can a vegetatively produced plant be called a clone? Analyse.",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Yes — vegetative propagation produces offspring from somatic cells of a single parent via mitosis, so they are genetically identical clones."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Find out the method of propagation in banana, sugarcane, and ginger.",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Banana: rhizome / suckers. Sugarcane: stem cuttings (nodes). Ginger: underground rhizome."
       }
     ]
   },
@@ -6914,25 +6914,25 @@ window.EXPERIMENTS_10 = [
         "type": "short",
         "source": "end",
         "q": "Does a plant produce as many fruits as the number of flowers it produces?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "No — not every flower is successfully pollinated and fertilised, and some plants also bear male-only (staminate) flowers that cannot form fruits."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Why does a flower produce thousands of pollen grains but only a few ovules?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Pollen grains are tiny and most are lost during wind/insect transfer before reaching a stigma; producing thousands raises the odds of successful pollination and fertilisation of the few protected ovules inside the ovary."
       },
       {
         "type": "short",
         "source": "end",
         "q": "What is the function of coloured petals in a flower?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Brightly coloured petals attract pollinating insects, birds, and bats to transfer pollen between flowers."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Why are stamens and pistil called the essential parts of a flower?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Because stamens (male, producing pollen) and pistil/carpel (female, containing ovules) directly produce gametes and carry out sexual reproduction."
       }
     ]
   },
@@ -7136,31 +7136,31 @@ window.EXPERIMENTS_10 = [
         "type": "short",
         "source": "end",
         "q": "Why do we prefer a thin mirror strip to verify the laws of reflection?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "A thin mirror minimises double/multiple reflections between the front glass surface and the silvered back surface, giving a single sharp reflected ray."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Can you obtain the image of a lighted candle placed in front of a plane mirror on a screen? Justify your answer.",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "No — a plane mirror forms a virtual image (reflected rays only appear to meet behind the mirror and do not actually converge), so it cannot be caught on a screen."
       },
       {
         "type": "short",
         "source": "end",
         "q": "If the incident ray is perpendicular to the plane mirror, what will be the angle of reflection?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "0° — both the angle of incidence (∠i) and angle of reflection (∠r) are measured from the normal, so ∠i = ∠r = 0°."
       },
       {
         "type": "short",
         "source": "end",
         "q": "An incident ray is reflected backwards along the same path, from a plane mirror. What is the angle of incidence?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "0° (normal incidence: the ray hits perpendicular to the mirror surface and retraces its path)."
       },
       {
         "type": "short",
         "source": "end",
         "q": "A pin is fixed at a distance of 5 cm in front of a plane mirror. Where and at what distance will the image be formed?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "5 cm behind the plane mirror (same perpendicular distance as the object is in front of the mirror, virtual and erect)."
       }
     ]
   },
@@ -7364,19 +7364,19 @@ window.EXPERIMENTS_10 = [
         "type": "short",
         "source": "end",
         "q": "Sometimes the image formed by a concave mirror of an object placed at C is not of the same size and at location C. What could be the possible reason(s) for such a situation?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Incorrectly drawn centre of curvature (C ≠ 2F), imprecise protractor/compass arc, thick pencil lines, or object height/pole axis not strictly perpendicular to the principal axis."
       },
       {
         "type": "short",
         "source": "end",
         "q": "In what way will the position and size of the image affected if the pencil used for drawing ray diagrams is not sharp and thin?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "A blunt/thick pencil widens ray intersections, introducing parallax/plotting error and shifting both the apparent position and height of the image."
       },
       {
         "type": "short",
         "source": "end",
         "q": "What is the advantage of joining the point C with the point of incidence D, while drawing ray diagrams for the image formation by a concave mirror?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Line CD is the radius of curvature, so it is automatically the NORMAL to the mirror at D — making ∠i and ∠r easy and exact to measure with a protractor."
       }
     ]
   },
@@ -7552,37 +7552,37 @@ window.EXPERIMENTS_10 = [
         "type": "short",
         "source": "end",
         "q": "How will you distinguish between a concave and a convex mirror?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Hold them close to your face: a concave mirror produces an erect, magnified virtual image, whereas a convex mirror always produces an erect, diminished (smaller) image. (Or feel the curve: concave curves inward, convex bulges outward.)"
       },
       {
         "type": "short",
         "source": "end",
-        "q": "To detemine the focal length of a concave mirror, a student focuses a classroom window, a distant tree and the sun on the screen with the help of a concave mirror. In which case will the student get more accurate value of focal length?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "q": "To determine the focal length of a concave mirror, a student focuses a classroom window, a distant tree and the sun on the screen with the help of a concave mirror. In which case will the student get more accurate value of focal length?",
+        "a": "Focusing the distant Sun (effectively at infinity, producing truly parallel rays) gives the most accurate focal length — though a very distant tree/building is safer than looking directly at the Sun."
       },
       {
         "type": "short",
         "source": "end",
         "q": "What will be the nature of image formed by a concave mirror for a distant object?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Real, inverted, and highly diminished (point-sized), formed at the principal focus (F)."
       },
       {
         "type": "short",
         "source": "end",
         "q": "In reflector type solar cookers, special concave (parabolic) mirrors are used. In such cookers, what should be the preferable position of food vessel for cooking?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "At the principal focus (F) of the parabolic/concave mirror, where all parallel sunrays converge to produce maximum heat."
       },
       {
         "type": "short",
         "source": "end",
         "q": "What type of mirror is used in a torch? Give reasons.",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "A concave (parabolic) mirror — placing the bulb at its focus produces a strong parallel beam of light travelling far forward."
       },
       {
         "type": "short",
         "source": "end",
         "q": "What type of mirror is used as shaving mirror or in vanity boxes?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "A concave mirror — when the face is held inside the focal length (between P and F), it gives an enlarged, erect virtual image."
       }
     ]
   },
@@ -7788,43 +7788,43 @@ window.EXPERIMENTS_10 = [
         "type": "short",
         "source": "end",
         "q": "How will you distinguish between a concave mirror and a convex mirror by holding in hand and looking into them successively?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Looking closely: the concave mirror shows a magnified upright face; the convex mirror shows a smaller upright face with a wider field of view."
       },
       {
         "type": "short",
         "source": "end",
         "q": "In what way will the image of the lighted candle be affected when the experiment is performed in a bright light area and on a windy day?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Bright room light reduces image contrast on the screen (faint image), while wind makes the candle flame flicker so the image blurs and shifts continuously."
       },
       {
         "type": "short",
         "source": "end",
         "q": "A distinct image of the lighted candle has been obtained on screen with fixed position using a concave mirror. Why does the image of the candle becomes blurred if the position of any one of them is slightly disturbed?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Image formation satisfies the mirror equation 1/f = 1/v + 1/u: shifting either object, mirror, or screen moves the sharp conjugate image plane away from the screen, causing blur."
       },
       {
         "type": "short",
         "source": "end",
         "q": "What effect do you expect if the mirror is thick?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "A thick glass mirror produces multiple ghost/faint secondary images from front-glass reflection alongside the bright silvered-back reflection."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Normally the mirrors used in school laboratories are polished back on a thin glass sheet. If the mirror is front polished, what effect do you expect in this experiment?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "A front-surface (front-polished) mirror eliminates refraction through glass and removes double images, yielding a single crisp, sharper image."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Why is it preferred to perform this experiment in dark or in shade?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "To increase contrast so even faint real images formed by the candle flame stand out vividly on the white screen."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Why do we require a calm atmosphere to perform this experiment? The Natural Phenomenon 151",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "q": "Why do we require a calm atmosphere to perform this experiment?",
+        "a": "So the candle flame remains completely steady and upright — eliminating flicker blur while marking exact image position and size."
       }
     ]
   },
@@ -8028,43 +8028,43 @@ window.EXPERIMENTS_10 = [
         "type": "short",
         "source": "end",
         "q": "How will you distinguish between a concave mirror and a convex mirror by holding in hand and looking into them?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Close to the face, a concave mirror forms an erect magnified image, while a convex mirror forms an erect diminished image."
       },
       {
         "type": "short",
         "source": "end",
         "q": "In what way would the image of the lighted candle be affected when the experiment is performed in a bright light and on a windy day.",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Bright ambient light washes out the faint image on the screen; wind flickers the flame causing a shaky, blurred image."
       },
       {
         "type": "short",
         "source": "end",
         "q": "A distinct image of the lighted candle has been obtained on screen with fixed position using a concave mirror. Why does the image of the candle get blurred if the position of any one of them slightly is disturbed?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Any shift violates the exact mirror-formula pairing (1/f = 1/v + 1/u), moving the sharp focus slightly in front of or behind the screen."
       },
       {
         "type": "short",
         "source": "end",
         "q": "What kind effect do you expect if the mirror is thick?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "A thick mirror introduces unwanted glass refraction and secondary ghost reflections, slightly reducing sharpness."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Normally the mirrors used in school laboratories are polished (or coated) on back on a thin glass. If the mirror is front polished, what effect do you expect in this experiment?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Front-silvered mirrors avoid glass thickness distortion and double reflections, yielding a sharper single image."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Why is it preferred to perform this experiment in dark or in shade?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Darkness/shade maximises contrast between the dim real flame image and the white screen."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Why do we require a calm atmosphere to perform this experiment?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "To keep the candle flame still and steady so exact distance readings can be recorded."
       }
     ]
   },
@@ -8269,37 +8269,37 @@ window.EXPERIMENTS_10 = [
         "type": "short",
         "source": "end",
         "q": "In what way will the image of the lighted candle be affected when the experiment is performed in a bright light and on a windy day.",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Bright light lowers screen contrast making the flame image hard to spot; wind causes flame flicker and image blur."
       },
       {
         "type": "short",
         "source": "end",
         "q": "A distinct image of the lighted candle has been obtained on screen with fixed position using a concave mirror. Why does the image of the candle becomes blurred if the position of any one of them slightly is disturbed?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Moving any component breaks the exact condition u = v = 2f (at C), shifting the sharp focal plane off the screen."
       },
       {
         "type": "short",
         "source": "end",
         "q": "What kind of effect do you expect if the mirror is thick?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "A thick mirror yields fainter double/ghost images caused by front-surface reflection plus glass refraction."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Normally the mirrors used in school laboratories are polished on the back on a thin glass. If the mirror is front polished, what effect do you expect in this experiment?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "A front-polished mirror gives one crisp reflection with zero double-image blurring."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Why is it preferred to perform this experiment in dark or in shade?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Shade/darkness boosts brightness contrast so the sharp real image at C is easy to judge."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Why do we require a calm atmosphere to perform this experiment? The Natural Phenomenon 161",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "q": "Why do we require a calm atmosphere to perform this experiment?",
+        "a": "To keep the flame calm and steady for accurate measurement of image height and distance."
       }
     ]
   },
@@ -8497,31 +8497,31 @@ window.EXPERIMENTS_10 = [
         "type": "short",
         "source": "end",
         "q": "Why are the incident and emergent rays parallel to each other in case of a rectangular glass slab?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Because the two opposite refracting faces of a rectangular glass slab are strictly parallel — the ray bends equally toward the normal upon entry and away from the normal upon exit, so ∠i = ∠e and the emergent ray stays parallel to the incident ray."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Why does a ray of light bend towards the normal when it enters from air in a glass slab and bends away from the normal when it emerges out into air?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Light travels slower in optically denser glass (bending toward the normal) and faster in optically rarer air (bending away from the normal)."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Draw the path of a ray of light when it enters perpendicular to the surface of a glass slab.",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "It passes straight through undeviated along the normal (∠i = ∠r = ∠e = 0°), though its speed still decreases inside the glass."
       },
       {
         "type": "short",
         "source": "end",
         "q": "While tracing the path of ray of light through a glass slab, the angle of incidence is generally taken between 30º and 60º. Explain the reason on the basis of your performing this experiment for different angles of incidence.",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Below ~30° the lateral shift is too tiny to measure accurately (large % error); above ~60° the ray becomes grazing, fainter, and may miss the opposite parallel face of the slab."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "How does the lateral displacement of emergent ray depend on the width of the glass slab and angle of incidence? The Natural Phenomenon 165",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "q": "How does the lateral displacement of emergent ray depend on the width of the glass slab and angle of incidence?",
+        "a": "Lateral displacement increases directly with BOTH greater thickness (width) of the glass slab and a larger angle of incidence ∠i."
       }
     ]
   },
@@ -8734,43 +8734,43 @@ window.EXPERIMENTS_10 = [
         "type": "short",
         "source": "end",
         "q": "Why does a ray of light bend towards the normal when it enters from air in a glass slab and bends away from the normal when it emerges out into air?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Entering optically denser glass slows light down so it bends toward the normal; exiting into optically rarer air speeds light up so it bends away from the normal."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Draw the path of a ray of light when it enters perpendicular to the surface of a glass slab.",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "The ray passes straight through without any bending (∠i = 0°, ∠r = 0°, ∠e = 0°)."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "If the incident and emergent rays are not parallel to each other in case of a recatangular glass slab, what could be the reason?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "q": "If the incident and emergent rays are not parallel to each other in case of a rectangular glass slab, what could be the reason?",
+        "a": "Either the opposite faces of the glass slab are not truly parallel (wedge-shaped), or pin-sighting/parallax error occurred during tracing."
       },
       {
         "type": "short",
         "source": "end",
         "q": "While tracing the path of ray of light through a glass slab, the angle of incidence is generally taken between 30º and 60º. Explain the reason on the basis of your performing this experiment for different angles of incidence.",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Angles between 30° and 60° give clearly measurable refraction and lateral shift without grazing reflections or missing the exit face."
       },
       {
         "type": "short",
         "source": "end",
         "q": "How does the lateral displacement of emergent ray depend on the width of the glass slab and angle of incidence?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Lateral shift increases with both slab thickness t and angle of incidence ∠i: d = t·sin(i − r)/cos r."
       },
       {
         "type": "short",
         "source": "end",
         "q": "On what factors does the refractive index of a medium depend?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Nature of the two media (optical density), wavelength/colour of light (shorter blue bends more than red), and temperature of the medium."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Is Snell’s law obeyed in case of normal incidence of light on a rectangular glass slab?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Yes — at normal incidence ∠i = 0° and ∠r = 0°, so sin i = n·sin r simplifies identically to 0 = n·0 (speed still drops as v = c/n)."
       }
     ]
   },
@@ -8967,31 +8967,31 @@ window.EXPERIMENTS_10 = [
         "type": "short",
         "source": "end",
         "q": "Define angle of deviation.",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "The angle between the original direction of the incident ray (produced forward) and the emergent ray (produced backward) is called the angle of deviation (δ)."
       },
       {
         "type": "short",
         "source": "end",
         "q": "List the factors on which the angle of deviation through a prism depend?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "(1) Angle of incidence (∠i), (2) Angle of the prism (A), (3) Refractive index (material) of the prism, and (4) Wavelength/colour of incident light."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Why does a ray of light bend towards the base when it passes through a glass prism?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Because the two refracting faces are inclined toward the base; the ray bends toward the normal on entry (downward) and away from the normal on exit (again downward toward the thicker base)."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Why does white light split into different colours when passes through a glass prism?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Dispersion occurs because white light contains seven colours (VIBGYOR) having different wavelengths, which travel at slightly different speeds in glass and refract by different angles (violet bends most, red least)."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Why does the white light not split into different colours when it passes through a glass slab?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "A glass slab acts like two identical prisms placed inverted side-by-side — the dispersion caused by the first face is exactly recombined by the opposite parallel second face."
       }
     ]
   },
@@ -9182,19 +9182,19 @@ window.EXPERIMENTS_10 = [
         "type": "short",
         "source": "end",
         "q": "Sometimes, the image formed by a convex lens, of an object placed at 2F1 is not of the same size and at location 2F2 on the other side of the convex lens. What could be the possible reason(s) for such a situation?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Using an inaccurate focal length f, poor alignment of the optical centre/principal axis, parallax/thick pencil lines, or plotting a thick lens as thin."
       },
       {
         "type": "short",
         "source": "end",
         "q": "A ray of light is passing through the principal focus of a convex lens. How will it emerge after refraction through the lens?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "It emerges strictly parallel to the principal axis after refraction through the convex lens."
       },
       {
         "type": "short",
         "source": "end",
         "q": "An object is placed on the left side of a lens (having 10 cm focal length) at a distance of 20 cm. What will be the sign of object distance?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Negative (−20 cm), following the New Cartesian Sign Convention (all distances left of the optical centre are negative)."
       }
     ]
   },
@@ -9372,43 +9372,43 @@ window.EXPERIMENTS_10 = [
         "type": "short",
         "source": "end",
         "q": "How will you distinguish between a convex and concave lens?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Touch: convex lens is thicker at the centre than edges; concave is thinner at the centre. Visual test: held close to printed text, convex magnifies letters while concave makes them look smaller."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "To detemine the focal length of a convex lens, a student focuses a classroom window, a distant tree and the sun on the screen. In which case will the student is closer to accurate value of focal length?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "q": "To determine the focal length of a convex lens, a student focuses a classroom window, a distant tree and the sun on the screen. In which case will the student is closer to accurate value of focal length?",
+        "a": "The Sun (effectively infinite distance → perfectly parallel rays) gives the closest true focal length, though care must be taken never to stare directly at the Sun or ignite paper."
       },
       {
         "type": "short",
         "source": "end",
         "q": "What is the nature of an image formed by a thin convex lens for a distant object? What change do you expect if the lens were rather thick?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Real, inverted, and highly diminished at F. A thick lens has stronger curvature/aberration and a shorter focal length measured from its optical centre."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "You are provided with two convex lenses of same aperure and different thickness. Which one of them will be of shorter focal length?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "q": "You are provided with two convex lenses of same aperture and different thickness. Which one of them will be of shorter focal length?",
+        "a": "The thicker convex lens (more sharply curved surfaces) bends rays more strongly and therefore has the shorter focal length."
       },
       {
         "type": "short",
         "source": "end",
         "q": "If we cover one half of the convex lens while focusing a distant object, in what way will it affect the image formed?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "A complete sharp image still forms at the same position — only its brightness decreases by roughly half since half the rays are blocked."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Can this method be used to find the approximate focal length of a concave lens?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "No — a concave lens is diverging and forms only a virtual, erect image that cannot be caught on a screen."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Which type of lens is used by the watch-makers while repairing fine parts of a wrist watch?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "A convex lens (magnifying glass of short focal length) used close to the watch gears to form a large, erect virtual image."
       }
     ]
   },
@@ -9611,25 +9611,25 @@ window.EXPERIMENTS_10 = [
         "type": "short",
         "source": "end",
         "q": "How will you distinguish between a convex lens and a concave lens by holding in hand and looking the printed page through them.",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Held close to printed text, a convex lens enlarges the letters (virtual erect magnified image), while a concave lens shrinks them."
       },
       {
         "type": "short",
         "source": "end",
         "q": "In what way will image of the lighted candle be affected when the experiment is performed in a bright light area and on a windy day.",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Bright room light reduces screen contrast; wind makes the candle flame flicker so the image blurs and moves."
       },
       {
         "type": "short",
         "source": "end",
         "q": "A distinct image of the lighted candle has been obtained on screen with fixed position, using a thin convex lens. Why does the image of the candle get blurred if the position of any one of them is slightly disturbed.",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "The lens formula 1/f = 1/v − 1/u connects one sharp screen position v to each object distance u — disturbing any component moves the focal plane off the screen."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "What effect do you expect if the lens is thick? The Natural Phenomenon 189",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "q": "What effect do you expect if the lens is thick?",
+        "a": "A thick lens causes spherical aberration and shifts the effective focal length slightly, reducing sharpness of the image."
       }
     ]
   },
@@ -9835,31 +9835,31 @@ window.EXPERIMENTS_10 = [
         "type": "short",
         "source": "end",
         "q": "How will you distinguish between a convex lens and a concave lens by holding in hand and looking the printed page into them.",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Close to a printed page, a convex lens magnifies the print upright; a concave lens always diminishes it."
       },
       {
         "type": "short",
         "source": "end",
         "q": "In what way will be image of the lighted candle be affected when the experiment is performed in a bright light area and on a windy day.",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Bright light washes out the flame image on the screen; wind flickers the flame, making it blurry and unstable."
       },
       {
         "type": "short",
         "source": "end",
         "q": "A distinct image of the lighted candle has been obtained on screen with fixed position, using a thin convex lens. Why does the image of the candle get blurred if the position of any one of them is slightly disturbed.",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Any shift violates the exact conjugate condition u = −2f, v = +2f, throwing the image out of sharp focus on the screen."
       },
       {
         "type": "short",
         "source": "end",
         "q": "What effect do you expect if the lens is thick?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Thick lenses introduce spherical aberration and slightly shift principal planes, softening the image."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Why do we require a calm atmosphere to perform this experiment?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "To keep the candle flame still and steady so exact size (hᵢ = hₒ) and distance (2f) measurements are reliable."
       }
     ]
   },
@@ -10064,31 +10064,31 @@ window.EXPERIMENTS_10 = [
         "type": "short",
         "source": "end",
         "q": "How will you distinguish between a convex lens and a concave lens by holding in hand and looking the printed page into them successively.",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Look closely at printed letters: convex magnifies them; concave diminishes them."
       },
       {
         "type": "short",
         "source": "end",
         "q": "A distinct image of the lighted candle has been obtained on screen with fixed position, using a thin convex lens. Why does the image of the candle get blurred if the position of any one of them is slightly disturbed.",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Because 1/f = 1/v − 1/u requires exact paired positions of object and screen — moving any item puts the screen out of focus."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Why do you require a calm atmosphere to perform this experiment?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "So the candle flame stays steady and upright without flickering blur."
       },
       {
         "type": "short",
         "source": "end",
         "q": "What effect do you expect if the lens is thick?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "A thick lens produces noticeable spherical aberration and slightly shifts the sharp image plane."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Why is it preferred to perform this experiment in dark or in shade?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Darkness/shade enhances contrast so the magnified real image on the screen appears clear and bright."
       }
     ]
   },
@@ -10284,31 +10284,31 @@ window.EXPERIMENTS_10 = [
         "type": "short",
         "source": "end",
         "q": "In this experiment it is advised to take out the key from the plug when the observations are not being taken. Why?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "To prevent continuous current from heating the resistor wire — rising temperature increases resistance and causes the graph to deviate from Ohm's law (which assumes constant temperature)."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Suppose the ammeter (or voltmeter) you are using in this experiment do not have positive (+) and negative (-) terminal markings. How will you use such ammeter (or voltmeter) in the circuit?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Connect momentarily in a trial touch: if the needle swings forward properly (+), keep that polarity; if it deflects backward below zero, immediately swap the two wire leads."
       },
       {
         "type": "short",
         "source": "end",
         "q": "If the resistor of a known resistance value is replaced with a nichrome wire of 10 cm length (say). How do the values of current through the nichrome wire and potential difference across the two ends of it may change? How the values will change if the replaced wire is of manganin in place of nichrome?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Nichrome (ρ ≈ 1.1×10⁻⁶ Ω·m) has HIGHER resistivity than manganin (ρ ≈ 4.4×10⁻⁷ Ω·m), so for the same length and thickness, nichrome allows LESS current (higher V drop across it) than manganin."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Suppose in this experiment you see that the deflection on ammeter (or voltmeter) scale goes beyond the full scale. What will you infer from such an observation? What will you infer if the deflection takes place in opposite direction?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Beyond full scale: the current/voltage exceeds the meter's rated range (risk of damage — use a higher-range meter or reduce battery voltage). Opposite deflection: the positive and negative terminals are connected backward — swap them immediately."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Why is it advised to clean the ends of connecting wires before connecting them?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "To remove insulating oxide/rust/dirt layers so wire junctions have tight, low-resistance electrical contact."
       }
     ]
   },
@@ -10522,31 +10522,31 @@ window.EXPERIMENTS_10 = [
         "type": "short",
         "source": "end",
         "q": "A thick and a thin wire of same length and material are connected to the same source. Which of the two will draw more current from the source?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "The thick wire (larger cross-sectional area A → smaller resistance R = ρL/A) draws MORE current from the same voltage source."
       },
       {
         "type": "short",
         "source": "end",
         "q": "A copper wire is stretched uniformly to double its length; how will its resistance change? Will its resistivity also be changed?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "When stretched uniformly to double length (L → 2L), volume stays constant so area halves (A → A/2). Thus R' = ρ(2L)/(A/2) = 4R (becomes 4 times!). Resistivity (ρ) is a material property and DOES NOT change."
       },
       {
         "type": "short",
         "source": "end",
         "q": "What happens to the value of current if positions of battery and ammeter are interchanged in such a manner that the current enters at the positive terminal of the ammeter?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Current remains unchanged — in a single series loop, current is the same everywhere regardless of the order of battery and ammeter."
       },
       {
         "type": "short",
         "source": "end",
         "q": "On what factors does the resistance of a conductor depend?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "(1) Length L (R ∝ L), (2) Cross-sectional area A (R ∝ 1/A), (3) Nature/resistivity ρ of the material, and (4) Temperature."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "If the plug key is interchanged by the ammeter in this experiment, would you be able to perform the experiment? How Things Work 209",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "q": "If the plug key is interchanged by the ammeter in this experiment, would you be able to perform the experiment?",
+        "a": "Yes — in a single series loop, both the plug key and ammeter are connected in series, so interchanging their order leaves the circuit function and current reading identical."
       }
     ]
   },
@@ -10726,14 +10726,14 @@ window.EXPERIMENTS_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "If two resistors having resistances of 2 Ω and 4 Ω, respectively are connected in a series combination in an electric circuit, what will be the net resistance in the circuit?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "q": "If two resistors having resistances of 2 Ω and 4 Ω, respectively are connected in a series combination in an electric circuit, what will be the net resistance in the circuit?",
+        "a": "Rs = R₁ + R₂ = 2 Ω + 4 Ω = 6 Ω."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "In an electric circuit, a resistor of 5 Ω resistance is connected to a battery (5 V) through an ammeter and a plug key. Now in this circuit an another resistor of 10 Ω is connected in series with the 5 Ω resistor. Will there be any change in the ammeter reading? How much?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "q": "In an electric circuit, a resistor of 5 Ω resistance is connected to a battery (5 V) through an ammeter and a plug key. Now in this circuit an another resistor of 10 Ω is connected in series with the 5 Ω resistor. Will there be any change in the ammeter reading? How much?",
+        "a": "Yes — current decreases. Initially I₁ = 5 V / 5 Ω = 1 A. After adding 10 Ω in series, Rs = 15 Ω, so I₂ = 5 V / 15 Ω = 0.33 A (a drop of 0.67 A)."
       }
     ]
   },
@@ -10934,26 +10934,26 @@ window.EXPERIMENTS_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "If two resistors having resistances of 3 Ω, and 6 Ω, respectively are connected in parallel, what will be the net resistance in the circuit?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "q": "If two resistors having resistances of 3 Ω, and 6 Ω, respectively are connected in parallel, what will be the net resistance in the circuit?",
+        "a": "1/Rp = 1/3 + 1/6 = 3/6 = 1/2 ⇒ Rp = 2 Ω."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Two resistors having resistances of 4 Ω and 6 Ω, respectively are connected in a circuit. It was found that the total resistance in the circuit is less than 4 Ω. In what way the resistances would have been connected?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "q": "Two resistors having resistances of 4 Ω and 6 Ω, respectively are connected in a circuit. It was found that the total resistance in the circuit is less than 4 Ω. In what way the resistances would have been connected?",
+        "a": "In parallel — the equivalent resistance of a parallel combination is always smaller than the smallest individual resistor (here < 4 Ω)."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Two resistors are connected in series and then in parallel. What effect will it have on the readings of voltmeter and ammeter?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "In series: total R increases → ammeter reading (current) drops, and voltage splits across resistors. In parallel: total R decreases → ammeter reading (total current) increases sharply, while voltmeter reading across each branch equals the full battery voltage."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "In what way household appliances should be connected? How Things Work 217",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "q": "In what way household appliances should be connected?",
+        "a": "In parallel — so every appliance receives the full mains voltage (220 V), works independently with its own switch, and one fault doesn't turn off the whole house."
       }
     ]
   },
@@ -11123,55 +11123,55 @@ window.EXPERIMENTS_10 = [
         "type": "short",
         "source": "end",
         "q": "You are provided an iron strip and a bar magnet. How will you distinguish them?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Bring one end of each near the other: a bar magnet shows BOTH attraction AND repulsion when one is flipped end-for-end, whereas an unmagnetised iron strip only attracts either pole."
       },
       {
         "type": "short",
         "source": "end",
         "q": "How does a compass needle work?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "A compass needle is a tiny pivoted magnet that rotates freely until its north pole aligns with the local resultant magnetic field (Earth's field or a nearby bar magnet)."
       },
       {
         "type": "short",
         "source": "end",
         "q": "How will you make a compass using an iron needle, piece of thermo-cole and a magnet?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Stroke an iron needle repeatedly in one direction with one pole of a bar magnet to magnetise it; poke it horizontally through a tiny light piece of thermocol/cork and float it in a bowl of still water."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Do you think that the needle of a compass is a magnet?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Yes — a compass needle is a small, lightweight permanent bar magnet balanced delicately on a low-friction pivot."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Why does the needle of a compass point north and south?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Because Earth itself behaves like a giant magnetic dipole; the compass needle's North pole is attracted toward Earth's magnetic South pole (located near geographic North)."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Can an ordinary magnet be used as a compass?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Yes, if suspended freely from a silk thread or balanced on a pivot with very low friction — though a tiny compass needle responds much faster and more accurately."
       },
       {
         "type": "short",
         "source": "end",
         "q": "What does degree of closeness of magnetic field lines indicate?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Strength (magnitude) of the magnetic field — closely packed lines mean a strong field; widely spaced lines mean a weaker field."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Why are more iron filings concentrated around the poles of the magnets?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Because the magnetic field strength (flux density) is highest right at the North and South poles of the magnet."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "In this experiment it is advised to use a small compass needle. What will happen if small compass needle is replaced with a big size compass needle? How Things Work 221",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "q": "In this experiment it is advised to use a small compass needle. What will happen if small compass needle is replaced with a big size compass needle?",
+        "a": "A large compass needle has a stronger magnet of its own that distorts the local field lines and spans too wide a region to trace smooth, sharp curves accurately."
       }
     ]
   },
@@ -11367,25 +11367,25 @@ window.EXPERIMENTS_10 = [
         "type": "short",
         "source": "end",
         "q": "How magnetic field lines of a straight current carrying wire are different from the field lines of a bar magnet?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Straight current-carrying wire: concentric circular closed field loops centered on the wire (no poles). Bar magnet: curved closed loops emerging outside from N pole and entering S pole (two distinct poles)."
       },
       {
         "type": "short",
         "source": "end",
         "q": "What affect you will notice on the pattern of field lines if you interchange a rheostat by the plug key in this experimental arrangement?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "No change in the pattern of circular field lines (still concentric circles) because both rheostat and key are in series — only the magnitude of current (and hence field strength) changes if the rheostat setting changes."
       },
       {
         "type": "short",
         "source": "end",
         "q": "How can the direction of the magnetic field be determined? Suggest one method.",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Right-Hand Thumb Rule: hold the straight conductor in your right hand with the thumb pointing along conventional current — your curled fingers give the direction of the circular magnetic field lines."
       },
       {
         "type": "short",
         "source": "end",
         "q": "What will happen to the pattern of field lines if the thick copper wire is kept horizontally straight instead of vertically straight? Discuss in groups.",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "The field lines remain concentric circles perpendicular to the wire — so the plane of the concentric circles shifts from horizontal to vertical."
       }
     ]
   },
@@ -11571,31 +11571,31 @@ window.EXPERIMENTS_10 = [
         "type": "short",
         "source": "end",
         "q": "How can you make a simple electromagnet?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Wind many turns of insulated copper wire tightly around a soft iron nail/core and connect both bare ends to a DC battery through a switch."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Can you think of an electromagnet that is capable of producing stronger magnetic field than the magnetic field froduced by any permanent magnet?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "q": "Can you think of an electromagnet that is capable of producing stronger magnetic field than the magnetic field produced by any permanent magnet?",
+        "a": "Yes — industrial superconducting or high-current solenoid electromagnets (used in MRI scanners, maglev trains, scrap-yard cranes) produce far stronger magnetic fields than any permanent magnet."
       },
       {
         "type": "short",
         "source": "end",
         "q": "How does a current carrying coil of insulated copper wire wound round on a soft iron core affects a compass needle placed near to it?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "When current flows, the coil + soft iron core acts as a strong bar magnet (one end N, other S), deflecting a nearby compass needle strongly; reversing current flips the deflection."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Name two ways to increase the strength of magnetic field produced by an electromagnet.",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "(1) Increase the number of turns in the coil, and (2) Increase the electric current flowing through the coil (also insert a soft iron core)."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "What factors affect the strength of electromagnet? How Things Work 231",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "q": "What factors affect the strength of electromagnet?",
+        "a": "Number of coil turns (n), magnitude of current (I), and permeability of the core material (soft iron strongly amplifies the field)."
       }
     ]
   },
@@ -11789,19 +11789,19 @@ window.EXPERIMENTS_10 = [
         "type": "short",
         "source": "end",
         "q": "Why does the aluminum rod get displaced in this experiment ?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Because a current-carrying conductor placed perpendicular to a magnetic field experiences a mechanical force (F = BIL) perpendicular to both current and field, kicking the rod sideways."
       },
       {
         "type": "short",
         "source": "end",
         "q": "List the devices used in our everyday life that use current-carrying conductors.",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Electric motors, ceiling fans, mixers, washing machines, loudspeakers, electric bells, galvanometers, and hard-disk actuators."
       },
       {
         "type": "short",
         "source": "end",
         "q": "What do you expect if the position of horseshoe magnet and the aluminium rod are interchanged in this experiment.",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "By Newton's third law (equal and opposite reaction), if the aluminium rod is held fixed and the lighter horseshoe magnet is free to swing, the magnet will deflect/kick in the opposite direction."
       }
     ]
   },
@@ -11984,31 +11984,31 @@ window.EXPERIMENTS_10 = [
         "type": "short",
         "source": "end",
         "q": "What do you conclude if no deflection in the galvanometer is observed in this experiment?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "No magnetic flux change is occurring through the coil — either the magnet is stationary relative to the coil, the circuit is broken/open, or the magnet is too weak/far away."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Explain different ways to induce current in a conducting coil.",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "(1) Move a bar magnet in/out of the coil; (2) Move the coil toward/away from a stationary magnet; (3) Rotate the coil inside a magnetic field; (4) Vary the current in an adjacent primary coil (mutual induction)."
       },
       {
         "type": "short",
         "source": "end",
         "q": "A coil of insulated copper wire is connected to a galvanometer. What will happen if a bar magnet is (i) inserted into the coil, (ii) pulled out from the coil, and (iii) held stationary inside the coil.",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "(i) Inserted: needle deflects sharply in one direction (induced current). (ii) Pulled out: needle deflects in the OPPOSITE direction. (iii) Held stationary: ZERO deflection (no change in magnetic flux!)."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Two current-carrying coils 1 and 2 are placed closed to each other. If the current in the coil 1 is changed, will there be some induced current in the coil 2? Why?",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Yes — changing current in Coil 1 creates a changing magnetic field linking Coil 2, which induces an EMF and current in Coil 2 (mutual induction / Faraday's Law)."
       },
       {
         "type": "short",
         "source": "end",
         "q": "Name the devices which are based on the phenomenon of electromagnetic induction.",
-        "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
+        "a": "Electric generators (AC & DC dynamos), transformers, induction cooktops, wireless chargers, microphones, and eddy-current brakes."
       }
     ]
   }
