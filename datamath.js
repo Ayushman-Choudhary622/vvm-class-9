@@ -7,13 +7,14 @@ window.MATH_9 = [
     "book": "9m1",
     "shortTitle": "Square Root Spiral (√2, √3, √4...)",
     "title": "Square Root Spiral (√2, √3, √4...)",
-    "aim": "To construct a square-root spiral representing √(2), √(3), √(4), √(5), √(6), ... geometrically.",
+    "aim": "To construct a square-root spiral representing √(2), √(3), √(4), √(5), √(6),... geometrically.",
     "simType": "math_lab",
     "simConfig": {
       "cls": 9,
       "actId": 1,
       "title": "Square Root Spiral (Theodorus Spiral)",
-      "unit": 1
+      "unit": 1,
+      "mathMode": "spiral"
     },
     "theory": [
       "In right-angled △ABC (right-angled at B), AB = 1 unit and BC = 1 unit. By Pythagoras theorem: AC² = AB² + BC² = 1² + 1² = 2, therefore AC = √(2) units.",
@@ -29,79 +30,74 @@ window.MATH_9 = [
     "materials": [
       {
         "id": "mm9_1_0",
-        "label": "To construct a square-root spiral. Coloured threads",
+        "label": "Adhesive",
         "kind": "apparatus"
       },
       {
         "id": "mm9_1_1",
-        "label": "adhesive",
+        "label": "Drawing pins",
         "kind": "apparatus"
       },
       {
         "id": "mm9_1_2",
-        "label": "drawing pins",
+        "label": "Nails",
         "kind": "apparatus"
       },
       {
         "id": "mm9_1_3",
-        "label": "nails",
+        "label": "Geometry box",
         "kind": "apparatus"
       },
       {
         "id": "mm9_1_4",
-        "label": "geometry box",
+        "label": "Sketch pens",
         "kind": "apparatus"
       },
       {
         "id": "mm9_1_5",
-        "label": "sketch pens",
+        "label": "Marker",
         "kind": "apparatus"
       },
       {
         "id": "mm9_1_6",
-        "label": "marker",
-        "kind": "apparatus"
-      },
-      {
-        "id": "mm9_1_7",
-        "label": "a piece of plywood",
+        "label": "A piece of plywood",
         "kind": "apparatus"
       }
     ],
     "setupChecklist": [
       {
         "id": "mc9_1_0",
-        "text": "Prepare To construct a square-root spiral. Coloured threads",
+        "text": "Prepare Adhesive",
         "requires": "mm9_1_0"
       },
       {
         "id": "mc9_1_1",
-        "text": "Prepare adhesive",
+        "text": "Prepare Drawing pins",
         "requires": "mm9_1_1"
       },
       {
         "id": "mc9_1_2",
-        "text": "Prepare drawing pins",
+        "text": "Prepare Nails",
         "requires": "mm9_1_2"
       },
       {
         "id": "mc9_1_3",
-        "text": "Prepare nails",
+        "text": "Prepare Geometry box",
         "requires": "mm9_1_3"
       },
       {
         "id": "mc9_1_4",
-        "text": "Prepare geometry box",
+        "text": "Prepare Sketch pens",
         "requires": "mm9_1_4"
       },
       {
         "id": "mc9_1_5",
-        "text": "Prepare sketch pens",
+        "text": "Prepare Marker",
         "requires": "mm9_1_5"
       }
     ],
     "procedure": [
-      "Make a straight slit on the top of one of the wooden strips. Fix another wooden strip on the slit perpendicular to the former strip with a screw at the bottom so that it can move freely along the slit .",
+      "Make a straight slit on the top of one of the wooden strips. Fix another wooden strip on the slit perpendicular to the former strip with a screw at the bottom so that it can move freely along the slit.",
       "Paste one photocopy of the scale on each of these two strips",
       "Fix nails at a distance of 1 unit each, starting from 0, on both the strips as shown in the figure.",
       "Tie a thread at the nail at 0 on the horizontal strip."
@@ -200,12 +196,13 @@ window.MATH_9 = [
       "cls": 9,
       "actId": 2,
       "title": "Represent √n on Number Line",
-      "unit": 1
+      "unit": 1,
+      "mathMode": "numberline_sqrt"
     },
     "theory": [
       "Take 1 unit on the horizontal scale and fix the perpendicular wooden strip at 1 by the screw at the bottom.",
       "Tie the other end of the thread to unit ‘1’ on the perpendicular strip.",
-      "Remove the thread from unit ‘1’ on the perpendicular strip and place it on the horizontal strip to represent 2 on the horizontal strip . Similarly, to represent 3 , fix the perpendicular wooden strip at 2 and repeat the process as above. To represent a , a > 1, fix the perpendicular scale at –1 a and proceed as above to get a ."
+      "Remove the thread from unit ‘1’ on the perpendicular strip and place it on the horizontal strip to represent 2 on the horizontal strip. Similarly, to represent 3, fix the perpendicular wooden strip at 2 and repeat the process as above. To represent a, a > 1, fix the perpendicular scale at –1 a and proceed as above to get a."
     ],
     "formulas": [
       {
@@ -216,80 +213,77 @@ window.MATH_9 = [
     "materials": [
       {
         "id": "mm9_2_0",
-        "label": "To represent some irrational numbers on the number line. Two cuboidal wooden strips",
+        "label": "Thread",
         "kind": "apparatus"
       },
       {
         "id": "mm9_2_1",
-        "label": "thread",
+        "label": "Nails",
         "kind": "apparatus"
       },
       {
         "id": "mm9_2_2",
-        "label": "nails",
+        "label": "Hammer",
         "kind": "apparatus"
       },
       {
         "id": "mm9_2_3",
-        "label": "hammer",
+        "label": "Two photo copies of a scale",
         "kind": "apparatus"
       },
       {
         "id": "mm9_2_4",
-        "label": "two photo copies of a scale",
+        "label": "A screw with nut",
         "kind": "apparatus"
       },
       {
         "id": "mm9_2_5",
-        "label": "a screw with nut",
+        "label": "Glue",
         "kind": "apparatus"
       },
       {
         "id": "mm9_2_6",
-        "label": "glue",
-        "kind": "apparatus"
-      },
-      {
-        "id": "mm9_2_7",
-        "label": "cutter",
+        "label": "Cutter",
         "kind": "apparatus"
       }
     ],
     "setupChecklist": [
       {
         "id": "mc9_2_0",
-        "text": "Prepare To represent some irrational numbers on the number line. Two cuboidal wooden strips",
+        "text": "Prepare Thread",
         "requires": "mm9_2_0"
       },
       {
         "id": "mc9_2_1",
-        "text": "Prepare thread",
+        "text": "Prepare Nails",
         "requires": "mm9_2_1"
       },
       {
         "id": "mc9_2_2",
-        "text": "Prepare nails",
+        "text": "Prepare Hammer",
         "requires": "mm9_2_2"
       },
       {
         "id": "mc9_2_3",
-        "text": "Prepare hammer",
+        "text": "Prepare Two photo copies of a scale",
         "requires": "mm9_2_3"
       },
       {
         "id": "mc9_2_4",
-        "text": "Prepare two photo copies of a scale",
+        "text": "Prepare A screw with nut",
         "requires": "mm9_2_4"
       },
       {
         "id": "mc9_2_5",
-        "text": "Prepare a screw with nut",
+        "text": "Prepare Glue",
         "requires": "mm9_2_5"
       }
     ],
     "procedure": [
-      "Cut out a square of side length a units from a drawing sheet/cardboard and name it as square ABCD .",
-      "Cut out another square of length b units from a drawing sheet/cardboard and name it as square CHGF ."
+      "Make a straight slit on the top of one of the wooden strips. Fix another wooden strip on the slit perpendicular to the former strip with a screw at the bottom so that it can move freely along the slit [see ].",
+      "Paste one photocopy of the scale on each of these two strips.",
+      "Fix nails at a distance of 1 unit each, starting from 0, on both the strips as shown in the figure.",
+      "Tie a thread at the nail at 0 on the horizontal strip."
     ],
     "observations": {
       "captureImage": true,
@@ -309,7 +303,7 @@ window.MATH_9 = [
       ]
     },
     "results": [
-      "The activity may help in representing some\nirrational numbers such as 2 , \n3 , \n4 ,\n5 , \n6 , \n7 , .... on the number line."
+      "The activity may help in representing some\nirrational numbers such as 2, \n3, \n4,\n5, \n6, \n7,.... on the number line."
     ],
     "precautions": [
       "Use a sharp pencil, straight ruler, and accurately zeroed protractor/compass.",
@@ -322,7 +316,7 @@ window.MATH_9 = [
       "You may also find a such as\n13 by fixing the perpendicular\nstrip at 3 on the horizontal strip\nand tying the other end of thread\nat 2 on the vertical strip."
     ],
     "applications": [
-      "The activity may help in representing some\nirrational numbers such as 2 , \n3 , \n4 ,\n5 , \n6 , \n7 , .... on the number line."
+      "The activity may help in representing some\nirrational numbers such as 2, \n3, \n4,\n5, \n6, \n7,.... on the number line."
     ],
     "examGuide": {
       "topics": [
@@ -383,7 +377,8 @@ window.MATH_9 = [
       "cls": 9,
       "actId": 3,
       "title": "Algebraic Identity (a+b)²",
-      "unit": 1
+      "unit": 1,
+      "mathMode": "id_apb2"
     },
     "theory": [
       "Algebraic Identity (a+b)²"
@@ -397,62 +392,50 @@ window.MATH_9 = [
     "materials": [
       {
         "id": "mm9_3_0",
-        "label": "To verify the algebraic identity : (a + b)2 = a2 + 2ab + b2 Drawing sheet",
+        "label": "Cardboard",
         "kind": "apparatus"
       },
       {
         "id": "mm9_3_1",
-        "label": "cardboard",
+        "label": "Cello- tape",
         "kind": "apparatus"
       },
       {
         "id": "mm9_3_2",
-        "label": "cello- tape",
+        "label": "Coloured papers",
         "kind": "apparatus"
       },
       {
         "id": "mm9_3_3",
-        "label": "coloured papers",
-        "kind": "apparatus"
-      },
-      {
-        "id": "mm9_3_4",
-        "label": "cutter and ruler",
+        "label": "Cutter and ruler",
         "kind": "apparatus"
       }
     ],
     "setupChecklist": [
       {
         "id": "mc9_3_0",
-        "text": "Prepare To verify the algebraic identity : (a + b)2 = a2 + 2ab + b2 Drawing sheet",
+        "text": "Prepare Cardboard",
         "requires": "mm9_3_0"
       },
       {
         "id": "mc9_3_1",
-        "text": "Prepare cardboard",
+        "text": "Prepare Cello- tape",
         "requires": "mm9_3_1"
       },
       {
         "id": "mc9_3_2",
-        "text": "Prepare cello- tape",
+        "text": "Prepare Coloured papers",
         "requires": "mm9_3_2"
       },
       {
         "id": "mc9_3_3",
-        "text": "Prepare coloured papers",
+        "text": "Prepare Cutter and ruler",
         "requires": "mm9_3_3"
-      },
-      {
-        "id": "mc9_3_4",
-        "text": "Prepare cutter and ruler",
-        "requires": "mm9_3_4"
       }
     ],
     "procedure": [
-      "Cut out a square ABCD of side a units from a drawing sheet/cardboard .",
-      "Cut out a square EBHI of side b units (b < a) from a drawing sheet/cardboard .",
-      "Cut out a rectangle GDCJ of length a units and breadth b units from a drawing sheet/cardboard .",
-      "Cut out a rectangle IFJH of length a units and breadth b units from a drawing sheet/cardboard ."
+      "Cut out a square of side length a units from a drawing sheet/cardboard and name it as square ABCD [see ].",
+      "Cut out another square of length b units from a drawing sheet/cardboard and name it as square CHGF [see ]."
     ],
     "observations": {
       "captureImage": true,
@@ -472,7 +455,7 @@ window.MATH_9 = [
       ]
     },
     "results": [
-      "The identity may be used for\n1. calculating the square of a number expressed as the sum of two convenient\nnumbers.\n2. simplifications/factorisation of some algebraic expressions.\n\n20\nLaboratory Manual"
+      "The identity may be used for\n1. calculating the square of a number expressed as the sum of two convenient\nnumbers.\n2. simplifications/factorisation of some algebraic expressions."
     ],
     "precautions": [
       "Use a sharp pencil, straight ruler, and accurately zeroed protractor/compass.",
@@ -485,7 +468,7 @@ window.MATH_9 = [
       "Have students try at least two different dimension sets to confirm the result holds universally."
     ],
     "applications": [
-      "The identity may be used for\n1. calculating the square of a number expressed as the sum of two convenient\nnumbers.\n2. simplifications/factorisation of some algebraic expressions.\n\n20\nLaboratory Manual"
+      "The identity may be used for\n1. calculating the square of a number expressed as the sum of two convenient\nnumbers.\n2. simplifications/factorisation of some algebraic expressions."
     ],
     "examGuide": {
       "topics": [
@@ -546,10 +529,11 @@ window.MATH_9 = [
       "cls": 9,
       "actId": 4,
       "title": "Maths Activity 4",
-      "unit": 1
+      "unit": 1,
+      "mathMode": "id_amb2"
     },
     "theory": [
-      "According to figure 1, 2, 3, and 4, Area of square ABCD = a², Area of square EBHI = b² Area of rectangle GDCJ = ab, Area of rectangle IFJH = ab From , area of square AGFE = AG × GF = (a – b) (a – b) = (a – b)2 Now, area of square AGFE = Area of square ABCD + Area of square EBHI – Area of rectangle IFJH – Area of rectangle GDCJ = a² + b² – ab – ab = a² – 2ab + b² Here, area is in square units."
+      "According to figure 1, 2, 3, and 4, Area of square ABCD = a², Area of square EBHI = b² Area of rectangle GDCJ = ab, Area of rectangle IFJH = ab From, area of square AGFE = AG × GF = (a – b) (a – b) = (a – b)2 Now, area of square AGFE = Area of square ABCD + Area of square EBHI – Area of rectangle IFJH – Area of rectangle GDCJ = a² + b² – ab – ab = a² – 2ab + b² Here, area is in square units."
     ],
     "formulas": [
       {
@@ -560,61 +544,52 @@ window.MATH_9 = [
     "materials": [
       {
         "id": "mm9_4_0",
-        "label": "To verify the algebraic identity : (a – b)2 = a2 – 2ab + b2 Drawing sheets",
+        "label": "Cardboard",
         "kind": "apparatus"
       },
       {
         "id": "mm9_4_1",
-        "label": "cardboard",
+        "label": "Coloured papers",
         "kind": "apparatus"
       },
       {
         "id": "mm9_4_2",
-        "label": "coloured papers",
+        "label": "Scissors",
         "kind": "apparatus"
       },
       {
         "id": "mm9_4_3",
-        "label": "scissors",
-        "kind": "apparatus"
-      },
-      {
-        "id": "mm9_4_4",
-        "label": "ruler and adhesive",
+        "label": "Ruler and adhesive",
         "kind": "apparatus"
       }
     ],
     "setupChecklist": [
       {
         "id": "mc9_4_0",
-        "text": "Prepare To verify the algebraic identity : (a – b)2 = a2 – 2ab + b2 Drawing sheets",
+        "text": "Prepare Cardboard",
         "requires": "mm9_4_0"
       },
       {
         "id": "mc9_4_1",
-        "text": "Prepare cardboard",
+        "text": "Prepare Coloured papers",
         "requires": "mm9_4_1"
       },
       {
         "id": "mc9_4_2",
-        "text": "Prepare coloured papers",
+        "text": "Prepare Scissors",
         "requires": "mm9_4_2"
       },
       {
         "id": "mc9_4_3",
-        "text": "Prepare scissors",
+        "text": "Prepare Ruler and adhesive",
         "requires": "mm9_4_3"
-      },
-      {
-        "id": "mc9_4_4",
-        "text": "Prepare ruler and adhesive",
-        "requires": "mm9_4_4"
       }
     ],
     "procedure": [
-      "Take a cardboard of a convenient size and paste a coloured paper on it.",
-      "Cut out one square ABCD of side a units from a drawing sheet .",
-      "Cut out one square AEFG of side b units (b < a) from another drawing sheet ."
+      "Cut out a square ABCD of side a units from a drawing sheet/cardboard [see ].",
+      "Cut out a square EBHI of side b units (b < a) from a drawing sheet/cardboard [see ].",
+      "Cut out a rectangle GDCJ of length a units and breadth b units from a drawing sheet/cardboard [see ].",
+      "Cut out a rectangle IFJH of length a units and breadth b units from a drawing sheet/cardboard [see ]."
     ],
     "observations": {
       "captureImage": true,
@@ -634,7 +609,7 @@ window.MATH_9 = [
       ]
     },
     "results": [
-      "The identity may be used for\n1. calculating the square of a number expressed as a difference of two\nconvenient numbers.\n2. simplifying/factorisation of some algebraic expressions.\n22\nLaboratory Manual"
+      "The identity may be used for\n1. calculating the square of a number expressed as a difference of two\nconvenient numbers.\n2. simplifying/factorisation of some algebraic expressions."
     ],
     "precautions": [
       "Use a sharp pencil, straight ruler, and accurately zeroed protractor/compass.",
@@ -647,7 +622,7 @@ window.MATH_9 = [
       "Have students try at least two different dimension sets to confirm the result holds universally."
     ],
     "applications": [
-      "The identity may be used for\n1. calculating the square of a number expressed as a difference of two\nconvenient numbers.\n2. simplifying/factorisation of some algebraic expressions.\n22\nLaboratory Manual"
+      "The identity may be used for\n1. calculating the square of a number expressed as a difference of two\nconvenient numbers.\n2. simplifying/factorisation of some algebraic expressions."
     ],
     "examGuide": {
       "topics": [
@@ -711,10 +686,11 @@ window.MATH_9 = [
       "cls": 9,
       "actId": 5,
       "title": "Maths Activity 5",
-      "unit": 1
+      "unit": 1,
+      "mathMode": "id_a2mb2"
     },
     "theory": [
-      "Area of square ABCD = a² Area of square AEFG = b² In , Area of square ABCD – Area of square AEFG = Area of trapezium EBCF + Area of trapezium GFCD = Area of rectangle EBGD []. = ED × DG Thus, a² – b² = (a+b) (a–b) Here, area is in square units."
+      "Area of square ABCD = a² Area of square AEFG = b² In, Area of square ABCD – Area of square AEFG = Area of trapezium EBCF + Area of trapezium GFCD = Area of rectangle EBGD []. = ED × DG Thus, a² – b² = (a+b) (a–b) Here, area is in square units."
     ],
     "formulas": [
       {
@@ -725,78 +701,71 @@ window.MATH_9 = [
     "materials": [
       {
         "id": "mm9_5_0",
-        "label": "To verify the algebraic identity : a2 – b2 = (a + b)(a – b) Drawing sheets",
+        "label": "Cardboard",
         "kind": "apparatus"
       },
       {
         "id": "mm9_5_1",
-        "label": "cardboard",
+        "label": "Coloured papers",
         "kind": "apparatus"
       },
       {
         "id": "mm9_5_2",
-        "label": "coloured papers",
+        "label": "Scissors",
         "kind": "apparatus"
       },
       {
         "id": "mm9_5_3",
-        "label": "scissors",
+        "label": "Sketch pen",
         "kind": "apparatus"
       },
       {
         "id": "mm9_5_4",
-        "label": "sketch pen",
+        "label": "Ruler",
         "kind": "apparatus"
       },
       {
         "id": "mm9_5_5",
-        "label": "ruler",
-        "kind": "apparatus"
-      },
-      {
-        "id": "mm9_5_6",
-        "label": "transparent sheet and adhesive",
+        "label": "Transparent sheet and adhesive",
         "kind": "apparatus"
       }
     ],
     "setupChecklist": [
       {
         "id": "mc9_5_0",
-        "text": "Prepare To verify the algebraic identity : a2 – b2 = (a + b)(a – b) Drawing sheets",
+        "text": "Prepare Cardboard",
         "requires": "mm9_5_0"
       },
       {
         "id": "mc9_5_1",
-        "text": "Prepare cardboard",
+        "text": "Prepare Coloured papers",
         "requires": "mm9_5_1"
       },
       {
         "id": "mc9_5_2",
-        "text": "Prepare coloured papers",
+        "text": "Prepare Scissors",
         "requires": "mm9_5_2"
       },
       {
         "id": "mc9_5_3",
-        "text": "Prepare scissors",
+        "text": "Prepare Sketch pen",
         "requires": "mm9_5_3"
       },
       {
         "id": "mc9_5_4",
-        "text": "Prepare sketch pen",
+        "text": "Prepare Ruler",
         "requires": "mm9_5_4"
       },
       {
         "id": "mc9_5_5",
-        "text": "Prepare ruler",
+        "text": "Prepare Transparent sheet and adhesive",
         "requires": "mm9_5_5"
       }
     ],
     "procedure": [
-      "Take a hardboard of a convenient size and paste a white paper on it.",
-      "Cut out a square of side a units from a coloured paper .",
-      "Cut out a square of side b units from a coloured paper .",
-      "Cut out a square of side c units from a coloured paper .",
-      "Cut out two rectangles of dimensions a× b, two rectangles of dimensions b × c and two rectangles of dimensions c × a square units from a coloured paper ."
+      "Take a cardboard of a convenient size and paste a coloured paper on it.",
+      "Cut out one square ABCD of side a units from a drawing sheet [see ].",
+      "Cut out one square AEFG of side b units (b < a) from another drawing sheet [see ]."
     ],
     "observations": {
       "captureImage": true,
@@ -893,10 +862,11 @@ window.MATH_9 = [
       "cls": 9,
       "actId": 6,
       "title": "Maths Activity 6",
-      "unit": 1
+      "unit": 1,
+      "mathMode": "id_abc2"
     },
     "theory": [
-      "From the arrangement of squares and rectangles in , a square ABCD is obtained whose side is (a+b+c) units. Area of square ABCD = (a+b+c)2 . Therefore, (a+b+c)2 = sum of all the squares and rectangles shown in to . = a² + ab + ac + ab + b² + bc + ac + bc + c² = a² + b² + c² + 2ab + 2bc + 2ca Here, area is in square units."
+      "From the arrangement of squares and rectangles in, a square ABCD is obtained whose side is (a+b+c) units. Area of square ABCD = (a+b+c)2. Therefore, (a+b+c)2 = sum of all the squares and rectangles shown in to. = a² + ab + ac + ab + b² + bc + ac + bc + c² = a² + b² + c² + 2ab + 2bc + 2ca Here, area is in square units."
     ],
     "formulas": [
       {
@@ -907,50 +877,43 @@ window.MATH_9 = [
     "materials": [
       {
         "id": "mm9_6_0",
-        "label": "To verify the algebraic identity : (a+b+c)2 = a2 + b2 + c2 + 2ab + 2bc + 2ca Hardboard",
+        "label": "Adhesive",
         "kind": "apparatus"
       },
       {
         "id": "mm9_6_1",
-        "label": "adhesive",
+        "label": "Coloured papers",
         "kind": "apparatus"
       },
       {
         "id": "mm9_6_2",
-        "label": "coloured papers",
-        "kind": "apparatus"
-      },
-      {
-        "id": "mm9_6_3",
-        "label": "white paper",
+        "label": "White paper",
         "kind": "apparatus"
       }
     ],
     "setupChecklist": [
       {
         "id": "mc9_6_0",
-        "text": "Prepare To verify the algebraic identity : (a+b+c)2 = a2 + b2 + c2 + 2ab + 2bc + 2ca Hardboard",
+        "text": "Prepare Adhesive",
         "requires": "mm9_6_0"
       },
       {
         "id": "mc9_6_1",
-        "text": "Prepare adhesive",
+        "text": "Prepare Coloured papers",
         "requires": "mm9_6_1"
       },
       {
         "id": "mc9_6_2",
-        "text": "Prepare coloured papers",
+        "text": "Prepare White paper",
         "requires": "mm9_6_2"
-      },
-      {
-        "id": "mc9_6_3",
-        "text": "Prepare white paper",
-        "requires": "mm9_6_3"
       }
     ],
     "procedure": [
-      "Make a cube of side a units and one more cube of side b units (b < a), using acrylic sheet and cello-tape/adhesive [see and ].",
-      "Similarly, make three cuboids of dimensions a×a×b and three cuboids of dimensions a×b×b [see and ]."
+      "Take a hardboard of a convenient size and paste a white paper on it.",
+      "Cut out a square of side a units from a coloured paper [see ].",
+      "Cut out a square of side b units from a coloured paper [see ].",
+      "Cut out a square of side c units from a coloured paper [see ].",
+      "Cut out two rectangles of dimensions a× b, two rectangles of dimensions b × c and two rectangles of dimensions c × a square units from a coloured paper [see ]."
     ],
     "observations": {
       "captureImage": true,
@@ -1047,7 +1010,8 @@ window.MATH_9 = [
       "cls": 9,
       "actId": 7,
       "title": "Maths Activity 7",
-      "unit": 1
+      "unit": 1,
+      "mathMode": "id_cubic"
     },
     "theory": [
       "Volume of the cube of side a = a×a×a = a3, volume of the cube of side b = b3 Volume of the cuboid of dimensions a×a×b = a2b, volume of three such cuboids = 3a2b Volume of the cuboid of dimensions a×b×b = ab2, volume of three such cuboids = 3ab2 Solid figure obtained in is a cube of side (a + b) Its volume = (a + b)3 Therefore, (a+b)3 = a3 + b3 + 3a2b + 3ab2 Here, volume is in cubic units."
@@ -1061,36 +1025,31 @@ window.MATH_9 = [
     "materials": [
       {
         "id": "mm9_7_0",
-        "label": "To verify the algebraic identity : (a+b)3 = a3 + b3 + 3a2b + 3ab2 Acrylic sheet",
+        "label": "Coloured papers",
         "kind": "apparatus"
       },
       {
         "id": "mm9_7_1",
-        "label": "coloured papers",
+        "label": "Glazed papers",
         "kind": "apparatus"
       },
       {
         "id": "mm9_7_2",
-        "label": "glazed papers",
+        "label": "Saw",
         "kind": "apparatus"
       },
       {
         "id": "mm9_7_3",
-        "label": "saw",
+        "label": "Sketch pen",
         "kind": "apparatus"
       },
       {
         "id": "mm9_7_4",
-        "label": "sketch pen",
+        "label": "Adhesive",
         "kind": "apparatus"
       },
       {
         "id": "mm9_7_5",
-        "label": "adhesive",
-        "kind": "apparatus"
-      },
-      {
-        "id": "mm9_7_6",
         "label": "Cello-tape",
         "kind": "apparatus"
       }
@@ -1098,39 +1057,38 @@ window.MATH_9 = [
     "setupChecklist": [
       {
         "id": "mc9_7_0",
-        "text": "Prepare To verify the algebraic identity : (a+b)3 = a3 + b3 + 3a2b + 3ab2 Acrylic sheet",
+        "text": "Prepare Coloured papers",
         "requires": "mm9_7_0"
       },
       {
         "id": "mc9_7_1",
-        "text": "Prepare coloured papers",
+        "text": "Prepare Glazed papers",
         "requires": "mm9_7_1"
       },
       {
         "id": "mc9_7_2",
-        "text": "Prepare glazed papers",
+        "text": "Prepare Saw",
         "requires": "mm9_7_2"
       },
       {
         "id": "mc9_7_3",
-        "text": "Prepare saw",
+        "text": "Prepare Sketch pen",
         "requires": "mm9_7_3"
       },
       {
         "id": "mc9_7_4",
-        "text": "Prepare sketch pen",
+        "text": "Prepare Adhesive",
         "requires": "mm9_7_4"
       },
       {
         "id": "mc9_7_5",
-        "text": "Prepare adhesive",
+        "text": "Prepare Cello-tape",
         "requires": "mm9_7_5"
       }
     ],
     "procedure": [
-      "Make a cube of side (a – b) units (a > b)using acrylic sheet and cellotape/ adhesive .",
-      "Make three cuboids each of dimensions (a–b) × a × b and one cube of side b units using acrylic sheet and cellotape [see and ].",
-      "Arrange the cubes and cuboids"
+      "Make a cube of side a units and one more cube of side b units (b < a), using acrylic sheet and cello-tape/adhesive [see and ].",
+      "Similarly, make three cuboids of dimensions a×a×b and three cuboids of dimensions a×b×b [see and ]."
     ],
     "observations": {
       "captureImage": true,
@@ -1150,7 +1108,7 @@ window.MATH_9 = [
       ]
     },
     "results": [
-      "The identity may be used for\n1. calculating cube of a number expressed as the sum of two convenient\nnumbers\n2. simplification and factorisation of algebraic expressions.\n\n30\nLaboratory Manual"
+      "The identity may be used for\n1. calculating cube of a number expressed as the sum of two convenient\nnumbers\n2. simplification and factorisation of algebraic expressions."
     ],
     "precautions": [
       "Use a sharp pencil, straight ruler, and accurately zeroed protractor/compass.",
@@ -1163,7 +1121,7 @@ window.MATH_9 = [
       "Have students try at least two different dimension sets to confirm the result holds universally."
     ],
     "applications": [
-      "The identity may be used for\n1. calculating cube of a number expressed as the sum of two convenient\nnumbers\n2. simplification and factorisation of algebraic expressions.\n\n30\nLaboratory Manual"
+      "The identity may be used for\n1. calculating cube of a number expressed as the sum of two convenient\nnumbers\n2. simplification and factorisation of algebraic expressions."
     ],
     "examGuide": {
       "topics": [
@@ -1227,10 +1185,11 @@ window.MATH_9 = [
       "cls": 9,
       "actId": 8,
       "title": "Maths Activity 8",
-      "unit": 1
+      "unit": 1,
+      "mathMode": "id_cubic"
     },
     "theory": [
-      "Volume of the cube of side (a – b) units in = (a– b)3 Volume of a cuboid in = (a–b) ab Volume of three cuboids in = 3 (a–b) ab Volume of the cube of side b in = b3 Volume of the solid in = (a–b)3 + (a–b) ab + (a–b) ab + (a – b) ab + b3 = (a–b)3 + 3(a–b) ab + b3 (1) Also, the solid obtained in is a cube of side a Therefore, its volume = a3 (2) From (1) and (2), (a–b)3 + 3(a–b) ab + b3 = a3 or (a–b)3 = a3 – b3 – 3ab (a–b). Here, volume is in cubic units. 32 Laboratory Manual"
+      "Volume of the cube of side (a – b) units in = (a– b)3 Volume of a cuboid in = (a–b) ab Volume of three cuboids in = 3 (a–b) ab Volume of the cube of side b in = b3 Volume of the solid in = (a–b)3 + (a–b) ab + (a–b) ab + (a – b) ab + b3 = (a–b)3 + 3(a–b) ab + b3 (1) Also, the solid obtained in is a cube of side a Therefore, its volume = a3 (2) From (1) and (2), (a–b)3 + 3(a–b) ab + b3 = a3 or (a–b)3 = a3 – b3 – 3ab (a–b). Here, volume is in cubic units."
     ],
     "formulas": [
       {
@@ -1241,31 +1200,26 @@ window.MATH_9 = [
     "materials": [
       {
         "id": "mm9_8_0",
-        "label": "To verify the algebraic identity: (a – b)3 = a3 – b3 – 3(a – b)ab Acrylic sheet",
+        "label": "Coloured papers",
         "kind": "apparatus"
       },
       {
         "id": "mm9_8_1",
-        "label": "coloured papers",
+        "label": "Saw",
         "kind": "apparatus"
       },
       {
         "id": "mm9_8_2",
-        "label": "saw",
+        "label": "Sketch pens",
         "kind": "apparatus"
       },
       {
         "id": "mm9_8_3",
-        "label": "sketch pens",
+        "label": "Adhesive",
         "kind": "apparatus"
       },
       {
         "id": "mm9_8_4",
-        "label": "adhesive",
-        "kind": "apparatus"
-      },
-      {
-        "id": "mm9_8_5",
         "label": "Cello- tape",
         "kind": "apparatus"
       }
@@ -1273,40 +1227,34 @@ window.MATH_9 = [
     "setupChecklist": [
       {
         "id": "mc9_8_0",
-        "text": "Prepare To verify the algebraic identity: (a – b)3 = a3 – b3 – 3(a – b)ab Acrylic sheet",
+        "text": "Prepare Coloured papers",
         "requires": "mm9_8_0"
       },
       {
         "id": "mc9_8_1",
-        "text": "Prepare coloured papers",
+        "text": "Prepare Saw",
         "requires": "mm9_8_1"
       },
       {
         "id": "mc9_8_2",
-        "text": "Prepare saw",
+        "text": "Prepare Sketch pens",
         "requires": "mm9_8_2"
       },
       {
         "id": "mc9_8_3",
-        "text": "Prepare sketch pens",
+        "text": "Prepare Adhesive",
         "requires": "mm9_8_3"
       },
       {
         "id": "mc9_8_4",
-        "text": "Prepare adhesive",
-        "requires": "mm9_8_4"
-      },
-      {
-        "id": "mc9_8_5",
         "text": "Prepare Cello- tape",
-        "requires": "mm9_8_5"
+        "requires": "mm9_8_4"
       }
     ],
     "procedure": [
-      "Make a cube of side a units and another cube of side b units as shown in and by using acrylic sheet and cellotape/adhesive.",
-      "Make a cuboid of dimensions a × a × b .",
-      "Make a cuboid of dimensions a × b × b .",
-      "Arrange these cubes and cuboids"
+      "Make a cube of side (a – b) units (a > b)using acrylic sheet and cellotape/ adhesive [see ].",
+      "Make three cuboids each of dimensions (a–b) × a × b and one cube of side b units using acrylic sheet and cellotape [see and ].",
+      "Arrange the cubes and cuboids."
     ],
     "observations": {
       "captureImage": true,
@@ -1403,10 +1351,11 @@ window.MATH_9 = [
       "cls": 9,
       "actId": 9,
       "title": "Maths Activity 9",
-      "unit": 1
+      "unit": 1,
+      "mathMode": "id_cubic"
     },
     "theory": [
-      "Volume of cube in = a3 Volume of cube in = b3 Volume of cuboid in = a2b Volume of cuboid in = ab2 Volume of solid in = a3+b3 + a2b + ab2 = (a+b) (a² + b²) Removing cuboids of volumes a2b and ab2, i.e., ab (a + b) from solid obtained in , we get the solid in . Volume of solid in = a3 + b3. Therefore, a3 + b3 = (a+b) (a² + b²) – ab (a + b) = (a+b) (a² + b² – ab) Here, volumes are in cubic units."
+      "Volume of cube in = a3 Volume of cube in = b3 Volume of cuboid in = a2b Volume of cuboid in = ab2 Volume of solid in = a3+b3 + a2b + ab2 = (a+b) (a² + b²) Removing cuboids of volumes a2b and ab2, i.e., ab (a + b) from solid obtained in, we get the solid in. Volume of solid in = a3 + b3. Therefore, a3 + b3 = (a+b) (a² + b²) – ab (a + b) = (a+b) (a² + b² – ab) Here, volumes are in cubic units."
     ],
     "formulas": [
       {
@@ -1417,82 +1366,77 @@ window.MATH_9 = [
     "materials": [
       {
         "id": "mm9_9_0",
-        "label": "To verify the algebraic identity : a3 + b3 = (a + b) (a2 – ab + b2) Acrylic sheet",
+        "label": "Glazed papers",
         "kind": "apparatus"
       },
       {
         "id": "mm9_9_1",
-        "label": "glazed papers",
+        "label": "Saw",
         "kind": "apparatus"
       },
       {
         "id": "mm9_9_2",
-        "label": "saw",
+        "label": "Adhesive",
         "kind": "apparatus"
       },
       {
         "id": "mm9_9_3",
-        "label": "adhesive",
+        "label": "Cellotape",
         "kind": "apparatus"
       },
       {
         "id": "mm9_9_4",
-        "label": "cellotape",
+        "label": "Coloured papers",
         "kind": "apparatus"
       },
       {
         "id": "mm9_9_5",
-        "label": "coloured papers",
+        "label": "Sketch pen",
         "kind": "apparatus"
       },
       {
         "id": "mm9_9_6",
-        "label": "sketch pen",
-        "kind": "apparatus"
-      },
-      {
-        "id": "mm9_9_7",
-        "label": "etc",
+        "label": "Etc",
         "kind": "apparatus"
       }
     ],
     "setupChecklist": [
       {
         "id": "mc9_9_0",
-        "text": "Prepare To verify the algebraic identity : a3 + b3 = (a + b) (a2 – ab + b2) Acrylic sheet",
+        "text": "Prepare Glazed papers",
         "requires": "mm9_9_0"
       },
       {
         "id": "mc9_9_1",
-        "text": "Prepare glazed papers",
+        "text": "Prepare Saw",
         "requires": "mm9_9_1"
       },
       {
         "id": "mc9_9_2",
-        "text": "Prepare saw",
+        "text": "Prepare Adhesive",
         "requires": "mm9_9_2"
       },
       {
         "id": "mc9_9_3",
-        "text": "Prepare adhesive",
+        "text": "Prepare Cellotape",
         "requires": "mm9_9_3"
       },
       {
         "id": "mc9_9_4",
-        "text": "Prepare cellotape",
+        "text": "Prepare Coloured papers",
         "requires": "mm9_9_4"
       },
       {
         "id": "mc9_9_5",
-        "text": "Prepare coloured papers",
+        "text": "Prepare Sketch pen",
         "requires": "mm9_9_5"
       }
     ],
     "procedure": [
-      "Make a cuboid of dimensions (a–b) × a × a (b < a), using acrylic sheet and cellotape/adhesive",
-      "Make another cuboid of dimensions (a–b) × a × b, using acrylic sheet and cellotape/adhesive",
-      "Make one more cuboid of dimensions (a–b) × b × b",
-      "Make a cube of dimensions b × b × b using acrylic sheet"
+      "Make a cube of side a units and another cube of side b units as shown by using acrylic sheet and cellotape/adhesive.",
+      "Make a cuboid of dimensions a × a × b [see ].",
+      "Make a cuboid of dimensions a × b × b [see ].",
+      "Arrange these cubes and cuboids."
     ],
     "observations": {
       "captureImage": true,
@@ -1589,10 +1533,11 @@ window.MATH_9 = [
       "cls": 9,
       "actId": 10,
       "title": "Maths Activity 10",
-      "unit": 1
+      "unit": 1,
+      "mathMode": "id_cubic"
     },
     "theory": [
-      "Volume of cuboid in = (a–b) × a × a cubic units. Volume of cuboid in = (a–b) × a × b cubic units. Volume of cuboid in = (a–b) × b × b cubic units. Volume of cube in = b3 cubic units. Volume of solid in = a3 cubic units. Removing a cube of size b3 cubic units from the solid in , we obtain a solid Volume of solid in = (a–b) a² + (a–b) ab + (a–b) b² = (a–b) (a² + ab + b²) Therefore, a3 – b3 = (a – b)(a² + ab + b²)"
+      "Volume of cuboid in = (a–b) × a × a cubic units. Volume of cuboid in = (a–b) × a × b cubic units. Volume of cuboid in = (a–b) × b × b cubic units. Volume of cube in = b3 cubic units. Volume of solid in = a3 cubic units. Removing a cube of size b3 cubic units from the solid in, we obtain a solid Volume of solid in = (a–b) a² + (a–b) ab + (a–b) b² = (a–b) (a² + ab + b²) Therefore, a3 – b3 = (a – b)(a² + ab + b²)"
     ],
     "formulas": [
       {
@@ -1603,79 +1548,77 @@ window.MATH_9 = [
     "materials": [
       {
         "id": "mm9_10_0",
-        "label": "To verify the algebraic identity : a3 – b3 = (a – b)(a2 + ab + b2) Acrylic sheet",
+        "label": "Sketch pen",
         "kind": "apparatus"
       },
       {
         "id": "mm9_10_1",
-        "label": "sketch pen",
+        "label": "Glazed papers",
         "kind": "apparatus"
       },
       {
         "id": "mm9_10_2",
-        "label": "glazed papers",
+        "label": "Scissors",
         "kind": "apparatus"
       },
       {
         "id": "mm9_10_3",
-        "label": "scissors",
+        "label": "Adhesive",
         "kind": "apparatus"
       },
       {
         "id": "mm9_10_4",
-        "label": "adhesive",
+        "label": "Cello- tape",
         "kind": "apparatus"
       },
       {
         "id": "mm9_10_5",
-        "label": "cello- tape",
+        "label": "Coloured papers",
         "kind": "apparatus"
       },
       {
         "id": "mm9_10_6",
-        "label": "coloured papers",
-        "kind": "apparatus"
-      },
-      {
-        "id": "mm9_10_7",
-        "label": "cutter",
+        "label": "Cutter",
         "kind": "apparatus"
       }
     ],
     "setupChecklist": [
       {
         "id": "mc9_10_0",
-        "text": "Prepare To verify the algebraic identity : a3 – b3 = (a – b)(a2 + ab + b2) Acrylic sheet",
+        "text": "Prepare Sketch pen",
         "requires": "mm9_10_0"
       },
       {
         "id": "mc9_10_1",
-        "text": "Prepare sketch pen",
+        "text": "Prepare Glazed papers",
         "requires": "mm9_10_1"
       },
       {
         "id": "mc9_10_2",
-        "text": "Prepare glazed papers",
+        "text": "Prepare Scissors",
         "requires": "mm9_10_2"
       },
       {
         "id": "mc9_10_3",
-        "text": "Prepare scissors",
+        "text": "Prepare Adhesive",
         "requires": "mm9_10_3"
       },
       {
         "id": "mc9_10_4",
-        "text": "Prepare adhesive",
+        "text": "Prepare Cello- tape",
         "requires": "mm9_10_4"
       },
       {
         "id": "mc9_10_5",
-        "text": "Prepare cello- tape",
+        "text": "Prepare Coloured papers",
         "requires": "mm9_10_5"
       }
     ],
     "procedure": [
-      "Maths Activity 10"
+      "Make a cuboid of dimensions (a–b) × a × a (b < a), using acrylic sheet and cellotape/adhesive.",
+      "Make another cuboid of dimensions (a–b) × a × b, using acrylic sheet and cellotape/adhesive.",
+      "Make one more cuboid of dimensions (a–b) × b × b.",
+      "Make a cube of dimensions b × b × b using acrylic sheet."
     ],
     "observations": {
       "captureImage": true,
@@ -1772,7 +1715,8 @@ window.MATH_9 = [
       "cls": 9,
       "actId": 11,
       "title": "Maths Activity 11",
-      "unit": 2
+      "unit": 2,
+      "mathMode": "coords"
     },
     "theory": [
       "Maths Activity 11"
@@ -1786,53 +1730,51 @@ window.MATH_9 = [
     "materials": [
       {
         "id": "mm9_11_0",
-        "label": "white paper",
+        "label": "White paper",
         "kind": "apparatus"
       },
       {
         "id": "mm9_11_1",
-        "label": "graph paper with various given points",
+        "label": "Graph paper with various given points",
         "kind": "apparatus"
       },
       {
         "id": "mm9_11_2",
-        "label": "geometry box",
+        "label": "Geometry box",
         "kind": "apparatus"
       },
       {
         "id": "mm9_11_3",
-        "label": "pen/pencil",
+        "label": "Pen/pencil",
         "kind": "apparatus"
       }
     ],
     "setupChecklist": [
       {
         "id": "mc9_11_0",
-        "text": "Prepare white paper",
+        "text": "Prepare White paper",
         "requires": "mm9_11_0"
       },
       {
         "id": "mc9_11_1",
-        "text": "Prepare graph paper with various given points",
+        "text": "Prepare Graph paper with various given points",
         "requires": "mm9_11_1"
       },
       {
         "id": "mc9_11_2",
-        "text": "Prepare geometry box",
+        "text": "Prepare Geometry box",
         "requires": "mm9_11_2"
       },
       {
         "id": "mc9_11_3",
-        "text": "Prepare pen/pencil",
+        "text": "Prepare Pen/pencil",
         "requires": "mm9_11_3"
       }
     ],
     "procedure": [
       "Take a cardboard of a convenient size and paste a white paper on it.",
-      "Take a graph paper and paste it on the white paper.",
-      "Draw two rectangular axes X′OX and Y′OY",
-      "Plot the points A, B, C, ... with given coordinates (a, b), (c, d), (e, f), ..., respectively",
-      "Join the points in a given order say A→B→C→D→.....→A ."
+      "Paste the given graph paper alongwith various points drawn on it [see ].",
+      "Look at the graph paper and the points whose abcissae and ordinates are to be found."
     ],
     "observations": {
       "captureImage": true,
@@ -1852,7 +1794,7 @@ window.MATH_9 = [
       ]
     },
     "results": [
-      "This activity is helpful in locating the position\nof a particular city/place or country on map.\nPRECAUTION\nThe students should be careful\nwhile reading the coordinates,\notherwise the location of the\nobject will differ.\n40\nLaboratory Manual"
+      "This activity is helpful in locating the position\nof a particular city/place or country on map.\nPRECAUTION\nThe students should be careful\nwhile reading the coordinates,\notherwise the location of the\nobject will differ."
     ],
     "precautions": [
       "Use a sharp pencil, straight ruler, and accurately zeroed protractor/compass.",
@@ -1865,7 +1807,7 @@ window.MATH_9 = [
       "Have students try at least two different dimension sets to confirm the result holds universally."
     ],
     "applications": [
-      "This activity is helpful in locating the position\nof a particular city/place or country on map.\nPRECAUTION\nThe students should be careful\nwhile reading the coordinates,\notherwise the location of the\nobject will differ.\n40\nLaboratory Manual"
+      "This activity is helpful in locating the position\nof a particular city/place or country on map.\nPRECAUTION\nThe students should be careful\nwhile reading the coordinates,\notherwise the location of the\nobject will differ."
     ],
     "examGuide": {
       "topics": [
@@ -1929,7 +1871,8 @@ window.MATH_9 = [
       "cls": 9,
       "actId": 12,
       "title": "Maths Activity 12",
-      "unit": 2
+      "unit": 2,
+      "mathMode": "coords_pic"
     },
     "theory": [
       "By joining the points as per given instructions, a ‘hidden’ picture of an ‘aeroplane’ is formed."
@@ -1943,73 +1886,73 @@ window.MATH_9 = [
     "materials": [
       {
         "id": "mm9_12_0",
-        "label": "white paper",
+        "label": "White paper",
         "kind": "apparatus"
       },
       {
         "id": "mm9_12_1",
-        "label": "cutter",
+        "label": "Cutter",
         "kind": "apparatus"
       },
       {
         "id": "mm9_12_2",
-        "label": "adhesive",
+        "label": "Adhesive",
         "kind": "apparatus"
       },
       {
         "id": "mm9_12_3",
-        "label": "graph paper/squared paper",
+        "label": "Graph paper/squared paper",
         "kind": "apparatus"
       },
       {
         "id": "mm9_12_4",
-        "label": "geometry box",
+        "label": "Geometry box",
         "kind": "apparatus"
       },
       {
         "id": "mm9_12_5",
-        "label": "pencil",
+        "label": "Pencil",
         "kind": "apparatus"
       }
     ],
     "setupChecklist": [
       {
         "id": "mc9_12_0",
-        "text": "Prepare white paper",
+        "text": "Prepare White paper",
         "requires": "mm9_12_0"
       },
       {
         "id": "mc9_12_1",
-        "text": "Prepare cutter",
+        "text": "Prepare Cutter",
         "requires": "mm9_12_1"
       },
       {
         "id": "mc9_12_2",
-        "text": "Prepare adhesive",
+        "text": "Prepare Adhesive",
         "requires": "mm9_12_2"
       },
       {
         "id": "mc9_12_3",
-        "text": "Prepare graph paper/squared paper",
+        "text": "Prepare Graph paper/squared paper",
         "requires": "mm9_12_3"
       },
       {
         "id": "mc9_12_4",
-        "text": "Prepare geometry box",
+        "text": "Prepare Geometry box",
         "requires": "mm9_12_4"
       },
       {
         "id": "mc9_12_5",
-        "text": "Prepare pencil",
+        "text": "Prepare Pencil",
         "requires": "mm9_12_5"
       }
     ],
     "procedure": [
       "Take a cardboard of a convenient size and paste a white paper on it.",
-      "Paste a full protractor (0° to 360º) on the cardboard,",
-      "Mark the centre of the protractor as O.",
-      "Make a hole in the middle of each transparent strip containing two intersecting lines.",
-      "Now fix both the strips at O by putting a nail"
+      "Take a graph paper and paste it on the white paper.",
+      "Draw two rectangular axes X′OX and Y′OY.",
+      "Plot the points A, B, C,... with given coordinates (a, b), (c, d), (e, f),..., respectively.",
+      "Join the points in a given order say A→B→C→D→.....→A [see ]."
     ],
     "observations": {
       "captureImage": true,
@@ -2029,7 +1972,7 @@ window.MATH_9 = [
       ]
     },
     "results": [
-      "This activity is useful in understanding the plotting of points in a cartesian plane\nwhich in turn may be useful in preparing the road maps, seating plan in the\nclassroom, etc.\n42\nLaboratory Manual"
+      "This activity is useful in understanding the plotting of points in a cartesian plane\nwhich in turn may be useful in preparing the road maps, seating plan in the\nclassroom, etc."
     ],
     "precautions": [
       "Use a sharp pencil, straight ruler, and accurately zeroed protractor/compass.",
@@ -2042,7 +1985,7 @@ window.MATH_9 = [
       "Have students try at least two different dimension sets to confirm the result holds universally."
     ],
     "applications": [
-      "This activity is useful in understanding the plotting of points in a cartesian plane\nwhich in turn may be useful in preparing the road maps, seating plan in the\nclassroom, etc.\n42\nLaboratory Manual"
+      "This activity is useful in understanding the plotting of points in a cartesian plane\nwhich in turn may be useful in preparing the road maps, seating plan in the\nclassroom, etc."
     ],
     "examGuide": {
       "topics": [
@@ -2106,7 +2049,8 @@ window.MATH_9 = [
       "cls": 9,
       "actId": 13,
       "title": "Maths Activity 13",
-      "unit": 2
+      "unit": 2,
+      "mathMode": "voa"
     },
     "theory": [
       "Observe the adjacent angles and the vertically opposite angles formed in different positions of the strips.",
@@ -2125,71 +2069,63 @@ window.MATH_9 = [
     "materials": [
       {
         "id": "mm9_13_0",
-        "label": "To verify experimentally that if two lines intersect",
+        "label": "A full protractor",
         "kind": "apparatus"
       },
       {
         "id": "mm9_13_1",
-        "label": "a full protractor",
+        "label": "A nail",
         "kind": "apparatus"
       },
       {
         "id": "mm9_13_2",
-        "label": "a nail",
+        "label": "Cardboard",
         "kind": "apparatus"
       },
       {
         "id": "mm9_13_3",
-        "label": "cardboard",
+        "label": "White paper",
         "kind": "apparatus"
       },
       {
         "id": "mm9_13_4",
-        "label": "white paper",
-        "kind": "apparatus"
-      },
-      {
-        "id": "mm9_13_5",
-        "label": "etc",
+        "label": "Etc",
         "kind": "apparatus"
       }
     ],
     "setupChecklist": [
       {
         "id": "mc9_13_0",
-        "text": "Prepare To verify experimentally that if two lines intersect",
+        "text": "Prepare A full protractor",
         "requires": "mm9_13_0"
       },
       {
         "id": "mc9_13_1",
-        "text": "Prepare a full protractor",
+        "text": "Prepare A nail",
         "requires": "mm9_13_1"
       },
       {
         "id": "mc9_13_2",
-        "text": "Prepare a nail",
+        "text": "Prepare Cardboard",
         "requires": "mm9_13_2"
       },
       {
         "id": "mc9_13_3",
-        "text": "Prepare cardboard",
+        "text": "Prepare White paper",
         "requires": "mm9_13_3"
       },
       {
         "id": "mc9_13_4",
-        "text": "Prepare white paper",
+        "text": "Prepare Etc",
         "requires": "mm9_13_4"
-      },
-      {
-        "id": "mc9_13_5",
-        "text": "Prepare etc",
-        "requires": "mm9_13_5"
       }
     ],
     "procedure": [
       "Take a cardboard of a convenient size and paste a white paper on it.",
-      "Make a pair of triangles ABC and DEF in which AB = DE, BC = EF, AC = DF on a glazed paper and cut them out .",
-      "Make a pair of triangles GHI, JKL in which GH = JK, GI = JL, ∠G = ∠J on a glazed paper and cut them out ."
+      "Paste a full protractor (0° to 360º) on the cardboard,.",
+      "Mark the centre of the protractor as O.",
+      "Make a hole in the middle of each transparent strip containing two intersecting lines.",
+      "Now fix both the strips at O by putting a nail."
     ],
     "observations": {
       "captureImage": true,
@@ -2209,7 +2145,7 @@ window.MATH_9 = [
       ]
     },
     "results": [
-      "These properties are used in solving many geometrical problems.\n\n44\nLaboratory Manual"
+      "These properties are used in solving many geometrical problems."
     ],
     "precautions": [
       "Use a sharp pencil, straight ruler, and accurately zeroed protractor/compass.",
@@ -2222,7 +2158,7 @@ window.MATH_9 = [
       "Have students try at least two different dimension sets to confirm the result holds universally."
     ],
     "applications": [
-      "These properties are used in solving many geometrical problems.\n\n44\nLaboratory Manual"
+      "These properties are used in solving many geometrical problems."
     ],
     "examGuide": {
       "topics": [
@@ -2286,10 +2222,11 @@ window.MATH_9 = [
       "cls": 9,
       "actId": 14,
       "title": "Maths Activity 14",
-      "unit": 2
+      "unit": 2,
+      "mathMode": "parallel_trans"
     },
     "theory": [
-      "Superpose DABC on DDEF and see whether one triangle covers the other triangle or not by suitable arrangement. See that ∆ABC covers ∆DEF completely only under the correspondence A↔D, B↔E, C→F. So, ∆ABC ≅ ∆DEF, if AB = DE, BC = EF and AC = DF. This is SSS criterion for congruency. 46 Laboratory Manual",
+      "Superpose DABC on DDEF and see whether one triangle covers the other triangle or not by suitable arrangement. See that ∆ABC covers ∆DEF completely only under the correspondence A↔D, B↔E, C→F. So, ∆ABC ≅ ∆DEF, if AB = DE, BC = EF and AC = DF. This is SSS criterion for congruency.",
       "Similarly, establish ∆GHI ≅ ∆JKL if GH = JK. ∠G = ∠J and GI = JL. This is SAS criterion for congruency.",
       "Establish ∆PQR ≅ ∆STU, if QR = TU, ∠Q = ∠T and ∠R = ∠U. This is ASA criterion for congruency.",
       "In the same way, ∆STU ≅ ∆LMN, if hypotenuse YZ = hypotenuse MN and XZ = LN. This is RHS criterion for right triangles."
@@ -2303,71 +2240,71 @@ window.MATH_9 = [
     "materials": [
       {
         "id": "mm9_14_0",
-        "label": "scissors",
+        "label": "Scissors",
         "kind": "apparatus"
       },
       {
         "id": "mm9_14_1",
-        "label": "cutter",
+        "label": "Cutter",
         "kind": "apparatus"
       },
       {
         "id": "mm9_14_2",
-        "label": "white paper",
+        "label": "White paper",
         "kind": "apparatus"
       },
       {
         "id": "mm9_14_3",
-        "label": "geometry box",
+        "label": "Geometry box",
         "kind": "apparatus"
       },
       {
         "id": "mm9_14_4",
-        "label": "pencil/sketch pens",
+        "label": "Pencil/sketch pens",
         "kind": "apparatus"
       },
       {
         "id": "mm9_14_5",
-        "label": "coloured glazed papers",
+        "label": "Coloured glazed papers",
         "kind": "apparatus"
       }
     ],
     "setupChecklist": [
       {
         "id": "mc9_14_0",
-        "text": "Prepare scissors",
+        "text": "Prepare Scissors",
         "requires": "mm9_14_0"
       },
       {
         "id": "mc9_14_1",
-        "text": "Prepare cutter",
+        "text": "Prepare Cutter",
         "requires": "mm9_14_1"
       },
       {
         "id": "mc9_14_2",
-        "text": "Prepare white paper",
+        "text": "Prepare White paper",
         "requires": "mm9_14_2"
       },
       {
         "id": "mc9_14_3",
-        "text": "Prepare geometry box",
+        "text": "Prepare Geometry box",
         "requires": "mm9_14_3"
       },
       {
         "id": "mc9_14_4",
-        "text": "Prepare pencil/sketch pens",
+        "text": "Prepare Pencil/sketch pens",
         "requires": "mm9_14_4"
       },
       {
         "id": "mc9_14_5",
-        "text": "Prepare coloured glazed papers",
+        "text": "Prepare Coloured glazed papers",
         "requires": "mm9_14_5"
       }
     ],
     "procedure": [
-      "Take a hardboard sheet of a convenient size and paste a white paper on it.",
-      "Cut out a triangle from a drawing sheet, and paste it on the hardboard and name it as ∆ABC.",
-      "Mark its three angles as shown in 4. Cut out the angles respectively equal to ∠A, ∠B and ∠C from a drawing sheet using tracing paper ."
+      "Take a cardboard of a convenient size and paste a white paper on it.",
+      "Make a pair of triangles ABC and DEF in which AB = DE, BC = EF, AC = DF on a glazed paper and cut them out [see ].",
+      "Make a pair of triangles GHI, JKL in which GH = JK, GI = JL, ∠G = ∠J on a glazed paper and cut them out [see ]."
     ],
     "observations": {
       "captureImage": true,
@@ -2387,7 +2324,7 @@ window.MATH_9 = [
       ]
     },
     "results": [
-      "These criteria are useful in solving a number of problems in geometry.\nThese criteria are also useful in solving some practical problems such as finding\nwidth of a river without crossing it.\n\n48\nLaboratory Manual"
+      "These criteria are useful in solving a number of problems in geometry.\nThese criteria are also useful in solving some practical problems such as finding\nwidth of a river without crossing it."
     ],
     "precautions": [
       "Use a sharp pencil, straight ruler, and accurately zeroed protractor/compass.",
@@ -2400,7 +2337,7 @@ window.MATH_9 = [
       "Have students try at least two different dimension sets to confirm the result holds universally."
     ],
     "applications": [
-      "These criteria are useful in solving a number of problems in geometry.\nThese criteria are also useful in solving some practical problems such as finding\nwidth of a river without crossing it.\n\n48\nLaboratory Manual"
+      "These criteria are useful in solving a number of problems in geometry.\nThese criteria are also useful in solving some practical problems such as finding\nwidth of a river without crossing it."
     ],
     "examGuide": {
       "topics": [
@@ -2464,7 +2401,8 @@ window.MATH_9 = [
       "cls": 9,
       "actId": 15,
       "title": "Angle Sum Property of Triangle",
-      "unit": 2
+      "unit": 2,
+      "mathMode": "tri_sum"
     },
     "theory": [
       "The three cut-outs of the three angles A, B and C placed adjacent to each other at a point form a line forming a straight angle = 180°. It shows that sum of the three angles of a triangle is 180º. Therefore, ∠A + ∠B + ∠C = 180°."
@@ -2478,81 +2416,77 @@ window.MATH_9 = [
     "materials": [
       {
         "id": "mm9_15_0",
-        "label": "To verify that the sum of the angles of a triangle is 180º. Hardboard sheet",
+        "label": "Glazed papers",
         "kind": "apparatus"
       },
       {
         "id": "mm9_15_1",
-        "label": "glazed papers",
+        "label": "Sketch pens/pencils",
         "kind": "apparatus"
       },
       {
         "id": "mm9_15_2",
-        "label": "sketch pens/pencils",
+        "label": "Adhesive",
         "kind": "apparatus"
       },
       {
         "id": "mm9_15_3",
-        "label": "adhesive",
+        "label": "Cutter",
         "kind": "apparatus"
       },
       {
         "id": "mm9_15_4",
-        "label": "cutter",
+        "label": "Tracing paper",
         "kind": "apparatus"
       },
       {
         "id": "mm9_15_5",
-        "label": "tracing paper",
+        "label": "Drawing sheet",
         "kind": "apparatus"
       },
       {
         "id": "mm9_15_6",
-        "label": "drawing sheet",
-        "kind": "apparatus"
-      },
-      {
-        "id": "mm9_15_7",
-        "label": "geometry box",
+        "label": "Geometry box",
         "kind": "apparatus"
       }
     ],
     "setupChecklist": [
       {
         "id": "mc9_15_0",
-        "text": "Prepare To verify that the sum of the angles of a triangle is 180º. Hardboard sheet",
+        "text": "Prepare Glazed papers",
         "requires": "mm9_15_0"
       },
       {
         "id": "mc9_15_1",
-        "text": "Prepare glazed papers",
+        "text": "Prepare Sketch pens/pencils",
         "requires": "mm9_15_1"
       },
       {
         "id": "mc9_15_2",
-        "text": "Prepare sketch pens/pencils",
+        "text": "Prepare Adhesive",
         "requires": "mm9_15_2"
       },
       {
         "id": "mc9_15_3",
-        "text": "Prepare adhesive",
+        "text": "Prepare Cutter",
         "requires": "mm9_15_3"
       },
       {
         "id": "mc9_15_4",
-        "text": "Prepare cutter",
+        "text": "Prepare Tracing paper",
         "requires": "mm9_15_4"
       },
       {
         "id": "mc9_15_5",
-        "text": "Prepare tracing paper",
+        "text": "Prepare Drawing sheet",
         "requires": "mm9_15_5"
       }
     ],
     "procedure": [
       "Take a hardboard sheet of a convenient size and paste a white paper on it.",
-      "Cut out a triangle from a drawing sheet/glazed paper and name it as ∆ABC and paste it on the hardboard,",
-      "Produce the side BC of the triangle to a point D"
+      "Cut out a triangle from a drawing sheet, and paste it on the hardboard and name it as ∆ABC.",
+      "Mark its three angles as shown in",
+      "Cut out the angles respectively equal to ∠A, ∠B and ∠C from a drawing sheet using tracing paper [see ]."
     ],
     "observations": {
       "captureImage": true,
@@ -2572,7 +2506,7 @@ window.MATH_9 = [
       ]
     },
     "results": [
-      "This result may be used in a number of geometrical problems such as to find the\nsum of the angles of a quadrilateral, pentagon, etc.\n50\nLaboratory Manual"
+      "This result may be used in a number of geometrical problems such as to find the\nsum of the angles of a quadrilateral, pentagon, etc."
     ],
     "precautions": [
       "Use a sharp pencil, straight ruler, and accurately zeroed protractor/compass.",
@@ -2585,7 +2519,7 @@ window.MATH_9 = [
       "Have students try at least two different dimension sets to confirm the result holds universally."
     ],
     "applications": [
-      "This result may be used in a number of geometrical problems such as to find the\nsum of the angles of a quadrilateral, pentagon, etc.\n50\nLaboratory Manual"
+      "This result may be used in a number of geometrical problems such as to find the\nsum of the angles of a quadrilateral, pentagon, etc."
     ],
     "examGuide": {
       "topics": [
@@ -2646,10 +2580,11 @@ window.MATH_9 = [
       "cls": 9,
       "actId": 16,
       "title": "Maths Activity 16",
-      "unit": 2
+      "unit": 2,
+      "mathMode": "ext_angle"
     },
     "theory": [
-      "∠ACD is an exterior angle. ∠A and ∠B are its two interior opposite angles. ∠A and ∠B in are adjacent angles. From the , ∠ACD = ∠A + ∠B."
+      "∠ACD is an exterior angle. ∠A and ∠B are its two interior opposite angles. ∠A and ∠B in are adjacent angles. From the, ∠ACD = ∠A + ∠B."
     ],
     "formulas": [
       {
@@ -2660,81 +2595,76 @@ window.MATH_9 = [
     "materials": [
       {
         "id": "mm9_16_0",
-        "label": "To verify exterior angle property of a triangle. Hardboard sheet",
+        "label": "Adhesive",
         "kind": "apparatus"
       },
       {
         "id": "mm9_16_1",
-        "label": "adhesive",
+        "label": "Glazed papers",
         "kind": "apparatus"
       },
       {
         "id": "mm9_16_2",
-        "label": "glazed papers",
+        "label": "Sketch pens/pencils",
         "kind": "apparatus"
       },
       {
         "id": "mm9_16_3",
-        "label": "sketch pens/pencils",
+        "label": "Drawing sheet",
         "kind": "apparatus"
       },
       {
         "id": "mm9_16_4",
-        "label": "drawing sheet",
+        "label": "Geometry box",
         "kind": "apparatus"
       },
       {
         "id": "mm9_16_5",
-        "label": "geometry box",
+        "label": "Tracing paper",
         "kind": "apparatus"
       },
       {
         "id": "mm9_16_6",
-        "label": "tracing paper",
-        "kind": "apparatus"
-      },
-      {
-        "id": "mm9_16_7",
-        "label": "cutter",
+        "label": "Cutter",
         "kind": "apparatus"
       }
     ],
     "setupChecklist": [
       {
         "id": "mc9_16_0",
-        "text": "Prepare To verify exterior angle property of a triangle. Hardboard sheet",
+        "text": "Prepare Adhesive",
         "requires": "mm9_16_0"
       },
       {
         "id": "mc9_16_1",
-        "text": "Prepare adhesive",
+        "text": "Prepare Glazed papers",
         "requires": "mm9_16_1"
       },
       {
         "id": "mc9_16_2",
-        "text": "Prepare glazed papers",
+        "text": "Prepare Sketch pens/pencils",
         "requires": "mm9_16_2"
       },
       {
         "id": "mc9_16_3",
-        "text": "Prepare sketch pens/pencils",
+        "text": "Prepare Drawing sheet",
         "requires": "mm9_16_3"
       },
       {
         "id": "mc9_16_4",
-        "text": "Prepare drawing sheet",
+        "text": "Prepare Geometry box",
         "requires": "mm9_16_4"
       },
       {
         "id": "mc9_16_5",
-        "text": "Prepare geometry box",
+        "text": "Prepare Tracing paper",
         "requires": "mm9_16_5"
       }
     ],
     "procedure": [
-      "Take a rectangular cardboard piece of a convenient size and paste a white paper on it.",
-      "Cut out a quadrilateral ABCD from a drawing sheet and paste it on the cardboard .",
-      "Make cut-outs of all the four angles of the quadrilateral with the help of a tracing paper"
+      "Take a hardboard sheet of a convenient size and paste a white paper on it.",
+      "Cut out a triangle from a drawing sheet/glazed paper and name it as ∆ABC and paste it on the hardboard,.",
+      "Produce the side BC of the triangle to a point D."
     ],
     "observations": {
       "captureImage": true,
@@ -2754,7 +2684,7 @@ window.MATH_9 = [
       ]
     },
     "results": [
-      "This property is useful in solving many geometrical problems.\n\n52\nLaboratory Manual"
+      "This property is useful in solving many geometrical problems."
     ],
     "precautions": [
       "Use a sharp pencil, straight ruler, and accurately zeroed protractor/compass.",
@@ -2767,7 +2697,7 @@ window.MATH_9 = [
       "Have students try at least two different dimension sets to confirm the result holds universally."
     ],
     "applications": [
-      "This property is useful in solving many geometrical problems.\n\n52\nLaboratory Manual"
+      "This property is useful in solving many geometrical problems."
     ],
     "examGuide": {
       "topics": [
@@ -2831,7 +2761,8 @@ window.MATH_9 = [
       "cls": 9,
       "actId": 17,
       "title": "Maths Activity 17",
-      "unit": 2
+      "unit": 2,
+      "mathMode": "quad_sum"
     },
     "theory": [
       "The vertex of each cut-out angle coincides at the point O.",
@@ -2846,83 +2777,76 @@ window.MATH_9 = [
     "materials": [
       {
         "id": "mm9_17_0",
-        "label": "To verify experimentally that the sum of the angles of a quadrilateral is 360º. Cardboard",
+        "label": "White paper",
         "kind": "apparatus"
       },
       {
         "id": "mm9_17_1",
-        "label": "white paper",
+        "label": "Coloured drawing sheet",
         "kind": "apparatus"
       },
       {
         "id": "mm9_17_2",
-        "label": "coloured drawing sheet",
+        "label": "Cutter",
         "kind": "apparatus"
       },
       {
         "id": "mm9_17_3",
-        "label": "cutter",
+        "label": "Adhesive",
         "kind": "apparatus"
       },
       {
         "id": "mm9_17_4",
-        "label": "adhesive",
+        "label": "Geometry box",
         "kind": "apparatus"
       },
       {
         "id": "mm9_17_5",
-        "label": "geometry box",
+        "label": "Sketch pens",
         "kind": "apparatus"
       },
       {
         "id": "mm9_17_6",
-        "label": "sketch pens",
-        "kind": "apparatus"
-      },
-      {
-        "id": "mm9_17_7",
-        "label": "tracing paper",
+        "label": "Tracing paper",
         "kind": "apparatus"
       }
     ],
     "setupChecklist": [
       {
         "id": "mc9_17_0",
-        "text": "Prepare To verify experimentally that the sum of the angles of a quadrilateral is 360º. Cardboard",
+        "text": "Prepare White paper",
         "requires": "mm9_17_0"
       },
       {
         "id": "mc9_17_1",
-        "text": "Prepare white paper",
+        "text": "Prepare Coloured drawing sheet",
         "requires": "mm9_17_1"
       },
       {
         "id": "mc9_17_2",
-        "text": "Prepare coloured drawing sheet",
+        "text": "Prepare Cutter",
         "requires": "mm9_17_2"
       },
       {
         "id": "mc9_17_3",
-        "text": "Prepare cutter",
+        "text": "Prepare Adhesive",
         "requires": "mm9_17_3"
       },
       {
         "id": "mc9_17_4",
-        "text": "Prepare adhesive",
+        "text": "Prepare Geometry box",
         "requires": "mm9_17_4"
       },
       {
         "id": "mc9_17_5",
-        "text": "Prepare geometry box",
+        "text": "Prepare Sketch pens",
         "requires": "mm9_17_5"
       }
     ],
     "procedure": [
-      "Take a piece of cardboard of a convenient size and paste a white paper on it.",
-      "Cut out a ∆ABC from a coloured paper and paste it on the cardboard .",
-      "Measure the lengths of the sides of ∆ABC.",
-      "Colour all the angles of the triangle ABC",
-      "Make the cut-out of the angle opposite to the longest side using a tracing paper ."
+      "Take a rectangular cardboard piece of a convenient size and paste a white paper on it.",
+      "Cut out a quadrilateral ABCD from a drawing sheet and paste it on the cardboard [see ].",
+      "Make cut-outs of all the four angles of the quadrilateral with the help of a tracing paper [see ]"
     ],
     "observations": {
       "captureImage": true,
@@ -2942,7 +2866,7 @@ window.MATH_9 = [
       ]
     },
     "results": [
-      "This property can be used in solving problems relating to special types of\nquadrilaterals, such as trapeziums, parallelograms, rhombuses, etc.\n54\nLaboratory Manual"
+      "This property can be used in solving problems relating to special types of\nquadrilaterals, such as trapeziums, parallelograms, rhombuses, etc."
     ],
     "precautions": [
       "Use a sharp pencil, straight ruler, and accurately zeroed protractor/compass.",
@@ -2955,7 +2879,7 @@ window.MATH_9 = [
       "Have students try at least two different dimension sets to confirm the result holds universally."
     ],
     "applications": [
-      "This property can be used in solving problems relating to special types of\nquadrilaterals, such as trapeziums, parallelograms, rhombuses, etc.\n54\nLaboratory Manual"
+      "This property can be used in solving problems relating to special types of\nquadrilaterals, such as trapeziums, parallelograms, rhombuses, etc."
     ],
     "examGuide": {
       "topics": [
@@ -3019,10 +2943,11 @@ window.MATH_9 = [
       "cls": 9,
       "actId": 18,
       "title": "Maths Activity 18",
-      "unit": 2
+      "unit": 2,
+      "mathMode": "para_same_base"
     },
     "theory": [
-      "Take the cut-out angle and compare it with other two angles  ∠A is greater than both ∠B and ∠C. i.e., the angle opposite the longer side is greater than the angle opposite the other side."
+      "Take the cut-out angle and compare it with other two angles ∠A is greater than both ∠B and ∠C. i.e., the angle opposite the longer side is greater than the angle opposite the other side."
     ],
     "formulas": [
       {
@@ -3033,75 +2958,73 @@ window.MATH_9 = [
     "materials": [
       {
         "id": "mm9_18_0",
-        "label": "To verify experimentally that in a triangle",
+        "label": "The longer side has the greater angle",
         "kind": "apparatus"
       },
       {
         "id": "mm9_18_1",
-        "label": "the longer side has the greater angle opposite to it. Coloured paper",
+        "label": "Scissors",
         "kind": "apparatus"
       },
       {
         "id": "mm9_18_2",
-        "label": "scissors",
+        "label": "Tracing paper",
         "kind": "apparatus"
       },
       {
         "id": "mm9_18_3",
-        "label": "tracing paper",
+        "label": "Geometry box",
         "kind": "apparatus"
       },
       {
         "id": "mm9_18_4",
-        "label": "geometry box",
+        "label": "Cardboard sheet",
         "kind": "apparatus"
       },
       {
         "id": "mm9_18_5",
-        "label": "cardboard sheet",
-        "kind": "apparatus"
-      },
-      {
-        "id": "mm9_18_6",
-        "label": "sketch pens",
+        "label": "Sketch pens",
         "kind": "apparatus"
       }
     ],
     "setupChecklist": [
       {
         "id": "mc9_18_0",
-        "text": "Prepare To verify experimentally that in a triangle",
+        "text": "Prepare The longer side has the greater angle",
         "requires": "mm9_18_0"
       },
       {
         "id": "mc9_18_1",
-        "text": "Prepare the longer side has the greater angle opposite to it. Coloured paper",
+        "text": "Prepare Scissors",
         "requires": "mm9_18_1"
       },
       {
         "id": "mc9_18_2",
-        "text": "Prepare scissors",
+        "text": "Prepare Tracing paper",
         "requires": "mm9_18_2"
       },
       {
         "id": "mc9_18_3",
-        "text": "Prepare tracing paper",
+        "text": "Prepare Geometry box",
         "requires": "mm9_18_3"
       },
       {
         "id": "mc9_18_4",
-        "text": "Prepare geometry box",
+        "text": "Prepare Cardboard sheet",
         "requires": "mm9_18_4"
       },
       {
         "id": "mc9_18_5",
-        "text": "Prepare cardboard sheet",
+        "text": "Prepare Sketch pens",
         "requires": "mm9_18_5"
       }
     ],
     "procedure": [
-      "Take a rectangular piece of plywood of convenient size and paste a graph paper on it.",
-      "Fix two horizontal wooden strips on it parallel to each other ."
+      "Take a piece of cardboard of a convenient size and paste a white paper on it.",
+      "Cut out a ∆ABC from a coloured paper and paste it on the cardboard [see ].",
+      "Measure the lengths of the sides of ∆ABC.",
+      "Colour all the angles of the triangle ABC.",
+      "Make the cut-out of the angle opposite to the longest side using a tracing paper [see ]."
     ],
     "observations": {
       "captureImage": true,
@@ -3121,7 +3044,7 @@ window.MATH_9 = [
       ]
     },
     "results": [
-      "The result may be used in solving different geometrical problems.\n56\nLaboratory Manual"
+      "The result may be used in solving different geometrical problems."
     ],
     "precautions": [
       "Use a sharp pencil, straight ruler, and accurately zeroed protractor/compass.",
@@ -3134,7 +3057,7 @@ window.MATH_9 = [
       "Have students try at least two different dimension sets to confirm the result holds universally."
     ],
     "applications": [
-      "The result may be used in solving different geometrical problems.\n56\nLaboratory Manual"
+      "The result may be used in solving different geometrical problems."
     ],
     "examGuide": {
       "topics": [
@@ -3198,7 +3121,8 @@ window.MATH_9 = [
       "cls": 9,
       "actId": 19,
       "title": "Maths Activity 19",
-      "unit": 2
+      "unit": 2,
+      "mathMode": "para_diag"
     },
     "theory": [
       "Put a string along A1, A², B8, B² which forms a parallelogram A1A2B8B2. By counting number of squares, find the area of this parallelogram.",
@@ -3214,54 +3138,50 @@ window.MATH_9 = [
     "materials": [
       {
         "id": "mm9_19_0",
-        "label": "two wooden strips",
+        "label": "Two wooden strips",
         "kind": "apparatus"
       },
       {
         "id": "mm9_19_1",
-        "label": "nails",
+        "label": "Nails",
         "kind": "apparatus"
       },
       {
         "id": "mm9_19_2",
-        "label": "elastic strings",
+        "label": "Elastic strings",
         "kind": "apparatus"
       },
       {
         "id": "mm9_19_3",
-        "label": "graph paper",
+        "label": "Graph paper",
         "kind": "apparatus"
       }
     ],
     "setupChecklist": [
       {
         "id": "mc9_19_0",
-        "text": "Prepare two wooden strips",
+        "text": "Prepare Two wooden strips",
         "requires": "mm9_19_0"
       },
       {
         "id": "mc9_19_1",
-        "text": "Prepare nails",
+        "text": "Prepare Nails",
         "requires": "mm9_19_1"
       },
       {
         "id": "mc9_19_2",
-        "text": "Prepare elastic strings",
+        "text": "Prepare Elastic strings",
         "requires": "mm9_19_2"
       },
       {
         "id": "mc9_19_3",
-        "text": "Prepare graph paper",
+        "text": "Prepare Graph paper",
         "requires": "mm9_19_3"
       }
     ],
     "procedure": [
-      "Cut a rectangular plywood of a convenient size.",
-      "Paste a graph paper on it.",
-      "Fix any two horizontal wooden strips on it which are parallel to each other.",
-      "Fix two points A and B on the paper along the first strip (base strip).",
-      "Fix a pin at a point, say at C, on the second strip.",
-      "Join C to A and B"
+      "Take a rectangular piece of plywood of convenient size and paste a graph paper on it.",
+      "Fix two horizontal wooden strips on it parallel to each other [see ]."
     ],
     "observations": {
       "captureImage": true,
@@ -3291,7 +3211,7 @@ window.MATH_9 = [
       "Slight thickness of scissors cut or compass slippage can introduce 1–2% measurement error."
     ],
     "teacherNotes": [
-      "In finding the area of a\nparallelogram, by counting\nsquares, find the number of\ncomplete squares, half squares,\nmore than half squares. Less than\nhalf squares may be ignored.\n\n58\nLaboratory Manual"
+      "In finding the area of a\nparallelogram, by counting\nsquares, find the number of\ncomplete squares, half squares,\nmore than half squares. Less than\nhalf squares may be ignored."
     ],
     "applications": [
       "This result helps in solving various\ngeometrical problems. It also helps in\nderiving the formula for the area of a\nparalleogram."
@@ -3358,7 +3278,8 @@ window.MATH_9 = [
       "cls": 9,
       "actId": 20,
       "title": "Maths Activity 20",
-      "unit": 2
+      "unit": 2,
+      "mathMode": "tri_same_base"
     },
     "theory": [
       "Count the number of squares contained in each of the above triangles, taking half square as 1 2 and more than half as 1 square, leaving those squares which contain less than 1 2 squares.",
@@ -3373,74 +3294,79 @@ window.MATH_9 = [
     "materials": [
       {
         "id": "mm9_20_0",
-        "label": "graph paper",
+        "label": "Graph paper",
         "kind": "apparatus"
       },
       {
         "id": "mm9_20_1",
-        "label": "pair of wooden strips",
+        "label": "Pair of wooden strips",
         "kind": "apparatus"
       },
       {
         "id": "mm9_20_2",
-        "label": "colour box",
+        "label": "Colour box",
         "kind": "apparatus"
       },
       {
         "id": "mm9_20_3",
-        "label": "scissors",
+        "label": "Scissors",
         "kind": "apparatus"
       },
       {
         "id": "mm9_20_4",
-        "label": "cutter",
+        "label": "Cutter",
         "kind": "apparatus"
       },
       {
         "id": "mm9_20_5",
-        "label": "adhesive",
+        "label": "Adhesive",
         "kind": "apparatus"
       },
       {
         "id": "mm9_20_6",
-        "label": "geometry box",
+        "label": "Geometry box",
         "kind": "apparatus"
       }
     ],
     "setupChecklist": [
       {
         "id": "mc9_20_0",
-        "text": "Prepare graph paper",
+        "text": "Prepare Graph paper",
         "requires": "mm9_20_0"
       },
       {
         "id": "mc9_20_1",
-        "text": "Prepare pair of wooden strips",
+        "text": "Prepare Pair of wooden strips",
         "requires": "mm9_20_1"
       },
       {
         "id": "mc9_20_2",
-        "text": "Prepare colour box",
+        "text": "Prepare Colour box",
         "requires": "mm9_20_2"
       },
       {
         "id": "mc9_20_3",
-        "text": "Prepare scissors",
+        "text": "Prepare Scissors",
         "requires": "mm9_20_3"
       },
       {
         "id": "mc9_20_4",
-        "text": "Prepare cutter",
+        "text": "Prepare Cutter",
         "requires": "mm9_20_4"
       },
       {
         "id": "mc9_20_5",
-        "text": "Prepare adhesive",
+        "text": "Prepare Adhesive",
         "requires": "mm9_20_5"
       }
     ],
     "procedure": [
-      "Maths Activity 20"
+      "Cut a rectangular plywood of a convenient size.",
+      "Paste a graph paper on it.",
+      "Fix any two horizontal wooden strips on it which are parallel to each other.",
+      "Fix two points A and B on the paper along the first strip (base strip).",
+      "Fix a pin at a point, say at C, on the second strip.",
+      "Join C to A and B."
     ],
     "observations": {
       "captureImage": true,
@@ -3537,7 +3463,8 @@ window.MATH_9 = [
       "cls": 9,
       "actId": 21,
       "title": "Maths Activity 21",
-      "unit": 3
+      "unit": 3,
+      "mathMode": "tri_para_ratio"
     },
     "theory": [
       "AB is parallel to CD and P is any point on CD.",
@@ -3554,79 +3481,78 @@ window.MATH_9 = [
     "materials": [
       {
         "id": "mm9_21_0",
-        "label": "graph paper",
+        "label": "Graph paper",
         "kind": "apparatus"
       },
       {
         "id": "mm9_21_1",
-        "label": "colour box",
+        "label": "Colour box",
         "kind": "apparatus"
       },
       {
         "id": "mm9_21_2",
-        "label": "a pair of wooden strips",
+        "label": "A pair of wooden strips",
         "kind": "apparatus"
       },
       {
         "id": "mm9_21_3",
-        "label": "scissors",
+        "label": "Scissors",
         "kind": "apparatus"
       },
       {
         "id": "mm9_21_4",
-        "label": "cutter",
+        "label": "Cutter",
         "kind": "apparatus"
       },
       {
         "id": "mm9_21_5",
-        "label": "adhesive",
+        "label": "Adhesive",
         "kind": "apparatus"
       },
       {
         "id": "mm9_21_6",
-        "label": "geometry box",
+        "label": "Geometry box",
         "kind": "apparatus"
       }
     ],
     "setupChecklist": [
       {
         "id": "mc9_21_0",
-        "text": "Prepare graph paper",
+        "text": "Prepare Graph paper",
         "requires": "mm9_21_0"
       },
       {
         "id": "mc9_21_1",
-        "text": "Prepare colour box",
+        "text": "Prepare Colour box",
         "requires": "mm9_21_1"
       },
       {
         "id": "mc9_21_2",
-        "text": "Prepare a pair of wooden strips",
+        "text": "Prepare A pair of wooden strips",
         "requires": "mm9_21_2"
       },
       {
         "id": "mc9_21_3",
-        "text": "Prepare scissors",
+        "text": "Prepare Scissors",
         "requires": "mm9_21_3"
       },
       {
         "id": "mc9_21_4",
-        "text": "Prepare cutter",
+        "text": "Prepare Cutter",
         "requires": "mm9_21_4"
       },
       {
         "id": "mc9_21_5",
-        "text": "Prepare adhesive",
+        "text": "Prepare Adhesive",
         "requires": "mm9_21_5"
       }
     ],
     "procedure": [
-      "Take a rectangular cardboard of a convenient size and paste a white paper on it.",
-      "Cut out a circle of suitable radius on a coloured drawing sheet and paste on the cardboard.",
-      "Take two points B and C on the circle to obtain the arc BC .",
-      "Join the points B and C to the centre O to obtain an angle subtended by the arc BC at the centre O.",
-      "Take any point A on the remaining part of the circle. Join it to B and C to get ∠BAC subtended by the arc BC on any point A on the remaining part of the circle .",
-      "Make a cut-out of ∠BOC and two cut- outs of angle BAC, using transparent sheet ."
+      "Take a rectangular plywood sheet.",
+      "Paste a graph paper on it.",
+      "Take any pair of wooden strips or wooden scale and fix these two horizontally so that they are parallel.",
+      "Fix any two points A and B on the base strip (say Strip I) and take any two points C and D on the second strip (say Strip II) such that AB = CD.",
+      "Take any point P on the second strip and join it to A and B [see ]."
     ],
     "observations": {
       "captureImage": true,
@@ -3723,10 +3649,11 @@ window.MATH_9 = [
       "cls": 9,
       "actId": 22,
       "title": "Angle at Centre = 2 × Angle at Circle",
-      "unit": 3
+      "unit": 3,
+      "mathMode": "centre_angle"
     },
     "theory": [
-      "Place the two cut-outs of ∠BAC on the cut-out of angle BOC, adjacent to each as shown in the . Clearly, 2 ∠BAC = ∠BOC, i.e., the angle subtended by an arc at the centre is double the angle subtended by it at any point on the remaining part of the circle."
+      "Place the two cut-outs of ∠BAC on the cut-out of angle BOC, adjacent to each as shown in the. Clearly, 2 ∠BAC = ∠BOC, i.e., the angle subtended by an arc at the centre is double the angle subtended by it at any point on the remaining part of the circle."
     ],
     "formulas": [
       {
@@ -3737,69 +3664,74 @@ window.MATH_9 = [
     "materials": [
       {
         "id": "mm9_22_0",
-        "label": "coloured drawing sheets",
+        "label": "Coloured drawing sheets",
         "kind": "apparatus"
       },
       {
         "id": "mm9_22_1",
-        "label": "scissors",
+        "label": "Scissors",
         "kind": "apparatus"
       },
       {
         "id": "mm9_22_2",
-        "label": "sketch pens",
+        "label": "Sketch pens",
         "kind": "apparatus"
       },
       {
         "id": "mm9_22_3",
-        "label": "adhesive",
+        "label": "Adhesive",
         "kind": "apparatus"
       },
       {
         "id": "mm9_22_4",
-        "label": "geometry box",
+        "label": "Geometry box",
         "kind": "apparatus"
       },
       {
         "id": "mm9_22_5",
-        "label": "transparent sheet",
+        "label": "Transparent sheet",
         "kind": "apparatus"
       }
     ],
     "setupChecklist": [
       {
         "id": "mc9_22_0",
-        "text": "Prepare coloured drawing sheets",
+        "text": "Prepare Coloured drawing sheets",
         "requires": "mm9_22_0"
       },
       {
         "id": "mc9_22_1",
-        "text": "Prepare scissors",
+        "text": "Prepare Scissors",
         "requires": "mm9_22_1"
       },
       {
         "id": "mc9_22_2",
-        "text": "Prepare sketch pens",
+        "text": "Prepare Sketch pens",
         "requires": "mm9_22_2"
       },
       {
         "id": "mc9_22_3",
-        "text": "Prepare adhesive",
+        "text": "Prepare Adhesive",
         "requires": "mm9_22_3"
       },
       {
         "id": "mc9_22_4",
-        "text": "Prepare geometry box",
+        "text": "Prepare Geometry box",
         "requires": "mm9_22_4"
       },
       {
         "id": "mc9_22_5",
-        "text": "Prepare transparent sheet",
+        "text": "Prepare Transparent sheet",
         "requires": "mm9_22_5"
       }
     ],
     "procedure": [
-      "Angle at Centre = 2 × Angle at Circle"
+      "Take a rectangular cardboard of a convenient size and paste a white paper on it.",
+      "Cut out a circle of suitable radius on a coloured drawing sheet and paste on the cardboard.",
+      "Take two points B and C on the circle to obtain the arc BC [see ].",
+      "Join the points B and C to the centre O to obtain an angle subtended by the arc BC at the centre O.",
+      "Take any point A on the remaining part of the circle. Join it to B and C to get ∠BAC subtended by the arc BC on any point A on the remaining part of the circle [see ].",
+      "Make a cut-out of ∠BOC and two cut- outs of angle BAC, using transparent sheet [see ]."
     ],
     "observations": {
       "captureImage": true,
@@ -3893,10 +3825,11 @@ window.MATH_9 = [
       "cls": 9,
       "actId": 23,
       "title": "Maths Activity 23",
-      "unit": 3
+      "unit": 3,
+      "mathMode": "same_segment"
     },
     "theory": [
-      "Put the cut-outs of ∠ACB and ∠ADB on each other such that vertex C falls on vertex D . In , ∠ACB covers ∠ADB completely. So, ∠ACB = ∠ADB."
+      "Put the cut-outs of ∠ACB and ∠ADB on each other such that vertex C falls on vertex D. In, ∠ACB covers ∠ADB completely. So, ∠ACB = ∠ADB."
     ],
     "formulas": [
       {
@@ -3907,64 +3840,54 @@ window.MATH_9 = [
     "materials": [
       {
         "id": "mm9_23_0",
-        "label": "To verify that the angles in the same segment of a circle are equal. Geometry box",
+        "label": "Coloured glazed papers",
         "kind": "apparatus"
       },
       {
         "id": "mm9_23_1",
-        "label": "coloured glazed papers",
+        "label": "Scissors",
         "kind": "apparatus"
       },
       {
         "id": "mm9_23_2",
-        "label": "scissors",
+        "label": "Cardboard",
         "kind": "apparatus"
       },
       {
         "id": "mm9_23_3",
-        "label": "cardboard",
-        "kind": "apparatus"
-      },
-      {
-        "id": "mm9_23_4",
-        "label": "white paper and adhesive",
+        "label": "White paper and adhesive",
         "kind": "apparatus"
       }
     ],
     "setupChecklist": [
       {
         "id": "mc9_23_0",
-        "text": "Prepare To verify that the angles in the same segment of a circle are equal. Geometry box",
+        "text": "Prepare Coloured glazed papers",
         "requires": "mm9_23_0"
       },
       {
         "id": "mc9_23_1",
-        "text": "Prepare coloured glazed papers",
+        "text": "Prepare Scissors",
         "requires": "mm9_23_1"
       },
       {
         "id": "mc9_23_2",
-        "text": "Prepare scissors",
+        "text": "Prepare Cardboard",
         "requires": "mm9_23_2"
       },
       {
         "id": "mc9_23_3",
-        "text": "Prepare cardboard",
+        "text": "Prepare White paper and adhesive",
         "requires": "mm9_23_3"
-      },
-      {
-        "id": "mc9_23_4",
-        "text": "Prepare white paper and adhesive",
-        "requires": "mm9_23_4"
       }
     ],
     "procedure": [
       "Take a cardboard of suitable size and paste a white paper on it.",
-      "Take a sheet of glazed paper and draw a circle of radius a units on it .",
+      "Take a sheet of glazed paper and draw a circle of radius a units on it [see ].",
       "Make a cut-out of the circle and paste it on the cardboard.",
-      "Take two points A and B on the circle and join them to form chord AB .",
-      "Now take two points C and D on the circle in the same segment and join AC, BC, AD and BD .",
-      "Take replicas of the angles ∠ACB and ∠ADB. 66 Laboratory Manual"
+      "Take two points A and B on the circle and join them to form chord AB [see ].",
+      "Now take two points C and D on the circle in the same segment and join AC, BC, AD and BD [see ].",
+      "Take replicas of the angles ∠ACB and ∠ADB."
     ],
     "observations": {
       "captureImage": true,
@@ -4061,7 +3984,8 @@ window.MATH_9 = [
       "cls": 9,
       "actId": 24,
       "title": "Cyclic Quadrilateral Opposite Angles",
-      "unit": 3
+      "unit": 3,
+      "mathMode": "cyclic_quad"
     },
     "theory": [
       "Paste cut-outs of the opposite angles ∠1 and ∠3, ∠2 and ∠4 to make straight angles Thus ∠1 + ∠3 = 180° and ∠2 + ∠4 = 180°."
@@ -4075,61 +3999,61 @@ window.MATH_9 = [
     "materials": [
       {
         "id": "mm9_24_0",
-        "label": "geometry box",
+        "label": "Geometry box",
         "kind": "apparatus"
       },
       {
         "id": "mm9_24_1",
-        "label": "scissors",
+        "label": "Scissors",
         "kind": "apparatus"
       },
       {
         "id": "mm9_24_2",
-        "label": "sketch pens",
+        "label": "Sketch pens",
         "kind": "apparatus"
       },
       {
         "id": "mm9_24_3",
-        "label": "adhesive",
+        "label": "Adhesive",
         "kind": "apparatus"
       },
       {
         "id": "mm9_24_4",
-        "label": "transparent sheet",
+        "label": "Transparent sheet",
         "kind": "apparatus"
       }
     ],
     "setupChecklist": [
       {
         "id": "mc9_24_0",
-        "text": "Prepare geometry box",
+        "text": "Prepare Geometry box",
         "requires": "mm9_24_0"
       },
       {
         "id": "mc9_24_1",
-        "text": "Prepare scissors",
+        "text": "Prepare Scissors",
         "requires": "mm9_24_1"
       },
       {
         "id": "mc9_24_2",
-        "text": "Prepare sketch pens",
+        "text": "Prepare Sketch pens",
         "requires": "mm9_24_2"
       },
       {
         "id": "mc9_24_3",
-        "text": "Prepare adhesive",
+        "text": "Prepare Adhesive",
         "requires": "mm9_24_3"
       },
       {
         "id": "mc9_24_4",
-        "text": "Prepare transparent sheet",
+        "text": "Prepare Transparent sheet",
         "requires": "mm9_24_4"
       }
     ],
     "procedure": [
       "Take a chart paper and draw a circle of radius on it.",
-      "In the circle, draw a quadrilateral so that all the four vertices of the quadrilateral lie on the circle. Name the angles and colour them",
-      "Make the cut-outs of the angles 68 Laboratory Manual"
+      "In the circle, draw a quadrilateral so that all the four vertices of the quadrilateral lie on the circle. Name the angles and colour them.",
+      "Make the cut-outs of the angles."
     ],
     "observations": {
       "captureImage": true,
@@ -4223,7 +4147,8 @@ window.MATH_9 = [
       "cls": 9,
       "actId": 25,
       "title": "Maths Activity 25",
-      "unit": 3
+      "unit": 3,
+      "mathMode": "circle_area"
     },
     "theory": [
       "Figure formed by the two trapeziums is a parallelogram ABCD.",
@@ -4239,61 +4164,51 @@ window.MATH_9 = [
     "materials": [
       {
         "id": "mm9_25_0",
-        "label": "To find the formula for the area of a trapezium experimentally. Hardboard",
+        "label": "Thermocol",
         "kind": "apparatus"
       },
       {
         "id": "mm9_25_1",
-        "label": "thermocol",
+        "label": "Coloured glazed papers",
         "kind": "apparatus"
       },
       {
         "id": "mm9_25_2",
-        "label": "coloured glazed papers",
+        "label": "Adhesive",
         "kind": "apparatus"
       },
       {
         "id": "mm9_25_3",
-        "label": "adhesive",
-        "kind": "apparatus"
-      },
-      {
-        "id": "mm9_25_4",
-        "label": "scissors",
+        "label": "Scissors",
         "kind": "apparatus"
       }
     ],
     "setupChecklist": [
       {
         "id": "mc9_25_0",
-        "text": "Prepare To find the formula for the area of a trapezium experimentally. Hardboard",
+        "text": "Prepare Thermocol",
         "requires": "mm9_25_0"
       },
       {
         "id": "mc9_25_1",
-        "text": "Prepare thermocol",
+        "text": "Prepare Coloured glazed papers",
         "requires": "mm9_25_1"
       },
       {
         "id": "mc9_25_2",
-        "text": "Prepare coloured glazed papers",
+        "text": "Prepare Adhesive",
         "requires": "mm9_25_2"
       },
       {
         "id": "mc9_25_3",
-        "text": "Prepare adhesive",
+        "text": "Prepare Scissors",
         "requires": "mm9_25_3"
-      },
-      {
-        "id": "mc9_25_4",
-        "text": "Prepare scissors",
-        "requires": "mm9_25_4"
       }
     ],
     "procedure": [
       "Take a piece of hardboard for the base of the model.",
-      "Cut two congruent trapeziums of parallel sides a and b units .",
-      "Place them on the hardboard 70 Laboratory Manual"
+      "Cut two congruent trapeziums of parallel sides a and b units [see ].",
+      "Place them on the hardboard."
     ],
     "observations": {
       "captureImage": true,
@@ -4390,7 +4305,8 @@ window.MATH_9 = [
       "cls": 9,
       "actId": 26,
       "title": "Maths Activity 26",
-      "unit": 3
+      "unit": 3,
+      "mathMode": "cube_sa"
     },
     "theory": [
       "Each face of the cube so obtained is a square of side a units. Therefore, area of one face of the cube is a² square units.",
@@ -4405,60 +4321,50 @@ window.MATH_9 = [
     "materials": [
       {
         "id": "mm9_26_0",
-        "label": "To form a cube and find the formula for its surface area experimentally. Cardboard",
+        "label": "Ruler",
         "kind": "apparatus"
       },
       {
         "id": "mm9_26_1",
-        "label": "ruler",
+        "label": "Cutter",
         "kind": "apparatus"
       },
       {
         "id": "mm9_26_2",
-        "label": "cutter",
+        "label": "Cellotape",
         "kind": "apparatus"
       },
       {
         "id": "mm9_26_3",
-        "label": "cellotape",
-        "kind": "apparatus"
-      },
-      {
-        "id": "mm9_26_4",
-        "label": "sketch pen/pencil",
+        "label": "Sketch pen/pencil",
         "kind": "apparatus"
       }
     ],
     "setupChecklist": [
       {
         "id": "mc9_26_0",
-        "text": "Prepare To form a cube and find the formula for its surface area experimentally. Cardboard",
+        "text": "Prepare Ruler",
         "requires": "mm9_26_0"
       },
       {
         "id": "mc9_26_1",
-        "text": "Prepare ruler",
+        "text": "Prepare Cutter",
         "requires": "mm9_26_1"
       },
       {
         "id": "mc9_26_2",
-        "text": "Prepare cutter",
+        "text": "Prepare Cellotape",
         "requires": "mm9_26_2"
       },
       {
         "id": "mc9_26_3",
-        "text": "Prepare cellotape",
+        "text": "Prepare Sketch pen/pencil",
         "requires": "mm9_26_3"
-      },
-      {
-        "id": "mc9_26_4",
-        "text": "Prepare sketch pen/pencil",
-        "requires": "mm9_26_4"
       }
     ],
     "procedure": [
       "Make six identical squares each of side a units, using cardboard and join them as shown in using a cellotape.",
-      "Fold the squares along the dotted markings to form a cube . 72 Laboratory Manual"
+      "Fold the squares along the dotted markings to form a cube [see ]."
     ],
     "observations": {
       "captureImage": true,
@@ -4555,7 +4461,8 @@ window.MATH_9 = [
       "cls": 9,
       "actId": 27,
       "title": "Maths Activity 27",
-      "unit": 3
+      "unit": 3,
+      "mathMode": "cuboid_sa"
     },
     "theory": [
       "Area of a rectangle of dimensions ( a units × b units) = ab square units. Area of a rectangle of dimensions ( b units × c units) = bc square units. Area of a rectangle of dimensions ( c units × a units) = ca square units. Surface area of the cuboid so formed = (2 × ab + 2 × bc + 2 × ca) square units = 2 (ab + bc + ca) square units."
@@ -4569,61 +4476,51 @@ window.MATH_9 = [
     "materials": [
       {
         "id": "mm9_27_0",
-        "label": "To form a cuboid and find the formula for its surface area experimentally. Cardboard",
+        "label": "Cellotape",
         "kind": "apparatus"
       },
       {
         "id": "mm9_27_1",
-        "label": "cellotape",
+        "label": "Cutter",
         "kind": "apparatus"
       },
       {
         "id": "mm9_27_2",
-        "label": "cutter",
+        "label": "Ruler",
         "kind": "apparatus"
       },
       {
         "id": "mm9_27_3",
-        "label": "ruler",
-        "kind": "apparatus"
-      },
-      {
-        "id": "mm9_27_4",
-        "label": "sketch pen/pencil",
+        "label": "Sketch pen/pencil",
         "kind": "apparatus"
       }
     ],
     "setupChecklist": [
       {
         "id": "mc9_27_0",
-        "text": "Prepare To form a cuboid and find the formula for its surface area experimentally. Cardboard",
+        "text": "Prepare Cellotape",
         "requires": "mm9_27_0"
       },
       {
         "id": "mc9_27_1",
-        "text": "Prepare cellotape",
+        "text": "Prepare Cutter",
         "requires": "mm9_27_1"
       },
       {
         "id": "mc9_27_2",
-        "text": "Prepare cutter",
+        "text": "Prepare Ruler",
         "requires": "mm9_27_2"
       },
       {
         "id": "mc9_27_3",
-        "text": "Prepare ruler",
+        "text": "Prepare Sketch pen/pencil",
         "requires": "mm9_27_3"
-      },
-      {
-        "id": "mc9_27_4",
-        "text": "Prepare sketch pen/pencil",
-        "requires": "mm9_27_4"
       }
     ],
     "procedure": [
       "Make two identical rectangles of dimensions a units × b units, two identical rectangles of dimensions b units × c units and two identical rectangles of dimensions c units × a units, using a cardboard and cut them out.",
       "Arrange these six rectangles as shown in to obtain a net for the cuboid to be made.",
-      "Fold the rectangles along the dotted markings using cello-tape to form a cuboid . 74 Laboratory Manual"
+      "Fold the rectangles along the dotted markings using cello-tape to form a cuboid [see ]."
     ],
     "observations": {
       "captureImage": true,
@@ -4720,13 +4617,14 @@ window.MATH_9 = [
       "cls": 9,
       "actId": 28,
       "title": "Cone from Sector of a Circle",
-      "unit": 3
+      "unit": 3,
+      "mathMode": "sector_cone"
     },
     "theory": [
       "Slant height of the cone = radius of the circle = l.",
       "Radius of the base of the cone = r.",
       "Circumference of the base of the cone = Arc length of the sector = 2πr.",
-      "Curved surface area of the cone = Area of the sector Arc length = Area of the circle Circumference of the circle × 2 2π π π . 2π = × = r l rl l"
+      "Curved surface area of the cone = Area of the sector Arc length = Area of the circle Circumference of the circle × 2 2π π π. 2π = × = r l rl l"
     ],
     "formulas": [
       {
@@ -4737,77 +4635,77 @@ window.MATH_9 = [
     "materials": [
       {
         "id": "mm9_28_0",
-        "label": "acrylic sheets",
+        "label": "Acrylic sheets",
         "kind": "apparatus"
       },
       {
         "id": "mm9_28_1",
-        "label": "cellotape",
+        "label": "Cellotape",
         "kind": "apparatus"
       },
       {
         "id": "mm9_28_2",
-        "label": "glazed papers",
+        "label": "Glazed papers",
         "kind": "apparatus"
       },
       {
         "id": "mm9_28_3",
-        "label": "sketch pens",
+        "label": "Sketch pens",
         "kind": "apparatus"
       },
       {
         "id": "mm9_28_4",
-        "label": "white paper",
+        "label": "White paper",
         "kind": "apparatus"
       },
       {
         "id": "mm9_28_5",
-        "label": "nails",
+        "label": "Nails",
         "kind": "apparatus"
       },
       {
         "id": "mm9_28_6",
-        "label": "marker",
+        "label": "Marker",
         "kind": "apparatus"
       }
     ],
     "setupChecklist": [
       {
         "id": "mc9_28_0",
-        "text": "Prepare acrylic sheets",
+        "text": "Prepare Acrylic sheets",
         "requires": "mm9_28_0"
       },
       {
         "id": "mc9_28_1",
-        "text": "Prepare cellotape",
+        "text": "Prepare Cellotape",
         "requires": "mm9_28_1"
       },
       {
         "id": "mc9_28_2",
-        "text": "Prepare glazed papers",
+        "text": "Prepare Glazed papers",
         "requires": "mm9_28_2"
       },
       {
         "id": "mc9_28_3",
-        "text": "Prepare sketch pens",
+        "text": "Prepare Sketch pens",
         "requires": "mm9_28_3"
       },
       {
         "id": "mc9_28_4",
-        "text": "Prepare white paper",
+        "text": "Prepare White paper",
         "requires": "mm9_28_4"
       },
       {
         "id": "mc9_28_5",
-        "text": "Prepare nails",
+        "text": "Prepare Nails",
         "requires": "mm9_28_5"
       }
     ],
     "procedure": [
       "Take a wooden hardboard of a convenient size and paste a white paper on it.",
-      "Cut out a circle of radius l from a acrylic sheet .",
-      "Cut out a sector of angle q degrees from the circle .",
-      "Bring together both the radii of the sector to form a cone and paste the ends using a cellotape and fix it on the hardboard . 76 Laboratory Manual"
+      "Cut out a circle of radius l from a acrylic sheet [see ].",
+      "Cut out a sector of angle θ degrees from the circle [see ].",
+      "Bring together both the radii of the sector to form a cone and paste the ends using a cellotape and fix it on the hardboard [see ]."
     ],
     "observations": {
       "captureImage": true,
@@ -4901,7 +4799,8 @@ window.MATH_9 = [
       "cls": 9,
       "actId": 29,
       "title": "Maths Activity 29",
-      "unit": 3
+      "unit": 3,
+      "mathMode": "cyl_cone_vol"
     },
     "theory": [
       "Fill the cone with sand (or salt) and pour it twice into the hemisphere. The hemisphere is completely filled with sand. Therefore, volume of cone 1 2 = volume of hemisphere.",
@@ -4917,81 +4816,76 @@ window.MATH_9 = [
     "materials": [
       {
         "id": "mm9_29_0",
-        "label": "To find the relationship among the volumes of a right circular cone",
+        "label": "A hemisphere and a right circular",
         "kind": "apparatus"
       },
       {
         "id": "mm9_29_1",
-        "label": "a hemisphere and a right circular cylinder of equal radii and equal heights. Cardboard",
+        "label": "Acrylic sheet",
         "kind": "apparatus"
       },
       {
         "id": "mm9_29_2",
-        "label": "acrylic sheet",
+        "label": "Cutter",
         "kind": "apparatus"
       },
       {
         "id": "mm9_29_3",
-        "label": "cutter",
+        "label": "A hollow ball",
         "kind": "apparatus"
       },
       {
         "id": "mm9_29_4",
-        "label": "a hollow ball",
+        "label": "Adhesive",
         "kind": "apparatus"
       },
       {
         "id": "mm9_29_5",
-        "label": "adhesive",
+        "label": "Marker",
         "kind": "apparatus"
       },
       {
         "id": "mm9_29_6",
-        "label": "marker",
-        "kind": "apparatus"
-      },
-      {
-        "id": "mm9_29_7",
-        "label": "sand or salt",
+        "label": "Sand or salt",
         "kind": "apparatus"
       }
     ],
     "setupChecklist": [
       {
         "id": "mc9_29_0",
-        "text": "Prepare To find the relationship among the volumes of a right circular cone",
+        "text": "Prepare A hemisphere and a right circular",
         "requires": "mm9_29_0"
       },
       {
         "id": "mc9_29_1",
-        "text": "Prepare a hemisphere and a right circular cylinder of equal radii and equal heights. Cardboard",
+        "text": "Prepare Acrylic sheet",
         "requires": "mm9_29_1"
       },
       {
         "id": "mc9_29_2",
-        "text": "Prepare acrylic sheet",
+        "text": "Prepare Cutter",
         "requires": "mm9_29_2"
       },
       {
         "id": "mc9_29_3",
-        "text": "Prepare cutter",
+        "text": "Prepare A hollow ball",
         "requires": "mm9_29_3"
       },
       {
         "id": "mc9_29_4",
-        "text": "Prepare a hollow ball",
+        "text": "Prepare Adhesive",
         "requires": "mm9_29_4"
       },
       {
         "id": "mc9_29_5",
-        "text": "Prepare adhesive",
+        "text": "Prepare Marker",
         "requires": "mm9_29_5"
       }
     ],
     "procedure": [
-      "Take a hollow ball of radius, say, a units and cut this ball into two halves .",
-      "Make a cone of radius a and height a by cutting a sector of a circle of suitable radius using acrylic sheet and place it on the cardboard .",
-      "Make a cylinder of radius a and height a, by cutting a rectangular sheet of a suitable size. Stick it on the cardboard . 78 Laboratory Manual"
+      "Take a hollow ball of radius, say, a units and cut this ball into two halves [see ].",
+      "Make a cone of radius a and height a by cutting a sector of a circle of suitable radius using acrylic sheet and place it on the cardboard [see ].",
+      "Make a cylinder of radius a and height a, by cutting a rectangular sheet of a suitable size. Stick it on the cardboard [see ]."
     ],
     "observations": {
       "captureImage": true,
@@ -5088,7 +4982,8 @@ window.MATH_9 = [
       "cls": 9,
       "actId": 30,
       "title": "Maths Activity 30",
-      "unit": 3
+      "unit": 3,
+      "mathMode": "cyl_csa"
     },
     "theory": [
       "Length of the rectangular paper = l = circumference of the base of the cylinder = 2πr, where r is the radius of the cylinder.",
@@ -5104,50 +4999,40 @@ window.MATH_9 = [
     "materials": [
       {
         "id": "mm9_30_0",
-        "label": "To find a formula for the curved surface area of a right circular cylinder",
+        "label": "Experimentally. Coloured chart paper",
         "kind": "apparatus"
       },
       {
         "id": "mm9_30_1",
-        "label": "experimentally. Coloured chart paper",
+        "label": "Cellotape",
         "kind": "apparatus"
       },
       {
         "id": "mm9_30_2",
-        "label": "cellotape",
-        "kind": "apparatus"
-      },
-      {
-        "id": "mm9_30_3",
-        "label": "ruler",
+        "label": "Ruler",
         "kind": "apparatus"
       }
     ],
     "setupChecklist": [
       {
         "id": "mc9_30_0",
-        "text": "Prepare To find a formula for the curved surface area of a right circular cylinder",
+        "text": "Prepare Experimentally. Coloured chart paper",
         "requires": "mm9_30_0"
       },
       {
         "id": "mc9_30_1",
-        "text": "Prepare experimentally. Coloured chart paper",
+        "text": "Prepare Cellotape",
         "requires": "mm9_30_1"
       },
       {
         "id": "mc9_30_2",
-        "text": "Prepare cellotape",
+        "text": "Prepare Ruler",
         "requires": "mm9_30_2"
-      },
-      {
-        "id": "mc9_30_3",
-        "text": "Prepare ruler",
-        "requires": "mm9_30_3"
       }
     ],
     "procedure": [
-      "Take a rectangular chart paper of length l units and breadth b units .",
-      "Fold this paper along its breadth and join the two ends by using cellotape and obtain a cylinder 80 Laboratory Manual"
+      "Take a rectangular chart paper of length l units and breadth b units [see ].",
+      "Fold this paper along its breadth and join the two ends by using cellotape and obtain a cylinder."
     ],
     "observations": {
       "captureImage": true,
@@ -5244,7 +5129,8 @@ window.MATH_9 = [
       "cls": 9,
       "actId": 31,
       "title": "Surface Area of Sphere = 4πr²",
-      "unit": 3
+      "unit": 3,
+      "mathMode": "sphere_sa"
     },
     "theory": [
       "Let the length of string which covers a circle (radius r) be denoted by a. The string which had completely covered the surface area of ball has been used completely to fill the region of four circles (all of the same radius as of ball or sphere). This suggests: Length of string needed to cover sphere of radius r = 4 × length of string needed to cover one circle i.e., l = 4a or, surface area of sphere = 4 × area of a circle of radius r So, surface area of a sphere = 4πr2"
@@ -5258,85 +5144,79 @@ window.MATH_9 = [
     "materials": [
       {
         "id": "mm9_31_0",
-        "label": "To obtain the formula for the surface area of a sphere. A ball",
+        "label": "Cardboard/wooden strips",
         "kind": "apparatus"
       },
       {
         "id": "mm9_31_1",
-        "label": "cardboard/wooden strips",
+        "label": "Thick sheet of paper",
         "kind": "apparatus"
       },
       {
         "id": "mm9_31_2",
-        "label": "thick sheet of paper",
+        "label": "Ruler",
         "kind": "apparatus"
       },
       {
         "id": "mm9_31_3",
-        "label": "ruler",
+        "label": "Cutter",
         "kind": "apparatus"
       },
       {
         "id": "mm9_31_4",
-        "label": "cutter",
+        "label": "String",
         "kind": "apparatus"
       },
       {
         "id": "mm9_31_5",
-        "label": "string",
+        "label": "Measuring tape",
         "kind": "apparatus"
       },
       {
         "id": "mm9_31_6",
-        "label": "measuring tape",
-        "kind": "apparatus"
-      },
-      {
-        "id": "mm9_31_7",
-        "label": "adhesive",
+        "label": "Adhesive",
         "kind": "apparatus"
       }
     ],
     "setupChecklist": [
       {
         "id": "mc9_31_0",
-        "text": "Prepare To obtain the formula for the surface area of a sphere. A ball",
+        "text": "Prepare Cardboard/wooden strips",
         "requires": "mm9_31_0"
       },
       {
         "id": "mc9_31_1",
-        "text": "Prepare cardboard/wooden strips",
+        "text": "Prepare Thick sheet of paper",
         "requires": "mm9_31_1"
       },
       {
         "id": "mc9_31_2",
-        "text": "Prepare thick sheet of paper",
+        "text": "Prepare Ruler",
         "requires": "mm9_31_2"
       },
       {
         "id": "mc9_31_3",
-        "text": "Prepare ruler",
+        "text": "Prepare Cutter",
         "requires": "mm9_31_3"
       },
       {
         "id": "mc9_31_4",
-        "text": "Prepare cutter",
+        "text": "Prepare String",
         "requires": "mm9_31_4"
       },
       {
         "id": "mc9_31_5",
-        "text": "Prepare string",
+        "text": "Prepare Measuring tape",
         "requires": "mm9_31_5"
       }
     ],
     "procedure": [
-      "Take a spherical ball and find its diameter by placing it between two vertical boards (or wooden strips) . Denote the diameter as d.",
-      "Mark the topmost part of ball and fix a pin .",
-      "Taking support of pin, wrap the ball (spirally) with string completely, so that on the ball no space is left uncovered .",
+      "Take a spherical ball and find its diameter by placing it between two vertical boards (or wooden strips) [see ]. Denote the diameter as d.",
+      "Mark the topmost part of ball and fix a pin [see ].",
+      "Taking support of pin, wrap the ball (spirally) with string completely, so that on the ball no space is left uncovered [see ].",
       "Mark the starting and finishing points on the string, measure the length between these two marks and denote it by l. Slowly, unwind the string from the surface of ball.",
-      "On the thick sheet of paper, draw 4 circles of radius ‘r’ (radius equal to the radius of ball). 82 Laboratory Manual",
-      "Start filling the circles one by one with string that you have wound around the ball.",
-      "Collect data from day to day life such as weights of students in a class and make a frequency distribution table. Case I : For classes of equal widths"
+      "On the thick sheet of paper, draw 4 circles of radius ‘r’ (radius equal to the radius of ball).",
+      "Start filling the circles [see ] one by one with string that you have wound around the ball."
     ],
     "observations": {
       "captureImage": true,
@@ -5356,7 +5236,7 @@ window.MATH_9 = [
       ]
     },
     "results": [
-      "This result is useful in finding the cost\nof painting, repairing, constructing\nspherical and hemispherical objects.\nPRECAUTIONS\n• Measure diameter of ball\ncarefully.\n• Wrap the ball completely so\nthat no space is left uncovered.\n• Thinner the string more is the\naccuracy.\n\n84\nLaboratory Manual"
+      "This result is useful in finding the cost\nof painting, repairing, constructing\nspherical and hemispherical objects.\nPRECAUTIONS\n• Measure diameter of ball\ncarefully.\n• Wrap the ball completely so\nthat no space is left uncovered.\n• Thinner the string more is the\naccuracy."
     ],
     "precautions": [
       "Use a sharp pencil, straight ruler, and accurately zeroed protractor/compass.",
@@ -5369,7 +5249,7 @@ window.MATH_9 = [
       "Have students try at least two different dimension sets to confirm the result holds universally."
     ],
     "applications": [
-      "This result is useful in finding the cost\nof painting, repairing, constructing\nspherical and hemispherical objects.\nPRECAUTIONS\n• Measure diameter of ball\ncarefully.\n• Wrap the ball completely so\nthat no space is left uncovered.\n• Thinner the string more is the\naccuracy.\n\n84\nLaboratory Manual"
+      "This result is useful in finding the cost\nof painting, repairing, constructing\nspherical and hemispherical objects.\nPRECAUTIONS\n• Measure diameter of ball\ncarefully.\n• Wrap the ball completely so\nthat no space is left uncovered.\n• Thinner the string more is the\naccuracy."
     ],
     "examGuide": {
       "topics": [
@@ -5430,12 +5310,13 @@ window.MATH_9 = [
       "cls": 9,
       "actId": 32,
       "title": "Histogram (Equal & Varying Widths)",
-      "unit": 3
+      "unit": 3,
+      "mathMode": "histogram"
     },
     "theory": [
       "Different numerical values can be taken for a, b, c, d, e and f.",
       "With these numerical values, histograms of equal widths and varying widths can be drawn.",
-      "Prepare a frequency distribution table (using tally marks) for digits 0, 1, ..., 8, 9 as shown below:"
+      "Prepare a frequency distribution table (using tally marks) for digits 0, 1,..., 8, 9 as shown below:"
     ],
     "formulas": [
       {
@@ -5446,74 +5327,59 @@ window.MATH_9 = [
     "materials": [
       {
         "id": "mm9_32_0",
-        "label": "To draw histograms for classes of equal widths and varying widths. Graph paper",
+        "label": "Geometry box",
         "kind": "apparatus"
       },
       {
         "id": "mm9_32_1",
-        "label": "geometry box",
+        "label": "Sketch pens",
         "kind": "apparatus"
       },
       {
         "id": "mm9_32_2",
-        "label": "sketch pens",
+        "label": "Scissors",
         "kind": "apparatus"
       },
       {
         "id": "mm9_32_3",
-        "label": "scissors",
+        "label": "Adhesive",
         "kind": "apparatus"
       },
       {
         "id": "mm9_32_4",
-        "label": "adhesive",
-        "kind": "apparatus"
-      },
-      {
-        "id": "mm9_32_5",
-        "label": "cardboard",
+        "label": "Cardboard",
         "kind": "apparatus"
       }
     ],
     "setupChecklist": [
       {
         "id": "mc9_32_0",
-        "text": "Prepare To draw histograms for classes of equal widths and varying widths. Graph paper",
+        "text": "Prepare Geometry box",
         "requires": "mm9_32_0"
       },
       {
         "id": "mc9_32_1",
-        "text": "Prepare geometry box",
+        "text": "Prepare Sketch pens",
         "requires": "mm9_32_1"
       },
       {
         "id": "mc9_32_2",
-        "text": "Prepare sketch pens",
+        "text": "Prepare Scissors",
         "requires": "mm9_32_2"
       },
       {
         "id": "mc9_32_3",
-        "text": "Prepare scissors",
+        "text": "Prepare Adhesive",
         "requires": "mm9_32_3"
       },
       {
         "id": "mc9_32_4",
-        "text": "Prepare adhesive",
+        "text": "Prepare Cardboard",
         "requires": "mm9_32_4"
-      },
-      {
-        "id": "mc9_32_5",
-        "text": "Prepare cardboard",
-        "requires": "mm9_32_5"
       }
     ],
     "procedure": [
-      "Take a telephone directory and select a page at random.",
-      "Count the number of telephone numbers on the selected page. Let it be ‘N’.",
-      "Unit place of a telephone number can be occupied by any one of the digits 0, 1, ..., 9.",
-      "Prepare a frequency distribution table for the digits, at unit’s place using tally marks.",
-      "Write the frequency of each of the digits 0, 1, 2, ...8, 9 from the table.",
-      "Find the probability of each digit using the formula for experimental probability."
+      "Collect data from day to day life such as weights of students in a class and make a frequency distribution table. Case I : For classes of equal widths"
     ],
     "observations": {
       "captureImage": true,
@@ -5533,7 +5399,7 @@ window.MATH_9 = [
       ]
     },
     "results": [
-      "Histograms are used in presenting large data in a concise form pictorially.\n\n88\nLaboratory Manual"
+      "Histograms are used in presenting large data in a concise form pictorially."
     ],
     "precautions": [
       "Use a sharp pencil, straight ruler, and accurately zeroed protractor/compass.",
@@ -5546,7 +5412,7 @@ window.MATH_9 = [
       "Have students try at least two different dimension sets to confirm the result holds universally."
     ],
     "applications": [
-      "Histograms are used in presenting large data in a concise form pictorially.\n\n88\nLaboratory Manual"
+      "Histograms are used in presenting large data in a concise form pictorially."
     ],
     "examGuide": {
       "topics": [
@@ -5607,7 +5473,8 @@ window.MATH_9 = [
       "cls": 9,
       "actId": 33,
       "title": "Experimental vs Theoretical Probability",
-      "unit": 3
+      "unit": 3,
+      "mathMode": "prob_spinner"
     },
     "theory": [
       "Experimental vs Theoretical Probability"
@@ -5621,39 +5488,44 @@ window.MATH_9 = [
     "materials": [
       {
         "id": "mm9_33_0",
-        "label": "note book",
+        "label": "Note book",
         "kind": "apparatus"
       },
       {
         "id": "mm9_33_1",
-        "label": "pen",
+        "label": "Pen",
         "kind": "apparatus"
       },
       {
         "id": "mm9_33_2",
-        "label": "ruler",
+        "label": "Ruler",
         "kind": "apparatus"
       }
     ],
     "setupChecklist": [
       {
         "id": "mc9_33_0",
-        "text": "Prepare note book",
+        "text": "Prepare Note book",
         "requires": "mm9_33_0"
       },
       {
         "id": "mc9_33_1",
-        "text": "Prepare pen",
+        "text": "Prepare Pen",
         "requires": "mm9_33_1"
       },
       {
         "id": "mc9_33_2",
-        "text": "Prepare ruler",
+        "text": "Prepare Ruler",
         "requires": "mm9_33_2"
       }
     ],
     "procedure": [
-      "Experimental vs Theoretical Probability"
+      "Take a telephone directory and select a page at random.",
+      "Count the number of telephone numbers on the selected page. Let it be ‘N’.",
+      "Unit place of a telephone number can be occupied by any one of the digits 0, 1,..., 9.",
+      "Prepare a frequency distribution table for the digits, at unit’s place using tally marks.",
+      "Write the frequency of each of the digits 0, 1, 2,...8, 9 from the table.",
+      "Find the probability of each digit using the formula for experimental probability."
     ],
     "observations": {
       "captureImage": true,
@@ -5747,11 +5619,12 @@ window.MATH_9 = [
       "cls": 9,
       "actId": 34,
       "title": "Maths Activity 34",
-      "unit": 3
+      "unit": 3,
+      "mathMode": "prob_dice"
     },
     "theory": [
       "There are 10 groups and each group throws a die 100 times. So, the total number of trials is 1000.",
-      "Total number of times 1 has appeared is a Therefore, experimental probability of 1 is P(1)=1000 a Similarly, experimental probability of 2 is P(2)=1000 b , of 3 is P(3)=1000 c , 92 Laboratory Manual of 4 is P(4)=1000 d , of 5 is P(5)=1000 e , of 6 is P(6)=1000 f"
+      "Total number of times 1 has appeared is a Therefore, experimental probability of 1 is P(1)=1000 a Similarly, experimental probability of 2 is P(2)=1000 b, of 3 is P(3)=1000 c, of 4 is P(4)=1000 d, of 5 is P(5)=1000 e, of 6 is P(6)=1000 f"
     ],
     "formulas": [
       {
@@ -5762,29 +5635,29 @@ window.MATH_9 = [
     "materials": [
       {
         "id": "mm9_34_0",
-        "label": "note book",
+        "label": "Note book",
         "kind": "apparatus"
       },
       {
         "id": "mm9_34_1",
-        "label": "pen",
+        "label": "Pen",
         "kind": "apparatus"
       }
     ],
     "setupChecklist": [
       {
         "id": "mc9_34_0",
-        "text": "Prepare note book",
+        "text": "Prepare Note book",
         "requires": "mm9_34_0"
       },
       {
         "id": "mc9_34_1",
-        "text": "Prepare pen",
+        "text": "Prepare Pen",
         "requires": "mm9_34_1"
       }
     ],
     "procedure": [
-      "Divide the whole class in ten groups say G1, G², G3, ..., G10 of a suitable size.",
+      "Divide the whole class in ten groups say G1, G2, G3,..., G10 of a suitable size.",
       "Allow each group to throw a die 100 times and ask them to note down the observations, i.e., the number of times the outcomes 1, 2, 3, 4, 5 or 6 come up.",
       "Count the number of times 1 has appeared in all the groups. Denote it by a. Similarly, count the number of times each of 2, 3, 4, 5 and 6 has appeared. Denote them by b, c, d, e and f respectively.",
       "Find the probability of each outcome ‘E’ using the formula : Number of times an outcome occured P(E)= Total number of trials"
@@ -5807,7 +5680,7 @@ window.MATH_9 = [
       ]
     },
     "results": [
-      "Concept of probability is used by several statistical institutions to estimate/\npredict next action based on available data.\nOutcome\\\nGroup\nNumber of times a number comes up on a die\nTotal\n1\n2\n3\n4\n5\n6\nG1\n----\n----\n----\n----\n----\n----\n100\nG2\n----\n----\n----\n----\n----\n----\n100\nG3\n----\n----\n----\n----\n----\n----\n100\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\nG10"
+      "Concept of probability is used by several statistical institutions to estimate/\npredict next action based on available data.\nOutcome\\\nGroup\nNumber of times a number comes up on a die\nTotal\n1\n2\n3\n4\n5\n6\nG1\n----\n----\n----\n----\n----\n----\n100\nG2\n----\n----\n----\n----\n----\n----\n100\nG3\n----\n----\n----\n----\n----\n----\n100..........................................\nG10"
     ],
     "precautions": [
       "Use a sharp pencil, straight ruler, and accurately zeroed protractor/compass.",
@@ -5820,7 +5693,7 @@ window.MATH_9 = [
       "Have students try at least two different dimension sets to confirm the result holds universally."
     ],
     "applications": [
-      "Concept of probability is used by several statistical institutions to estimate/\npredict next action based on available data.\nOutcome\\\nGroup\nNumber of times a number comes up on a die\nTotal\n1\n2\n3\n4\n5\n6\nG1\n----\n----\n----\n----\n----\n----\n100\nG2\n----\n----\n----\n----\n----\n----\n100\nG3\n----\n----\n----\n----\n----\n----\n100\n.\n.\n.\n."
+      "Concept of probability is used by several statistical institutions to estimate/\npredict next action based on available data.\nOutcome\\\nGroup\nNumber of times a number comes up on a die\nTotal\n1\n2\n3\n4\n5\n6\nG1\n----\n----\n----\n----\n----\n----\n100\nG2\n----\n----\n----\n----\n----\n----\n100\nG3\n----\n----\n----\n----\n----\n----\n100...."
     ],
     "examGuide": {
       "topics": [
@@ -5886,10 +5759,11 @@ window.MATH_10 = [
       "cls": 10,
       "actId": 1,
       "title": "HCF by Euclid's Division Lemma",
-      "unit": 1
+      "unit": 1,
+      "mathMode": "euclid_hcf"
     },
     "theory": [
-      "As per Euclid Division Lemma, depicts a = b × 1 + c (q = 1, r = c) (1) depicts b = c × 2 + d (q = 2, r = d) (2) depicts c = d × 1 + e (q = 1, r = e) (3) and depicts d = e × 2 + 0 (q = 2, r = 0) (4) As per assumptions in Euclid Division Algorithm, HCF of a and b = HCF of b and c = HCF of c and d = HCF of d and e The HCF of d and e is equal to e, from (4) above. So, HCF of a and b = e."
+      "As per Euclid Division Lemma, represents a = b × 1 + c (q = 1, r = c) (1) represents b = c × 2 + d (q = 2, r = d) (2) represents c = d × 1 + e (q = 1, r = e) (3) and represents d = e × 2 + 0 (q = 2, r = 0) (4) As per assumptions in Euclid Division Algorithm, HCF of a and b = HCF of b and c = HCF of c and d = HCF of d and e The HCF of d and e is equal to e, from (4) above. So, HCF of a and b = e."
     ],
     "formulas": [
       {
@@ -5900,61 +5774,60 @@ window.MATH_10 = [
     "materials": [
       {
         "id": "mm10_1_0",
-        "label": "glazed papers of different colours",
+        "label": "Glazed papers of different colours",
         "kind": "apparatus"
       },
       {
         "id": "mm10_1_1",
-        "label": "scissors",
+        "label": "Scissors",
         "kind": "apparatus"
       },
       {
         "id": "mm10_1_2",
-        "label": "ruler",
+        "label": "Ruler",
         "kind": "apparatus"
       },
       {
         "id": "mm10_1_3",
-        "label": "sketch pen",
+        "label": "Sketch pen",
         "kind": "apparatus"
       },
       {
         "id": "mm10_1_4",
-        "label": "glue etc",
+        "label": "Glue etc",
         "kind": "apparatus"
       }
     ],
     "setupChecklist": [
       {
         "id": "mc10_1_0",
-        "text": "Prepare glazed papers of different colours",
+        "text": "Prepare Glazed papers of different colours",
         "requires": "mm10_1_0"
       },
       {
         "id": "mc10_1_1",
-        "text": "Prepare scissors",
+        "text": "Prepare Scissors",
         "requires": "mm10_1_1"
       },
       {
         "id": "mc10_1_2",
-        "text": "Prepare ruler",
+        "text": "Prepare Ruler",
         "requires": "mm10_1_2"
       },
       {
         "id": "mc10_1_3",
-        "text": "Prepare sketch pen",
+        "text": "Prepare Sketch pen",
         "requires": "mm10_1_3"
       },
       {
         "id": "mc10_1_4",
-        "text": "Prepare glue etc",
+        "text": "Prepare Glue etc",
         "requires": "mm10_1_4"
       }
     ],
     "procedure": [
-      "Take cardboard of a convenient size and paste a graph paper on it.",
-      "Consider a quadratic polynomial f (x) = ax2 + bx + c",
-      "Two cases arise:"
+      "Cut out one strip of length a units, one strip of length b units (b < a), two strips each of length c units (c < b), one strip of length d units (d < c) and two strips each of length e units (e < d) from the cardboard.",
+      "Cover these strips in different colours using glazed papers as shown in to :"
     ],
     "observations": {
       "captureImage": true,
@@ -5974,7 +5847,7 @@ window.MATH_10 = [
       ]
     },
     "results": [
-      "The process depicted can be used for finding the HCF of two or more numbers,\nwhich is known as finding HCF of numbers by Division Method.\n\n98\nLaboratory Manual"
+      "The process depicted can be used for finding the HCF of two or more numbers,\nwhich is known as finding HCF of numbers by Division Method."
     ],
     "precautions": [
       "Use a sharp pencil, straight ruler, and accurately zeroed protractor/compass.",
@@ -5987,7 +5860,7 @@ window.MATH_10 = [
       "Have students try at least two different dimension sets to confirm the result holds universally."
     ],
     "applications": [
-      "The process depicted can be used for finding the HCF of two or more numbers,\nwhich is known as finding HCF of numbers by Division Method.\n\n98\nLaboratory Manual"
+      "The process depicted can be used for finding the HCF of two or more numbers,\nwhich is known as finding HCF of numbers by Division Method."
     ],
     "examGuide": {
       "topics": [
@@ -6048,7 +5921,8 @@ window.MATH_10 = [
       "cls": 10,
       "actId": 2,
       "title": "Quadratic Polynomial Graph (Parabola)",
-      "unit": 1
+      "unit": 1,
+      "mathMode": "parabola"
     },
     "theory": [
       "A quadratic polynomial has the general form p(x) = ax² + bx + c (where a ≠ 0). Plotting y = p(x) on a Cartesian plane always produces a smooth symmetric U-shaped curve called a parabola.",
@@ -6064,64 +5938,64 @@ window.MATH_10 = [
     "materials": [
       {
         "id": "mm10_2_0",
-        "label": "graph paper",
+        "label": "Graph paper",
         "kind": "apparatus"
       },
       {
         "id": "mm10_2_1",
-        "label": "ruler",
+        "label": "Ruler",
         "kind": "apparatus"
       },
       {
         "id": "mm10_2_2",
-        "label": "pencil",
+        "label": "Pencil",
         "kind": "apparatus"
       },
       {
         "id": "mm10_2_3",
-        "label": "eraser",
+        "label": "Eraser",
         "kind": "apparatus"
       },
       {
         "id": "mm10_2_4",
-        "label": "pen",
+        "label": "Pen",
         "kind": "apparatus"
       },
       {
         "id": "mm10_2_5",
-        "label": "adhesive",
+        "label": "Adhesive",
         "kind": "apparatus"
       }
     ],
     "setupChecklist": [
       {
         "id": "mc10_2_0",
-        "text": "Prepare graph paper",
+        "text": "Prepare Graph paper",
         "requires": "mm10_2_0"
       },
       {
         "id": "mc10_2_1",
-        "text": "Prepare ruler",
+        "text": "Prepare Ruler",
         "requires": "mm10_2_1"
       },
       {
         "id": "mc10_2_2",
-        "text": "Prepare pencil",
+        "text": "Prepare Pencil",
         "requires": "mm10_2_2"
       },
       {
         "id": "mc10_2_3",
-        "text": "Prepare eraser",
+        "text": "Prepare Eraser",
         "requires": "mm10_2_3"
       },
       {
         "id": "mc10_2_4",
-        "text": "Prepare pen",
+        "text": "Prepare Pen",
         "requires": "mm10_2_4"
       },
       {
         "id": "mc10_2_5",
-        "text": "Prepare adhesive",
+        "text": "Prepare Adhesive",
         "requires": "mm10_2_5"
       }
     ],
@@ -6224,10 +6098,11 @@ window.MATH_10 = [
       "cls": 10,
       "actId": 3,
       "title": "Consistency of Linear Pair",
-      "unit": 1
+      "unit": 1,
+      "mathMode": "linear_pair"
     },
     "theory": [
-      "Case I: We obtain the graph The two lines are intersecting at one point P. Co-ordinates of the point P (x,y) give the unique solution for the pair of linear equations (1) and (2). Therefore, the pair of linear equations with 1 1 2 2 a b a b ≠ is consistent and has the unique solution. Case II: We obtain the graph The two lines are coincident. Thus, the pair of linear equations has infinitely many solutions. Therefore, the pair of linear equations with 1 1 1 2 2 2 a b c a b c = = is also consistent as well as dependent. 104 Laboratory Manual Case III: We obtain the graph The two lines are parallel to each other. This pair of equations has no solution, i.e., the pair of equations with 1 1 1 2 2 2 a b c a b c = ≠ is inconsistent."
+      "Case I: We obtain the graph The two lines are intersecting at one point P. Co-ordinates of the point P (x,y) give the unique solution for the pair of linear equations (1) and (2). Therefore, the pair of linear equations with 1 1 2 2 a b a b ≠ is consistent and has the unique solution. Case II: We obtain the graph The two lines are coincident. Thus, the pair of linear equations has infinitely many solutions. Therefore, the pair of linear equations with 1 1 1 2 2 2 a b c a b c = = is also consistent as well as dependent. Case III: We obtain the graph The two lines are parallel to each other. This pair of equations has no solution, i.e., the pair of equations with 1 1 1 2 2 2 a b c a b c = ≠ is inconsistent."
     ],
     "formulas": [
       {
@@ -6238,52 +6113,51 @@ window.MATH_10 = [
     "materials": [
       {
         "id": "mm10_3_0",
-        "label": "pencil",
+        "label": "Pencil",
         "kind": "apparatus"
       },
       {
         "id": "mm10_3_1",
-        "label": "eraser",
+        "label": "Eraser",
         "kind": "apparatus"
       },
       {
         "id": "mm10_3_2",
-        "label": "cardboard",
+        "label": "Cardboard",
         "kind": "apparatus"
       },
       {
         "id": "mm10_3_3",
-        "label": "glue",
+        "label": "Glue",
         "kind": "apparatus"
       }
     ],
     "setupChecklist": [
       {
         "id": "mc10_3_0",
-        "text": "Prepare pencil",
+        "text": "Prepare Pencil",
         "requires": "mm10_3_0"
       },
       {
         "id": "mc10_3_1",
-        "text": "Prepare eraser",
+        "text": "Prepare Eraser",
         "requires": "mm10_3_1"
       },
       {
         "id": "mc10_3_2",
-        "text": "Prepare cardboard",
+        "text": "Prepare Cardboard",
         "requires": "mm10_3_2"
       },
       {
         "id": "mc10_3_3",
-        "text": "Prepare glue",
+        "text": "Prepare Glue",
         "requires": "mm10_3_3"
       }
     ],
     "procedure": [
-      "Take a hardboard of a convenient size and paste a white chart paper on it.",
-      "Draw a square of side of length x units , on a pink glazed paper and paste it on the hardboard  . Divide it into 36 unit squares with a marker.",
-      "Alongwith each side of the square (outside) paste rectangles of green glazed paper of dimensions x × 1, i.e., 6 × 1 and divide each of them into unit squares with the help of a marker .",
-      "Draw 4 squares each of side 1 unit on a yellow glazed paper, cut them out and paste each unit square on each corner"
+      "Take a pair of linear equations in two variables of the form a1x + b1y + c1 = 0 (1) a2x + b2y + c2 = 0, (2) where a1, b1, a2, b2, c1 and c2 are all real numbers; a1, b1, a2 and b2 are not simultaneously zero. There may be three cases : Case I : 1 1 2 2 a b a b ≠ Case II: 1 1 1 2 2 2 a b c a b c = = Case III: 1 1 1 2 2 2 a b c a b c = ≠",
+      "Obtain the ordered pairs satisfying the pair of linear equations (1) and (2) for each of the above cases.",
+      "Take a cardboard of a convenient size and paste a graph paper on it. Draw two perpendicular lines X′OX and YOY′ on the graph paper (see ). Plot the points obtained in Step 2 on different cartesian planes to obtain different graphs [see, and ]."
     ],
     "observations": {
       "captureImage": true,
@@ -6377,7 +6251,8 @@ window.MATH_10 = [
       "cls": 10,
       "actId": 4,
       "title": "Maths Activity 4",
-      "unit": 1
+      "unit": 1,
+      "mathMode": "quad_solve"
     },
     "theory": [
       "The first square represents total area x² + 4x + 4.",
@@ -6392,60 +6267,62 @@ window.MATH_10 = [
     "materials": [
       {
         "id": "mm10_4_0",
-        "label": "glazed papers",
+        "label": "Glazed papers",
         "kind": "apparatus"
       },
       {
         "id": "mm10_4_1",
-        "label": "adhesive",
+        "label": "Adhesive",
         "kind": "apparatus"
       },
       {
         "id": "mm10_4_2",
-        "label": "scissors",
+        "label": "Scissors",
         "kind": "apparatus"
       },
       {
         "id": "mm10_4_3",
-        "label": "marker",
+        "label": "Marker",
         "kind": "apparatus"
       },
       {
         "id": "mm10_4_4",
-        "label": "white chart paper",
+        "label": "White chart paper",
         "kind": "apparatus"
       }
     ],
     "setupChecklist": [
       {
         "id": "mc10_4_0",
-        "text": "Prepare glazed papers",
+        "text": "Prepare Glazed papers",
         "requires": "mm10_4_0"
       },
       {
         "id": "mc10_4_1",
-        "text": "Prepare adhesive",
+        "text": "Prepare Adhesive",
         "requires": "mm10_4_1"
       },
       {
         "id": "mc10_4_2",
-        "text": "Prepare scissors",
+        "text": "Prepare Scissors",
         "requires": "mm10_4_2"
       },
       {
         "id": "mc10_4_3",
-        "text": "Prepare marker",
+        "text": "Prepare Marker",
         "requires": "mm10_4_3"
       },
       {
         "id": "mc10_4_4",
-        "text": "Prepare white chart paper",
+        "text": "Prepare White chart paper",
         "requires": "mm10_4_4"
       }
     ],
     "procedure": [
-      "Take a cardboard of a convenient size and paste a white paper on it.",
-      "Take two squared papers (graph paper) of suitable size and paste them on the cardboard."
+      "Take a hardboard of a convenient size and paste a white chart paper on it.",
+      "Draw a square of side of length x units, on a pink glazed paper and paste it on the hardboard [see ]. Divide it into 36 unit squares with a marker.",
+      "Alongwith each side of the square (outside) paste rectangles of green glazed paper of dimensions x × 1, i.e., 6 × 1 and divide each of them into unit squares with the help of a marker [see ].",
+      "Draw 4 squares each of side 1 unit on a yellow glazed paper, cut them out and paste each unit square on each corner."
     ],
     "observations": {
       "captureImage": true,
@@ -6542,11 +6419,12 @@ window.MATH_10 = [
       "cls": 10,
       "actId": 5,
       "title": "Maths Activity 5",
-      "unit": 1
+      "unit": 1,
+      "mathMode": "ap_identify"
     },
     "theory": [
-      "In , the difference of heights (lengths) of two consecutive strips is not same (uniform). So, it is not an AP.",
-      "In , the difference of heights of two consecutive strips is the same (uniform) throughout. So, it is an AP.",
+      "In, the difference of heights (lengths) of two consecutive strips is not same (uniform). So, it is not an AP.",
+      "In, the difference of heights of two consecutive strips is the same (uniform) throughout. So, it is an AP.",
       "The pink colour region looks like a stair case.",
       "Length of 1st stair is 1 unit, length of 2nd stair is 2 units, length of 3rd stair 3 units, and so on, length of 10th stair is 10 units."
     ],
@@ -6559,71 +6437,70 @@ window.MATH_10 = [
     "materials": [
       {
         "id": "mm10_5_0",
-        "label": "To identify Arithmetic Progressions in some given lists of numbers (patterns). Cardboard",
+        "label": "To identify Arithmetic Progressions in",
         "kind": "apparatus"
       },
       {
         "id": "mm10_5_1",
-        "label": "white paper",
+        "label": "White paper",
         "kind": "apparatus"
       },
       {
         "id": "mm10_5_2",
-        "label": "pen/pencil",
+        "label": "Pen/pencil",
         "kind": "apparatus"
       },
       {
         "id": "mm10_5_3",
-        "label": "scissors",
+        "label": "Scissors",
         "kind": "apparatus"
       },
       {
         "id": "mm10_5_4",
-        "label": "squared paper",
+        "label": "Squared paper",
         "kind": "apparatus"
       },
       {
         "id": "mm10_5_5",
-        "label": "glue",
+        "label": "Glue",
         "kind": "apparatus"
       }
     ],
     "setupChecklist": [
       {
         "id": "mc10_5_0",
-        "text": "Prepare To identify Arithmetic Progressions in some given lists of numbers (patterns). Cardboard",
+        "text": "Prepare To identify Arithmetic Progressions in",
         "requires": "mm10_5_0"
       },
       {
         "id": "mc10_5_1",
-        "text": "Prepare white paper",
+        "text": "Prepare White paper",
         "requires": "mm10_5_1"
       },
       {
         "id": "mc10_5_2",
-        "text": "Prepare pen/pencil",
+        "text": "Prepare Pen/pencil",
         "requires": "mm10_5_2"
       },
       {
         "id": "mc10_5_3",
-        "text": "Prepare scissors",
+        "text": "Prepare Scissors",
         "requires": "mm10_5_3"
       },
       {
         "id": "mc10_5_4",
-        "text": "Prepare squared paper",
+        "text": "Prepare Squared paper",
         "requires": "mm10_5_4"
       },
       {
         "id": "mc10_5_5",
-        "text": "Prepare glue",
+        "text": "Prepare Glue",
         "requires": "mm10_5_5"
       }
     ],
     "procedure": [
-      "Take a rectangular cardboard of a convenient size and paste a coloured paper on it. Draw a rectangle ABCD of length 11 units and breadth 10 units.",
-      "Divide this rectangle into unit squares",
-      "Starting from upper left-most corner, colour one square, 2 squares and so on as shown in the figure."
+      "Take a cardboard of a convenient size and paste a white paper on it.",
+      "Take two squared papers (graph paper) of suitable size and paste them on the cardboard."
     ],
     "observations": {
       "captureImage": true,
@@ -6720,7 +6597,8 @@ window.MATH_10 = [
       "cls": 10,
       "actId": 6,
       "title": "Sum of First n Natural Numbers",
-      "unit": 1
+      "unit": 1,
+      "mathMode": "sum_nat"
     },
     "theory": [
       "Sum of First n Natural Numbers"
@@ -6734,63 +6612,51 @@ window.MATH_10 = [
     "materials": [
       {
         "id": "mm10_6_0",
-        "label": "To find the sum of first n natural numbers. Cardboard",
+        "label": "Coloured papers",
         "kind": "apparatus"
       },
       {
         "id": "mm10_6_1",
-        "label": "coloured papers",
+        "label": "White paper",
         "kind": "apparatus"
       },
       {
         "id": "mm10_6_2",
-        "label": "white paper",
+        "label": "Cutter",
         "kind": "apparatus"
       },
       {
         "id": "mm10_6_3",
-        "label": "cutter",
-        "kind": "apparatus"
-      },
-      {
-        "id": "mm10_6_4",
-        "label": "adhesive",
+        "label": "Adhesive",
         "kind": "apparatus"
       }
     ],
     "setupChecklist": [
       {
         "id": "mc10_6_0",
-        "text": "Prepare To find the sum of first n natural numbers. Cardboard",
+        "text": "Prepare Coloured papers",
         "requires": "mm10_6_0"
       },
       {
         "id": "mc10_6_1",
-        "text": "Prepare coloured papers",
+        "text": "Prepare White paper",
         "requires": "mm10_6_1"
       },
       {
         "id": "mc10_6_2",
-        "text": "Prepare white paper",
+        "text": "Prepare Cutter",
         "requires": "mm10_6_2"
       },
       {
         "id": "mc10_6_3",
-        "text": "Prepare cutter",
+        "text": "Prepare Adhesive",
         "requires": "mm10_6_3"
-      },
-      {
-        "id": "mc10_6_4",
-        "text": "Prepare adhesive",
-        "requires": "mm10_6_4"
       }
     ],
     "procedure": [
-      "Take a piece of cardboard of a convenient size and paste a white paper on it.",
-      "Draw a square of suitable size on it (10 cm × 10 cm).",
-      "Divide this square into unit squares.",
-      "Fix a thermocol ball in each square with the help of a pin",
-      "Enclose the balls as shown in the figure."
+      "Take a rectangular cardboard of a convenient size and paste a coloured paper on it. Draw a rectangle ABCD of length 11 units and breadth 10 units.",
+      "Divide this rectangle into unit squares.",
+      "Starting from upper left-most corner, colour one square, 2 squares and so on as shown in the figure."
     ],
     "observations": {
       "captureImage": true,
@@ -6810,7 +6676,7 @@ window.MATH_10 = [
       ]
     },
     "results": [
-      "Result (2) may be used to find the sum of first n terms of the list of numbers:\n1. 12, 22, 32, ...\n2. 13, 23, 33, ...\nto be studied in Class XI."
+      "Result (2) may be used to find the sum of first n terms of the list of numbers:\n1. 12, 22, 32,...\n2. 13, 23, 33,...\nto be studied in Class XI."
     ],
     "precautions": [
       "Use a sharp pencil, straight ruler, and accurately zeroed protractor/compass.",
@@ -6823,7 +6689,7 @@ window.MATH_10 = [
       "Have students try at least two different dimension sets to confirm the result holds universally."
     ],
     "applications": [
-      "Result (2) may be used to find the sum of first n terms of the list of numbers:\n1. 12, 22, 32, ...\n2. 13, 23, 33, ...\nto be studied in Class XI."
+      "Result (2) may be used to find the sum of first n terms of the list of numbers:\n1. 12, 22, 32,...\n2. 13, 23, 33,...\nto be studied in Class XI."
     ],
     "examGuide": {
       "topics": [
@@ -6884,10 +6750,11 @@ window.MATH_10 = [
       "cls": 10,
       "actId": 7,
       "title": "Maths Activity 7",
-      "unit": 1
+      "unit": 1,
+      "mathMode": "sum_odd"
     },
     "theory": [
-      "Starting from the uppermost right corner, the number of balls in first enclosure (blue colour) = 1 (=1 2), 112 Laboratory Manual the number of balls in first 2 enclosures = 1 + 3 = 4 (=2 2), the number of balls in first 3 enclosures = 1 + 3 + 5 = 9 (=3 2), the number of balls in first 10 enclosures = 1 + 3 + 5 + ... + 19 = 100 (=102). This gives the sum of first ten odd natural numbers. This result can be generalised for the sum of first n odd numbers as: Sn = 1 + 3 + ......... + (2n – 1) = n² (1)"
+      "Starting from the uppermost right corner, the number of balls in first enclosure (blue colour) = 1 (=1 2), the number of balls in first 2 enclosures = 1 + 3 = 4 (=2 2), the number of balls in first 3 enclosures = 1 + 3 + 5 = 9 (=3 2), the number of balls in first 10 enclosures = 1 + 3 + 5 +... + 19 = 100 (=102). This gives the sum of first ten odd natural numbers. This result can be generalised for the sum of first n odd numbers as: Sn = 1 + 3 +......... + (2n – 1) = n² (1)"
     ],
     "formulas": [
       {
@@ -6898,77 +6765,72 @@ window.MATH_10 = [
     "materials": [
       {
         "id": "mm10_7_0",
-        "label": "To find the sum of the first n odd natural numbers. Cardboard",
+        "label": "Thermocol balls",
         "kind": "apparatus"
       },
       {
         "id": "mm10_7_1",
-        "label": "thermocol balls",
+        "label": "Pins",
         "kind": "apparatus"
       },
       {
         "id": "mm10_7_2",
-        "label": "pins",
+        "label": "Pencil",
         "kind": "apparatus"
       },
       {
         "id": "mm10_7_3",
-        "label": "pencil",
+        "label": "Ruler",
         "kind": "apparatus"
       },
       {
         "id": "mm10_7_4",
-        "label": "ruler",
+        "label": "Adhesive",
         "kind": "apparatus"
       },
       {
         "id": "mm10_7_5",
-        "label": "adhesive",
-        "kind": "apparatus"
-      },
-      {
-        "id": "mm10_7_6",
-        "label": "white paper",
+        "label": "White paper",
         "kind": "apparatus"
       }
     ],
     "setupChecklist": [
       {
         "id": "mc10_7_0",
-        "text": "Prepare To find the sum of the first n odd natural numbers. Cardboard",
+        "text": "Prepare Thermocol balls",
         "requires": "mm10_7_0"
       },
       {
         "id": "mc10_7_1",
-        "text": "Prepare thermocol balls",
+        "text": "Prepare Pins",
         "requires": "mm10_7_1"
       },
       {
         "id": "mc10_7_2",
-        "text": "Prepare pins",
+        "text": "Prepare Pencil",
         "requires": "mm10_7_2"
       },
       {
         "id": "mc10_7_3",
-        "text": "Prepare pencil",
+        "text": "Prepare Ruler",
         "requires": "mm10_7_3"
       },
       {
         "id": "mc10_7_4",
-        "text": "Prepare ruler",
+        "text": "Prepare Adhesive",
         "requires": "mm10_7_4"
       },
       {
         "id": "mc10_7_5",
-        "text": "Prepare adhesive",
+        "text": "Prepare White paper",
         "requires": "mm10_7_5"
       }
     ],
     "procedure": [
       "Take a piece of cardboard of a convenient size and paste a white paper on it.",
-      "Draw a rectangle of suitable size on it (10 cm × 11 cm).",
-      "Divide this rectangle into unit squares.",
-      "Fix a thermocol ball in each square using a pin as shown in the .",
+      "Draw a square of suitable size on it (10 cm × 10 cm).",
+      "Divide this square into unit squares.",
+      "Fix a thermocol ball in each square with the help of a pin.",
       "Enclose the balls as shown in the figure."
     ],
     "observations": {
@@ -7066,10 +6928,11 @@ window.MATH_10 = [
       "cls": 10,
       "actId": 8,
       "title": "Maths Activity 8",
-      "unit": 1
+      "unit": 1,
+      "mathMode": "sum_even"
     },
     "theory": [
-      "Starting from the uppermost left corner, 114 Laboratory Manual the number of balls in first enclosure = 2 ( = 1 ×2), the number of balls in first two enclosures = 2 + 4 = 6 ( = 2 ×3), the number of balls in first three enclosures = 2 + 4 + 6 = 12 ( = 3 ×4), \u0001 the number of balls in first six enclosures = 2 + 4 + 6 + 8 + 10 + 12 = 42 (= 6 × 7) the number of balls in first ten enclosures = 2 +4 + 6 + 8 + ... + 20 = 110 (=10 × 11) This gives the sum of first ten even natural numbers. This result can be generalised for the sum of first n even natural numbers as Sn = 2 + 4 + 6 + ... + 2n = n × (n + 1) (1)"
+      "Starting from the uppermost left corner, the number of balls in first enclosure = 2 ( = 1 ×2), the number of balls in first two enclosures = 2 + 4 = 6 ( = 2 ×3), the number of balls in first three enclosures = 2 + 4 + 6 = 12 ( = 3 ×4), \u0001 the number of balls in first six enclosures = 2 + 4 + 6 + 8 + 10 + 12 = 42 (= 6 × 7) the number of balls in first ten enclosures = 2 +4 + 6 + 8 +... + 20 = 110 (=10 × 11) This gives the sum of first ten even natural numbers. This result can be generalised for the sum of first n even natural numbers as Sn = 2 + 4 + 6 +... + 2n = n × (n + 1) (1)"
     ],
     "formulas": [
       {
@@ -7080,81 +6943,78 @@ window.MATH_10 = [
     "materials": [
       {
         "id": "mm10_8_0",
-        "label": "To find the sum of the first n-even natural numbers. Cardboard",
+        "label": "Thermocol balls",
         "kind": "apparatus"
       },
       {
         "id": "mm10_8_1",
-        "label": "thermocol balls",
+        "label": "Pins",
         "kind": "apparatus"
       },
       {
         "id": "mm10_8_2",
-        "label": "pins",
+        "label": "Pencil",
         "kind": "apparatus"
       },
       {
         "id": "mm10_8_3",
-        "label": "pencil",
+        "label": "Ruler",
         "kind": "apparatus"
       },
       {
         "id": "mm10_8_4",
-        "label": "ruler",
+        "label": "White paper",
         "kind": "apparatus"
       },
       {
         "id": "mm10_8_5",
-        "label": "white paper",
+        "label": "Chart paper",
         "kind": "apparatus"
       },
       {
         "id": "mm10_8_6",
-        "label": "chart paper",
-        "kind": "apparatus"
-      },
-      {
-        "id": "mm10_8_7",
-        "label": "adhesive",
+        "label": "Adhesive",
         "kind": "apparatus"
       }
     ],
     "setupChecklist": [
       {
         "id": "mc10_8_0",
-        "text": "Prepare To find the sum of the first n-even natural numbers. Cardboard",
+        "text": "Prepare Thermocol balls",
         "requires": "mm10_8_0"
       },
       {
         "id": "mc10_8_1",
-        "text": "Prepare thermocol balls",
+        "text": "Prepare Pins",
         "requires": "mm10_8_1"
       },
       {
         "id": "mc10_8_2",
-        "text": "Prepare pins",
+        "text": "Prepare Pencil",
         "requires": "mm10_8_2"
       },
       {
         "id": "mc10_8_3",
-        "text": "Prepare pencil",
+        "text": "Prepare Ruler",
         "requires": "mm10_8_3"
       },
       {
         "id": "mc10_8_4",
-        "text": "Prepare ruler",
+        "text": "Prepare White paper",
         "requires": "mm10_8_4"
       },
       {
         "id": "mc10_8_5",
-        "text": "Prepare white paper",
+        "text": "Prepare Chart paper",
         "requires": "mm10_8_5"
       }
     ],
     "procedure": [
-      "Take a rectangular cardboard of a convenient size and paste a white paper on it. Draw a rectangle ABCD of length (2a+9d) units and breadth 10 units.",
-      "Make some rectangular strips of equal length a units and breadth one unit and some strips of length d units and breadth 1 unit, using coloured drawing sheets.",
-      "Arrange/paste these strips on the rectangle ABCD"
+      "Take a piece of cardboard of a convenient size and paste a white paper on it.",
+      "Draw a rectangle of suitable size on it (10 cm × 11 cm).",
+      "Divide this rectangle into unit squares.",
+      "Fix a thermocol ball in each square using a pin as shown in the.",
+      "Enclose the balls as shown in the figure."
     ],
     "observations": {
       "captureImage": true,
@@ -7251,13 +7111,14 @@ window.MATH_10 = [
       "cls": 10,
       "actId": 9,
       "title": "Maths Activity 9",
-      "unit": 1
+      "unit": 1,
+      "mathMode": "sum_squares"
     },
     "theory": [
       "The strips so arranged look like a stair case.",
-      "The first stair is of length a units, the second stair is of length a+d (units), third of a+2d units and so on and each is of breadth 1 unit. So, the areas (in sq. units) of these strips are a, a + d, a + 2d, ....., a+9d, respectively. 116 Laboratory Manual",
-      "This arrangement of strips gives a pattern a, a + d, a + 2d, a + 3d, ... which is an AP with first term a and the common difference d.",
-      "The sum of the areas (in square units) of these strips = a + (a + d) + (a + 2d) + ... + (a + 9d) = 10a + 45d (1)",
+      "The first stair is of length a units, the second stair is of length a+d (units), third of a+2d units and so on and each is of breadth 1 unit. So, the areas (in sq. units) of these strips are a, a + d, a + 2d,....., a+9d, respectively.",
+      "This arrangement of strips gives a pattern a, a + d, a + 2d, a + 3d,... which is an AP with first term a and the common difference d.",
+      "The sum of the areas (in square units) of these strips = a + (a + d) + (a + 2d) +... + (a + 9d) = 10a + 45d (1)",
       "Area of the designed formed by the stair case = 1 2 (area of rectangle ABCD) = ( )( ) 1 10 2 9 2 a d + = (10a + 45d), which is the same as obtained in (1) above. This shows that the sum of first 10 terms of the AP = ( )( ) 1 10 2 9 2 a d + = ( ) ( ) 1 10 2 10 –1 2 a d + This can be further generalised to find the sum of first n terms of an AP as ( ) 2 –1 2 n n S a n d = +"
     ],
     "formulas": [
@@ -7269,52 +7130,51 @@ window.MATH_10 = [
     "materials": [
       {
         "id": "mm10_9_0",
-        "label": "coloured drawing sheets",
+        "label": "Coloured drawing sheets",
         "kind": "apparatus"
       },
       {
         "id": "mm10_9_1",
-        "label": "white paper",
+        "label": "White paper",
         "kind": "apparatus"
       },
       {
         "id": "mm10_9_2",
-        "label": "cutter",
+        "label": "Cutter",
         "kind": "apparatus"
       },
       {
         "id": "mm10_9_3",
-        "label": "adhesive",
+        "label": "Adhesive",
         "kind": "apparatus"
       }
     ],
     "setupChecklist": [
       {
         "id": "mc10_9_0",
-        "text": "Prepare coloured drawing sheets",
+        "text": "Prepare Coloured drawing sheets",
         "requires": "mm10_9_0"
       },
       {
         "id": "mc10_9_1",
-        "text": "Prepare white paper",
+        "text": "Prepare White paper",
         "requires": "mm10_9_1"
       },
       {
         "id": "mc10_9_2",
-        "text": "Prepare cutter",
+        "text": "Prepare Cutter",
         "requires": "mm10_9_2"
       },
       {
         "id": "mc10_9_3",
-        "text": "Prepare adhesive",
+        "text": "Prepare Adhesive",
         "requires": "mm10_9_3"
       }
     ],
     "procedure": [
-      "Paste a chart paper on a cardboard of a convenient size.",
-      "Paste the graph paper on the chart paper.",
-      "Draw the axes X′OX and Y′OY on the graph paper .",
-      "Take two points A(a, b) and B(c,d) on the graph paper and join them to get a line segment AB ."
+      "Take a rectangular cardboard of a convenient size and paste a white paper on it. Draw a rectangle ABCD of length (2a+9d) units and breadth 10 units.",
+      "Make some rectangular strips of equal length a units and breadth one unit and some strips of length d units and breadth 1 unit, using coloured drawing sheets.",
+      "Arrange/paste these strips on the rectangle ABCD."
     ],
     "observations": {
       "captureImage": true,
@@ -7334,7 +7194,7 @@ window.MATH_10 = [
       ]
     },
     "results": [
-      "This result may be used to find the sum of first n terms of the list of numbers :\n1. 12, 22, 32, ...\n2.\n13, 23, 33, ...\nto be studied in Class XI.\n \n[\n]\n \n[\n]\n \n[\n]"
+      "This result may be used to find the sum of first n terms of the list of numbers :\n1. 12, 22, 32,...\n2.\n13, 23, 33,...\nto be studied in Class XI.\n \n[\n]\n \n[\n]\n \n[\n]"
     ],
     "precautions": [
       "Use a sharp pencil, straight ruler, and accurately zeroed protractor/compass.",
@@ -7347,7 +7207,7 @@ window.MATH_10 = [
       "Have students try at least two different dimension sets to confirm the result holds universally."
     ],
     "applications": [
-      "This result may be used to find the sum of first n terms of the list of numbers :\n1. 12, 22, 32, ...\n2.\n13, 23, 33, ...\nto be studied in Class XI.\n \n[\n]\n \n[\n]\n \n[\n]"
+      "This result may be used to find the sum of first n terms of the list of numbers :\n1. 12, 22, 32,...\n2.\n13, 23, 33,...\nto be studied in Class XI.\n \n[\n]\n \n[\n]\n \n[\n]"
     ],
     "examGuide": {
       "topics": [
@@ -7411,7 +7271,8 @@ window.MATH_10 = [
       "cls": 10,
       "actId": 10,
       "title": "Distance Formula",
-      "unit": 1
+      "unit": 1,
+      "mathMode": "dist_formula"
     },
     "theory": [
       "Calculate the distance AB using distance formula.",
@@ -7427,59 +7288,52 @@ window.MATH_10 = [
     "materials": [
       {
         "id": "mm10_10_0",
-        "label": "To verify the distance formula by graphical method. Cardboard",
+        "label": "Chart paper",
         "kind": "apparatus"
       },
       {
         "id": "mm10_10_1",
-        "label": "chart paper",
+        "label": "Graph paper",
         "kind": "apparatus"
       },
       {
         "id": "mm10_10_2",
-        "label": "graph paper",
+        "label": "Glue",
         "kind": "apparatus"
       },
       {
         "id": "mm10_10_3",
-        "label": "glue",
-        "kind": "apparatus"
-      },
-      {
-        "id": "mm10_10_4",
-        "label": "pen/pencil and ruler",
+        "label": "Pen/pencil and ruler",
         "kind": "apparatus"
       }
     ],
     "setupChecklist": [
       {
         "id": "mc10_10_0",
-        "text": "Prepare To verify the distance formula by graphical method. Cardboard",
+        "text": "Prepare Chart paper",
         "requires": "mm10_10_0"
       },
       {
         "id": "mc10_10_1",
-        "text": "Prepare chart paper",
+        "text": "Prepare Graph paper",
         "requires": "mm10_10_1"
       },
       {
         "id": "mc10_10_2",
-        "text": "Prepare graph paper",
+        "text": "Prepare Glue",
         "requires": "mm10_10_2"
       },
       {
         "id": "mc10_10_3",
-        "text": "Prepare glue",
+        "text": "Prepare Pen/pencil and ruler",
         "requires": "mm10_10_3"
-      },
-      {
-        "id": "mc10_10_4",
-        "text": "Prepare pen/pencil and ruler",
-        "requires": "mm10_10_4"
       }
     ],
     "procedure": [
-      "Distance Formula"
+      "Paste a chart paper on a cardboard of a convenient size.",
+      "Paste the graph paper on the chart paper.",
+      "Draw the axes X′OX and Y′OY on the graph paper [see ].",
+      "Take two points A(a, b) and B(c,d) on the graph paper and join them to get a line segment AB [see ]."
     ],
     "observations": {
       "captureImage": true,
@@ -7573,10 +7427,11 @@ window.MATH_10 = [
       "cls": 10,
       "actId": 11,
       "title": "Section Formula & Midpoint",
-      "unit": 2
+      "unit": 2,
+      "mathMode": "section_formula"
     },
     "theory": [
-      "Divide the line segment AB internally (in the ratio m:n) at the point C .",
+      "Divide the line segment AB internally (in the ratio m:n) at the point C.",
       "Read the coordinates of the point C from the graph paper.",
       "Using section formula, find the coordinates of C.",
       "Coordinates of C obtained from Step 2 and Step 3 are the same."
@@ -7590,61 +7445,51 @@ window.MATH_10 = [
     "materials": [
       {
         "id": "mm10_11_0",
-        "label": "To verify section formula by graphical method. Cardboard",
+        "label": "Chart paper",
         "kind": "apparatus"
       },
       {
         "id": "mm10_11_1",
-        "label": "chart paper",
+        "label": "Graph paper",
         "kind": "apparatus"
       },
       {
         "id": "mm10_11_2",
-        "label": "graph paper",
+        "label": "Glue",
         "kind": "apparatus"
       },
       {
         "id": "mm10_11_3",
-        "label": "glue",
-        "kind": "apparatus"
-      },
-      {
-        "id": "mm10_11_4",
-        "label": "geometry box and pen/pencil",
+        "label": "Geometry box and pen/pencil",
         "kind": "apparatus"
       }
     ],
     "setupChecklist": [
       {
         "id": "mc10_11_0",
-        "text": "Prepare To verify section formula by graphical method. Cardboard",
+        "text": "Prepare Chart paper",
         "requires": "mm10_11_0"
       },
       {
         "id": "mc10_11_1",
-        "text": "Prepare chart paper",
+        "text": "Prepare Graph paper",
         "requires": "mm10_11_1"
       },
       {
         "id": "mc10_11_2",
-        "text": "Prepare graph paper",
+        "text": "Prepare Glue",
         "requires": "mm10_11_2"
       },
       {
         "id": "mc10_11_3",
-        "text": "Prepare glue",
+        "text": "Prepare Geometry box and pen/pencil",
         "requires": "mm10_11_3"
-      },
-      {
-        "id": "mc10_11_4",
-        "text": "Prepare geometry box and pen/pencil",
-        "requires": "mm10_11_4"
       }
     ],
     "procedure": [
-      "Take a cardboard of convenient size and paste a chart paper on it .",
+      "Paste a chart paper on a cardboard of a convenient size.",
       "Paste a graph paper on the chart paper.",
-      "Draw the axes X′OX and Y′OY on the graph paper ."
+      "Draw the axes X′OX and Y′OY on the graph paper [see ]."
     ],
     "observations": {
       "captureImage": true,
@@ -7738,10 +7583,11 @@ window.MATH_10 = [
       "cls": 10,
       "actId": 12,
       "title": "Maths Activity 12",
-      "unit": 2
+      "unit": 2,
+      "mathMode": "tri_area_coord"
     },
     "theory": [
-      "Calculate the area of the triangle ABC using the formula: Area = ( ) ( ) ( ) 1 2 3 2 3 1 3 1 2 1 – – – 2 x y y x y y x y y + + .",
+      "Calculate the area of the triangle ABC using the formula: Area = ( ) ( ) ( ) 1 2 3 2 3 1 3 1 2 1 – – – 2 x y y x y y x y y + +.",
       "Find the area of the triangle ABC by counting the number of squares enclosed in it in the following way: (i) take a complete square as 1 (ii) take more than half a square as 1 (iii) take half a square as 1 2 (iv) ignore the squares which are less than half a square.",
       "Area calculated from formula and by actually counting the squares is nearly the same [see steps 1 and 2]. [ ]"
     ],
@@ -7754,59 +7600,51 @@ window.MATH_10 = [
     "materials": [
       {
         "id": "mm10_12_0",
-        "label": "To verify the formula for the area of a triangle by graphical method. Cardboard",
+        "label": "Chart paper",
         "kind": "apparatus"
       },
       {
         "id": "mm10_12_1",
-        "label": "chart paper",
+        "label": "Graph paper",
         "kind": "apparatus"
       },
       {
         "id": "mm10_12_2",
-        "label": "graph paper",
+        "label": "Glue",
         "kind": "apparatus"
       },
       {
         "id": "mm10_12_3",
-        "label": "glue",
-        "kind": "apparatus"
-      },
-      {
-        "id": "mm10_12_4",
-        "label": "pen/pencil and ruler",
+        "label": "Pen/pencil and ruler",
         "kind": "apparatus"
       }
     ],
     "setupChecklist": [
       {
         "id": "mc10_12_0",
-        "text": "Prepare To verify the formula for the area of a triangle by graphical method. Cardboard",
+        "text": "Prepare Chart paper",
         "requires": "mm10_12_0"
       },
       {
         "id": "mc10_12_1",
-        "text": "Prepare chart paper",
+        "text": "Prepare Graph paper",
         "requires": "mm10_12_1"
       },
       {
         "id": "mc10_12_2",
-        "text": "Prepare graph paper",
+        "text": "Prepare Glue",
         "requires": "mm10_12_2"
       },
       {
         "id": "mc10_12_3",
-        "text": "Prepare glue",
+        "text": "Prepare Pen/pencil and ruler",
         "requires": "mm10_12_3"
-      },
-      {
-        "id": "mc10_12_4",
-        "text": "Prepare pen/pencil and ruler",
-        "requires": "mm10_12_4"
       }
     ],
     "procedure": [
-      "Take a coloured paper/chart paper. Cut out two triangles ABC and PQR with their corresponding angles equal."
+      "Take a cardboard of convenient size and paste a chart paper on it [see ].",
+      "Paste a graph paper on the chart paper.",
+      "Draw the axes X′OX and Y′OY on the graph paper [see ]."
     ],
     "observations": {
       "captureImage": true,
@@ -7826,7 +7664,7 @@ window.MATH_10 = [
       ]
     },
     "results": [
-      "The formula for the area of the triangle is useful in various results in geometry\nsuch as checking collinearity of three points, calculating area of a triangle/\nquadrilateral/polygon.\n\n124\nLaboratory Manual"
+      "The formula for the area of the triangle is useful in various results in geometry\nsuch as checking collinearity of three points, calculating area of a triangle/\nquadrilateral/polygon."
     ],
     "precautions": [
       "Use a sharp pencil, straight ruler, and accurately zeroed protractor/compass.",
@@ -7839,7 +7677,7 @@ window.MATH_10 = [
       "Have students try at least two different dimension sets to confirm the result holds universally."
     ],
     "applications": [
-      "The formula for the area of the triangle is useful in various results in geometry\nsuch as checking collinearity of three points, calculating area of a triangle/\nquadrilateral/polygon.\n\n124\nLaboratory Manual"
+      "The formula for the area of the triangle is useful in various results in geometry\nsuch as checking collinearity of three points, calculating area of a triangle/\nquadrilateral/polygon."
     ],
     "examGuide": {
       "topics": [
@@ -7903,7 +7741,8 @@ window.MATH_10 = [
       "cls": 10,
       "actId": 13,
       "title": "Maths Activity 13",
-      "unit": 2
+      "unit": 2,
+      "mathMode": "similar_shapes"
     },
     "theory": [
       "Maths Activity 13"
@@ -7917,61 +7756,49 @@ window.MATH_10 = [
     "materials": [
       {
         "id": "mm10_13_0",
-        "label": "To establish the criteria for similarity of two triangles. Coloured papers",
+        "label": "Glue",
         "kind": "apparatus"
       },
       {
         "id": "mm10_13_1",
-        "label": "glue",
+        "label": "Sketch pen",
         "kind": "apparatus"
       },
       {
         "id": "mm10_13_2",
-        "label": "sketch pen",
+        "label": "Cutter",
         "kind": "apparatus"
       },
       {
         "id": "mm10_13_3",
-        "label": "cutter",
-        "kind": "apparatus"
-      },
-      {
-        "id": "mm10_13_4",
-        "label": "geometry box",
+        "label": "Geometry box",
         "kind": "apparatus"
       }
     ],
     "setupChecklist": [
       {
         "id": "mc10_13_0",
-        "text": "Prepare To establish the criteria for similarity of two triangles. Coloured papers",
+        "text": "Prepare Glue",
         "requires": "mm10_13_0"
       },
       {
         "id": "mc10_13_1",
-        "text": "Prepare glue",
+        "text": "Prepare Sketch pen",
         "requires": "mm10_13_1"
       },
       {
         "id": "mc10_13_2",
-        "text": "Prepare sketch pen",
+        "text": "Prepare Cutter",
         "requires": "mm10_13_2"
       },
       {
         "id": "mc10_13_3",
-        "text": "Prepare cutter",
+        "text": "Prepare Geometry box",
         "requires": "mm10_13_3"
-      },
-      {
-        "id": "mc10_13_4",
-        "text": "Prepare geometry box",
-        "requires": "mm10_13_4"
       }
     ],
     "procedure": [
-      "Take two wooden strips say AB and CD.",
-      "Join both the strips intersecting each other at right angles at the point O .",
-      "Fix five nails at equal distances on each of the strips (on both sides of O) and name them, say A1, A², ......., A5, B1, B², ......., B5, C1, C², ......., C5 and D1, D², ......., D5 ."
+      "Take a coloured paper/chart paper. Cut out two triangles ABC and PQR with their corresponding angles equal."
     ],
     "observations": {
       "captureImage": true,
@@ -7991,7 +7818,7 @@ window.MATH_10 = [
       ]
     },
     "results": [
-      "The concept of similarity is useful in reducing or enlarging images or pictures\nof objects.\n\n130\nLaboratory Manual"
+      "The concept of similarity is useful in reducing or enlarging images or pictures\nof objects."
     ],
     "precautions": [
       "Use a sharp pencil, straight ruler, and accurately zeroed protractor/compass.",
@@ -8004,7 +7831,7 @@ window.MATH_10 = [
       "Have students try at least two different dimension sets to confirm the result holds universally."
     ],
     "applications": [
-      "The concept of similarity is useful in reducing or enlarging images or pictures\nof objects.\n\n130\nLaboratory Manual"
+      "The concept of similarity is useful in reducing or enlarging images or pictures\nof objects."
     ],
     "examGuide": {
       "topics": [
@@ -8068,12 +7895,13 @@ window.MATH_10 = [
       "cls": 10,
       "actId": 14,
       "title": "Maths Activity 14",
-      "unit": 2
+      "unit": 2,
+      "mathMode": "similar_squares"
     },
     "theory": [
       "On each of the strips AB and CD, nails are positioned equidistant to each other, such that A1A2 = A2A3 = A3A4 = A4A5, B1B2 = B2B3 = B3B4 = B4B5 C1C2 = C2C3 = C3C4 = C4C5, D1D2 = D2D3 = D3D4 = D4D5",
-      "Now in any one quadrilateral say A4C4B4D4 . A4O = OB4 = 4 units. Also, D4O = OC4 = 4 units, where 1 unit = distance between two consecutive nails. Therefore, diagonals bisect each other. Therefore, A4C4B4D4 is a parallelogram. Moreover, A4B4 = C4D4 = 4 × 2 = 8 units, i.e., diagonals are equal to each other. In addition to this, A4B4 is perpendicular to C4D4 (The strips are perpendicular to each other). Therefore, A4C4B4D4 is a square. 132 Laboratory Manual Similarly, we can say that A1C1B1D1, A2C2B2D2, A3C3B3D3 and A5C5B5D5 are all squares.",
-      "Now to show similarity of squares , measure A1C1, A2C2, A3C3, A4C4, A5C5, C1B1, C2B2, C3B3, C4B4, C5B5 and so on. Also, find ratios of their corresponding sides such as 2 2 2 2 3 3 3 3 A C C B , A C C B , ..."
+      "Now in any one quadrilateral say A4C4B4D4. A4O = OB4 = 4 units. Also, D4O = OC4 = 4 units, where 1 unit = distance between two consecutive nails. Therefore, diagonals bisect each other. Therefore, A4C4B4D4 is a parallelogram. Moreover, A4B4 = C4D4 = 4 × 2 = 8 units, i.e., diagonals are equal to each other. In addition to this, A4B4 is perpendicular to C4D4 (The strips are perpendicular to each other). Therefore, A4C4B4D4 is a square. Similarly, we can say that A1C1B1D1, A2C2B2D2, A3C3B3D3 and A5C5B5D5 are all squares.",
+      "Now to show similarity of squares, measure A1C1, A2C2, A3C3, A4C4, A5C5, C1B1, C2B2, C3B3, C4B4, C5B5 and so on. Also, find ratios of their corresponding sides such as 2 2 2 2 3 3 3 3 A C C B, A C C B,..."
     ],
     "formulas": [
       {
@@ -8084,50 +7912,41 @@ window.MATH_10 = [
     "materials": [
       {
         "id": "mm10_14_0",
-        "label": "To draw a system of similar squares",
+        "label": "Adhesive",
         "kind": "apparatus"
       },
       {
         "id": "mm10_14_1",
-        "label": "adhesive",
+        "label": "Hammer",
         "kind": "apparatus"
       },
       {
         "id": "mm10_14_2",
-        "label": "hammer",
-        "kind": "apparatus"
-      },
-      {
-        "id": "mm10_14_3",
-        "label": "nails",
+        "label": "Nails",
         "kind": "apparatus"
       }
     ],
     "setupChecklist": [
       {
         "id": "mc10_14_0",
-        "text": "Prepare To draw a system of similar squares",
+        "text": "Prepare Adhesive",
         "requires": "mm10_14_0"
       },
       {
         "id": "mc10_14_1",
-        "text": "Prepare adhesive",
+        "text": "Prepare Hammer",
         "requires": "mm10_14_1"
       },
       {
         "id": "mc10_14_2",
-        "text": "Prepare hammer",
+        "text": "Prepare Nails",
         "requires": "mm10_14_2"
-      },
-      {
-        "id": "mc10_14_3",
-        "text": "Prepare nails",
-        "requires": "mm10_14_3"
       }
     ],
     "procedure": [
-      "Take three wooden strips say P, Q, R and cut one end of each strip . Using adhesive/tape, join three ends of each strip such that they all lie in different directions .",
-      "Fix five nails at equal distances on each of the strips and name them P1, P², ..., P5, Q1, Q², ..., Q5 and R1, R², ..., R5 on strips P, Q and R, respectively ."
+      "Take two wooden strips say AB and CD.",
+      "Join both the strips intersecting each other at right angles at the point O [see ].",
+      "Fix five nails at equal distances on each of the strips (on both sides of O) and name them, say A1, A2,......., A5, B1, B2,......., B5, C1, C2,......., C5 and D1, D2,......., D5 [see ]."
     ],
     "observations": {
       "captureImage": true,
@@ -8224,13 +8043,14 @@ window.MATH_10 = [
       "cls": 10,
       "actId": 15,
       "title": "Maths Activity 15",
-      "unit": 2
+      "unit": 2,
+      "mathMode": "similar_shapes"
     },
     "theory": [
       "Three wooden strips are fixed at some particular angles.",
       "On each of the strips P, Q, R, nails are positioned at equal distances such that P1P2=P2P3=P3P4=P4P5 on strip P and similarly Q1Q2=Q2Q3=Q3Q4=Q4Q5 and R1R2=R2R3=R3R4=R4R5 on strip Q and R, respectively.",
       "Now take any two triangles say P1Q1R1 and P5Q5R5. Measure the sides P1Q1, P5Q5, P1R1, P5R5, R1Q1 and R5Q5.",
-      "Find the ratios 1 1 5 5 PQ P Q , 1 1 5 5 PR P R and 1 1 5 5 R Q R Q .",
+      "Find the ratios 1 1 5 5 PQ P Q, 1 1 5 5 PR P R and 1 1 5 5 R Q R Q.",
       "Observe that 1 1 1 1 1 1 5 5 5 5 5 5 PQ PR R Q P Q P R R Q = = Thus, ∆P1Q1R ~ P5Q5R5 (SSS similarity criterion)",
       "It can be easily shown that any two triangles formed on Y shaped strips are similar."
     ],
@@ -8243,59 +8063,50 @@ window.MATH_10 = [
     "materials": [
       {
         "id": "mm10_15_0",
-        "label": "To draw a system of similar triangles",
+        "label": "Adhesive",
         "kind": "apparatus"
       },
       {
         "id": "mm10_15_1",
-        "label": "adhesive",
+        "label": "Nails",
         "kind": "apparatus"
       },
       {
         "id": "mm10_15_2",
-        "label": "nails",
+        "label": "Cello-tape",
         "kind": "apparatus"
       },
       {
         "id": "mm10_15_3",
-        "label": "cello-tape",
-        "kind": "apparatus"
-      },
-      {
-        "id": "mm10_15_4",
-        "label": "hammer",
+        "label": "Hammer",
         "kind": "apparatus"
       }
     ],
     "setupChecklist": [
       {
         "id": "mc10_15_0",
-        "text": "Prepare To draw a system of similar triangles",
+        "text": "Prepare Adhesive",
         "requires": "mm10_15_0"
       },
       {
         "id": "mc10_15_1",
-        "text": "Prepare adhesive",
+        "text": "Prepare Nails",
         "requires": "mm10_15_1"
       },
       {
         "id": "mc10_15_2",
-        "text": "Prepare nails",
+        "text": "Prepare Cello-tape",
         "requires": "mm10_15_2"
       },
       {
         "id": "mc10_15_3",
-        "text": "Prepare cello-tape",
+        "text": "Prepare Hammer",
         "requires": "mm10_15_3"
-      },
-      {
-        "id": "mc10_15_4",
-        "text": "Prepare hammer",
-        "requires": "mm10_15_4"
       }
     ],
     "procedure": [
-      "Cut a piece of hardboard of a convenient size and paste a white paper on it."
+      "Take three wooden strips say P, Q, R and cut one end of each strip [see ]. Using adhesive/tape, join three ends of each strip such that they all lie in different directions [see ].",
+      "Fix five nails at equal distances on each of the strips and name them P1, P2,..., P5, Q1, Q2,..., Q5 and R1, R2,..., R5 on strips P, Q and R, respectively [see ]."
     ],
     "observations": {
       "captureImage": true,
@@ -8325,7 +8136,7 @@ window.MATH_10 = [
       "Slight thickness of scissors cut or compass slippage can introduce 1–2% measurement error."
     ],
     "teacherNotes": [
-      "By winding a thread at suitable\nnails, we can obtain non-\nequilateral similar triangles also.\n\n136\nLaboratory Manual"
+      "By winding a thread at suitable\nnails, we can obtain non-\nequilateral similar triangles also."
     ],
     "applications": [
       "1. Concept of similarity can be used in\nreducing or enlarging images (like maps\nin atlas) and also in making photographs\nof different sizes from the same negative.\n2. Using the concept of similarity, unknown\ndimensions of an object can be determined\nusing a similar object with known\ndimensions.\n3. Using concept of simi"
@@ -8392,11 +8203,12 @@ window.MATH_10 = [
       "cls": 10,
       "actId": 16,
       "title": "Basic Proportionality Theorem (Thales)",
-      "unit": 2
+      "unit": 2,
+      "mathMode": "bpt"
     },
     "theory": [
       "Set the scale on vertical strips parallel to the base QR of D PQR, say at the points E and F. Measure the distances PE and EQ and also measure the distance PF and FR. It can be easily verified that PE PF EQ FR = This verifies Basic Proportionality Theorem (Thales theorem).",
-      "Repeat the activity as stated above, sliding the scale up and down parallel to the base of the triangle PQR and verify the Thales theorem for different positions of the scales. 138 Laboratory Manual"
+      "Repeat the activity as stated above, sliding the scale up and down parallel to the base of the triangle PQR and verify the Thales theorem for different positions of the scales."
     ],
     "formulas": [
       {
@@ -8407,82 +8219,74 @@ window.MATH_10 = [
     "materials": [
       {
         "id": "mm10_16_0",
-        "label": "cutter",
+        "label": "Cutter",
         "kind": "apparatus"
       },
       {
         "id": "mm10_16_1",
-        "label": "adhesive",
+        "label": "Adhesive",
         "kind": "apparatus"
       },
       {
         "id": "mm10_16_2",
-        "label": "hammer",
+        "label": "Hammer",
         "kind": "apparatus"
       },
       {
         "id": "mm10_16_3",
-        "label": "nails",
+        "label": "Nails",
         "kind": "apparatus"
       },
       {
         "id": "mm10_16_4",
-        "label": "bard board",
+        "label": "Bard board",
         "kind": "apparatus"
       },
       {
         "id": "mm10_16_5",
-        "label": "white paper",
+        "label": "White paper",
         "kind": "apparatus"
       },
       {
         "id": "mm10_16_6",
-        "label": "pulleys",
-        "kind": "apparatus"
-      },
-      {
-        "id": "mm10_16_7",
-        "label": "thread",
+        "label": "Pulleys",
         "kind": "apparatus"
       }
     ],
     "setupChecklist": [
       {
         "id": "mc10_16_0",
-        "text": "Prepare cutter",
+        "text": "Prepare Cutter",
         "requires": "mm10_16_0"
       },
       {
         "id": "mc10_16_1",
-        "text": "Prepare adhesive",
+        "text": "Prepare Adhesive",
         "requires": "mm10_16_1"
       },
       {
         "id": "mc10_16_2",
-        "text": "Prepare hammer",
+        "text": "Prepare Hammer",
         "requires": "mm10_16_2"
       },
       {
         "id": "mc10_16_3",
-        "text": "Prepare nails",
+        "text": "Prepare Nails",
         "requires": "mm10_16_3"
       },
       {
         "id": "mc10_16_4",
-        "text": "Prepare bard board",
+        "text": "Prepare Bard board",
         "requires": "mm10_16_4"
       },
       {
         "id": "mc10_16_5",
-        "text": "Prepare white paper",
+        "text": "Prepare White paper",
         "requires": "mm10_16_5"
       }
     ],
     "procedure": [
-      "Take a coloured paper of size 15 cm × 15 cm.",
-      "On a white paper, draw a triangle ABC.",
-      "Divide the side AB of ∆ABC into some equal parts [say 4 parts].",
-      "Through the points of division, draw line segments parallel to BC and through points of division of AC, draw line segments parallel to AB ."
+      "Cut a piece of hardboard of a convenient size and paste a white paper on it."
     ],
     "observations": {
       "captureImage": true,
@@ -8576,14 +8380,15 @@ window.MATH_10 = [
       "cls": 10,
       "actId": 17,
       "title": "Maths Activity 17",
-      "unit": 2
+      "unit": 2,
+      "mathMode": "sim_area_ratio"
     },
     "theory": [
       "∆AFH contains 4 congruent triangles, with base FH = 2DE.",
       "∆AIL contains 9 congruent triangles, with base IL = 3 DE = 3 2 FH.",
       "In ∆ABC, base BC = 4DE = 2 FH = 4 3 IL.",
       "∆ADE ~ ∆AFH ~ ∆AIL ~ ∆ABC",
-      "2 ar( AFH) 4 FH ar( ADE) 1 DE ∆ = = ∆ . 2 ar( AIL) 9 IL ar( AFH) 4 FH ∆ = = ∆ . 2 ar( ABC) 16 BC ar( AFH) 4 FH ∆ = = ∆ Therefore, areas of similar triangles are proportional to ratio of the squares of their corresponding sides."
+      "2 ar( AFH) 4 FH ar( ADE) 1 DE ∆ = = ∆. 2 ar( AIL) 9 IL ar( AFH) 4 FH ∆ = = ∆. 2 ar( ABC) 16 BC ar( AFH) 4 FH ∆ = = ∆ Therefore, areas of similar triangles are proportional to ratio of the squares of their corresponding sides."
     ],
     "formulas": [
       {
@@ -8594,61 +8399,52 @@ window.MATH_10 = [
     "materials": [
       {
         "id": "mm10_17_0",
-        "label": "To find the relationship between areas and sides of similar triangles. Coloured papers",
+        "label": "Glue",
         "kind": "apparatus"
       },
       {
         "id": "mm10_17_1",
-        "label": "glue",
+        "label": "Geometry box",
         "kind": "apparatus"
       },
       {
         "id": "mm10_17_2",
-        "label": "geometry box",
+        "label": "Scissors/cutters",
         "kind": "apparatus"
       },
       {
         "id": "mm10_17_3",
-        "label": "scissors/cutters",
-        "kind": "apparatus"
-      },
-      {
-        "id": "mm10_17_4",
-        "label": "white paper",
+        "label": "White paper",
         "kind": "apparatus"
       }
     ],
     "setupChecklist": [
       {
         "id": "mc10_17_0",
-        "text": "Prepare To find the relationship between areas and sides of similar triangles. Coloured papers",
+        "text": "Prepare Glue",
         "requires": "mm10_17_0"
       },
       {
         "id": "mc10_17_1",
-        "text": "Prepare glue",
+        "text": "Prepare Geometry box",
         "requires": "mm10_17_1"
       },
       {
         "id": "mc10_17_2",
-        "text": "Prepare geometry box",
+        "text": "Prepare Scissors/cutters",
         "requires": "mm10_17_2"
       },
       {
         "id": "mc10_17_3",
-        "text": "Prepare scissors/cutters",
+        "text": "Prepare White paper",
         "requires": "mm10_17_3"
-      },
-      {
-        "id": "mc10_17_4",
-        "text": "Prepare white paper",
-        "requires": "mm10_17_4"
       }
     ],
     "procedure": [
-      "Take a cardboard of a convenient size and paste a white paper on it.",
-      "Make a triangle (equilateral) on a coloured paper of side x units and cut it out . Call it a unit triangle.",
-      "Make sufficient number of triangles congruent to the unit triangle using coloured papers."
+      "Take a coloured paper of size 15 cm × 15 cm.",
+      "On a white paper, draw a triangle ABC.",
+      "Divide the side AB of ∆ABC into some equal parts [say 4 parts].",
+      "Through the points of division, draw line segments parallel to BC and through points of division of AC, draw line segments parallel to AB [see ]."
     ],
     "observations": {
       "captureImage": true,
@@ -8668,7 +8464,7 @@ window.MATH_10 = [
       ]
     },
     "results": [
-      "This result is useful in comparing the areas of two similar figures.\n \n⎛\n⎝⎜\n⎞\n⎠⎟\n \n⎛\n⎝⎜\n⎞\n⎠⎟\n \n⎛\n⎝⎜\n⎞\n⎠⎟\n\n142\nLaboratory Manual"
+      "This result is useful in comparing the areas of two similar figures.\n \n⎛\n⎝⎜\n⎞\n⎠⎟\n \n⎛\n⎝⎜\n⎞\n⎠⎟\n \n⎛\n⎝⎜\n⎞\n⎠⎟"
     ],
     "precautions": [
       "Use a sharp pencil, straight ruler, and accurately zeroed protractor/compass.",
@@ -8681,7 +8477,7 @@ window.MATH_10 = [
       "Have students try at least two different dimension sets to confirm the result holds universally."
     ],
     "applications": [
-      "This result is useful in comparing the areas of two similar figures.\n \n⎛\n⎝⎜\n⎞\n⎠⎟\n \n⎛\n⎝⎜\n⎞\n⎠⎟\n \n⎛\n⎝⎜\n⎞\n⎠⎟\n\n142\nLaboratory Manual"
+      "This result is useful in comparing the areas of two similar figures.\n \n⎛\n⎝⎜\n⎞\n⎠⎟\n \n⎛\n⎝⎜\n⎞\n⎠⎟\n \n⎛\n⎝⎜\n⎞\n⎠⎟"
     ],
     "examGuide": {
       "topics": [
@@ -8745,7 +8541,8 @@ window.MATH_10 = [
       "cls": 10,
       "actId": 18,
       "title": "Maths Activity 18",
-      "unit": 2
+      "unit": 2,
+      "mathMode": "sim_area_ratio"
     },
     "theory": [
       "∆ABC and ∆PQR are similar. Side BC of ∆ABC = (x + x + x + x) units = 4x units Side QR of ∆PQR = 5x units Ratio of the corresponding sides of ∆ABC and ∆PQR is BC 4 4 QR 5 5 x x = = Area of ∆ABC = 16 unit triangles Area of ∆PQR = 25 unit triangles Ratio of the areas of ∆ABC and ∆PQR = 2 2 16 4 25 5 = = Ratios of the square of corresponding sides of ∆ABC and ∆PQR"
@@ -8759,52 +8556,51 @@ window.MATH_10 = [
     "materials": [
       {
         "id": "mm10_18_0",
-        "label": "geometry box",
+        "label": "Geometry box",
         "kind": "apparatus"
       },
       {
         "id": "mm10_18_1",
-        "label": "sketch pen",
+        "label": "Sketch pen",
         "kind": "apparatus"
       },
       {
         "id": "mm10_18_2",
-        "label": "white paper",
+        "label": "White paper",
         "kind": "apparatus"
       },
       {
         "id": "mm10_18_3",
-        "label": "cardboard",
+        "label": "Cardboard",
         "kind": "apparatus"
       }
     ],
     "setupChecklist": [
       {
         "id": "mc10_18_0",
-        "text": "Prepare geometry box",
+        "text": "Prepare Geometry box",
         "requires": "mm10_18_0"
       },
       {
         "id": "mc10_18_1",
-        "text": "Prepare sketch pen",
+        "text": "Prepare Sketch pen",
         "requires": "mm10_18_1"
       },
       {
         "id": "mc10_18_2",
-        "text": "Prepare white paper",
+        "text": "Prepare White paper",
         "requires": "mm10_18_2"
       },
       {
         "id": "mc10_18_3",
-        "text": "Prepare cardboard",
+        "text": "Prepare Cardboard",
         "requires": "mm10_18_3"
       }
     ],
     "procedure": [
-      "Take a cut-out of the given quadrilateral ABCD from a coloured chart paper and paste it on another chart paper .",
-      "Divide the base (here AB) of the quadrilateral ABCD internally in the ratio (given by scale factor) at P .",
-      "With the help of ruler (scale), join the diagonal AC of the quadrilateral ABCD.",
-      "From P, draw a line-segment PQ||BC, with the help of compasses (set squares or paper folding) meeting AC at R ."
+      "Take a cardboard of a convenient size and paste a white paper on it.",
+      "Make a triangle (equilateral) on a coloured paper of side x units and cut it out [see ]. Call it a unit triangle.",
+      "Make sufficient number of triangles congruent to the unit triangle using coloured papers."
     ],
     "observations": {
       "captureImage": true,
@@ -8901,7 +8697,8 @@ window.MATH_10 = [
       "cls": 10,
       "actId": 19,
       "title": "Maths Activity 19",
-      "unit": 2
+      "unit": 2,
+      "mathMode": "sim_quad"
     },
     "theory": [
       "In ∆ABC, PR||BC. Therefore, ∆APR ~ ∆ABC",
@@ -8917,80 +8714,77 @@ window.MATH_10 = [
     "materials": [
       {
         "id": "mm10_19_0",
-        "label": "geometry box",
+        "label": "Geometry box",
         "kind": "apparatus"
       },
       {
         "id": "mm10_19_1",
-        "label": "cutter",
+        "label": "Cutter",
         "kind": "apparatus"
       },
       {
         "id": "mm10_19_2",
-        "label": "eraser",
+        "label": "Eraser",
         "kind": "apparatus"
       },
       {
         "id": "mm10_19_3",
-        "label": "drawing pins",
+        "label": "Drawing pins",
         "kind": "apparatus"
       },
       {
         "id": "mm10_19_4",
-        "label": "glue",
+        "label": "Glue",
         "kind": "apparatus"
       },
       {
         "id": "mm10_19_5",
-        "label": "pins",
+        "label": "Pins",
         "kind": "apparatus"
       },
       {
         "id": "mm10_19_6",
-        "label": "sketch pens",
-        "kind": "apparatus"
-      },
-      {
-        "id": "mm10_19_7",
-        "label": "tape",
+        "label": "Sketch pens",
         "kind": "apparatus"
       }
     ],
     "setupChecklist": [
       {
         "id": "mc10_19_0",
-        "text": "Prepare geometry box",
+        "text": "Prepare Geometry box",
         "requires": "mm10_19_0"
       },
       {
         "id": "mc10_19_1",
-        "text": "Prepare cutter",
+        "text": "Prepare Cutter",
         "requires": "mm10_19_1"
       },
       {
         "id": "mc10_19_2",
-        "text": "Prepare eraser",
+        "text": "Prepare Eraser",
         "requires": "mm10_19_2"
       },
       {
         "id": "mc10_19_3",
-        "text": "Prepare drawing pins",
+        "text": "Prepare Drawing pins",
         "requires": "mm10_19_3"
       },
       {
         "id": "mc10_19_4",
-        "text": "Prepare glue",
+        "text": "Prepare Glue",
         "requires": "mm10_19_4"
       },
       {
         "id": "mc10_19_5",
-        "text": "Prepare pins",
+        "text": "Prepare Pins",
         "requires": "mm10_19_5"
       }
     ],
     "procedure": [
-      "Take a glazed paper and draw a right angled triangle whose base is ‘b’ units and perpendicular is ‘a’ units",
-      "Take another glazed paper and draw a right angled triangle whose base is ‘a’ units and perpendicular is ‘b’ units"
+      "Take a cut-out of the given quadrilateral ABCD from a coloured chart paper and paste it on another chart paper [see ].",
+      "Divide the base (here AB) of the quadrilateral ABCD internally in the ratio (given by scale factor) at P [see ].",
+      "With the help of ruler (scale), join the diagonal AC of the quadrilateral ABCD.",
+      "From P, draw a line-segment PQ||BC, with the help of compasses (set squares or paper folding) meeting AC at R [see ]."
     ],
     "observations": {
       "captureImage": true,
@@ -9010,7 +8804,7 @@ window.MATH_10 = [
       ]
     },
     "results": [
-      "This activity can be used in day to day life in making pictures (photographs) of\nsame object in different sizes.\n\n148\nLaboratory Manual"
+      "This activity can be used in day to day life in making pictures (photographs) of\nsame object in different sizes."
     ],
     "precautions": [
       "Use a sharp pencil, straight ruler, and accurately zeroed protractor/compass.",
@@ -9023,7 +8817,7 @@ window.MATH_10 = [
       "Have students try at least two different dimension sets to confirm the result holds universally."
     ],
     "applications": [
-      "This activity can be used in day to day life in making pictures (photographs) of\nsame object in different sizes.\n\n148\nLaboratory Manual"
+      "This activity can be used in day to day life in making pictures (photographs) of\nsame object in different sizes."
     ],
     "examGuide": {
       "topics": [
@@ -9087,12 +8881,13 @@ window.MATH_10 = [
       "cls": 10,
       "actId": 20,
       "title": "Pythagoras Theorem",
-      "unit": 2
+      "unit": 2,
+      "mathMode": "pythagoras"
     },
     "theory": [
       "∆DPC is right angled at P.",
       "Area of 1 APD= 2 ba ∆ sq. units. Area of 1 PBC= 2 ab ∆ sq. units. Area of 2 1 PCD= 2 c ∆ sq. units.",
-      "Area of the trapezium ABCD = ar(∆APD) + ar(∆PBC) + ar(∆PCD) So, ( )( ) 2 1 1 1 1 2 2 2 2 a b a b ab ab c + + = + + ⎛ ⎝⎜ ⎞ ⎠⎟ ⎛ ⎝⎜ ⎞ ⎠⎟ 150 Laboratory Manual i.e., (a+b)2 = (ab + ab + c²) i.e., a² + b² + 2ab= (ab + ab + c²) i.e., a² + b² = c² Hence, Pythagoras theorem is verified."
+      "Area of the trapezium ABCD = ar(∆APD) + ar(∆PBC) + ar(∆PCD) So, ( )( ) 2 1 1 1 1 2 2 2 2 a b a b ab ab c + + = + + ⎛ ⎝⎜ ⎞ ⎠⎟ ⎛ ⎝⎜ ⎞ ⎠⎟ i.e., (a+b)2 = (ab + ab + c²) i.e., a² + b² + 2ab= (ab + ab + c²) i.e., a² + b² = c² Hence, Pythagoras theorem is verified."
     ],
     "formulas": [
       {
@@ -9103,59 +8898,50 @@ window.MATH_10 = [
     "materials": [
       {
         "id": "mm10_20_0",
-        "label": "To verify Pythagoras Theorem. Chart paper",
+        "label": "Glazed papers of different colours",
         "kind": "apparatus"
       },
       {
         "id": "mm10_20_1",
-        "label": "glazed papers of different colours",
+        "label": "Geometry box",
         "kind": "apparatus"
       },
       {
         "id": "mm10_20_2",
-        "label": "geometry box",
+        "label": "Scissors",
         "kind": "apparatus"
       },
       {
         "id": "mm10_20_3",
-        "label": "scissors",
-        "kind": "apparatus"
-      },
-      {
-        "id": "mm10_20_4",
-        "label": "adhesive",
+        "label": "Adhesive",
         "kind": "apparatus"
       }
     ],
     "setupChecklist": [
       {
         "id": "mc10_20_0",
-        "text": "Prepare To verify Pythagoras Theorem. Chart paper",
+        "text": "Prepare Glazed papers of different colours",
         "requires": "mm10_20_0"
       },
       {
         "id": "mc10_20_1",
-        "text": "Prepare glazed papers of different colours",
+        "text": "Prepare Geometry box",
         "requires": "mm10_20_1"
       },
       {
         "id": "mc10_20_2",
-        "text": "Prepare geometry box",
+        "text": "Prepare Scissors",
         "requires": "mm10_20_2"
       },
       {
         "id": "mc10_20_3",
-        "text": "Prepare scissors",
+        "text": "Prepare Adhesive",
         "requires": "mm10_20_3"
-      },
-      {
-        "id": "mc10_20_4",
-        "text": "Prepare adhesive",
-        "requires": "mm10_20_4"
       }
     ],
     "procedure": [
-      "Pythagoras Theorem"
+      "Take a glazed paper and draw a right angled triangle whose base is ‘b’ units and perpendicular is ‘a’ units.",
+      "Take another glazed paper and draw a right angled triangle whose base is ‘a’ units and perpendicular is ‘b’ units."
     ],
     "observations": {
       "captureImage": true,
@@ -9250,7 +9036,8 @@ window.MATH_10 = [
       "cls": 10,
       "actId": 21,
       "title": "Maths Activity 21",
-      "unit": 3
+      "unit": 3,
+      "mathMode": "pythagoras"
     },
     "theory": [
       "Area of one right angled triangle = 1 sq.units 2 ab Area of four right angled triangles = 1 4 sq.units 2 ab × = 2ab sq. units. Area of the square of side (a – b) units = (a – b)2 sq. units = (a² – 2ab + b²) sq. units.",
@@ -9265,61 +9052,52 @@ window.MATH_10 = [
     "materials": [
       {
         "id": "mm10_21_0",
-        "label": "To verify Pythagoras theorem by Bhaskara method. Chart papers of different colours",
+        "label": "Glazed papers",
         "kind": "apparatus"
       },
       {
         "id": "mm10_21_1",
-        "label": "glazed papers",
+        "label": "Geometry box",
         "kind": "apparatus"
       },
       {
         "id": "mm10_21_2",
-        "label": "geometry box",
+        "label": "Scissors",
         "kind": "apparatus"
       },
       {
         "id": "mm10_21_3",
-        "label": "scissors",
-        "kind": "apparatus"
-      },
-      {
-        "id": "mm10_21_4",
-        "label": "adhesive",
+        "label": "Adhesive",
         "kind": "apparatus"
       }
     ],
     "setupChecklist": [
       {
         "id": "mc10_21_0",
-        "text": "Prepare To verify Pythagoras theorem by Bhaskara method. Chart papers of different colours",
+        "text": "Prepare Glazed papers",
         "requires": "mm10_21_0"
       },
       {
         "id": "mc10_21_1",
-        "text": "Prepare glazed papers",
+        "text": "Prepare Geometry box",
         "requires": "mm10_21_1"
       },
       {
         "id": "mc10_21_2",
-        "text": "Prepare geometry box",
+        "text": "Prepare Scissors",
         "requires": "mm10_21_2"
       },
       {
         "id": "mc10_21_3",
-        "text": "Prepare scissors",
+        "text": "Prepare Adhesive",
         "requires": "mm10_21_3"
-      },
-      {
-        "id": "mc10_21_4",
-        "text": "Prepare adhesive",
-        "requires": "mm10_21_4"
       }
     ],
     "procedure": [
-      "Take a coloured chart paper of a convenient size and draw a circle of a suitable radius on it. Cut out this circle and paste it on a cardboard.",
-      "Take points P, Q and R on the circle .",
-      "Through the points P, Q and R form a number of creases and select those which touch the circle. These creases will be tangents to the circle."
+      "Take a chart paper and draw a right angled triangle whose sides are a, b and c units,.",
+      "Make three replicas of the triangle from different coloured chart papers.",
+      "Paste all the four triangles to make a square.",
+      "Name the square as PQRS whose side is c units."
     ],
     "observations": {
       "captureImage": true,
@@ -9416,7 +9194,8 @@ window.MATH_10 = [
       "cls": 10,
       "actId": 22,
       "title": "Maths Activity 22",
-      "unit": 3
+      "unit": 3,
+      "mathMode": "tangent_perp"
     },
     "theory": [
       "Take triangles POP1 and POP2 Clearly OP1 > OP, OP² > OP. In fact, OP is less than any other line segment joining O to any point on BC other than P, i.e., OP is the shortest of all these. Therefore, OP ⊥ BC. Hence, tangent to the circle at a point is perpendicular to the radius through that point. Similarly, it can be shown that OQ ⊥ AC and OR ⊥ AB."
@@ -9430,50 +9209,51 @@ window.MATH_10 = [
     "materials": [
       {
         "id": "mm10_22_0",
-        "label": "adhesive",
+        "label": "Adhesive",
         "kind": "apparatus"
       },
       {
         "id": "mm10_22_1",
-        "label": "scissors/cutter",
+        "label": "Scissors/cutter",
         "kind": "apparatus"
       },
       {
         "id": "mm10_22_2",
-        "label": "geometry box",
+        "label": "Geometry box",
         "kind": "apparatus"
       },
       {
         "id": "mm10_22_3",
-        "label": "cardboard",
+        "label": "Cardboard",
         "kind": "apparatus"
       }
     ],
     "setupChecklist": [
       {
         "id": "mc10_22_0",
-        "text": "Prepare adhesive",
+        "text": "Prepare Adhesive",
         "requires": "mm10_22_0"
       },
       {
         "id": "mc10_22_1",
-        "text": "Prepare scissors/cutter",
+        "text": "Prepare Scissors/cutter",
         "requires": "mm10_22_1"
       },
       {
         "id": "mc10_22_2",
-        "text": "Prepare geometry box",
+        "text": "Prepare Geometry box",
         "requires": "mm10_22_2"
       },
       {
         "id": "mc10_22_3",
-        "text": "Prepare cardboard",
+        "text": "Prepare Cardboard",
         "requires": "mm10_22_3"
       }
     ],
     "procedure": [
-      "Take a cardboard of a suitable size and paste a coloured sheet on it.",
-      "Draw a circle of suitable radius on a coloured sheet and cut it out ."
+      "Take a coloured chart paper of a convenient size and draw a circle of a suitable radius on it. Cut out this circle and paste it on a cardboard.",
+      "Take points P, Q and R on the circle [see ].",
+      "Through the points P, Q and R form a number of creases and select those which touch the circle. These creases will be tangents to the circle."
     ],
     "observations": {
       "captureImage": true,
@@ -9570,12 +9350,13 @@ window.MATH_10 = [
       "cls": 10,
       "actId": 23,
       "title": "Maths Activity 23",
-      "unit": 3
+      "unit": 3,
+      "mathMode": "tangent_count"
     },
     "theory": [
       "If the point P is outside the circle, there are two tangents PA and PB",
-      "If the point P is on the circle, there is only one tangent at P .",
-      "If the point P is inside the circle, there is no tangent at P to the circle. ."
+      "If the point P is on the circle, there is only one tangent at P.",
+      "If the point P is inside the circle, there is no tangent at P to the circle.."
     ],
     "formulas": [
       {
@@ -9586,61 +9367,50 @@ window.MATH_10 = [
     "materials": [
       {
         "id": "mm10_23_0",
-        "label": "To find the number of tangents from a point to a circle. Cardboard",
+        "label": "Geometry box",
         "kind": "apparatus"
       },
       {
         "id": "mm10_23_1",
-        "label": "geometry box",
+        "label": "Cutter",
         "kind": "apparatus"
       },
       {
         "id": "mm10_23_2",
-        "label": "cutter",
+        "label": "Different coloured sheets",
         "kind": "apparatus"
       },
       {
         "id": "mm10_23_3",
-        "label": "different coloured sheets",
-        "kind": "apparatus"
-      },
-      {
-        "id": "mm10_23_4",
-        "label": "adhesive",
+        "label": "Adhesive",
         "kind": "apparatus"
       }
     ],
     "setupChecklist": [
       {
         "id": "mc10_23_0",
-        "text": "Prepare To find the number of tangents from a point to a circle. Cardboard",
+        "text": "Prepare Geometry box",
         "requires": "mm10_23_0"
       },
       {
         "id": "mc10_23_1",
-        "text": "Prepare geometry box",
+        "text": "Prepare Cutter",
         "requires": "mm10_23_1"
       },
       {
         "id": "mc10_23_2",
-        "text": "Prepare cutter",
+        "text": "Prepare Different coloured sheets",
         "requires": "mm10_23_2"
       },
       {
         "id": "mc10_23_3",
-        "text": "Prepare different coloured sheets",
+        "text": "Prepare Adhesive",
         "requires": "mm10_23_3"
-      },
-      {
-        "id": "mc10_23_4",
-        "text": "Prepare adhesive",
-        "requires": "mm10_23_4"
       }
     ],
     "procedure": [
-      "Draw a circle of any radius, say a units, with centre O on a coloured glazed paper of a convenient size .",
-      "Take any point P outside the circle.",
-      "Place a ruler touching the point P and the circle, lift the paper and fold it to create a crease passing through P ."
+      "Take a cardboard of a suitable size and paste a coloured sheet on it.",
+      "Draw a circle of suitable radius on a coloured sheet and cut it out [see ]."
     ],
     "observations": {
       "captureImage": true,
@@ -9737,7 +9507,8 @@ window.MATH_10 = [
       "cls": 10,
       "actId": 24,
       "title": "Lengths of Two Tangents from External Point",
-      "unit": 3
+      "unit": 3,
+      "mathMode": "tangent_equal"
     },
     "theory": [
       "Fold the circle along OP.",
@@ -9752,52 +9523,51 @@ window.MATH_10 = [
     "materials": [
       {
         "id": "mm10_24_0",
-        "label": "geometry box",
+        "label": "Geometry box",
         "kind": "apparatus"
       },
       {
         "id": "mm10_24_1",
-        "label": "sketch pen",
+        "label": "Sketch pen",
         "kind": "apparatus"
       },
       {
         "id": "mm10_24_2",
-        "label": "scissors",
+        "label": "Scissors",
         "kind": "apparatus"
       },
       {
         "id": "mm10_24_3",
-        "label": "cutter and glue",
+        "label": "Cutter and glue",
         "kind": "apparatus"
       }
     ],
     "setupChecklist": [
       {
         "id": "mc10_24_0",
-        "text": "Prepare geometry box",
+        "text": "Prepare Geometry box",
         "requires": "mm10_24_0"
       },
       {
         "id": "mc10_24_1",
-        "text": "Prepare sketch pen",
+        "text": "Prepare Sketch pen",
         "requires": "mm10_24_1"
       },
       {
         "id": "mc10_24_2",
-        "text": "Prepare scissors",
+        "text": "Prepare Scissors",
         "requires": "mm10_24_2"
       },
       {
         "id": "mc10_24_3",
-        "text": "Prepare cutter and glue",
+        "text": "Prepare Cutter and glue",
         "requires": "mm10_24_3"
       }
     ],
     "procedure": [
-      "Place a table on the ground of a school.",
-      "Place a clinometer (a stand fitted with 0º–360º protractor and a straw whose central line coincides with 0º–360º line) on the table.",
-      "Now face it towards the building of the school.",
-      "Peep out through the straw to the top of the school building and note the angle (θ) through which the protractor turns from 0º–360º line."
+      "Draw a circle of any radius, say a units, with centre O on a coloured glazed paper of a convenient size [see ].",
+      "Take any point P outside the circle.",
+      "Place a ruler touching the point P and the circle, lift the paper and fold it to create a crease passing through P [see ]."
     ],
     "observations": {
       "captureImage": true,
@@ -9817,7 +9587,7 @@ window.MATH_10 = [
       ]
     },
     "results": [
-      "This result is useful in solving problems in geometry and mensuration.\n\n160\nLaboratory Manual"
+      "This result is useful in solving problems in geometry and mensuration."
     ],
     "precautions": [
       "Use a sharp pencil, straight ruler, and accurately zeroed protractor/compass.",
@@ -9830,7 +9600,7 @@ window.MATH_10 = [
       "Have students try at least two different dimension sets to confirm the result holds universally."
     ],
     "applications": [
-      "This result is useful in solving problems in geometry and mensuration.\n\n160\nLaboratory Manual"
+      "This result is useful in solving problems in geometry and mensuration."
     ],
     "examGuide": {
       "topics": [
@@ -9891,10 +9661,11 @@ window.MATH_10 = [
       "cls": 10,
       "actId": 25,
       "title": "Clinometer — Heights & Distances",
-      "unit": 3
+      "unit": 3,
+      "mathMode": "clinometer"
     },
     "theory": [
-      "Using the knowledge of trigonometric ratios, we have : H – tan θ= h d , where H is the height of the building. i.e., H = h + dtanθ"
+      "Using the knowledge of trigonometric ratios, we have : H – tan θ= h d, where H is the height of the building. i.e., H = h + dtanθ"
     ],
     "formulas": [
       {
@@ -9905,32 +9676,32 @@ window.MATH_10 = [
     "materials": [
       {
         "id": "mm10_25_0",
-        "label": "a measuring tape 50 m long",
+        "label": "A measuring tape 50 m long",
         "kind": "apparatus"
       },
       {
         "id": "mm10_25_1",
-        "label": "table or stool",
+        "label": "Table or stool",
         "kind": "apparatus"
       }
     ],
     "setupChecklist": [
       {
         "id": "mc10_25_0",
-        "text": "Prepare a measuring tape 50 m long",
+        "text": "Prepare A measuring tape 50 m long",
         "requires": "mm10_25_0"
       },
       {
         "id": "mc10_25_1",
-        "text": "Prepare table or stool",
+        "text": "Prepare Table or stool",
         "requires": "mm10_25_1"
       }
     ],
     "procedure": [
-      "Draw a circle of radius say r units on a thick sheet of paper, cut it out and paste it on the cardboard.",
-      "Cut the coloured threads of different sizes in pairs.",
-      "Fill up the circle by pasting one set of coloured threads of different sizes in concentric pattern so that there is no gap left in between the threads",
-      "Arrange the other set of coloured threads starting from smallest to the largest in the pattern shown in . Last thread will be of same colour and same length as that of the outermost thread of the circle"
+      "Place a table on the ground of a school.",
+      "Place a clinometer (a stand fitted with 0º–360º protractor and a straw whose central line coincides with 0º–360º line) on the table.",
+      "Now face it towards the building of the school.",
+      "Peep out through the straw to the top of the school building and note the angle (θ) through which the protractor turns from 0º–360º line."
     ],
     "observations": {
       "captureImage": true,
@@ -9950,7 +9721,7 @@ window.MATH_10 = [
       ]
     },
     "results": [
-      "1. A clinometer can be used in measuring an angle of elevation and an angle of\ndepression.\n2. It can be used in measuring the heights of distant (inaccessible) objects,\nwhere it is difficult to measure the height directly.\n\n162\nLaboratory Manual"
+      "1. A clinometer can be used in measuring an angle of elevation and an angle of\ndepression.\n2. It can be used in measuring the heights of distant (inaccessible) objects,\nwhere it is difficult to measure the height directly."
     ],
     "precautions": [
       "Use a sharp pencil, straight ruler, and accurately zeroed protractor/compass.",
@@ -9963,7 +9734,7 @@ window.MATH_10 = [
       "Have students try at least two different dimension sets to confirm the result holds universally."
     ],
     "applications": [
-      "1. A clinometer can be used in measuring an angle of elevation and an angle of\ndepression.\n2. It can be used in measuring the heights of distant (inaccessible) objects,\nwhere it is difficult to measure the height directly.\n\n162\nLaboratory Manual"
+      "1. A clinometer can be used in measuring an angle of elevation and an angle of\ndepression.\n2. It can be used in measuring the heights of distant (inaccessible) objects,\nwhere it is difficult to measure the height directly."
     ],
     "examGuide": {
       "topics": [
@@ -10024,7 +9795,8 @@ window.MATH_10 = [
       "cls": 10,
       "actId": 26,
       "title": "Maths Activity 26",
-      "unit": 3
+      "unit": 3,
+      "mathMode": "circle_area"
     },
     "theory": [
       "Number and size of threads pasted on the circle and number and size of thread pasted in the form of triangle are the same.",
@@ -10042,71 +9814,62 @@ window.MATH_10 = [
     "materials": [
       {
         "id": "mm10_26_0",
-        "label": "To obtain formula for area of a circle experimentally. Threads of different colours",
+        "label": "Scissors",
         "kind": "apparatus"
       },
       {
         "id": "mm10_26_1",
-        "label": "scissors",
+        "label": "Cardboard",
         "kind": "apparatus"
       },
       {
         "id": "mm10_26_2",
-        "label": "cardboard",
+        "label": "Thick sheet of paper",
         "kind": "apparatus"
       },
       {
         "id": "mm10_26_3",
-        "label": "thick sheet of paper",
+        "label": "Adhesive",
         "kind": "apparatus"
       },
       {
         "id": "mm10_26_4",
-        "label": "adhesive",
-        "kind": "apparatus"
-      },
-      {
-        "id": "mm10_26_5",
-        "label": "ruler",
+        "label": "Ruler",
         "kind": "apparatus"
       }
     ],
     "setupChecklist": [
       {
         "id": "mc10_26_0",
-        "text": "Prepare To obtain formula for area of a circle experimentally. Threads of different colours",
+        "text": "Prepare Scissors",
         "requires": "mm10_26_0"
       },
       {
         "id": "mc10_26_1",
-        "text": "Prepare scissors",
+        "text": "Prepare Cardboard",
         "requires": "mm10_26_1"
       },
       {
         "id": "mc10_26_2",
-        "text": "Prepare cardboard",
+        "text": "Prepare Thick sheet of paper",
         "requires": "mm10_26_2"
       },
       {
         "id": "mc10_26_3",
-        "text": "Prepare thick sheet of paper",
+        "text": "Prepare Adhesive",
         "requires": "mm10_26_3"
       },
       {
         "id": "mc10_26_4",
-        "text": "Prepare adhesive",
+        "text": "Prepare Ruler",
         "requires": "mm10_26_4"
-      },
-      {
-        "id": "mc10_26_5",
-        "text": "Prepare ruler",
-        "requires": "mm10_26_5"
       }
     ],
     "procedure": [
-      "Take an acrylic sheet of a convenient size and cut out a circle of suitable radius from it .",
-      "Cut out a sector of, say 120º angle, from the circle .",
-      "Make a cone from this sector by joining the two ends along the radii of the sector"
+      "Draw a circle of radius say r units on a thick sheet of paper, cut it out and paste it on the cardboard.",
+      "Cut the coloured threads of different sizes in pairs.",
+      "Fill up the circle by pasting one set of coloured threads of different sizes in concentric pattern so that there is no gap left in between the threads.",
+      "Arrange the other set of coloured threads starting from smallest to the largest in the pattern shown in. Last thread will be of same colour and same length as that of the outermost thread of the circle."
     ],
     "observations": {
       "captureImage": true,
@@ -10136,7 +9899,7 @@ window.MATH_10 = [
       "Slight thickness of scissors cut or compass slippage can introduce 1–2% measurement error."
     ],
     "teacherNotes": [
-      "Thinner the thread more is the\naccuracy. is not drawn to\nscale.\n\n164\nLaboratory Manual"
+      "Thinner the thread more is the\naccuracy. is not drawn to\nscale."
     ],
     "applications": [
       "This result can be used in finding areas of\nflower beds of circular and semi-circular\nshapes and also for making circular designs and\nin estimating the number of circular tiles\nrequired to cover a floor."
@@ -10203,10 +9966,11 @@ window.MATH_10 = [
       "cls": 10,
       "actId": 27,
       "title": "Maths Activity 27",
-      "unit": 3
+      "unit": 3,
+      "mathMode": "frustum"
     },
     "theory": [
-      "The solid shown in is called the frustum of a cone. Its base and top are two circles of different radii. The height of this frustum is the length of the line segment joining the centres of circles at the top and bottom. Slant height of the frustum is the difference of the slant height of the original cone and the slant height of the cut off cone."
+      "The solid obtained is called the frustum of a cone. Its base and top are two circles of different radii. The height of this frustum is the length of the line segment joining the centres of circles at the top and bottom. Slant height of the frustum is the difference of the slant height of the original cone and the slant height of the cut off cone."
     ],
     "formulas": [
       {
@@ -10217,60 +9981,51 @@ window.MATH_10 = [
     "materials": [
       {
         "id": "mm10_27_0",
-        "label": "To form a frustum of a cone. Geometry box",
+        "label": "Sketch pens",
         "kind": "apparatus"
       },
       {
         "id": "mm10_27_1",
-        "label": "sketch pens",
+        "label": "Cellotape",
         "kind": "apparatus"
       },
       {
         "id": "mm10_27_2",
-        "label": "cellotape",
+        "label": "Acrylic sheet",
         "kind": "apparatus"
       },
       {
         "id": "mm10_27_3",
-        "label": "acrylic sheet",
-        "kind": "apparatus"
-      },
-      {
-        "id": "mm10_27_4",
-        "label": "cutter",
+        "label": "Cutter",
         "kind": "apparatus"
       }
     ],
     "setupChecklist": [
       {
         "id": "mc10_27_0",
-        "text": "Prepare To form a frustum of a cone. Geometry box",
+        "text": "Prepare Sketch pens",
         "requires": "mm10_27_0"
       },
       {
         "id": "mc10_27_1",
-        "text": "Prepare sketch pens",
+        "text": "Prepare Cellotape",
         "requires": "mm10_27_1"
       },
       {
         "id": "mc10_27_2",
-        "text": "Prepare cellotape",
+        "text": "Prepare Acrylic sheet",
         "requires": "mm10_27_2"
       },
       {
         "id": "mc10_27_3",
-        "text": "Prepare acrylic sheet",
+        "text": "Prepare Cutter",
         "requires": "mm10_27_3"
-      },
-      {
-        "id": "mc10_27_4",
-        "text": "Prepare cutter",
-        "requires": "mm10_27_4"
       }
     ],
     "procedure": [
-      "Make a frustum of a cone by cutting a smaller cone from a bigger cone using an acrylic sheet as explained in Activity 27 [see and ].",
-      "Name the radii of the bigger cone and smaller cone as r1 and r², respectively, slant heights of the bigger cone and smaller cone as l1 and l² , respectively and heights as h1 and h², respectively."
+      "Take an acrylic sheet of a convenient size and cut out a circle of suitable radius from it [see ].",
+      "Cut out a sector of, say 120º angle, from the circle [see ].",
+      "Make a cone from this sector by joining the two ends along the radii of the sector."
     ],
     "observations": {
       "captureImage": true,
@@ -10300,7 +10055,7 @@ window.MATH_10 = [
       "Slight thickness of scissors cut or compass slippage can introduce 1–2% measurement error."
     ],
     "teacherNotes": [
-      "An alternative method to form a frustum\nDraw two concentric circles of radii r 1 and\nr2 (r 1 > r2) on a acrylic sheet. Mark a sector\nof the bigger circle and cut out the shaded\nregion . Now fold it and form a\nfrustum of a cone.\n\n166\nLaboratory Manual"
+      "An alternative method to form a frustum\nDraw two concentric circles of radii r 1 and\nr2 (r 1 > r2) on a acrylic sheet. Mark a sector\nof the bigger circle and cut out the shaded\nregion. Now fold it and form a\nfrustum of a cone."
     ],
     "applications": [
       "1. This activity may be used to\nexplain the concepts related to a\nfrustum of a cone.\n2. Frustum like shapes are very much\nin use in daily life such as buckets,\ntumblers, lamp shades, etc."
@@ -10367,7 +10122,8 @@ window.MATH_10 = [
       "cls": 10,
       "actId": 28,
       "title": "Frustum of a Cone (SA & Volume)",
-      "unit": 3
+      "unit": 3,
+      "mathMode": "frustum"
     },
     "theory": [
       "Surface Area: (i) Curved surface area of the frustum = Curved surface of the bigger cone – Curved surface of the cut off cone = πr1l1 – πr2l2 (ii) Total surface area = πr1l1 – πr2l2 + areas of the top and base = πr1l1 – πr2l2 + πr2 2 + πr1 2 Volume : Volume of the frustum = Volume of the bigger cone – Volume of the cut off cone = 2 2 1 1 2 2 1 1 – 3 3 r h r h π π"
@@ -10381,40 +10137,40 @@ window.MATH_10 = [
     "materials": [
       {
         "id": "mm10_28_0",
-        "label": "geometry box",
+        "label": "Geometry box",
         "kind": "apparatus"
       },
       {
         "id": "mm10_28_1",
-        "label": "sketch pens",
+        "label": "Sketch pens",
         "kind": "apparatus"
       },
       {
         "id": "mm10_28_2",
-        "label": "cellotape",
+        "label": "Cellotape",
         "kind": "apparatus"
       }
     ],
     "setupChecklist": [
       {
         "id": "mc10_28_0",
-        "text": "Prepare geometry box",
+        "text": "Prepare Geometry box",
         "requires": "mm10_28_0"
       },
       {
         "id": "mc10_28_1",
-        "text": "Prepare sketch pens",
+        "text": "Prepare Sketch pens",
         "requires": "mm10_28_1"
       },
       {
         "id": "mc10_28_2",
-        "text": "Prepare cellotape",
+        "text": "Prepare Cellotape",
         "requires": "mm10_28_2"
       }
     ],
     "procedure": [
-      "Collect data on heights of the students of a school and make a frequency distribution table, containing, say, five classes as given below: Height a-b b-c c-d d-e e-f Frequency f 1 f² f 3 f 4 f 5",
-      "Form a cumulative frequency table of less than type of the above data as given below :"
+      "Make a frustum of a cone by cutting a smaller cone from a bigger cone using an acrylic sheet as explained in Activity 27 [see and ].",
+      "Name the radii of the bigger cone and smaller cone as r1 and r2, respectively, slant heights of the bigger cone and smaller cone as l1 and l2, respectively and heights as h1 and h2, respectively."
     ],
     "observations": {
       "captureImage": true,
@@ -10434,7 +10190,7 @@ window.MATH_10 = [
       ]
     },
     "results": [
-      "These results may be used in finding the material required in making containers/\nobjects in the shape of a frustum of a cone and also to find their capacities.\n\n168\nLaboratory Manual"
+      "These results may be used in finding the material required in making containers/\nobjects in the shape of a frustum of a cone and also to find their capacities."
     ],
     "precautions": [
       "Use a sharp pencil, straight ruler, and accurately zeroed protractor/compass.",
@@ -10447,7 +10203,7 @@ window.MATH_10 = [
       "Have students try at least two different dimension sets to confirm the result holds universally."
     ],
     "applications": [
-      "These results may be used in finding the material required in making containers/\nobjects in the shape of a frustum of a cone and also to find their capacities.\n\n168\nLaboratory Manual"
+      "These results may be used in finding the material required in making containers/\nobjects in the shape of a frustum of a cone and also to find their capacities."
     ],
     "examGuide": {
       "topics": [
@@ -10508,7 +10264,8 @@ window.MATH_10 = [
       "cls": 10,
       "actId": 29,
       "title": "Cumulative Frequency Curve (Ogive)",
-      "unit": 3
+      "unit": 3,
+      "mathMode": "ogive_less"
     },
     "theory": [
       "The curve is an uprising curve, with cumulative frequencies rising from lower to higher. This is called “less than type ogive”."
@@ -10522,70 +10279,70 @@ window.MATH_10 = [
     "materials": [
       {
         "id": "mm10_29_0",
-        "label": "ruler",
+        "label": "Ruler",
         "kind": "apparatus"
       },
       {
         "id": "mm10_29_1",
-        "label": "squared paper",
+        "label": "Squared paper",
         "kind": "apparatus"
       },
       {
         "id": "mm10_29_2",
-        "label": "sketch pens",
+        "label": "Sketch pens",
         "kind": "apparatus"
       },
       {
         "id": "mm10_29_3",
-        "label": "cellotape",
+        "label": "Cellotape",
         "kind": "apparatus"
       },
       {
         "id": "mm10_29_4",
-        "label": "cutter",
+        "label": "Cutter",
         "kind": "apparatus"
       },
       {
         "id": "mm10_29_5",
-        "label": "glue",
+        "label": "Glue",
         "kind": "apparatus"
       }
     ],
     "setupChecklist": [
       {
         "id": "mc10_29_0",
-        "text": "Prepare ruler",
+        "text": "Prepare Ruler",
         "requires": "mm10_29_0"
       },
       {
         "id": "mc10_29_1",
-        "text": "Prepare squared paper",
+        "text": "Prepare Squared paper",
         "requires": "mm10_29_1"
       },
       {
         "id": "mc10_29_2",
-        "text": "Prepare sketch pens",
+        "text": "Prepare Sketch pens",
         "requires": "mm10_29_2"
       },
       {
         "id": "mc10_29_3",
-        "text": "Prepare cellotape",
+        "text": "Prepare Cellotape",
         "requires": "mm10_29_3"
       },
       {
         "id": "mc10_29_4",
-        "text": "Prepare cutter",
+        "text": "Prepare Cutter",
         "requires": "mm10_29_4"
       },
       {
         "id": "mc10_29_5",
-        "text": "Prepare glue",
+        "text": "Prepare Glue",
         "requires": "mm10_29_5"
       }
     ],
     "procedure": [
-      "Collect data on heights of students of your school and make a frequency distribution table as given below : Height a-b b-c c-d d-e e-f Frequency f 1 f² f 3 f 4 f 5",
-      "Form a cumulative frequency table of more than type from the above data as given below:"
+      "Collect data on heights of the students of a school and make a frequency distribution table, containing, say, five classes as given below: Height a-b b-c c-d d-e e-f Frequency f 1 f 2 f 3 f 4 f 5",
+      "Form a cumulative frequency table of less than type of the above data as given below :"
     ],
     "observations": {
       "captureImage": true,
@@ -10679,10 +10436,11 @@ window.MATH_10 = [
       "cls": 10,
       "actId": 30,
       "title": "Maths Activity 30",
-      "unit": 3
+      "unit": 3,
+      "mathMode": "ogive_more"
     },
     "theory": [
-      "The curve in is falling curve with cumulative frequencies falling from higher to lower frequencies. This is called a cumulative frequency curve or an ogive of “more than type”."
+      "The curve is falling curve with cumulative frequencies falling from higher to lower frequencies. This is called a cumulative frequency curve or an ogive of “more than type”."
     ],
     "formulas": [
       {
@@ -10693,75 +10451,70 @@ window.MATH_10 = [
     "materials": [
       {
         "id": "mm10_30_0",
-        "label": "ruler",
+        "label": "Ruler",
         "kind": "apparatus"
       },
       {
         "id": "mm10_30_1",
-        "label": "squared paper",
+        "label": "Squared paper",
         "kind": "apparatus"
       },
       {
         "id": "mm10_30_2",
-        "label": "sketch pens",
+        "label": "Sketch pens",
         "kind": "apparatus"
       },
       {
         "id": "mm10_30_3",
-        "label": "cellotape",
+        "label": "Cellotape",
         "kind": "apparatus"
       },
       {
         "id": "mm10_30_4",
-        "label": "cutter",
+        "label": "Cutter",
         "kind": "apparatus"
       },
       {
         "id": "mm10_30_5",
-        "label": "adhesive",
+        "label": "Adhesive",
         "kind": "apparatus"
       }
     ],
     "setupChecklist": [
       {
         "id": "mc10_30_0",
-        "text": "Prepare ruler",
+        "text": "Prepare Ruler",
         "requires": "mm10_30_0"
       },
       {
         "id": "mc10_30_1",
-        "text": "Prepare squared paper",
+        "text": "Prepare Squared paper",
         "requires": "mm10_30_1"
       },
       {
         "id": "mc10_30_2",
-        "text": "Prepare sketch pens",
+        "text": "Prepare Sketch pens",
         "requires": "mm10_30_2"
       },
       {
         "id": "mc10_30_3",
-        "text": "Prepare cellotape",
+        "text": "Prepare Cellotape",
         "requires": "mm10_30_3"
       },
       {
         "id": "mc10_30_4",
-        "text": "Prepare cutter",
+        "text": "Prepare Cutter",
         "requires": "mm10_30_4"
       },
       {
         "id": "mc10_30_5",
-        "text": "Prepare adhesive",
+        "text": "Prepare Adhesive",
         "requires": "mm10_30_5"
       }
     ],
     "procedure": [
-      "Divide the students of the class into ten groups I, II, III, IV, V, VI, VII, VIII, IX and X of suitable size.",
-      "Each group will throw a die 50 times and will observe the occurrence of each 1, 2, 3, 4, 5 and 6.",
-      "Count the total number of times (frequency) 1 comes up in each group and denote it by a1, a², a3 ,...., a10, respectively.",
-      "Calculate the experimental probability of 1 appearing in each group as 3 10 1 2 , , , ......, 50 50 50 50 a a a a",
-      "Calculate the experimental probability of 1 based on the data of 1st group, 1st two groups, ....., all ten groups as 1 2 3 1 2 10 1 1 2 ... , , , ..., 50 100 150 500 a a a a a a a a a + + + + + + , respectively.",
-      "Similarly, calculate the expermental probability of 2 based on the data of 1st group, 1st two groups, ......., all the ten groups as 1 50 b , 1 2 100 + b b , 1 2 3 150 + + b b b , ..., 1 2 10 ... 500 + + + b b b , respectively.",
-      "Proceed in the same way for getting experimental probabilities for 3, 4, 5 and 6."
+      "Collect data on heights of students of your school and make a frequency distribution table as given below : Height a-b b-c c-d d-e e-f Frequency f 1 f 2 f 3 f 4 f 5",
+      "Form a cumulative frequency table of more than type from the above data as given below:"
     ],
     "observations": {
       "captureImage": true,
@@ -10781,7 +10534,7 @@ window.MATH_10 = [
       ]
     },
     "results": [
-      "On the same squared paper, if for a given frequency distribution, “less than type\nogive” and “more than type ogive” are drawn, then the x-coordinate of the point\nof intersection of these ogives will give the “median” of the data.\n\n174\nLaboratory Manual"
+      "On the same squared paper, if for a given frequency distribution, “less than type\nogive” and “more than type ogive” are drawn, then the x-coordinate of the point\nof intersection of these ogives will give the “median” of the data."
     ],
     "precautions": [
       "Use a sharp pencil, straight ruler, and accurately zeroed protractor/compass.",
@@ -10794,7 +10547,7 @@ window.MATH_10 = [
       "Have students try at least two different dimension sets to confirm the result holds universally."
     ],
     "applications": [
-      "On the same squared paper, if for a given frequency distribution, “less than type\nogive” and “more than type ogive” are drawn, then the x-coordinate of the point\nof intersection of these ogives will give the “median” of the data.\n\n174\nLaboratory Manual"
+      "On the same squared paper, if for a given frequency distribution, “less than type\nogive” and “more than type ogive” are drawn, then the x-coordinate of the point\nof intersection of these ogives will give the “median” of the data."
     ],
     "examGuide": {
       "topics": [
@@ -10858,12 +10611,13 @@ window.MATH_10 = [
       "cls": 10,
       "actId": 31,
       "title": "Maths Activity 31",
-      "unit": 3
+      "unit": 3,
+      "mathMode": "prob_cards"
     },
     "theory": [
-      "The probabilities 1 2 3 1 2 10 1 1 2 ........ , , , ......, 50 100 150 500 a a a a a a a a a + + + + + + are coming closer to 1 6 and the last probability 1 2 10 ........ 500 a a a + + + is closest to 1 6 . Same will be the case for 1 1 2 , 50 100 b b b + , 1 2 3 , 150 b b b + + 1 2 10 ...... ...., 500 b b b + + + and so on.",
-      "The theoretical probability P(E) of an event E (say 1) = P(1) Number of outcomes favourable to E 1 Number of all possible outcomes of the experiment 6 = = Similarly, P (2) = P (3) = P (4) = P (5) = P (6) = 1 6 . From Steps (1) and (2), it can be seen that the experimental probability of each number 1, 2, 3, 4, 5 and 6 is very close to the theoretical probability 1 6 . Group No. Number of times a die is thrown in a group Total number of times a number comes up 1 2 3 4 5 I 50 a1 = b1 = c1 = d1 = e1 = f1 = II 50 a² = b²= ---- --- ---- ---- III 50 ---- ---- ---- --- ---- ---- - - ---- ---- ---- --- ---- ---- - - ---- ---- ---- --- ---- ---- - - ---- ---- ---- --- ---- ---- - - ---- ---- ---- --- ---- ---- - - ---- ---- ---- --- ---- ---- - - ---- ---- ---- --- ---- ---- X 50 ---- ---- ---- --- ---- ---- Total = 500 ---- ---- ---- --- ---- ---- 6 176 Laboratory Manual",
-      "The probabilities 1 100 a , 1 2 200 a a + , 1 2 3 300 a a a + + , ..., 1 2 10 ....... 1000 a a a + + + are coming closer and closer to 1 2 ."
+      "The probabilities 1 2 3 1 2 10 1 1 2........,,,......, 50 100 150 500 a a a a a a a a a + + + + + + are coming closer to 1 6 and the last probability 1 2 10........ 500 a a a + + + is closest to 1 6. Same will be the case for 1 1 2, 50 100 b b b +, 1 2 3, 150 b b b + + 1 2 10.........., 500 b b b + + + and so on.",
+      "The theoretical probability P(E) of an event E (say 1) = P(1) Number of outcomes favourable to E 1 Number of all possible outcomes of the experiment 6 = = Similarly, P (2) = P (3) = P (4) = P (5) = P (6) = 1 6. From Steps (1) and (2), it can be seen that the experimental probability of each number 1, 2, 3, 4, 5 and 6 is very close to the theoretical probability 1 6. Group No. Number of times a die is thrown in a group Total number of times a number comes up 1 2 3 4 5 I 50 a1 = b1 = c1 = d1 = e1 = f1 = II 50 a² = b²= ---- --- ---- ---- III 50 ---- ---- ---- --- ---- ---- - - ---- ---- ---- --- ---- ---- - - ---- ---- ---- --- ---- ---- - - ---- ---- ---- --- ---- ---- - - ---- ---- ---- --- ---- ---- - - ---- ---- ---- --- ---- ---- - - ---- ---- ---- --- ---- ---- X 50 ---- ---- ---- --- ---- ---- Total = 500 ---- ---- ---- --- ---- ---- 6",
+      "The probabilities 1 100 a, 1 2 200 a a +, 1 2 3 300 a a a + +,..., 1 2 10....... 1000 a a a + + + are coming closer and closer to 1 2."
     ],
     "formulas": [
       {
@@ -10879,12 +10633,12 @@ window.MATH_10 = [
       },
       {
         "id": "mm10_31_1",
-        "label": "pen",
+        "label": "Pen",
         "kind": "apparatus"
       },
       {
         "id": "mm10_31_2",
-        "label": "sheets of white paper",
+        "label": "Sheets of white paper",
         "kind": "apparatus"
       }
     ],
@@ -10896,21 +10650,23 @@ window.MATH_10 = [
       },
       {
         "id": "mc10_31_1",
-        "text": "Prepare pen",
+        "text": "Prepare Pen",
         "requires": "mm10_31_1"
       },
       {
         "id": "mc10_31_2",
-        "text": "Prepare sheets of white paper",
+        "text": "Prepare Sheets of white paper",
         "requires": "mm10_31_2"
       }
     ],
     "procedure": [
-      "Divide the students of the class in 10 groups I, II, III, ..., X.",
-      "Each group will toss a coin 100 times and will observe the occurrence of a head.",
-      "Count the total number of times (frequency) a head comes up in each group and denote these by a1, a², ..., a10, respectively.",
-      "Calculate the experimental probability of a head in each group as 10 1 2 , ,..., 100 100 100 a a a",
-      "Calculate the experimental probabilities of a head based on the data of 1st group, 1st two groups, ..., all ten groups as 1 100 a , 1 2 200 a a + , 1 2 3 300 a a a + + , ... , 1 2 10 ... 1000 a a a + + + , respectively."
+      "Divide the students of the class into ten groups I, II, III, IV, V, VI, VII, VIII, IX and X of suitable size.",
+      "Each group will throw a die 50 times and will observe the occurrence of each 1, 2, 3, 4, 5 and 6.",
+      "Count the total number of times (frequency) 1 comes up in each group and denote it by a1, a2, a3,...., a10, respectively.",
+      "Calculate the experimental probability of 1 appearing in each group as 3 10 1 2,,,......, 50 50 50 50 a a a a",
+      "Calculate the experimental probability of 1 based on the data of 1st group, 1st two groups,....., all ten groups as 1 2 3 1 2 10 1 1 2...,,,..., 50 100 150 500 a a a a a a a a a + + + + + +, respectively.",
+      "Similarly, calculate the expermental probability of 2 based on the data of 1st group, 1st two groups,......., all the ten groups as 1 50 b, 1 2 100 + b b, 1 2 3 150 + + b b b,..., 1 2 10... 500 + + + b b b, respectively.",
+      "Proceed in the same way for getting experimental probabilities for 3, 4, 5 and 6."
     ],
     "observations": {
       "captureImage": true,
@@ -11007,7 +10763,8 @@ window.MATH_10 = [
       "cls": 10,
       "actId": 32,
       "title": "Maths Activity 32",
-      "unit": 3
+      "unit": 3,
+      "mathMode": "prob_dice2"
     },
     "theory": [
       "Maths Activity 32"
@@ -11021,29 +10778,33 @@ window.MATH_10 = [
     "materials": [
       {
         "id": "mm10_32_0",
-        "label": "pen",
+        "label": "Pen",
         "kind": "apparatus"
       },
       {
         "id": "mm10_32_1",
-        "label": "sheets of white paper",
+        "label": "Sheets of white paper",
         "kind": "apparatus"
       }
     ],
     "setupChecklist": [
       {
         "id": "mc10_32_0",
-        "text": "Prepare pen",
+        "text": "Prepare Pen",
         "requires": "mm10_32_0"
       },
       {
         "id": "mc10_32_1",
-        "text": "Prepare sheets of white paper",
+        "text": "Prepare Sheets of white paper",
         "requires": "mm10_32_1"
       }
     ],
     "procedure": [
-      "Maths Activity 32"
+      "Divide the students of the class in 10 groups I, II, III,..., X.",
+      "Each group will toss a coin 100 times and will observe the occurrence of a head.",
+      "Count the total number of times (frequency) a head comes up in each group and denote these by a1, a2,..., a10, respectively.",
+      "Calculate the experimental probability of a head in each group as 10 1 2,,..., 100 100 100 a a a",
+      "Calculate the experimental probabilities of a head based on the data of 1st group, 1st two groups,..., all ten groups as 1 100 a, 1 2 200 a a +, 1 2 3 300 a a a + +,..., 1 2 10... 1000 a a a + + +, respectively."
     ],
     "observations": {
       "captureImage": true,

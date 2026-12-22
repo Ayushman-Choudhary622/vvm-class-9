@@ -82,7 +82,14 @@
   /* Crisp Stage 1 Reference Figures so "From the figure..." ALWAYS shows the real figure! */
   function renderTheoryFigure(exp) {
     const t = (exp.shortTitle + ' ' + exp.aim).toLowerCase();
-    // 1. Theodorus Square Root Spiral (9th Maths Act 1)
+    // If this is a Mathematics activity with an exact mathMode, render its real bespoke figure right inside Theory!
+    if (exp.simType === 'math_lab' && exp.simConfig?.mathMode) {
+      const cfg = getMathControls(exp.simConfig.mathMode);
+      const mSvg = buildMathSvg(exp.simConfig.mathMode, cfg.d1 ?? 5, cfg.d2 ?? 3, exp);
+      if (mSvg) {
+        return `<div class="theory-fig-box"><svg viewBox="0 0 540 290">${mSvg.svg}</svg><small>Reference Figure: ${esc(mSvg.caption || exp.shortTitle)}</small></div>`;
+      }
+    }
     if (t.includes('spiral')) {
       let parts = '';
       const ox = 200, oy = 165, u = 42;
@@ -2861,52 +2868,903 @@
   }
 
   /* =====================================================================
-     INTERACTIVE MATHEMATICS ACTIVITY LAB (ALL 66 CLASS 9 & 10 ACTIVITIES)
+     COMPLETE BESPOKE MATHEMATICS LAB ENGINE — ZERO GENERIC BAR CHARTS!
+     Handles ALL 66 Class 9 & Class 10 NCERT Maths Activities accurately
      ===================================================================== */
-  function simMathLab(box, exp) {
-    let param = 5;
-    const render = () => {
-      let visual = '';
-      const t = (exp.shortTitle + ' ' + exp.aim).toLowerCase();
-      if (t.includes('spiral')) {
-        let ang = 0, unit = 32, prevX = 250 + unit, prevY = 150;
-        visual += `<line x1="250" y1="150" x2="${prevX}" y2="${prevY}" stroke="#1e293b" stroke-width="2.5"/>`;
-        for (let i = 1; i <= param; i++) {
-          const r = unit * Math.sqrt(i + 1);
+  function getMathControls(mode) {
+    const map = {
+      spiral:          { l1: 'Spiral Steps (n)', min1: 1, max1: 10, d1: 6, l2: 'Zoom Scale', min2: 1, max2: 10, d2: 5 },
+      numberline_sqrt: { l1: 'Choose √n', min1: 1, max1: 5, d1: 2 },
+      id_apb2:         { l1: 'Side a', min1: 2, max1: 7, d1: 5, l2: 'Side b', min2: 1, max2: 4, d2: 2 },
+      id_amb2:         { l1: 'Side a', min1: 4, max1: 8, d1: 6, l2: 'Side b', min2: 1, max2: 3, d2: 2 },
+      id_a2mb2:        { l1: 'Cut Side b', min1: 2, max1: 8, d1: 4, l2: 'Rearrange %', min2: 0, max2: 10, d2: 10 },
+      id_abc2:         { l1: 'Side a', min1: 2, max1: 6, d1: 4, l2: 'Side b', min2: 1, max2: 5, d2: 3 },
+      id_cubic:        { l1: 'Side a', min1: 2, max1: 6, d1: 4, l2: 'Side b', min2: 1, max2: 3, d2: 2 },
+      coords:          { l1: 'Abscissa (x)', min1: -5, max1: 5, d1: 3, l2: 'Ordinate (y)', min2: -4, max2: 4, d2: 2 },
+      coords_pic:      { l1: 'Plot Step', min1: 1, max1: 9, d1: 9, l2: 'Shift X', min2: -2, max2: 2, d2: 0 },
+      voa:             { l1: 'Tilt Angle θ', min1: 20, max1: 155, d1: 55 },
+      parallel_trans:  { l1: 'Transversal ∠', min1: 42, max1: 135, d1: 68 },
+      tri_sum:         { l1: 'Base ∠A (°)', min1: 30, max1: 85, d1: 60, l2: 'Base ∠B (°)', min2: 30, max2: 75, d2: 55 },
+      ext_angle:       { l1: 'Interior ∠A (°)', min1: 30, max1: 75, d1: 52, l2: 'Interior ∠B (°)', min2: 30, max2: 75, d2: 58 },
+      quad_sum:        { l1: 'Vertex D Shift', min1: 1, max1: 10, d1: 5 },
+      para_same_base:  { l1: 'Shear Top Edge', min1: 1, max1: 10, d1: 7 },
+      para_diag:       { l1: 'Slant Angle', min1: 1, max1: 10, d1: 6 },
+      tri_same_base:   { l1: 'Slide Apex C', min1: 1, max1: 10, d1: 5 },
+      tri_para_ratio:  { l1: 'Slide Apex C', min1: 1, max1: 10, d1: 6 },
+      centre_angle:    { l1: 'Arc Angle (°)', min1: 50, max1: 150, d1: 100, l2: 'Point C Pos', min2: 1, max2: 9, d2: 5 },
+      same_segment:    { l1: 'Arc Angle (°)', min1: 50, max1: 140, d1: 96, l2: 'Move ∠C & ∠D', min2: 1, max2: 9, d2: 5 },
+      cyclic_quad:     { l1: 'Move Vertex A', min1: 1, max1: 9, d1: 5, l2: 'Move Vertex C', min2: 1, max2: 9, d2: 5 },
+      circle_area:     { l1: 'No. of Sectors', min1: 3, max1: 12, d1: 6 },
+      cube_sa:         { l1: 'Edge a', min1: 2, max1: 8, d1: 5 },
+      cuboid_sa:       { l1: 'Length l', min1: 3, max1: 8, d1: 5, l2: 'Breadth b', min2: 2, max2: 6, d2: 3 },
+      sector_cone:     { l1: 'Sector Angle θ (°)', min1: 60, max1: 300, d1: 180, l2: 'Radius R (cm)', min2: 6, max2: 14, d2: 10 },
+      cyl_cone_vol:    { l1: 'Cone Pours (0–3)', min1: 0, max1: 3, d1: 2 },
+      cyl_csa:         { l1: 'Unroll %', min1: 0, max1: 10, d1: 10, l2: 'Height h', min2: 3, max2: 9, d2: 6 },
+      sphere_sa:       { l1: 'Radius r (cm)', min1: 2, max1: 8, d1: 5 },
+      histogram:       { l1: 'Mode (≤5 Equal, >5 Unequal)', min1: 1, max1: 10, d1: 3 },
+      euclid_hcf:      { l1: 'Length a', min1: 24, max1: 60, d1: 48, l2: 'Width b', min2: 10, max2: 36, d2: 18 },
+      parabola:        { l1: 'Coeff a (×0.2)', min1: -5, max1: 5, d1: 3, l2: 'Shift c', min2: -6, max2: 4, d2: -3 },
+      quad_solve:      { l1: 'Coeff b', min1: -4, max1: 4, d1: -2, l2: 'Constant c', min2: -6, max2: 4, d2: -3 },
+      linear_pair:     { l1: 'Case (0 Int / 1 Coin / 2 Par)', min1: 0, max1: 2, d1: 0 },
+      ap_identify:     { l1: 'Mode (≤5 AP, >5 Not AP)', min1: 1, max1: 10, d1: 3, l2: 'Common Diff d', min2: 1, max2: 5, d2: 3 },
+      sum_nat:         { l1: 'Terms n', min1: 2, max1: 8, d1: 5 },
+      sum_odd:         { l1: 'Terms n', min1: 2, max1: 7, d1: 5 },
+      sum_even:        { l1: 'Terms n', min1: 2, max1: 6, d1: 4 },
+      sum_squares:     { l1: 'Terms n', min1: 2, max1: 5, d1: 4 },
+      dist_formula:    { l1: 'Point B x₂', min1: 2, max1: 9, d1: 7, l2: 'Point B y₂', min2: 1, max2: 6, d2: 5 },
+      section_formula: { l1: 'Ratio m', min1: 1, max1: 9, d1: 3, l2: 'Ratio n', min2: 1, max2: 9, d2: 2 },
+      tri_area_coord:  { l1: 'Vertex C x₃', min1: 1, max1: 8, d1: 4, l2: 'Vertex C y₃', min2: 1, max2: 6, d2: 5 },
+      bpt:             { l1: 'Cut Ratio AD/AB', min1: 2, max1: 8, d1: 5 },
+      similar_shapes:  { l1: 'Scale Factor k (×0.2)', min1: 3, max1: 9, d1: 7 },
+      similar_squares: { l1: 'Scale Factor k (×0.2)', min1: 3, max1: 9, d1: 6 },
+      sim_area_ratio:  { l1: 'Scale Factor k (×0.2)', min1: 3, max1: 9, d1: 7 },
+      sim_quad:        { l1: 'Scale Factor k (×0.2)', min1: 3, max1: 9, d1: 7 },
+      pythagoras:      { l1: 'Leg a', min1: 2, max1: 5, d1: 3, l2: 'Leg b', min2: 2, max2: 5, d2: 4 },
+      tangent_perp:    { l1: 'Point P Angle (°)', min1: 0, max1: 10, d1: 5, l2: 'Distance OP', min2: 10, max2: 18, d2: 14 },
+      tangent_count:   { l1: 'Distance OP', min1: 3, max1: 18, d1: 14 },
+      tangent_equal:   { l1: 'Distance OP', min1: 10, max1: 20, d1: 14 },
+      clinometer:      { l1: 'Elevation ∠θ (°)', min1: 15, max1: 65, d1: 42, l2: 'Distance d (m)', min2: 10, max2: 35, d2: 20 },
+      circle_area_10:  { l1: 'Slices', min1: 3, max1: 12, d1: 8 },
+      frustum:         { l1: 'Top Radius r', min1: 2, max1: 6, d1: 3, l2: 'Height h', min2: 4, max2: 10, d2: 7 },
+      ogive_less:      { l1: 'Inspect Percentile %', min1: 10, max1: 90, d1: 50 },
+      ogive_more:      { l1: 'Inspect Percentile %', min1: 10, max1: 90, d1: 50 },
+    };
+    return map[mode] || { l1: 'Value A', min1: 1, max1: 10, d1: 5 };
+  }
+
+  function diePipsSvg(cx, cy, size, val, fill = '#0f172a') {
+    const r = size * 0.088, d = size * 0.255;
+    const pos = {
+      1: [[0,0]],
+      2: [[-d,-d],[d,d]],
+      3: [[-d,-d],[0,0],[d,d]],
+      4: [[-d,-d],[d,-d],[-d,d],[d,d]],
+      5: [[-d,-d],[d,-d],[0,0],[-d,d],[d,d]],
+      6: [[-d,-d],[d,-d],[-d,0],[d,0],[-d,d],[d,d]]
+    }[val] || [[0,0]];
+    return `<rect x="${cx-size/2}" y="${cy-size/2}" width="${size}" height="${size}" rx="${size*0.18}" fill="#ffffff" stroke="#1e293b" stroke-width="3"/>
+      <rect x="${cx-size/2+4}" y="${cy-size/2+4}" width="${size-8}" height="${size-8}" rx="${size*0.14}" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+      ${pos.map(([dx,dy])=>`<circle cx="${cx+dx}" cy="${cy+dy}" r="${r}" fill="${val===1?'#be123c':fill}"/>`).join('')}`;
+  }
+
+  function buildMathSvg(mode, p1, p2, exp, extra) {
+    const cx = 270, cy = 140;
+    const tLow = ((exp?.shortTitle || '') + ' ' + (exp?.aim || '')).toLowerCase();
+    switch (mode) {
+      case 'spiral': {
+        const n = Math.max(1, Math.min(10, Math.round(p1)));
+        const u = 24 + (p2 || 5) * 1.15;
+        let svg = '', ox = 250, oy = 148, ang = 0, px = ox + u, py = oy;
+        svg += `<line x1="${ox}" y1="${oy}" x2="${px}" y2="${py}" stroke="#1e293b" stroke-width="2.8"/>`;
+        svg += `<circle cx="${ox}" cy="${oy}" r="3.5" fill="#1e293b"/><text x="${ox-13}" y="${oy+14}" font-family="monospace" font-size="11" font-weight="700">A</text><text x="${px+6}" y="${py+14}" font-family="monospace" font-size="11" font-weight="700">B</text>`;
+        const lbs = ['C','D','E','F','G','H','I','J','K','L'];
+        for (let i = 1; i <= n; i++) {
           ang += Math.atan(1 / Math.sqrt(i));
-          const nx = 250 + Math.cos(-ang) * r, ny = 150 + Math.sin(-ang) * r;
-          visual += `<line x1="${prevX}" y1="${prevY}" x2="${nx}" y2="${ny}" stroke="#0f766e" stroke-width="2.2"/>`;
-          visual += `<line x1="250" y1="150" x2="${nx}" y2="${ny}" stroke="#1d4ed8" stroke-width="2.2"/>`;
-          visual += `<text x="${(250+nx)/2+3}" y="${(150+ny)/2-3}" font-size="10.5" font-family="monospace" font-weight="700" fill="#be123c">√${i+1}</text>`;
-          prevX = nx; prevY = ny;
+          const r = u * Math.sqrt(i + 1);
+          const nx = ox + Math.cos(-ang) * r, ny = oy + Math.sin(-ang) * r;
+          const dx = (ox - px) / Math.hypot(ox - px, oy - py) * 6, dy = (oy - py) / Math.hypot(ox - px, oy - py) * 6;
+          const lx = (nx - px) / Math.hypot(nx - px, ny - py) * 6, ly = (ny - py) / Math.hypot(nx - px, ny - py) * 6;
+          const shade = i % 2 === 0 ? 'rgba(59,130,246,0.10)' : 'rgba(15,118,110,0.10)';
+          svg += `<polygon points="${ox},${oy} ${px},${py} ${nx},${ny}" fill="${shade}"/>`;
+          svg += `<polyline points="${px+dx},${py+dy} ${px+dx+lx},${py+dy+ly} ${px+lx},${py+ly}" fill="none" stroke="#d97706" stroke-width="1.3"/>`;
+          svg += `<line x1="${px}" y1="${py}" x2="${nx}" y2="${ny}" stroke="#0f766e" stroke-width="2.2"/>`;
+          svg += `<line x1="${ox}" y1="${oy}" x2="${nx}" y2="${ny}" stroke="#1d4ed8" stroke-width="2.1"/>`;
+          svg += `<circle cx="${nx}" cy="${ny}" r="2.8" fill="#1d4ed8"/>`;
+          svg += `<text x="${nx+Math.cos(-ang)*12}" y="${ny+Math.sin(-ang)*12+4}" text-anchor="middle" font-family="monospace" font-size="10.5" font-weight="700">${lbs[i-1]||''}</text>`;
+          if (i === n || i === 1 || i === 3 || i === 8) {
+            const radTxt = i+1===4 ? '√4=2' : i+1===9 ? '√9=3' : `√${i+1}`;
+            svg += `<text x="${ox+(nx-ox)*0.62}" y="${oy+(ny-oy)*0.62}" text-anchor="middle" font-family="monospace" font-size="9.5" font-weight="700" fill="#be123c">${radTxt}</text>`;
+          }
+          px = nx; py = ny;
         }
-        visual += `<text x="250" y="266" text-anchor="middle" font-family="monospace" font-size="12" font-weight="700">Theodorus Spiral: Hₙ = √(n + 1) up to √${param+1}</text>`;
-      } else if (t.includes('parabola') || t.includes('quadratic')) {
-        const a = (param - 5) * 0.12 || 0.25;
-        let pts = '';
-        for (let gx = -10; gx <= 10; gx += 0.5) pts += `${250+gx*18},${180 - a*gx*gx*10} `;
-        visual = `<line x1="30" y1="180" x2="470" y2="180" stroke="#475569" stroke-width="2"/><line x1="250" y1="20" x2="250" y2="250" stroke="#475569" stroke-width="2"/><polyline points="${pts}" fill="none" stroke="#7c3aed" stroke-width="4"/><text x="250" y="268" text-anchor="middle" font-family="monospace" font-size="12" font-weight="700">y = ${a.toFixed(2)}x² (${a>=0?'Opens UP':'Opens DOWN'})</text>`;
-      } else if (t.includes('circle') || t.includes('cyclic') || t.includes('tangent')) {
-        const deg = 40 + param * 10;
-        const r = 82, rad = (deg * Math.PI) / 180;
-        visual = `<circle cx="250" cy="145" r="${r}" fill="#eff6ff" stroke="#1d4ed8" stroke-width="3"/><line x1="250" y1="145" x2="${250-r*Math.sin(rad/2)}" y2="${145+r*Math.cos(rad/2)}" stroke="#dc2626" stroke-width="2.5"/><line x1="250" y1="145" x2="${250+r*Math.sin(rad/2)}" y2="${145+r*Math.cos(rad/2)}" stroke="#dc2626" stroke-width="2.5"/><line x1="250" y1="63" x2="${250-r*Math.sin(rad/2)}" y2="${145+r*Math.cos(rad/2)}" stroke="#15803d" stroke-width="2.5"/><line x1="250" y1="63" x2="${250+r*Math.sin(rad/2)}" y2="${145+r*Math.cos(rad/2)}" stroke="#15803d" stroke-width="2.5"/><text x="250" y="256" text-anchor="middle" font-family="monospace" font-size="13" font-weight="700">Centre ∠ = ${deg}°  =  2 × Circumference ∠ (${deg/2}°)</text>`;
-      } else {
-        // Dynamic interactive bar/geometry visual
-        const bars = Array.from({length: 6}).map((_,i) => {
-          const h = 30 + ((i*23 + param*14) % 130);
-          return `<rect x="${75+i*60}" y="${215-h}" width="42" height="${h}" rx="5" fill="${['#0f766e','#1d4ed8','#15803d','#7c3aed','#d97706','#be123c'][i]}"/>`;
-        }).join('');
-        visual = `${bars}<line x1="55" y1="215" x2="445" y2="215" stroke="#1e293b" stroke-width="3"/><text x="250" y="248" text-anchor="middle" font-family="monospace" font-size="13" font-weight="700">Interactive Visual Model — Adjust Parameter (${param})</text>`;
+        svg += `<text x="270" y="274" text-anchor="middle" font-family="monospace" font-size="12.5" font-weight="700" fill="#0f172a">Theodorus Spiral up to √${n+1} ≈ ${Math.sqrt(n+1).toFixed(3)} (outer leg = 1, corner = 90°)</text>`;
+        return { svg, caption: `Theodorus Square Root Spiral up to √(${n+1})` };
       }
+      case 'numberline_sqrt': {
+        const opts = [{n:2,a:1,b:1},{n:5,a:2,b:1},{n:10,a:3,b:1},{n:13,a:3,b:2},{n:17,a:4,b:1}];
+        const pick = opts[Math.max(0, Math.min(opts.length-1, Math.round(p1)-1))];
+        const sc = 76, ox = 82, oy = 200;
+        const r = Math.sqrt(pick.n) * sc;
+        const svg = `<line x1="38" y1="${oy}" x2="504" y2="${oy}" stroke="#1e293b" stroke-width="3"/>
+          ${[0,1,2,3,4,5].map(k=>`<line x1="${ox+k*sc}" y1="${oy-7}" x2="${ox+k*sc}" y2="${oy+7}" stroke="#1e293b" stroke-width="2"/><text x="${ox+k*sc}" y="${oy+23}" text-anchor="middle" font-family="monospace" font-size="12">${k}</text>`).join('')}
+          <polygon points="${ox},${oy} ${ox+pick.a*sc},${oy} ${ox+pick.a*sc},${oy-pick.b*sc}" fill="rgba(29,78,216,0.14)" stroke="#1d4ed8" stroke-width="2.5"/>
+          <polyline points="${ox+pick.a*sc-10},${oy} ${ox+pick.a*sc-10},${oy-10} ${ox+pick.a*sc},${oy-10}" fill="none" stroke="#d97706" stroke-width="1.8"/>
+          <text x="${ox+pick.a*sc/2}" y="${oy-6}" text-anchor="middle" font-family="monospace" font-size="11" font-weight="700" fill="#1d4ed8">base = ${pick.a}</text>
+          <text x="${ox+pick.a*sc+8}" y="${oy-pick.b*sc/2}" font-family="monospace" font-size="11" font-weight="700" fill="#0f766e">${pick.b}</text>
+          <path d="M ${ox+pick.a*sc},${oy-pick.b*sc} A ${r},${r} 0 0,1 ${ox+r},${oy}" fill="none" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="6 4"/>
+          <circle cx="${ox+r}" cy="${oy}" r="6" fill="#dc2626"/>
+          <text x="${ox+r}" y="${oy-14}" text-anchor="middle" font-family="monospace" font-size="12" font-weight="700" fill="#dc2626">√${pick.n} ≈ ${Math.sqrt(pick.n).toFixed(2)}</text>
+          <text x="270" y="34" text-anchor="middle" font-family="monospace" font-size="13.5" font-weight="700" fill="#0f172a">√(${pick.a}² + ${pick.b}²) = √${pick.n} dropped to number line via compass arc</text>`;
+        return { svg, caption: `Number Line Representation of √${pick.n}` };
+      }
+      case 'id_apb2': {
+        const av = Math.max(2, Math.min(7, Math.round(p1))), bv = Math.max(1, Math.min(4, Math.round(p2)));
+        const sc = Math.min(24, Math.floor(196 / (av + bv)));
+        const a = av * sc, b = bv * sc;
+        const x0 = cx - (a+b)/2, y0 = 32;
+        const svg = `<rect x="${x0}" y="${y0}" width="${a}" height="${a}" fill="#93c5fd" stroke="#1e293b" stroke-width="2"/>
+          <rect x="${x0+a}" y="${y0}" width="${b}" height="${a}" fill="#fde68a" stroke="#1e293b" stroke-width="2"/>
+          <rect x="${x0}" y="${y0+a}" width="${a}" height="${b}" fill="#fde68a" stroke="#1e293b" stroke-width="2"/>
+          <rect x="${x0+a}" y="${y0+a}" width="${b}" height="${b}" fill="#86efac" stroke="#1e293b" stroke-width="2"/>
+          <text x="${x0+a/2}" y="${y0-8}" text-anchor="middle" font-family="monospace" font-size="11" font-weight="700">a=${av}</text>
+          <text x="${x0+a+b/2}" y="${y0-8}" text-anchor="middle" font-family="monospace" font-size="11" font-weight="700">b=${bv}</text>
+          <text x="${x0-10}" y="${y0+a/2+4}" text-anchor="end" font-family="monospace" font-size="11" font-weight="700">a</text>
+          <text x="${x0-10}" y="${y0+a+b/2+4}" text-anchor="end" font-family="monospace" font-size="11" font-weight="700">b</text>
+          <text x="${x0+a/2}" y="${y0+a/2+5}" text-anchor="middle" font-family="monospace" font-size="13" font-weight="700">a²=${av*av}</text>
+          <text x="${x0+a+b/2}" y="${y0+a/2+4}" text-anchor="middle" font-family="monospace" font-size="11" font-weight="700">ab</text>
+          <text x="${x0+a/2}" y="${y0+a+b/2+4}" text-anchor="middle" font-family="monospace" font-size="11" font-weight="700">ab</text>
+          <text x="${x0+a+b/2}" y="${y0+a+b/2+4}" text-anchor="middle" font-family="monospace" font-size="10.5" font-weight="700">b²</text>
+          <text x="270" y="268" text-anchor="middle" font-family="monospace" font-size="13" font-weight="700" fill="#1e293b">(${av} + ${bv})² = ${av*av} + 2(${av}×${bv}) + ${bv*bv} = ${(av+bv)**2}</text>`;
+        return { svg, caption: `(a + b)² = a² + 2ab + b² Area Proof` };
+      }
+      case 'id_amb2': {
+        const av = Math.max(4, Math.min(8, Math.round(p1))), bv = Math.max(1, Math.min(av-1, Math.round(p2)));
+        const sc = Math.floor(196 / av);
+        const a = av * sc, b = bv * sc, d = a - b;
+        const x0 = cx - a/2, y0 = 32;
+        const svg = `<rect x="${x0}" y="${y0}" width="${a}" height="${a}" fill="#e2e8f0" stroke="#1e293b" stroke-width="2.5"/>
+          <rect x="${x0}" y="${y0}" width="${d}" height="${d}" fill="#86efac" stroke="#15803d" stroke-width="2.5"/>
+          <rect x="${x0+d}" y="${y0}" width="${b}" height="${a}" fill="rgba(251,146,60,0.45)" stroke="#c2410c" stroke-dasharray="4 3"/>
+          <rect x="${x0}" y="${y0+d}" width="${a}" height="${b}" fill="rgba(244,63,94,0.35)" stroke="#be123c" stroke-dasharray="4 3"/>
+          <rect x="${x0+d}" y="${y0+d}" width="${b}" height="${b}" fill="#fde047" stroke="#a16207" stroke-width="1.8"/>
+          <text x="${x0+d/2}" y="${y0+d/2+5}" text-anchor="middle" font-family="monospace" font-size="13" font-weight="700">(a−b)²</text>
+          <text x="${x0+d+b/2}" y="${y0+d+b/2+4}" text-anchor="middle" font-family="monospace" font-size="10.5" font-weight="700">+b²</text>
+          <text x="${x0+a/2}" y="${y0-8}" text-anchor="middle" font-family="monospace" font-size="11" font-weight="700">whole side a = ${av}, subtracted b = ${bv}</text>
+          <text x="270" y="268" text-anchor="middle" font-family="monospace" font-size="12.5" font-weight="700">(${av}−${bv})² = ${av*av} − 2(${av}×${bv}) + ${bv*bv} = ${(av-bv)**2}</text>`;
+        return { svg, caption: `(a − b)² = a² − 2ab + b² Cut-Out Proof` };
+      }
+      case 'id_a2mb2': {
+        const av = 10, bv = Math.max(2, Math.min(7, Math.round(p1)));
+        const sc = 13, a = av * sc, b = bv * sc, d = a - b;
+        const svg = `<g transform="translate(42,58)"><rect x="0" y="0" width="${a}" height="${a}" fill="#93c5fd" stroke="#1e293b" stroke-width="2.5"/>
+          <rect x="${d}" y="0" width="${b}" height="${b}" fill="#fff" stroke="#dc2626" stroke-width="2.2" stroke-dasharray="5 3"/>
+          <line x1="${d}" y1="${b}" x2="${a}" y2="${b}" stroke="#0f766e" stroke-dasharray="4 3" stroke-width="1.8"/>
+          <text x="${d/2}" y="${a/2}" text-anchor="middle" font-family="monospace" font-size="12.5" font-weight="700">a²−b²</text>
+          <text x="${d+b/2}" y="${b/2+4}" text-anchor="middle" font-family="monospace" font-size="10" fill="#dc2626">cut b²</text></g>
+          <text x="200" y="130" font-size="26" fill="#0f766e" font-weight="700">=</text>
+          <g transform="translate(238,76)"><rect x="0" y="0" width="${a}" height="${d}" fill="#93c5fd" stroke="#1e293b" stroke-width="2.2"/>
+          <rect x="${a}" y="0" width="${b}" height="${d}" fill="#86efac" stroke="#15803d" stroke-width="2.2"/>
+          <text x="${a/2}" y="${d/2+4}" text-anchor="middle" font-family="monospace" font-size="12" font-weight="700">a</text>
+          <text x="${a+b/2}" y="${d/2+4}" text-anchor="middle" font-family="monospace" font-size="11.5" font-weight="700">b</text>
+          <text x="${(a+b)/2}" y="${d+18}" text-anchor="middle" font-family="monospace" font-size="11" font-weight="700">width = a + b = ${av+bv}</text></g>
+          <text x="270" y="262" text-anchor="middle" font-family="monospace" font-size="13" font-weight="700">${av}² − ${bv}² = (${av}+${bv})(${av}−${bv}) = ${av+bv} × ${av-bv} = ${av*av-bv*bv}</text>`;
+        return { svg, caption: `a² − b² = (a + b)(a − b) Rearrangement Proof` };
+      }
+      case 'id_abc2': {
+        const av = Math.max(2, Math.min(6, Math.round(p1))), bv = Math.max(1, Math.min(5, Math.round(p2))), cv = 2;
+        const tot = av + bv + cv, sc = 186 / tot;
+        const s = [av*sc, bv*sc, cv*sc], x0 = cx - 93, y0 = 32;
+        const cols = [['#93c5fd','#fde68a','#fca5a5'],['#fde68a','#86efac','#c4b5fd'],['#fca5a5','#c4b5fd','#fdba74']];
+        const lbs = [['a²','ab','ac'],['ab','b²','bc'],['ac','bc','c²']];
+        let rSvg = '', yy = y0;
+        for (let r = 0; r < 3; r++) {
+          let xx = x0;
+          for (let c = 0; c < 3; c++) {
+            rSvg += `<rect x="${xx}" y="${yy}" width="${s[c]}" height="${s[r]}" fill="${cols[r][c]}" stroke="#1e293b" stroke-width="1.8"/><text x="${xx+s[c]/2}" y="${yy+s[r]/2+4}" text-anchor="middle" font-family="monospace" font-size="11" font-weight="700">${lbs[r][c]}</text>`;
+            xx += s[c];
+          }
+          yy += s[r];
+        }
+        return { svg: rSvg + `<text x="270" y="254" text-anchor="middle" font-family="monospace" font-size="12.5" font-weight="700">(${av}+${bv}+${cv})² = ${av*av}+${bv*bv}+${cv*cv}+2(${av*bv}+${bv*cv}+${cv*av}) = ${tot*tot}</text>`, caption: `3×3 Grid Proof of (a + b + c)²` };
+      }
+      case 'id_cubic': {
+        const a = Math.max(2, Math.min(6, Math.round(p1))), b = Math.max(1, Math.min(a-1, Math.round(p2)));
+        let formula = `(a+b)³ = a³ + b³ + 3a²b + 3ab²`, val = `${(a+b)**3} = ${a**3} + ${b**3} + ${3*a*a*b} + ${3*a*b*b}`, sub = `1 cube (a³) + 1 cube (b³) + 3 slabs (a²b) + 3 bars (ab²)`;
+        let colA = '#60a5fa', colB = '#4ade80';
+        if (tLow.includes('− b)³') || tLow.includes('- b)³') || tLow.includes('(a−b)³')) {
+          formula = `(a−b)³ = a³ − b³ − 3a²b + 3ab²`; val = `${(a-b)**3} = ${a**3} − ${b**3} − ${3*a*a*b} + ${3*a*b*b}`; sub = `Remove b³ & 3a²b slabs, add back overlapping 3ab² bars`; colA = '#a78bfa'; colB = '#fb7185';
+        } else if (tLow.includes('a³ + b³') || tLow.includes('a³+b³')) {
+          formula = `a³ + b³ = (a + b)(a² − ab + b²)`; val = `${a**3+b**3} = (${a+b})(${a*a - a*b + b*b})`; sub = `Volume sum of cube a³ and cube b³ rearranged into cuboid`; colA = '#38bdf8'; colB = '#fbbf24';
+        } else if (tLow.includes('a³ − b³') || tLow.includes('a³-b³')) {
+          formula = `a³ − b³ = (a − b)(a² + ab + b²)`; val = `${a**3-b**3} = (${a-b})(${a*a + a*b + b*b})`; sub = `Slice small cube b³ from a³ → 3 cuboids of common thickness (a−b)`; colA = '#f472b6'; colB = '#94a3b8';
+        }
+        const sa = 52 + a * 8, sb = 26 + b * 7;
+        const svg = `<text x="270" y="34" text-anchor="middle" font-family="monospace" font-size="14" font-weight="700" fill="#0f172a">${formula}</text>
+          <g transform="translate(115,58)">
+            <rect x="0" y="${95-sa}" width="${sa}" height="${sa}" fill="${colA}" stroke="#1e293b" stroke-width="2"/>
+            <polygon points="0,${95-sa} ${sa*0.42},${95-sa-sa*0.32} ${sa*1.42},${95-sa-sa*0.32} ${sa},${95-sa}" fill="#e0f2fe" stroke="#1e293b" stroke-width="1.8"/>
+            <polygon points="${sa},${95-sa} ${sa*1.42},${95-sa-sa*0.32} ${sa*1.42},${95-sa*0.32} ${sa},95" fill="#1e3a8a" fill-opacity="0.28" stroke="#1e293b" stroke-width="1.8"/>
+            <text x="${sa/2}" y="${95-sa/2+6}" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700">a³=${a**3}</text>
+          </g>
+          <g transform="translate(300,98)">
+            <rect x="0" y="${55-sb}" width="${sb}" height="${sb}" fill="${colB}" stroke="#1e293b" stroke-width="2"/>
+            <polygon points="0,${55-sb} ${sb*0.45},${55-sb-sb*0.32} ${sb*1.45},${55-sb-sb*0.32} ${sb},${55-sb}" fill="#fef9c3" stroke="#1e293b" stroke-width="1.8"/>
+            <polygon points="${sb},${55-sb} ${sb*1.45},${55-sb-sb*0.32} ${sb*1.45},${55-sb*0.32} ${sb},55" fill="#0f172a" fill-opacity="0.22" stroke="#1e293b" stroke-width="1.8"/>
+            <text x="${sb/2}" y="${55-sb/2+5}" text-anchor="middle" font-family="monospace" font-size="12" font-weight="700">b³=${b**3}</text>
+          </g>
+          <rect x="44" y="205" width="452" height="58" rx="12" fill="#0f172a"/>
+          <text x="270" y="230" text-anchor="middle" font-family="monospace" font-size="13.5" font-weight="700" fill="#7dd3fc">a=${a}, b=${b}  →  ${val}</text>
+          <text x="270" y="250" text-anchor="middle" font-family="monospace" font-size="11" fill="#e2e8f0">${sub}</text>`;
+        return { svg, caption: formula };
+      }
+      case 'coords': {
+        const xv = Math.round(p1), yv = Math.round(p2);
+        const px = xv * 28, py = yv * 23;
+        let grid = '';
+        for (let i=-5;i<=5;i++) grid += `<line x1="${cx+i*28}" y1="30" x2="${cx+i*28}" y2="246" stroke="#e2e8f0"/>`;
+        for (let j=-4;j<=4;j++) grid += `<line x1="115" y1="${cy+j*23}" x2="425" y2="${cy+j*23}" stroke="#e2e8f0"/>`;
+        const quad = xv===0&&yv===0?'Origin':xv===0?'Y-axis':yv===0?'X-axis':xv>0&&yv>0?'Q-I':xv<0&&yv>0?'Q-II':xv<0&&yv<0?'Q-III':'Q-IV';
+        const svg = `${grid}<line x1="115" y1="${cy}" x2="425" y2="${cy}" stroke="#1e293b" stroke-width="2.5"/><line x1="${cx}" y1="30" x2="${cx}" y2="246" stroke="#1e293b" stroke-width="2.5"/>
+          <line x1="${cx+px}" y1="${cy}" x2="${cx+px}" y2="${cy-py}" stroke="#0f766e" stroke-dasharray="4 3" stroke-width="2"/>
+          <line x1="${cx}" y1="${cy-py}" x2="${cx+px}" y2="${cy-py}" stroke="#d97706" stroke-dasharray="4 3" stroke-width="2"/>
+          <line x1="${cx}" y1="${cy}" x2="${cx+px}" y2="${cy-py}" stroke="#1d4ed8" stroke-width="1.8" stroke-dasharray="2 3"/>
+          <circle cx="${cx+px}" cy="${cy-py}" r="7" fill="#be123c"/>
+          <text x="${cx+px+(xv>=0?10:-10)}" y="${cy-py-8}" text-anchor="${xv>=0?'start':'end'}" font-family="monospace" font-size="12.5" font-weight="700" fill="#be123c">P(${xv}, ${yv})</text>
+          <text x="270" y="274" text-anchor="middle" font-family="monospace" font-size="12" font-weight="700">x=${xv}, y=${yv} · ${quad} · OP = √(${xv*xv}+${yv*yv}) = ${Math.hypot(xv,yv).toFixed(2)}</text>`;
+        return { svg, caption: `Cartesian Plane — Abscissa, Ordinate & Quadrant` };
+      }
+      case 'coords_pic': {
+        const sh = Math.round(p2 || 0), steps = Math.max(1, Math.min(9, Math.round(p1)));
+        const pts = [[-3,-2],[-3,1],[-4,1],[0,4],[4,1],[3,1],[3,-2],[-3,-2]].map(([x,y])=>[x+sh,y]);
+        const shown = pts.slice(0, Math.min(pts.length, steps));
+        let grid = '';
+        for (let i=-5;i<=5;i++) grid += `<line x1="${cx+i*28}" y1="30" x2="${cx+i*28}" y2="246" stroke="#e2e8f0"/>`;
+        for (let j=-4;j<=4;j++) grid += `<line x1="115" y1="${cy+j*23}" x2="425" y2="${cy+j*23}" stroke="#e2e8f0"/>`;
+        const poly = shown.map(([x,y])=>`${cx+x*28},${cy-y*23}`).join(' ');
+        const svg = `${grid}<line x1="115" y1="${cy}" x2="425" y2="${cy}" stroke="#1e293b" stroke-width="2"/><line x1="${cx}" y1="30" x2="${cx}" y2="246" stroke="#1e293b" stroke-width="2"/>
+          <polyline points="${poly}" fill="rgba(29,78,216,0.12)" stroke="#1d4ed8" stroke-width="3"/>
+          ${shown.map(([x,y],i)=>`<circle cx="${cx+x*28}" cy="${cy-y*23}" r="4.5" fill="#be123c"/><text x="${cx+x*28+6}" y="${cy-y*23-5}" font-family="monospace" font-size="9.5" font-weight="700">(${x},${y})</text>`).join('')}
+          <text x="270" y="274" text-anchor="middle" font-family="monospace" font-size="12" font-weight="700">Plotting ${shown.length}/${pts.length} coordinates reveals a House silhouette!</text>`;
+        return { svg, caption: `Hidden Picture via Coordinate Plotting` };
+      }
+      case 'voa': {
+        const th = Math.max(20, Math.min(155, Math.round(p1)));
+        const rad = th * Math.PI / 180;
+        const svg = `<line x1="115" y1="${cy}" x2="425" y2="${cy}" stroke="#1d4ed8" stroke-width="4"/>
+          <line x1="${cx-Math.cos(rad)*145}" y1="${cy+Math.sin(rad)*110}" x2="${cx+Math.cos(rad)*145}" y2="${cy-Math.sin(rad)*110}" stroke="#be123c" stroke-width="4"/>
+          <path d="M ${cx+38},${cy} A 38,38 0 0,0 ${cx+Math.cos(rad)*38},${cy-Math.sin(rad)*38}" fill="rgba(22,163,74,0.22)" stroke="#15803d" stroke-width="2"/>
+          <path d="M ${cx-38},${cy} A 38,38 0 0,0 ${cx-Math.cos(rad)*38},${cy+Math.sin(rad)*38}" fill="rgba(22,163,74,0.22)" stroke="#15803d" stroke-width="2"/>
+          <text x="${cx+52}" y="${cy-14}" font-family="monospace" font-size="13" font-weight="700" fill="#15803d">∠1=${th}°</text>
+          <text x="${cx-102}" y="${cy+24}" font-family="monospace" font-size="13" font-weight="700" fill="#15803d">∠3=${th}°</text>
+          <text x="${cx-24}" y="${cy-46}" font-family="monospace" font-size="12.5" font-weight="700" fill="#d97706">∠2=${180-th}°</text>
+          <text x="${cx-24}" y="${cy+58}" font-family="monospace" font-size="12.5" font-weight="700" fill="#d97706">∠4=${180-th}°</text>
+          <text x="270" y="272" text-anchor="middle" font-family="monospace" font-size="12.5" font-weight="700">Vertically Opposite: ∠1 = ∠3 = ${th}°, ∠2 = ∠4 = ${180-th}° (Sum = 360°)</text>`;
+        return { svg, caption: `Vertically Opposite Angles Equal` };
+      }
+      case 'parallel_trans': {
+        const th = Math.max(42, Math.min(135, Math.round(p1)));
+        const dx = 92 / Math.tan(th * Math.PI / 180);
+        const svg = `<line x1="82" y1="94" x2="458" y2="94" stroke="#1e293b" stroke-width="3.5"/><line x1="82" y1="186" x2="458" y2="186" stroke="#1e293b" stroke-width="3.5"/>
+          <line x1="${cx+dx+32}" y1="36" x2="${cx-dx-32}" y2="242" stroke="#be123c" stroke-width="3.5"/>
+          <text x="90" y="86" font-family="monospace" font-size="11" font-weight="700">l ∥ m</text>
+          <text x="${cx+dx+6}" y="84" font-family="monospace" font-size="12" font-weight="700" fill="#15803d">${th}°</text>
+          <text x="${cx-dx+8}" y="176" font-family="monospace" font-size="12" font-weight="700" fill="#15803d">${th}° (Corr)</text>
+          <text x="${cx-dx-18}" y="206" text-anchor="end" font-family="monospace" font-size="12" font-weight="700" fill="#1d4ed8">${180-th}°</text>
+          <text x="270" y="272" text-anchor="middle" font-family="monospace" font-size="12.5" font-weight="700">Corresponding = ${th}° · Alternate = ${th}° · Co-interior = ${th}°+${180-th}° = 180°</text>`;
+        return { svg, caption: `Parallel Lines Cut by a Transversal` };
+      }
+      case 'tri_sum': {
+        const A = Math.max(30, Math.min(85, Math.round(p1)));
+        const B = Math.max(30, Math.min(75, Math.round(p2)));
+        const C = 180 - A - B;
+        const ax = 135, bx = 405, base = bx - ax, by = 212;
+        const tA = Math.tan(A * Math.PI / 180), tB = Math.tan(B * Math.PI / 180);
+        const cxTop = ax + base * tB / (tA + tB);
+        const h = Math.min(148, (cxTop - ax) * tA);
+        const cyTop = by - h;
+        const svg = `<line x1="${cxTop-95}" y1="${cyTop}" x2="${cxTop+95}" y2="${cyTop}" stroke="#dc2626" stroke-width="2" stroke-dasharray="6 4"/>
+          <polygon points="${ax},${by} ${bx},${by} ${cxTop},${cyTop}" fill="#eff6ff" stroke="#1d4ed8" stroke-width="3"/>
+          <text x="${ax-14}" y="${by+4}" font-family="monospace" font-size="12" font-weight="700">A</text>
+          <text x="${bx+8}" y="${by+4}" font-family="monospace" font-size="12" font-weight="700">B</text>
+          <text x="${cxTop}" y="${cyTop-10}" text-anchor="middle" font-family="monospace" font-size="12" font-weight="700">C (${C}°)</text>
+          <text x="${ax+26}" y="${by-10}" font-family="monospace" font-size="11.5" font-weight="700" fill="#15803d">${A}°</text>
+          <text x="${bx-26}" y="${by-10}" text-anchor="end" font-family="monospace" font-size="11.5" font-weight="700" fill="#d97706">${B}°</text>
+          <text x="${cxTop-55}" y="${cyTop-6}" font-family="monospace" font-size="10.5" fill="#15803d">${A}°</text>
+          <text x="${cxTop+38}" y="${cyTop-6}" font-family="monospace" font-size="10.5" fill="#d97706">${B}°</text>
+          <text x="270" y="266" text-anchor="middle" font-family="monospace" font-size="13.5" font-weight="700">∠A + ∠B + ∠C = ${A}° + ${B}° + ${C}° = 180°</text>`;
+        return { svg, caption: `Triangle Angle Sum Property = 180°` };
+      }
+      case 'ext_angle': {
+        const A = Math.max(30, Math.min(75, Math.round(p1))), B = Math.max(30, Math.min(75, Math.round(p2))), ext = A + B;
+        const svg = `<polygon points="105,205 320,205 225,78" fill="#fefce8" stroke="#1e293b" stroke-width="3"/>
+          <line x1="320" y1="205" x2="468" y2="205" stroke="#be123c" stroke-width="3.5"/>
+          <path d="M 352,205 A 32,32 0 0,0 301,179" fill="rgba(190,18,60,0.18)" stroke="#be123c" stroke-width="2"/>
+          <text x="132" y="194" font-family="monospace" font-size="12" font-weight="700" fill="#1d4ed8">∠A=${A}°</text>
+          <text x="225" y="114" text-anchor="middle" font-family="monospace" font-size="12" font-weight="700" fill="#15803d">∠B=${B}°</text>
+          <text x="362" y="188" font-family="monospace" font-size="12.5" font-weight="700" fill="#be123c">Ext ∠=${ext}°</text>
+          <text x="270" y="262" text-anchor="middle" font-family="monospace" font-size="13" font-weight="700">Exterior ∠ACD = ∠A + ∠B = ${A}° + ${B}° = ${ext}°</text>`;
+        return { svg, caption: `Exterior Angle Property of a Triangle` };
+      }
+      case 'quad_sum': {
+        const sx = 210 + (p1 - 5) * 18;
+        const svg = `<polygon points="135,208 405,208 380,82 ${sx},68" fill="#f3eefe" stroke="#7c3aed" stroke-width="3"/>
+          <line x1="135" y1="208" x2="380" y2="82" stroke="#be123c" stroke-width="2.2" stroke-dasharray="6 4"/>
+          <text x="220" y="128" font-family="monospace" font-size="12" font-weight="700" fill="#be123c">△1 (180°)</text>
+          <text x="295" y="182" font-family="monospace" font-size="12" font-weight="700" fill="#be123c">△2 (180°)</text>
+          <text x="270" y="262" text-anchor="middle" font-family="monospace" font-size="13.5" font-weight="700">∠A + ∠B + ∠C + ∠D = 180° + 180° = 360°</text>`;
+        return { svg, caption: `Quadrilateral Angle Sum = 360°` };
+      }
+      case 'para_same_base':
+      case 'tri_same_base':
+      case 'tri_para_ratio': {
+        const shift = (p1 - 5) * 20;
+        const isTri = mode === 'tri_same_base';
+        const svg = `<line x1="55" y1="78" x2="485" y2="78" stroke="#64748b" stroke-width="2" stroke-dasharray="6 4"/>
+          <line x1="55" y1="200" x2="485" y2="200" stroke="#64748b" stroke-width="2" stroke-dasharray="6 4"/>
+          <polygon points="150,200 320,200 365,78 195,78" fill="rgba(59,130,246,0.18)" stroke="#1d4ed8" stroke-width="2.5"/>
+          ${isTri
+            ? `<polygon points="150,200 320,200 ${250+shift},78" fill="rgba(22,163,74,0.3)" stroke="#15803d" stroke-width="3"/>`
+            : mode==='tri_para_ratio'
+              ? `<polygon points="150,200 320,200 ${265+shift},78" fill="rgba(22,163,74,0.32)" stroke="#15803d" stroke-width="3"/>`
+              : `<polygon points="150,200 320,200 ${320+shift+40},78 ${150+shift+40},78" fill="rgba(22,163,74,0.26)" stroke="#15803d" stroke-width="2.5"/>`}
+          <text x="270" y="256" text-anchor="middle" font-family="monospace" font-size="12.5" font-weight="700">${mode==='tri_para_ratio'?'Area(△) = ½ × Area(▱) (same base & height h)':'Same base & between same parallels ⇒ Area stays CONSTANT!'}</text>`;
+        return { svg, caption: `Same Base & Between Same Parallels` };
+      }
+      case 'para_diag': {
+        const sl = 40 + p1 * 7;
+        const svg = `<polygon points="110,200 330,200 ${330+sl},80 ${110+sl},80" fill="#ecfdf5" stroke="#15803d" stroke-width="3"/>
+          <line x1="110" y1="200" x2="${330+sl}" y2="80" stroke="#dc2626" stroke-width="2.5"/>
+          <line x1="${110+sl}" y1="80" x2="330" y2="200" stroke="#1d4ed8" stroke-width="2.5"/>
+          <circle cx="${220+sl/2}" cy="140" r="5" fill="#1e293b"/><text x="${228+sl/2}" y="136" font-family="monospace" font-size="12" font-weight="700">O</text>
+          <text x="270" y="256" text-anchor="middle" font-family="monospace" font-size="13" font-weight="700">Diagonals bisect each other: OA = OC and OB = OD</text>`;
+        return { svg, caption: `Parallelogram Diagonals Bisect Each Other` };
+      }
+      case 'centre_angle':
+      case 'same_segment': {
+        const deg = Math.max(50, Math.min(150, Math.round(p1)));
+        const rad = deg * Math.PI / 180, r = 80;
+        const cAng = ((p2 || 5) - 5) * 0.24;
+        const ax = cx - r*Math.sin(rad/2), ay = cy + r*Math.cos(rad/2);
+        const bx = cx + r*Math.sin(rad/2), by = cy + r*Math.cos(rad/2);
+        const px1 = cx + r*Math.sin(cAng), py1 = cy - r*Math.cos(cAng);
+        const px2 = cx + r*Math.sin(cAng+0.62), py2 = cy - r*Math.cos(cAng+0.62);
+        const svg = `<circle cx="${cx}" cy="${cy}" r="${r}" fill="#eff6ff" stroke="#1d4ed8" stroke-width="3"/>
+          <circle cx="${cx}" cy="${cy}" r="3.5" fill="#1e293b"/><text x="${cx+6}" y="${cy-4}" font-family="monospace" font-size="10.5" font-weight="700">O</text>
+          <line x1="${ax}" y1="${ay}" x2="${px1}" y2="${py1}" stroke="#15803d" stroke-width="2.5"/><line x1="${bx}" y1="${by}" x2="${px1}" y2="${py1}" stroke="#15803d" stroke-width="2.5"/>
+          ${mode==='same_segment'
+            ? `<line x1="${ax}" y1="${ay}" x2="${px2}" y2="${py2}" stroke="#d97706" stroke-width="2.5"/><line x1="${bx}" y1="${by}" x2="${px2}" y2="${py2}" stroke="#d97706" stroke-width="2.5"/><text x="${px2+6}" y="${py2-4}" font-family="monospace" font-size="11" font-weight="700" fill="#d97706">D (${(deg/2).toFixed(0)}°)</text>`
+            : `<line x1="${ax}" y1="${ay}" x2="${cx}" y2="${cy}" stroke="#dc2626" stroke-width="2.5"/><line x1="${bx}" y1="${by}" x2="${cx}" y2="${cy}" stroke="#dc2626" stroke-width="2.5"/>`}
+          <circle cx="${ax}" cy="${ay}" r="3.5" fill="#1e293b"/><text x="${ax-14}" y="${ay+12}" font-family="monospace" font-size="11" font-weight="700">A</text>
+          <circle cx="${bx}" cy="${by}" r="3.5" fill="#1e293b"/><text x="${bx+6}" y="${by+12}" font-family="monospace" font-size="11" font-weight="700">B</text>
+          <text x="${px1-8}" y="${py1-10}" font-family="monospace" font-size="11" font-weight="700" fill="#15803d">C (${(deg/2).toFixed(0)}°)</text>
+          <text x="270" y="266" text-anchor="middle" font-family="monospace" font-size="12.5" font-weight="700">${mode==='same_segment'?`Angles in same segment: ∠C = ∠D = ${(deg/2).toFixed(1)}°`:`∠AOB = ${deg}° = 2 × ∠ACB (${(deg/2).toFixed(1)}°)`}</text>`;
+        return { svg, caption: mode==='same_segment'?'Angles in Same Segment Equal':'Angle at Centre = 2 × Angle on Circle' };
+      }
+      case 'cyclic_quad': {
+        const r = 82;
+        const a1 = -2.7 + (p1 - 5) * 0.14, a2 = -0.7, a3 = 0.55 + ((p2||5)-5)*0.14, a4 = 2.15;
+        const angs = [a1,a2,a3,a4];
+        const pts = angs.map(a=>[cx+r*Math.cos(a), cy+r*Math.sin(a)]);
+        const angAt = (i) => {
+          const prev = pts[(i+3)%4], cur = pts[i], nxt = pts[(i+1)%4];
+          const v1=[prev[0]-cur[0],prev[1]-cur[1]], v2=[nxt[0]-cur[0],nxt[1]-cur[1]];
+          const dot = v1[0]*v2[0]+v1[1]*v2[1];
+          return Math.round(Math.acos(Math.max(-1,Math.min(1,dot/(Math.hypot(...v1)*Math.hypot(...v2)))))*180/Math.PI);
+        };
+        const [AA,BB,CC,DD] = [0,1,2,3].map(angAt);
+        const svg = `<circle cx="${cx}" cy="${cy}" r="${r}" fill="#fefce8" stroke="#ca8a04" stroke-width="3"/>
+          <polygon points="${pts.map(p=>p.join(',')).join(' ')}" fill="rgba(29,78,216,0.12)" stroke="#1d4ed8" stroke-width="2.5"/>
+          ${['A','B','C','D'].map((l,i)=>`<circle cx="${pts[i][0]}" cy="${pts[i][1]}" r="4.5" fill="#dc2626"/><text x="${pts[i][0]+Math.cos(angs[i])*16}" y="${pts[i][1]+Math.sin(angs[i])*16+4}" text-anchor="middle" font-family="monospace" font-size="11" font-weight="700">${l}(${[AA,BB,CC,DD][i]}°)</text>`).join('')}
+          <text x="270" y="268" text-anchor="middle" font-family="monospace" font-size="12.5" font-weight="700">∠A+∠C = ${AA}°+${CC}° = ${AA+CC}°  ·  ∠B+∠D = ${BB}°+${DD}° = ${BB+DD}°</text>`;
+        return { svg, caption: `Cyclic Quadrilateral Opposite Angles = 180°` };
+      }
+      case 'circle_area':
+      case 'circle_area_10': {
+        const n = Math.max(4, Math.round(p1) * 2);
+        let wedges = '';
+        for (let i = 0; i < n; i++) {
+          const x = 95 + i * (350 / n);
+          const up = i % 2 === 0;
+          wedges += `<polygon points="${x},${up?192:88} ${x+350/n},${up?192:88} ${x+175/n},${up?88:192}" fill="${up?'#60a5fa':'#f472b6'}" stroke="#fff" stroke-width="1.2"/>`;
+        }
+        const svg = `${wedges}<text x="270" y="70" text-anchor="middle" font-family="monospace" font-size="13" font-weight="700">Length ≈ ½(2πr) = πr</text><text x="72" y="145" text-anchor="middle" font-family="monospace" font-size="12" font-weight="700">r</text><text x="270" y="254" text-anchor="middle" font-family="monospace" font-size="13" font-weight="700">${n} alternating sectors → rectangle πr × r ⇒ Area = πr²</text>`;
+        return { svg, caption: `Circle Rearranged into Rectangle (Area = πr²)` };
+      }
+      case 'cube_sa':
+      case 'cuboid_sa': {
+        const av = Math.max(2, Math.min(8, Math.round(p1)));
+        const bv = mode === 'cube_sa' ? av : Math.max(2, Math.min(6, Math.round(p2)));
+        const a = 32 + av * 3.5, b = mode === 'cube_sa' ? a : 28 + bv * 3.5;
+        const sa = mode === 'cube_sa' ? 6*av*av : 2*(av*bv + bv*3 + 3*av);
+        const svg = `<g transform="translate(${cx-a*2},32)">
+          <rect x="${a}" y="0" width="${a}" height="${a}" fill="#93c5fd" stroke="#1e293b" stroke-width="2"/>
+          <rect x="0" y="${a}" width="${a}" height="${b}" fill="#fde68a" stroke="#1e293b" stroke-width="2"/>
+          <rect x="${a}" y="${a}" width="${a}" height="${b}" fill="#86efac" stroke="#1e293b" stroke-width="2"/>
+          <rect x="${a*2}" y="${a}" width="${a}" height="${b}" fill="#fde68a" stroke="#1e293b" stroke-width="2"/>
+          <rect x="${a*3}" y="${a}" width="${a}" height="${b}" fill="#fca5a5" stroke="#1e293b" stroke-width="2"/>
+          <rect x="${a}" y="${a+b}" width="${a}" height="${a}" fill="#93c5fd" stroke="#1e293b" stroke-width="2"/>
+        </g><text x="270" y="268" text-anchor="middle" font-family="monospace" font-size="12.5" font-weight="700">${mode==='cube_sa'?`Cube Net (a=${av}): 6a² = ${sa} sq units`:`Cuboid Net (${av}×${bv}×3): 2(lb+bh+hl) = ${sa} sq units`}</text>`;
+        return { svg, caption: mode==='cube_sa'?'Cube Unfolded Net (6a²)':'Cuboid Unfolded Net' };
+      }
+      case 'sector_cone': {
+        const th = Math.max(60, Math.min(300, Math.round(p1))), R = Math.max(6, Math.min(14, Math.round(p2 || 10)));
+        const r = +(R * th / 360).toFixed(2);
+        const rad = th * Math.PI / 180, sr = 76;
+        const x1 = sr * Math.cos(-rad/2), y1 = sr * Math.sin(-rad/2);
+        const x2 = sr * Math.cos(rad/2), y2 = sr * Math.sin(rad/2);
+        const large = th > 180 ? 1 : 0;
+        const cr = 20 + r * 4.2, ch = Math.max(48, Math.sqrt(Math.max(100, 118*118 - cr*cr)));
+        const svg = `<g transform="translate(145,135)">
+            <path d="M0,0 L${x1.toFixed(1)},${y1.toFixed(1)} A${sr},${sr} 0 ${large},1 ${x2.toFixed(1)},${y2.toFixed(1)} Z" fill="#fde68a" stroke="#b45309" stroke-width="2.8"/>
+            <text x="${-36}" y="4" text-anchor="middle" font-family="monospace" font-size="11.5" font-weight="700" fill="#92400e">θ=${th}°</text>
+            <text x="${(x1+2)/2}" y="${(y1-10)/2}" font-family="monospace" font-size="10.5" font-weight="700">R=${R}</text>
+          </g>
+          <text x="270" y="140" text-anchor="middle" font-size="24" fill="#0f766e" font-weight="700">→</text>
+          <g transform="translate(390,155)">
+            <polygon points="0,${-ch+38} ${-cr},38 ${cr},38" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="2.8"/>
+            <ellipse cx="0" cy="38" rx="${cr}" ry="${Math.max(10,cr*0.26)}" fill="#93c5fd" stroke="#1d4ed8" stroke-width="2.4"/>
+            <text x="0" y="72" text-anchor="middle" font-family="monospace" font-size="11" font-weight="700" fill="#1e3a8a">base r = ${r} cm</text>
+          </g>
+          <text x="270" y="268" text-anchor="middle" font-family="monospace" font-size="12.5" font-weight="700">l = R = ${R} cm · r = Rθ/360° = ${r} cm · CSA = πrl = ${(Math.PI*r*R).toFixed(1)} cm²</text>`;
+        return { svg, caption: `Sector Folded into Cone (l = R, r = Rθ/360°)` };
+      }
+      case 'cyl_cone_vol': {
+        const fills = Math.max(0, Math.min(3, Math.round(p1)));
+        const svg = `<g transform="translate(115,58)"><polygon points="50,0 10,140 90,140" fill="#fde68a" stroke="#b45309" stroke-width="3"/><text x="50" y="168" text-anchor="middle" font-family="monospace" font-size="12" font-weight="700">Cone (⅓πr²h)</text></g>
+          <text x="262" y="135" text-anchor="middle" font-family="monospace" font-size="18" font-weight="700">× 3 =</text>
+          <g transform="translate(335,58)"><rect x="10" y="0" width="90" height="140" rx="4" fill="#fff" stroke="#1d4ed8" stroke-width="3"/><rect x="12" y="${140-fills*46}" width="86" height="${fills*46}" fill="#60a5fa"/><text x="55" y="168" text-anchor="middle" font-family="monospace" font-size="12" font-weight="700">Cylinder (πr²h)</text></g>
+          <text x="270" y="266" text-anchor="middle" font-family="monospace" font-size="13" font-weight="700">${fills}/3 cone-fills poured → 3 × Vol(Cone) = Vol(Cylinder)</text>`;
+        return { svg, caption: `3 Cones Fill 1 Identical Cylinder` };
+      }
+      case 'cyl_csa': {
+        const un = (p1 || 10) / 10, h = 65 + (p2 || 6) * 10;
+        const w = 65 + un * 130;
+        const svg = `<g transform="translate(95,${135-h/2})"><rect x="0" y="12" width="76" height="${h}" fill="#93c5fd" stroke="#1d4ed8" stroke-width="2.8"/><ellipse cx="38" cy="12" rx="38" ry="11" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="2.3"/><ellipse cx="38" cy="${12+h}" rx="38" ry="11" fill="#60a5fa" stroke="#1d4ed8" stroke-width="2.3"/></g>
+          <text x="218" y="140" font-size="26" fill="#0f766e">→</text>
+          <rect x="268" y="${147-h/2}" width="${w}" height="${h}" fill="#93c5fd" stroke="#1d4ed8" stroke-width="2.8"/>
+          <text x="${268+w/2}" y="152" text-anchor="middle" font-family="monospace" font-size="13" font-weight="700">2πr × h</text>
+          <text x="270" y="264" text-anchor="middle" font-family="monospace" font-size="12.5" font-weight="700">Unrolling cylinder yields rectangle of width 2πr &amp; height h (CSA = 2πrh)</text>`;
+        return { svg, caption: `Cylinder Unrolled Rectangle Proof` };
+      }
+      case 'sphere_sa': {
+        const rv = Math.max(2, Math.min(8, Math.round(p1)));
+        const svg = `<circle cx="132" cy="135" r="${36+rv*4}" fill="#fca5a5" stroke="#be123c" stroke-width="3"/><text x="132" y="140" text-anchor="middle" font-family="monospace" font-size="12" font-weight="700">Sphere r=${rv}</text>
+          <text x="234" y="142" font-size="24" fill="#0f766e">=</text>
+          ${[[312,92],[416,92],[312,184],[416,184]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="${22+rv*2.2}" fill="#fca5a5" stroke="#be123c" stroke-width="2.3"/><text x="${x}" y="${y+5}" text-anchor="middle" font-family="monospace" font-size="11.5" font-weight="700">πr²</text>`).join('')}
+          <text x="270" y="266" text-anchor="middle" font-family="monospace" font-size="12.5" font-weight="700">4πr² = 4 × π × ${rv}² = ${(4*Math.PI*rv*rv).toFixed(1)} sq units</text>`;
+        return { svg, caption: `Sphere Surface Area = 4 Identical Circles` };
+      }
+      case 'histogram': {
+        const unequal = p1 > 5;
+        const bars = unequal
+          ? [{x:75,w:40,h:70,l:'0-10',f:7},{x:115,w:40,h:120,l:'10-20',f:12},{x:155,w:80,h:80,l:'20-40',f:16},{x:235,w:120,h:50,l:'40-70',f:15},{x:355,w:80,h:90,l:'70-90',f:18}]
+          : [{x:85,w:68,h:60,l:'0-10',f:6},{x:153,w:68,h:120,l:'10-20',f:12},{x:221,w:68,h:150,l:'20-30',f:15},{x:289,w:68,h:95,l:'30-40',f:9.5},{x:357,w:68,h:70,l:'40-50',f:7}];
+        const svg = `${bars.map(b=>`<rect x="${b.x}" y="${214-b.h}" width="${b.w}" height="${b.h}" fill="#38bdf8" stroke="#0369a1" stroke-width="2"/><text x="${b.x+b.w/2}" y="232" text-anchor="middle" font-family="monospace" font-size="10">${b.l}</text><text x="${b.x+b.w/2}" y="${207-b.h}" text-anchor="middle" font-family="monospace" font-size="10" font-weight="700">${b.f}</text>`).join('')}
+          <line x1="65" y1="214" x2="465" y2="214" stroke="#1e293b" stroke-width="2.5"/><line x1="65" y1="36" x2="65" y2="214" stroke="#1e293b" stroke-width="2.5"/>
+          <text x="270" y="268" text-anchor="middle" font-family="monospace" font-size="12.5" font-weight="700">${unequal?'UNEQUAL Widths: Bar Height = Adjusted Freq Density (Area ∝ Freq!)':'EQUAL Widths: Continuous bars (ZERO gaps between classes)'}</text>`;
+        return { svg, caption: `Continuous Histogram (${unequal?'Unequal':'Equal'} Class Widths)` };
+      }
+      case 'euclid_hcf': {
+        let a = Math.max(12, Math.round(p1)), b = Math.max(6, Math.round(p2));
+        if (b > a) { const t = a; a = b; b = t; }
+        const sc = Math.min(390 / a, 152 / b);
+        const x0 = cx - (a * sc)/2, y0 = 42;
+        let rx = x0, ry = y0, w = a, h = b, rects = '', steps = [];
+        const cols = ['#93c5fd','#86efac','#fde047','#fca5a5','#c4b5fd','#67e8f9'];
+        let ci = 0, guard = 0;
+        while (w > 0 && h > 0 && guard++ < 14) {
+          if (w >= h) {
+            const q = Math.floor(w / h), r = w % h;
+            steps.push(`${w}=${h}×${q}+${r}`);
+            for (let k=0;k<Math.min(q,6);k++) {
+              rects += `<rect x="${rx+k*h*sc}" y="${ry}" width="${h*sc}" height="${h*sc}" fill="${cols[ci%cols.length]}" stroke="#1e293b" stroke-width="1.6"/>`;
+              if (h*sc >= 28) rects += `<text x="${rx+(k+0.5)*h*sc}" y="${ry+h*sc/2+4}" text-anchor="middle" font-family="monospace" font-size="10.5" font-weight="700">${h}²</text>`;
+            }
+            rx += q * h * sc; w = r; ci++;
+          } else {
+            const q = Math.floor(h / w), r = h % w;
+            steps.push(`${h}=${w}×${q}+${r}`);
+            for (let k=0;k<Math.min(q,6);k++) {
+              rects += `<rect x="${rx}" y="${ry+k*w*sc}" width="${w*sc}" height="${w*sc}" fill="${cols[ci%cols.length]}" stroke="#1e293b" stroke-width="1.6"/>`;
+              if (w*sc >= 26) rects += `<text x="${rx+w*sc/2}" y="${ry+(k+0.5)*w*sc+4}" text-anchor="middle" font-family="monospace" font-size="10" font-weight="700">${w}²</text>`;
+            }
+            ry += q * w * sc; h = r; ci++;
+          }
+        }
+        const hcf = Math.max(w, h) || 1;
+        const gcd = (x,y)=>y===0?x:gcd(y,x%y);
+        const realHcf = gcd(a, b);
+        const svg = `<rect x="${x0}" y="${y0}" width="${a*sc}" height="${b*sc}" fill="#f8fafc" stroke="#1e293b" stroke-width="2.5"/>${rects}
+          <text x="270" y="228" text-anchor="middle" font-family="monospace" font-size="11.5" font-weight="700" fill="#0f172a">${steps.slice(0,3).join('  →  ')}${steps.length>3?' → …':''}</text>
+          <text x="270" y="256" text-anchor="middle" font-family="monospace" font-size="13.5" font-weight="700" fill="#0f766e">HCF(${a}, ${b}) = ${realHcf}  (largest exact square tile: ${realHcf} × ${realHcf})</text>`;
+        return { svg, caption: `Euclid's Division Lemma Live Tiling HCF(${a}, ${b}) = ${realHcf}` };
+      }
+      case 'parabola':
+      case 'quad_solve': {
+        const a = mode === 'parabola' ? ((Math.round(p1) * 0.2) || 0.4) : 0.5;
+        const b = mode === 'quad_solve' ? Math.round(p1) * 0.5 : 0;
+        const c = Math.round(p2);
+        let pts = '';
+        for (let gx = -6; gx <= 6; gx += 0.2) {
+          const yy = 148 - (a * gx * gx + b * gx + c) * 14;
+          if (yy > 18 && yy < 244) pts += `${cx + gx * 30},${yy} `;
+        }
+        const disc = b*b - 4*a*c;
+        let zerosSvg = '';
+        if (disc >= 0) {
+          const r1 = (-b - Math.sqrt(disc))/(2*a), r2 = (-b + Math.sqrt(disc))/(2*a);
+          [r1,r2].forEach((r,i)=>{ if (Math.abs(r)<=6) zerosSvg += `<circle cx="${cx+r*30}" cy="148" r="5.5" fill="#dc2626"/><text x="${cx+r*30}" y="168" text-anchor="middle" font-family="monospace" font-size="10.5" font-weight="700" fill="#dc2626">${i?'β':'α'}=${r.toFixed(1)}</text>`; });
+        }
+        const svg = `<line x1="60" y1="148" x2="480" y2="148" stroke="#475569" stroke-width="2"/><line x1="${cx}" y1="22" x2="${cx}" y2="244" stroke="#475569" stroke-width="2"/>
+          <polyline points="${pts}" fill="none" stroke="#7c3aed" stroke-width="3.8"/>${zerosSvg}
+          <text x="270" y="272" text-anchor="middle" font-family="monospace" font-size="12.5" font-weight="700">y = ${a.toFixed(1)}x² ${b?`+ ${b.toFixed(1)}x `:''}${c>=0?'+ ':'− '}${Math.abs(c)}  |  D = ${disc.toFixed(1)} (${disc>0?'2 real roots':disc===0?'1 equal root':'No real roots'})</text>`;
+        return { svg, caption: `Quadratic Polynomial Parabola & Real Zeroes` };
+      }
+      case 'linear_pair': {
+        const c = Math.max(0, Math.min(2, Math.round(p1)));
+        const svg = `<line x1="90" y1="185" x2="450" y2="75" stroke="#1d4ed8" stroke-width="4"/>
+          ${c===0 ? `<line x1="90" y1="75" x2="450" y2="185" stroke="#be123c" stroke-width="4"/><circle cx="270" cy="130" r="6.5" fill="#16a34a"/>`
+            : c===1 ? `<line x1="90" y1="185" x2="450" y2="75" stroke="#16a34a" stroke-width="3" stroke-dasharray="8 6"/>`
+            : `<line x1="90" y1="222" x2="450" y2="112" stroke="#be123c" stroke-width="4"/>`}
+          <text x="270" y="266" text-anchor="middle" font-family="monospace" font-size="12.5" font-weight="700">${['Intersecting → UNIQUE Solution (a₁/a₂ ≠ b₁/b₂)','Coincident → INFINITE Solutions (all ratios equal)','Parallel → NO Solution (inconsistent!)'][c]}</text>`;
+        return { svg, caption: `Linear Pair Consistency Test` };
+      }
+      case 'ap_identify': {
+        const isAP = p1 <= 5, d = Math.max(1, Math.min(5, Math.round(p2 || 3)));
+        const seq = isAP ? [2, 2+d, 2+2*d, 2+3*d, 2+4*d] : [2, 2+d, 2+d+2, 2+d+6, 2+d+11];
+        const svg = `<line x1="55" y1="170" x2="485" y2="170" stroke="#1e293b" stroke-width="2.5"/>
+          ${seq.map((v,i)=>{
+            const x = 90 + i * 86;
+            const diff = i < seq.length-1 ? seq[i+1]-v : null;
+            return `<circle cx="${x}" cy="170" r="14" fill="${isAP?'#0f766e':'#be123c'}"/><text x="${x}" y="175" text-anchor="middle" font-family="monospace" font-size="12" font-weight="700" fill="#fff">${v}</text>
+              ${diff!==null?`<path d="M ${x+4},154 Q ${x+43},92 ${x+82},154" fill="none" stroke="${isAP?'#15803d':'#dc2626'}" stroke-width="2.5" stroke-dasharray="${isAP?'':'5 3'}"/><text x="${x+43}" y="114" text-anchor="middle" font-family="monospace" font-size="12" font-weight="700" fill="${isAP?'#15803d':'#dc2626'}">+${diff}</text>`:''}`;
+          }).join('')}
+          <text x="270" y="248" text-anchor="middle" font-family="monospace" font-size="13" font-weight="700">${isAP?`CONSTANT jump d = +${d} → YES, this IS an Arithmetic Progression!`:`UNEQUAL jumps → NOT an Arithmetic Progression!`}</text>`;
+        return { svg, caption: `AP Identification via Jump Arcs (Common Difference d)` };
+      }
+      case 'sum_nat': {
+        const n = Math.max(2, Math.min(8, Math.round(p1)));
+        const sz = Math.min(28, Math.floor(190 / n));
+        const ox = cx - (n + 1) * sz / 2, oy = 38;
+        let sq = '';
+        for (let r = 0; r < n; r++) {
+          for (let c = 0; c < n + 1; c++) {
+            const first = c <= r;
+            sq += `<rect x="${ox+c*sz}" y="${oy+r*sz}" width="${sz-1.5}" height="${sz-1.5}" rx="2" fill="${first?'#0ea5e9':'#fde68a'}" stroke="#fff" stroke-width="1"/>`;
+          }
+        }
+        return { svg: `${sq}<text x="270" y="250" text-anchor="middle" font-family="monospace" font-size="12" fill="#475569">Blue staircase + Gold mirror = ${n} × ${n+1} rectangle</text><text x="270" y="272" text-anchor="middle" font-family="monospace" font-size="13" font-weight="700">1+2+…+${n} = ${n}(${n+1})/2 = ${n*(n+1)/2}</text>`, caption: `Gauss Two-Staircase Proof: Σn = n(n+1)/2` };
+      }
+      case 'sum_odd': {
+        const n = Math.max(2, Math.min(7, Math.round(p1)));
+        const sz = Math.floor(196 / n), ox = cx - n*sz/2, oy = 30;
+        const cols = ['#ef4444','#f59e0b','#10b981','#3b82f6','#8b5cf6','#ec4899','#14b8a6'];
+        let sq = '';
+        for (let r = 0; r < n; r++) {
+          for (let c = 0; c < n; c++) {
+            const layer = Math.max(r, c);
+            sq += `<rect x="${ox+c*sz}" y="${oy+r*sz}" width="${sz-1.5}" height="${sz-1.5}" rx="2" fill="${cols[layer%cols.length]}" stroke="#fff" stroke-width="1"/>`;
+          }
+        }
+        const terms = Array.from({length:n},(_,i)=>2*i+1).join('+');
+        return { svg: `${sq}<text x="270" y="250" text-anchor="middle" font-family="monospace" font-size="11.5" fill="#475569">Each coloured L-layer adds the next odd number (1, 3, 5…)</text><text x="270" y="272" text-anchor="middle" font-family="monospace" font-size="13" font-weight="700">${terms} = ${n}² = ${n*n}</text>`, caption: `Concentric L-Layer Proof: Sum of Odd Numbers = n²` };
+      }
+      case 'sum_even': {
+        const n = Math.max(2, Math.min(6, Math.round(p1)));
+        const sz = Math.min(30, Math.floor(200 / (n + 1)));
+        const ox = cx - (n + 1)*sz/2, oy = 38;
+        const cols = ['#0ea5e9','#14b8a6','#6366f1','#f59e0b','#ec4899','#22c55e'];
+        let sq = '';
+        for (let r = 0; r < n; r++) {
+          for (let c = 0; c < n + 1; c++) {
+            const layer = r;
+            sq += `<rect x="${ox+c*sz}" y="${oy+r*sz}" width="${sz-1.5}" height="${sz-1.5}" rx="3" fill="${cols[layer%cols.length]}" stroke="#fff" stroke-width="1"/>`;
+          }
+        }
+        const terms = Array.from({length:n},(_,i)=>2*(i+1)).join('+');
+        return { svg: `${sq}<text x="270" y="250" text-anchor="middle" font-family="monospace" font-size="11.5" fill="#475569">${n} rows × ${n+1} columns = ${n*(n+1)} paired unit tiles</text><text x="270" y="272" text-anchor="middle" font-family="monospace" font-size="13" font-weight="700">${terms} = n(n+1) = ${n}×${n+1} = ${n*(n+1)}</text>`, caption: `Paired Tile Grid Proof: Sum of Even Numbers = n(n+1)` };
+      }
+      case 'sum_squares': {
+        const n = Math.max(2, Math.min(5, Math.round(p1)));
+        const sz = 14;
+        let sq = '';
+        const startX = 65;
+        let curX = startX;
+        const cols = ['#ef4444','#f59e0b','#10b981','#3b82f6','#8b5cf6'];
+        for (let k = 1; k <= n; k++) {
+          for (let r = 0; r < k; r++) {
+            for (let c = 0; c < k; c++) {
+              sq += `<rect x="${curX+c*sz}" y="${208-(r+1)*sz}" width="${sz-1.2}" height="${sz-1.2}" rx="2" fill="${cols[(k-1)%cols.length]}"/>`;
+            }
+          }
+          sq += `<text x="${curX+k*sz/2}" y="226" text-anchor="middle" font-family="monospace" font-size="11" font-weight="700">${k}²=${k*k}</text>`;
+          curX += k * sz + 22;
+        }
+        const total = n*(n+1)*(2*n+1)/6;
+        return { svg: `${sq}<text x="270" y="254" text-anchor="middle" font-family="monospace" font-size="12" fill="#475569">Count unit tiles across n = ${n} square blocks (1² + 2² + … + ${n}²)</text><text x="270" y="275" text-anchor="middle" font-family="monospace" font-size="13" font-weight="700">Σn² = n(n+1)(2n+1)/6 = ${total}</text>`, caption: `Unit-Square Blocks Proof of Σn²` };
+      }
+      case 'dist_formula':
+      case 'section_formula':
+      case 'tri_area_coord': {
+        const ox = 85, oy = 212, sx = 38, sy = 26;
+        const x1 = 1, y1 = 1;
+        const x2 = mode==='dist_formula' ? Math.max(2, Math.min(9, Math.round(p1))) : 8;
+        const y2 = mode==='dist_formula' ? Math.max(1, Math.min(6, Math.round(p2))) : 5;
+        const ax = ox + x1*sx, ay = oy - y1*sy, bx = ox + x2*sx, by = oy - y2*sy;
+        let grid = '';
+        for (let i=0;i<=10;i++) grid += `<line x1="${ox+i*sx}" y1="32" x2="${ox+i*sx}" y2="${oy}" stroke="#e2e8f0"/>`;
+        for (let j=0;j<=6;j++) grid += `<line x1="${ox}" y1="${oy-j*sy}" x2="${ox+10*sx}" y2="${oy-j*sy}" stroke="#e2e8f0"/>`;
+        const dx = x2-x1, dy = y2-y1, dist = Math.hypot(dx,dy);
+        if (mode === 'section_formula') {
+          const m = Math.max(1, Math.round(p1)), nn = Math.max(1, Math.round(p2));
+          const frac = m / (m + nn);
+          const mx = ax + (bx - ax) * frac, my = ay + (by - ay) * frac;
+          const pxv = ((m*x2+nn*x1)/(m+nn)).toFixed(1), pyv = ((m*y2+nn*y1)/(m+nn)).toFixed(1);
+          return { svg: `${grid}<line x1="${ox}" y1="${oy}" x2="${ox+10*sx}" y2="${oy}" stroke="#1e293b" stroke-width="2"/><line x1="${ox}" y1="32" x2="${ox}" y2="${oy}" stroke="#1e293b" stroke-width="2"/>
+            <line x1="${ax}" y1="${ay}" x2="${bx}" y2="${by}" stroke="#1d4ed8" stroke-width="3.2"/>
+            <circle cx="${ax}" cy="${ay}" r="5.5" fill="#1e293b"/><text x="${ax}" y="${ay+18}" text-anchor="middle" font-family="monospace" font-size="11" font-weight="700">A(1,1)</text>
+            <circle cx="${bx}" cy="${by}" r="5.5" fill="#1e293b"/><text x="${bx}" y="${by-10}" text-anchor="middle" font-family="monospace" font-size="11" font-weight="700">B(8,5)</text>
+            <circle cx="${mx}" cy="${my}" r="7" fill="#be123c"/><text x="${mx}" y="${my-12}" text-anchor="middle" font-family="monospace" font-size="11.5" font-weight="700" fill="#be123c">P(${pxv}, ${pyv})</text>
+            <text x="270" y="264" text-anchor="middle" font-family="monospace" font-size="12.5" font-weight="700">Ratio m:n = ${m}:${nn}  ⇒  P = ((${m}·8+${nn}·1)/${m+nn}, (${m}·5+${nn}·1)/${m+nn}) = (${pxv}, ${pyv})</text>`, caption: `Section Formula Internal Division` };
+        }
+        if (mode === 'tri_area_coord') {
+          const x3 = Math.max(1, Math.min(8, Math.round(p1))), y3 = Math.max(1, Math.min(6, Math.round(p2)));
+          const cx3 = ox + x3*sx, cy3 = oy - y3*sy;
+          const area = Math.abs(x1*(y2-y3)+x2*(y3-y1)+x3*(y1-y2))/2;
+          return { svg: `${grid}<line x1="${ox}" y1="${oy}" x2="${ox+10*sx}" y2="${oy}" stroke="#1e293b" stroke-width="2"/><line x1="${ox}" y1="32" x2="${ox}" y2="${oy}" stroke="#1e293b" stroke-width="2"/>
+            <polygon points="${ax},${ay} ${bx},${by} ${cx3},${cy3}" fill="rgba(16,185,129,0.22)" stroke="#0f766e" stroke-width="3"/>
+            <circle cx="${ax}" cy="${ay}" r="5" fill="#1e293b"/><text x="${ax}" y="${ay+17}" text-anchor="middle" font-family="monospace" font-size="11" font-weight="700">A(1,1)</text>
+            <circle cx="${bx}" cy="${by}" r="5" fill="#1e293b"/><text x="${bx}" y="${by-9}" text-anchor="middle" font-family="monospace" font-size="11" font-weight="700">B(8,5)</text>
+            <circle cx="${cx3}" cy="${cy3}" r="6" fill="#be123c"/><text x="${cx3}" y="${cy3-10}" text-anchor="middle" font-family="monospace" font-size="11" font-weight="700" fill="#be123c">C(${x3},${y3})</text>
+            <text x="270" y="264" text-anchor="middle" font-family="monospace" font-size="12.5" font-weight="700">Area(△ABC) = ½|x₁(y₂−y₃)+x₂(y₃−y₁)+x₃(y₁−y₂)| = ${area.toFixed(1)} sq units</text>`, caption: `Coordinate Area of a Triangle` };
+        }
+        return { svg: `${grid}<line x1="${ox}" y1="${oy}" x2="${ox+10*sx}" y2="${oy}" stroke="#1e293b" stroke-width="2"/><line x1="${ox}" y1="32" x2="${ox}" y2="${oy}" stroke="#1e293b" stroke-width="2"/>
+          <line x1="${ax}" y1="${ay}" x2="${bx}" y2="${ay}" stroke="#0f766e" stroke-dasharray="5 4" stroke-width="2.4"/><line x1="${bx}" y1="${ay}" x2="${bx}" y2="${by}" stroke="#d97706" stroke-dasharray="5 4" stroke-width="2.4"/>
+          <line x1="${ax}" y1="${ay}" x2="${bx}" y2="${by}" stroke="#1d4ed8" stroke-width="3.5"/>
+          <circle cx="${ax}" cy="${ay}" r="5.5" fill="#1e293b"/><text x="${ax}" y="${ay+18}" text-anchor="middle" font-family="monospace" font-size="11" font-weight="700">A(1,1)</text>
+          <circle cx="${bx}" cy="${by}" r="6" fill="#be123c"/><text x="${bx}" y="${by-10}" text-anchor="middle" font-family="monospace" font-size="11" font-weight="700" fill="#be123c">B(${x2},${y2})</text>
+          <text x="${(ax+bx)/2}" y="${ay+16}" text-anchor="middle" font-family="monospace" font-size="10.5" fill="#0f766e">Δx=${dx}</text>
+          <text x="${bx+8}" y="${(ay+by)/2+4}" font-family="monospace" font-size="10.5" fill="#d97706">Δy=${dy}</text>
+          <text x="270" y="264" text-anchor="middle" font-family="monospace" font-size="13" font-weight="700">d = √[(${x2}−1)² + (${y2}−1)²] = √${dx*dx+dy*dy} ≈ ${dist.toFixed(2)} units</text>`, caption: `Distance Formula Right Triangle` };
+      }
+      case 'bpt': {
+        const k = Math.max(0.22, Math.min(0.82, p1 / 10));
+        const dx = 270 - (270-125)*k, ex = 270 + (415-270)*k, dy = 52 + 162*k;
+        const svg = `<polygon points="270,52 125,214 415,214" fill="#eff6ff" stroke="#1d4ed8" stroke-width="3"/>
+          <line x1="${dx}" y1="${dy}" x2="${ex}" y2="${dy}" stroke="#be123c" stroke-width="3.5"/>
+          <text x="270" y="38" text-anchor="middle" font-family="monospace" font-size="13" font-weight="700">A</text>
+          <text x="${dx-16}" y="${dy+4}" font-family="monospace" font-size="12" font-weight="700" fill="#be123c">D</text>
+          <text x="${ex+8}" y="${dy+4}" font-family="monospace" font-size="12" font-weight="700" fill="#be123c">E</text>
+          <text x="108" y="228" font-family="monospace" font-size="12" font-weight="700">B</text>
+          <text x="422" y="228" font-family="monospace" font-size="12" font-weight="700">C</text>
+          <text x="270" y="266" text-anchor="middle" font-family="monospace" font-size="12.5" font-weight="700">DE ∥ BC  ⇒  AD/AB = AE/AC = DE/BC = ${k.toFixed(2)}  |  AD/DB = ${(k/(1-k)).toFixed(2)}</text>`;
+        return { svg, caption: `Basic Proportionality Theorem (Thales)` };
+      }
+      case 'similar_shapes':
+      case 'similar_squares':
+      case 'sim_area_ratio':
+      case 'sim_quad': {
+        const k = +(p1 * 0.2).toFixed(2);
+        const w1 = 76, h1 = 68;
+        const w2 = w1 * k, h2 = h1 * k;
+        let shape = '';
+        if (mode === 'similar_squares' || mode === 'sim_quad') {
+          shape = `<rect x="85" y="${150-h1/2}" width="${w1}" height="${h1}" fill="#93c5fd" stroke="#1d4ed8" stroke-width="2.5"/>
+            <text x="${85+w1/2}" y="155" text-anchor="middle" font-family="monospace" font-size="11.5" font-weight="700">1×1</text>
+            <rect x="260" y="${150-h2/2}" width="${w2}" height="${h2}" fill="#86efac" stroke="#15803d" stroke-width="2.5"/>
+            <text x="${260+w2/2}" y="155" text-anchor="middle" font-family="monospace" font-size="11.5" font-weight="700">k=${k}</text>`;
+        } else {
+          shape = `<polygon points="80,205 ${80+w1*1.25},205 ${80+w1*0.5},${205-h1*1.2}" fill="#93c5fd" stroke="#1d4ed8" stroke-width="2.5"/>
+            <polygon points="270,205 ${270+w2*1.25},205 ${270+w2*0.5},${205-h2*1.2}" fill="#86efac" stroke="#15803d" stroke-width="2.5"/>
+            <text x="${80+w1*0.55}" y="224" text-anchor="middle" font-family="monospace" font-size="11" font-weight="700">△ABC</text>
+            <text x="${270+w2*0.55}" y="224" text-anchor="middle" font-family="monospace" font-size="11" font-weight="700">△DEF (k=${k})</text>`;
+        }
+        return { svg: `${shape}<text x="270" y="264" text-anchor="middle" font-family="monospace" font-size="12.5" font-weight="700">Sides &amp; Perimeters ratio = ${k}  |  Area ratio = k² = ${(k*k).toFixed(2)}</text>`, caption: `Similar Figures — Scale Factor k & Area Ratio k²` };
+      }
+      case 'pythagoras': {
+        const av = Math.max(2, Math.min(5, Math.round(p1))), bv = Math.max(2, Math.min(5, Math.round(p2)));
+        const cv = Math.hypot(av, bv);
+        const sc = Math.min(18, Math.floor(92 / Math.max(av, bv)));
+        const ox = 200, oy = 162;
+        const B = [ox, oy], A = [ox, oy - av*sc], C = [ox + bv*sc, oy];
+        // Hypotenuse square outward normal
+        const ux = (C[0]-A[0]), uy = (C[1]-A[1]);
+        const nx = uy, ny = -ux;
+        const A2 = [A[0]+nx, A[1]+ny], C2 = [C[0]+nx, C[1]+ny];
+        const svg = `<rect x="${ox-av*sc}" y="${oy-av*sc}" width="${av*sc}" height="${av*sc}" fill="#fde68a" stroke="#b45309" stroke-width="2.2"/>
+          <text x="${ox-av*sc/2}" y="${oy-av*sc/2+4}" text-anchor="middle" font-family="monospace" font-size="11.5" font-weight="700">a²=${av*av}</text>
+          <rect x="${ox}" y="${oy}" width="${bv*sc}" height="${bv*sc}" fill="#93c5fd" stroke="#1d4ed8" stroke-width="2.2"/>
+          <text x="${ox+bv*sc/2}" y="${oy+bv*sc/2+4}" text-anchor="middle" font-family="monospace" font-size="11.5" font-weight="700">b²=${bv*bv}</text>
+          <polygon points="${A[0]},${A[1]} ${C[0]},${C[1]} ${C2[0]},${C2[1]} ${A2[0]},${A2[1]}" fill="#86efac" stroke="#15803d" stroke-width="2.2"/>
+          <text x="${(A[0]+C2[0])/2}" y="${(A[1]+C2[1])/2+4}" text-anchor="middle" font-family="monospace" font-size="11.5" font-weight="700">c²=${av*av+bv*bv}</text>
+          <polygon points="${B[0]},${B[1]} ${C[0]},${C[1]} ${A[0]},${A[1]}" fill="#eff6ff" stroke="#1e293b" stroke-width="2.8"/>
+          <polyline points="${ox+9},${oy} ${ox+9},${oy-9} ${ox},${oy-9}" fill="none" stroke="#dc2626" stroke-width="1.8"/>
+          <text x="270" y="274" text-anchor="middle" font-family="monospace" font-size="12.5" font-weight="700">a² + b² = ${av}² + ${bv}² = ${av*av+bv*bv} = c²  (c = √${av*av+bv*bv} ≈ ${cv.toFixed(2)})</text>`;
+        return { svg, caption: `Pythagoras Theorem — Proportional Squares on All 3 Sides` };
+      }
+      case 'tangent_perp':
+      case 'tangent_count':
+      case 'tangent_equal': {
+        const dScale = mode==='tangent_perp' ? Math.max(10, Math.round(p2 || 14)) : Math.max(3, Math.round(p1 || 14));
+        const r = 68, ox = 165, px = ox + dScale * 12;
+        const dist = px - ox;
+        const tang = dist > r + 2, onCircle = Math.abs(dist - r) <= 2;
+        let tSvg = '';
+        if (tang) {
+          const tx = ox + (r*r)/dist, dy = Math.sqrt(r*r - ((r*r)/dist)**2);
+          tSvg = `<line x1="${px}" y1="${cy}" x2="${tx}" y2="${cy-dy}" stroke="#15803d" stroke-width="3"/>
+            <line x1="${px}" y1="${cy}" x2="${tx}" y2="${cy+dy}" stroke="#15803d" stroke-width="3"/>
+            <line x1="${ox}" y1="${cy}" x2="${tx}" y2="${cy-dy}" stroke="#d97706" stroke-dasharray="4 3" stroke-width="2"/>
+            <line x1="${ox}" y1="${cy}" x2="${tx}" y2="${cy+dy}" stroke="#d97706" stroke-dasharray="4 3" stroke-width="2"/>
+            <circle cx="${tx}" cy="${cy-dy}" r="4.5" fill="#15803d"/><text x="${tx-6}" y="${cy-dy-10}" font-family="monospace" font-size="11.5" font-weight="700">A (90°)</text>
+            <circle cx="${tx}" cy="${cy+dy}" r="4.5" fill="#15803d"/><text x="${tx-6}" y="${cy+dy+18}" font-family="monospace" font-size="11.5" font-weight="700">B (90°)</text>`;
+        } else if (onCircle) {
+          tSvg = `<line x1="${px}" y1="45" x2="${px}" y2="235" stroke="#15803d" stroke-width="3"/>`;
+        }
+        const len = tang ? Math.sqrt((dScale*dScale) - (r/12)**2).toFixed(2) : '0';
+        const svg = `<circle cx="${ox}" cy="${cy}" r="${r}" fill="#eff6ff" stroke="#1d4ed8" stroke-width="3"/>
+          <circle cx="${ox}" cy="${cy}" r="3.5" fill="#1e293b"/><text x="${ox-14}" y="${cy+4}" font-family="monospace" font-size="11.5" font-weight="700">O</text>
+          <line x1="${ox}" y1="${cy}" x2="${px}" y2="${cy}" stroke="#64748b" stroke-dasharray="4 3" stroke-width="1.8"/>
+          <circle cx="${px}" cy="${cy}" r="6" fill="#be123c"/><text x="${px+10}" y="${cy+4}" font-family="monospace" font-size="12" font-weight="700" fill="#be123c">P</text>${tSvg}
+          <text x="270" y="266" text-anchor="middle" font-family="monospace" font-size="12.5" font-weight="700">${!tang?(onCircle?'Point ON circle → 1 Tangent (⊥ radius)':'Point INSIDE circle → 0 Tangents'):`PA = PB = √(OP²−r²) = ${len} cm  ·  OA ⊥ PA (90°)`}</text>`;
+        return { svg, caption: `Circle & Tangent Theorems` };
+      }
+      case 'clinometer': {
+        const th = Math.max(15, Math.min(65, Math.round(p1))), d = Math.max(10, Math.min(35, Math.round(p2 || 20)));
+        const h = +(d * Math.tan(th * Math.PI / 180) + 1.5).toFixed(1);
+        const bh = Math.min(165, Math.max(36, h * 3.8));
+        const svg = `<line x1="45" y1="220" x2="495" y2="220" stroke="#334155" stroke-width="3"/>
+          <rect x="378" y="${220-bh}" width="56" height="${bh}" fill="#cbd5e1" stroke="#334155" stroke-width="2.5"/>
+          <line x1="115" y1="204" x2="378" y2="204" stroke="#64748b" stroke-dasharray="5 4" stroke-width="2"/>
+          <line x1="115" y1="204" x2="378" y2="${220-bh}" stroke="#be123c" stroke-width="3"/>
+          <path d="M 155,204 A 40,40 0 0,0 ${115+40*Math.cos(th*Math.PI/180)},${204-40*Math.sin(th*Math.PI/180)}" fill="none" stroke="#be123c" stroke-width="2"/>
+          <text x="164" y="198" font-family="monospace" font-size="11.5" font-weight="700" fill="#be123c">θ=${th}°</text>
+          <text x="245" y="218" text-anchor="middle" font-family="monospace" font-size="11" font-weight="700" fill="#334155">d = ${d} m</text>
+          <text x="270" y="262" text-anchor="middle" font-family="monospace" font-size="12.5" font-weight="700">H = d·tan(${th}°) + 1.5 m (eye) = ${h} m</text>`;
+        return { svg, caption: `Clinometer Height & Distance Measurement` };
+      }
+      case 'frustum': {
+        const rv = Math.max(2, Math.min(6, Math.round(p1))), hv = Math.max(4, Math.min(10, Math.round(p2 || 7))), Rv = 8;
+        const topW = rv * 10, baseW = Rv * 10, fy = 198 - hv * 12;
+        const l = Math.sqrt(hv*hv + (Rv-rv)**2);
+        const vol = (Math.PI * hv / 3) * (Rv*Rv + rv*rv + Rv*rv);
+        const svg = `<polygon points="270,${Math.max(18,fy-62)} ${270-topW},${fy} ${270+topW},${fy}" fill="none" stroke="#94a3b8" stroke-dasharray="5 4" stroke-width="2"/>
+          <polygon points="${270-topW},${fy} ${270+topW},${fy} ${270+baseW},198 ${270-baseW},198" fill="#fde68a" stroke="#b45309" stroke-width="3"/>
+          <ellipse cx="270" cy="${fy}" rx="${topW}" ry="10" fill="#fef3c7" stroke="#b45309" stroke-width="2.4"/>
+          <ellipse cx="270" cy="198" rx="${baseW}" ry="16" fill="#fbbf24" stroke="#b45309" stroke-width="2.4"/>
+          <text x="270" y="${fy-14}" text-anchor="middle" font-family="monospace" font-size="11" font-weight="700" fill="#92400e">r=${rv}</text>
+          <text x="270" y="203" text-anchor="middle" font-family="monospace" font-size="11" font-weight="700" fill="#92400e">R=${Rv}</text>
+          <text x="270" y="252" text-anchor="middle" font-family="monospace" font-size="12" font-weight="700">h=${hv}, l=√[h²+(R−r)²]=${l.toFixed(1)}  ·  V=${vol.toFixed(0)} cm³</text>
+          <text x="270" y="274" text-anchor="middle" font-family="monospace" font-size="11" fill="#475569">CSA = π(R+r)l  |  Dashed cone shows sliced-off upper portion</text>`;
+        return { svg, caption: `Frustum of a Cone (r, R, h, l)` };
+      }
+      case 'ogive_less':
+      case 'ogive_more': {
+        const pct = Math.max(10, Math.min(90, Math.round(p1)));
+        const yVal = 212 - (pct / 100) * 168;
+        const xVal = 85 + (pct / 100) * 340;
+        const svg = `<line x1="85" y1="212" x2="455" y2="212" stroke="#1e293b" stroke-width="2.5"/><line x1="85" y1="36" x2="85" y2="212" stroke="#1e293b" stroke-width="2.5"/>
+          <polyline points="85,212 155,190 225,146 295,96 365,58 425,44" fill="none" stroke="#1d4ed8" stroke-width="${mode==='ogive_less'?'4':'2.6'}"/>
+          <polyline points="85,44 155,66 225,110 295,158 365,194 425,212" fill="none" stroke="#be123c" stroke-width="${mode==='ogive_more'?'4':'2.6'}" stroke-dasharray="6 4"/>
+          <line x1="85" y1="${yVal}" x2="${xVal}" y2="${yVal}" stroke="#16a34a" stroke-dasharray="4 3" stroke-width="2"/>
+          <line x1="${xVal}" y1="${yVal}" x2="${xVal}" y2="212" stroke="#16a34a" stroke-dasharray="4 3" stroke-width="2"/>
+          <circle cx="${xVal}" cy="${yVal}" r="6" fill="#16a34a"/>
+          <text x="58" y="${yVal+4}" text-anchor="middle" font-family="monospace" font-size="10.5" font-weight="700" fill="#16a34a">${pct}%</text>
+          <text x="270" y="256" text-anchor="middle" font-family="monospace" font-size="12" font-weight="700">Reading at ${pct}% cumulative freq · Median sits at intersection (N/2 = 50%)</text>
+          <text x="270" y="276" text-anchor="middle" font-family="monospace" font-size="10.5" fill="#475569">Blue = Less-than Ogive (Upper limits) · Red = More-than Ogive (Lower limits)</text>`;
+        return { svg, caption: `Cumulative Frequency Ogive Curve & Median` };
+      }
+      case 'prob_spinner': {
+        const sides = ['0','1','2','3','4','5'];
+        const pick = Math.floor(Math.abs(p1)) % sides.length;
+        const rot = -(pick * 60 + 30);
+        const trials = extra?.trials || 0, hits = extra?.hits || 0;
+        const svg = `<g transform="translate(170,136)">
+            <g transform="rotate(${rot})">
+              <circle cx="0" cy="0" r="88" fill="#f8fafc" stroke="#1e293b" stroke-width="3"/>
+              ${sides.map((s,i)=>{const a=(i*60-90)*Math.PI/180; const cols=['#dbeafe','#dcfce7','#fef9c3','#fee2e2','#f3e8ff','#e0f2fe']; const x1=Math.cos(a)*88, y1=Math.sin(a)*88, x2=Math.cos(a+Math.PI/3)*88, y2=Math.sin(a+Math.PI/3)*88; return `<path d="M0,0 L${x1},${y1} A88,88 0 0,1 ${x2},${y2} Z" fill="${cols[i]}" stroke="#64748b" stroke-width="1.5"/><text x="${Math.cos(a+Math.PI/6)*56}" y="${Math.sin(a+Math.PI/6)*56+6}" text-anchor="middle" font-size="21" font-weight="700" fill="${i===pick?'#be123c':'#1e293b'}">${s}</text>`;}).join('')}
+            </g>
+            <polygon points="0,-78 -10,-98 10,-98" fill="#be123c" stroke="#fff" stroke-width="1.5"/>
+          </g>
+          <g transform="translate(300,56)"><rect width="205" height="156" rx="14" fill="#0f172a"/>
+            <text x="16" y="32" font-family="monospace" font-size="11.5" fill="#94a3b8">SPINNER RESULT</text>
+            <text x="16" y="74" font-family="monospace" font-size="36" font-weight="700" fill="#fde047">${sides[pick]}</text>
+            <text x="16" y="108" font-family="monospace" font-size="12" fill="#6ee7b7">P(theo) = 1/6 ≈ 16.7%</text>
+            <text x="16" y="134" font-family="monospace" font-size="11.5" fill="#e2e8f0">Trials: ${trials} · Even: ${hits}</text>
+          </g>`;
+        return { svg, caption: `Experimental Probability Spinner (0–5)` };
+      }
+      case 'prob_dice': {
+        const d1 = (Math.floor(Math.abs(p1)) % 6) + 1;
+        const trials = extra?.trials || 0, hits = extra?.hits || 0;
+        const svg = `${diePipsSvg(160, 134, 118, d1)}
+          <g transform="translate(275,56)"><rect width="225" height="156" rx="14" fill="#0f172a"/>
+            <text x="16" y="32" font-family="monospace" font-size="11.5" fill="#94a3b8">SINGLE DIE ROLL</text>
+            <text x="16" y="76" font-family="monospace" font-size="38" font-weight="700" fill="#fde047">${d1}</text>
+            <text x="16" y="110" font-family="monospace" font-size="12" fill="#6ee7b7">P(theo = ${d1}) = 1/6 ≈ 16.7%</text>
+            <text x="16" y="136" font-family="monospace" font-size="11.5" fill="#e2e8f0">Trials: ${trials} · Even: ${hits} (${trials?((hits/trials)*100).toFixed(0):0}%)</text>
+          </g>`;
+        return { svg, caption: `Single Die Experimental Probability` };
+      }
+      case 'prob_dice2': {
+        const d1 = (Math.floor(Math.abs(p1)) % 6) + 1;
+        const d2 = (Math.floor(Math.abs(p2 || 3)) % 6) + 1;
+        const sum = d1 + d2;
+        const ways = Math.min(sum - 1, 13 - sum);
+        const trials = extra?.trials || 0, hits = extra?.hits || 0;
+        const svg = `${diePipsSvg(112, 134, 96, d1)}${diePipsSvg(228, 134, 96, d2)}
+          <g transform="translate(302,52)"><rect width="212" height="164" rx="14" fill="#0f172a"/>
+            <text x="14" y="30" font-family="monospace" font-size="11" fill="#94a3b8">TWO DICE SUM</text>
+            <text x="14" y="72" font-family="monospace" font-size="34" font-weight="700" fill="#fde047">${d1} + ${d2} = ${sum}</text>
+            <text x="14" y="106" font-family="monospace" font-size="12" fill="#6ee7b7">P(sum=${sum}) = ${ways}/36 (${(ways*100/36).toFixed(1)}%)</text>
+            <text x="14" y="136" font-family="monospace" font-size="11" fill="#e2e8f0">Trials: ${trials} · Sum=7: ${hits}</text>
+          </g>
+          <text x="270" y="256" text-anchor="middle" font-family="monospace" font-size="12" font-weight="700">Total sample space = 6 × 6 = 36 equally likely outcomes</text>`;
+        return { svg, caption: `Two Dice Experimental Probability (36 Outcomes)` };
+      }
+      case 'prob_cards': {
+        const suits = [{s:'♠',c:'#0f172a',n:'Spade'},{s:'♥',c:'#dc2626',n:'Heart'},{s:'♦',c:'#dc2626',n:'Diamond'},{s:'♣',c:'#0f172a',n:'Club'}];
+        const ranks = ['A','2','3','4','5','6','7','8','9','10','J','Q','K'];
+        const suit = suits[Math.floor(Math.abs(p1)) % 4];
+        const rank = ranks[Math.floor(Math.abs(p2 || 0)) % 13];
+        const isFace = ['J','Q','K'].includes(rank);
+        const trials = extra?.trials || 0, hits = extra?.hits || 0;
+        const svg = `<g transform="translate(108,42)">
+            <rect width="128" height="184" rx="14" fill="#fff" stroke="#1e293b" stroke-width="3"/>
+            <text x="16" y="34" font-family="serif" font-size="24" font-weight="700" fill="${suit.c}">${rank}</text>
+            <text x="16" y="56" font-size="20" fill="${suit.c}">${suit.s}</text>
+            <text x="64" y="114" text-anchor="middle" font-size="60" fill="${suit.c}">${suit.s}</text>
+            <text x="112" y="168" text-anchor="end" font-family="serif" font-size="22" font-weight="700" fill="${suit.c}">${rank}</text>
+          </g>
+          <g transform="translate(275,54)"><rect width="225" height="160" rx="14" fill="#0f172a"/>
+            <text x="16" y="32" font-family="monospace" font-size="11.5" fill="#94a3b8">CARD DRAWN (52 DECK)</text>
+            <text x="16" y="72" font-family="monospace" font-size="26" font-weight="700" fill="#fde047">${rank} of ${suit.n}s</text>
+            <text x="16" y="106" font-family="monospace" font-size="11.5" fill="#6ee7b7">P(suit) = 13/52 = 1/4 = 25%</text>
+            <text x="16" y="128" font-family="monospace" font-size="11.5" fill="#7dd3fc">${isFace?'Face Card! P(face) = 12/52':'Non-face Card (P = 40/52)'}</text>
+            <text x="16" y="148" font-family="monospace" font-size="11" fill="#e2e8f0">Draws: ${trials} · Red: ${hits}</text>
+          </g>`;
+        return { svg, caption: `Playing Cards Experimental Probability (52-Card Deck)` };
+      }
+      default:
+        return { svg: `<circle cx="270" cy="140" r="78" fill="#eff6ff" stroke="#1d4ed8" stroke-width="3"/><text x="270" y="145" text-anchor="middle" font-family="monospace" font-size="14" font-weight="700">${esc(exp.shortTitle)}</text>`, caption: exp.shortTitle };
+    }
+  }
+
+  function simMathLab(box, exp) {
+    const mode = exp.simConfig?.mathMode || 'spiral';
+    const cfg = getMathControls(mode);
+    let p1 = cfg.d1 ?? 5, p2 = cfg.d2 ?? 3;
+    const isProb = mode.startsWith('prob_');
+    let trials = 0, hits = 0;
+    const rollOne = () => {
+      p1 = Math.floor(Math.random() * 12);
+      p2 = Math.floor(Math.random() * 13);
+      trials++;
+      if (mode === 'prob_spinner' && (p1 % 6) % 2 === 0) hits++;
+      if (mode === 'prob_dice' && ((p1 % 6) + 1) % 2 === 0) hits++;
+      if (mode === 'prob_dice2' && ((p1 % 6) + (p2 % 6) + 2) === 7) hits++;
+      if (mode === 'prob_cards' && (p1 % 4 === 1 || p1 % 4 === 2)) hits++;
+    };
+    const render = () => {
+      const m = buildMathSvg(mode, p1, p2, exp, { trials, hits });
       box.innerHTML = `
-        <svg id="mathSvg" viewBox="0 0 500 280" style="width:100%;max-height:280px;background:#fffef9;border-radius:16px;border:2px solid var(--border)">${visual}</svg>
+        <svg id="mathSvg" viewBox="0 0 540 290" style="width:100%;max-height:310px;background:#fffef9;border-radius:16px;border:2px solid var(--border)">${m.svg}</svg>
         <div class="sim-controls">
-          <div class="ctrl-group"><label>Adjust Parameter / Steps (${param})</label><input type="range" min="1" max="10" value="${param}" oninput="window._mPar(this.value)"/></div>
+          ${isProb
+            ? `<button class="btn-primary" style="padding:10px 18px;" onclick="window._mRoll(1)">🎲 Roll / Draw Once</button>
+               <button class="btn-secondary" style="padding:10px 14px;" onclick="window._mRoll(20)">⚡ Run 20 Trials</button>
+               <button class="btn-secondary" style="padding:10px 12px;" onclick="window._mResetProb()">↺ Reset</button>`
+            : `<div class="ctrl-group"><label>${esc(cfg.l1)}: <strong>${p1}</strong></label><input type="range" min="${cfg.min1}" max="${cfg.max1}" value="${p1}" oninput="window._mP1(this.value)"/></div>
+               ${cfg.l2 ? `<div class="ctrl-group"><label>${esc(cfg.l2)}: <strong>${p2}</strong></label><input type="range" min="${cfg.min2}" max="${cfg.max2}" value="${p2}" oninput="window._mP2(this.value)"/></div>` : ''}`
+          }
           <button class="btn-primary" style="padding:10px 18px;font-size:15px;" onclick="captureSvgElement(document.getElementById('mathSvg'), '${esc(exp.shortTitle)}')">📷 Capture Construction</button>
         </div>
       `;
     };
-    window._mPar = v => { param = Number(v); render(); };
+    window._mP1 = v => { p1 = Number(v); render(); };
+    window._mP2 = v => { p2 = Number(v); render(); };
+    window._mRoll = n => { for (let i=0;i<n;i++) rollOne(); playChime(740, 0.08); render(); };
+    window._mResetProb = () => { trials = 0; hits = 0; p1 = 1; p2 = 1; render(); };
     render();
   }
 
