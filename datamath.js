@@ -5,9 +5,9 @@ window.MATH_9 = [
     "unitName": "Numbers & Algebra",
     "subject": "Algebra",
     "book": "9m1",
-    "shortTitle": "Square Root Spiral (Theodorus Spiral)",
-    "title": "Square Root Spiral (Theodorus Spiral)",
-    "aim": "Square Root Spiral (Theodorus Spiral)",
+    "shortTitle": "Square Root Spiral (√2, √3, √4...)",
+    "title": "Square Root Spiral (√2, √3, √4...)",
+    "aim": "To construct a square-root spiral representing √(2), √(3), √(4), √(5), √(6), ... geometrically.",
     "simType": "math_lab",
     "simConfig": {
       "cls": 9,
@@ -16,8 +16,9 @@ window.MATH_9 = [
       "unit": 1
     },
     "theory": [
-      "From the figure, AC2 = AB2 + BC2 = 12 + 12 = 2 or AC = 2 . AD2 = AC2 + CD2 = 2 + 1 = 3 or AD = 3 .",
-      "Similarly, we get the other lengths AE, AF, AG, ... as 4 or 2, 5 , 6 ...."
+      "In right-angled △ABC (right-angled at B), AB = 1 unit and BC = 1 unit. By Pythagoras theorem: AC² = AB² + BC² = 1² + 1² = 2, therefore AC = √(2) units.",
+      "Next, draw CD = 1 unit perpendicular to AC. In right △ACD: AD² = AC² + CD² = (√(2))² + 1² = 2 + 1 = 3, therefore AD = √(3) units.",
+      "Repeating this step with perpendicular legs of 1 unit each gives AE = √(4) = 2 units, AF = √(5) units, AG = √(6) units, and so on — forming the Spiral of Theodorus!"
     ],
     "formulas": [
       {
@@ -100,8 +101,8 @@ window.MATH_9 = [
       }
     ],
     "procedure": [
-      "Make a straight slit on the top of one of the wooden strips. Fix another wooden strip on the slit perpendicular to the former strip with a screw at the bottom so that it can move freely along the slit [see ].",
-      "Paste one photocopy of the scale on each of these two strips as shown in .",
+      "Make a straight slit on the top of one of the wooden strips. Fix another wooden strip on the slit perpendicular to the former strip with a screw at the bottom so that it can move freely along the slit .",
+      "Paste one photocopy of the scale on each of these two strips",
       "Fix nails at a distance of 1 unit each, starting from 0, on both the strips as shown in the figure.",
       "Tie a thread at the nail at 0 on the horizontal strip."
     ],
@@ -204,7 +205,7 @@ window.MATH_9 = [
     "theory": [
       "Take 1 unit on the horizontal scale and fix the perpendicular wooden strip at 1 by the screw at the bottom.",
       "Tie the other end of the thread to unit ‘1’ on the perpendicular strip.",
-      "Remove the thread from unit ‘1’ on the perpendicular strip and place it on the horizontal strip to represent 2 on the horizontal strip [see ]. Similarly, to represent 3 , fix the perpendicular wooden strip at 2 and repeat the process as above. To represent a , a > 1, fix the perpendicular scale at –1 a and proceed as above to get a ."
+      "Remove the thread from unit ‘1’ on the perpendicular strip and place it on the horizontal strip to represent 2 on the horizontal strip . Similarly, to represent 3 , fix the perpendicular wooden strip at 2 and repeat the process as above. To represent a , a > 1, fix the perpendicular scale at –1 a and proceed as above to get a ."
     ],
     "formulas": [
       {
@@ -287,8 +288,8 @@ window.MATH_9 = [
       }
     ],
     "procedure": [
-      "Cut out a square of side length a units from a drawing sheet/cardboard and name it as square ABCD [see ].",
-      "Cut out another square of length b units from a drawing sheet/cardboard and name it as square CHGF [see ]."
+      "Cut out a square of side length a units from a drawing sheet/cardboard and name it as square ABCD .",
+      "Cut out another square of length b units from a drawing sheet/cardboard and name it as square CHGF ."
     ],
     "observations": {
       "captureImage": true,
@@ -308,7 +309,7 @@ window.MATH_9 = [
       ]
     },
     "results": [
-      "The activity may help in representing some\nirrational numbers such as \n2 , \n3 , \n4 ,\n5 , \n6 , \n7 , .... on the number line."
+      "The activity may help in representing some\nirrational numbers such as 2 , \n3 , \n4 ,\n5 , \n6 , \n7 , .... on the number line."
     ],
     "precautions": [
       "Use a sharp pencil, straight ruler, and accurately zeroed protractor/compass.",
@@ -318,10 +319,10 @@ window.MATH_9 = [
       "Slight thickness of scissors cut or compass slippage can introduce 1–2% measurement error."
     ],
     "teacherNotes": [
-      "You may also find \na such as\n13 by fixing the perpendicular\nstrip at 3 on the horizontal strip\nand tying the other end of thread\nat 2 on the vertical strip."
+      "You may also find a such as\n13 by fixing the perpendicular\nstrip at 3 on the horizontal strip\nand tying the other end of thread\nat 2 on the vertical strip."
     ],
     "applications": [
-      "The activity may help in representing some\nirrational numbers such as \n2 , \n3 , \n4 ,\n5 , \n6 , \n7 , .... on the number line."
+      "The activity may help in representing some\nirrational numbers such as 2 , \n3 , \n4 ,\n5 , \n6 , \n7 , .... on the number line."
     ],
     "examGuide": {
       "topics": [
@@ -358,7 +359,7 @@ window.MATH_9 = [
         "type": "short",
         "source": "end",
         "q": "Explain the real-life or chapter application of 'Represent √n on Number Line'.",
-        "a": "The activity may help in representing some\nirrational numbers such as \n2 , \n3 , \n4 ,\n5 , \n6 , \n7 , .... on the number line."
+        "a": "The activity may help in representing some\nirrational numbers such as 2 , \n3 , \n4 ,\n5 , \n6 , \n7 , .... on the number line."
       },
       {
         "type": "short",
@@ -374,8 +375,8 @@ window.MATH_9 = [
     "unitName": "Numbers & Algebra",
     "subject": "Algebra",
     "book": "9m1",
-    "shortTitle": "Algebraic Identity (a+b)²",
-    "title": "Algebraic Identity (a+b)²",
+    "shortTitle": "Identity: (a + b)²",
+    "title": "Identity: (a + b)²",
     "aim": "Algebraic Identity (a+b)²",
     "simType": "math_lab",
     "simConfig": {
@@ -448,10 +449,10 @@ window.MATH_9 = [
       }
     ],
     "procedure": [
-      "Cut out a square ABCD of side a units from a drawing sheet/cardboard [see ].",
-      "Cut out a square EBHI of side b units (b < a) from a drawing sheet/cardboard [see ].",
-      "Cut out a rectangle GDCJ of length a units and breadth b units from a drawing sheet/cardboard [see ].",
-      "Cut out a rectangle IFJH of length a units and breadth b units from a drawing sheet/cardboard [see ]."
+      "Cut out a square ABCD of side a units from a drawing sheet/cardboard .",
+      "Cut out a square EBHI of side b units (b < a) from a drawing sheet/cardboard .",
+      "Cut out a rectangle GDCJ of length a units and breadth b units from a drawing sheet/cardboard .",
+      "Cut out a rectangle IFJH of length a units and breadth b units from a drawing sheet/cardboard ."
     ],
     "observations": {
       "captureImage": true,
@@ -537,8 +538,8 @@ window.MATH_9 = [
     "unitName": "Numbers & Algebra",
     "subject": "Algebra",
     "book": "9m1",
-    "shortTitle": "Maths Activity 4",
-    "title": "Maths Activity 4",
+    "shortTitle": "Identity: (a − b)²",
+    "title": "Identity: (a − b)²",
     "aim": "Maths Activity 4",
     "simType": "math_lab",
     "simConfig": {
@@ -548,7 +549,7 @@ window.MATH_9 = [
       "unit": 1
     },
     "theory": [
-      "According to figure 1, 2, 3, and 4, Area of square ABCD = a2, Area of square EBHI = b2 Area of rectangle GDCJ = ab, Area of rectangle IFJH = ab From , area of square AGFE = AG × GF = (a – b) (a – b) = (a – b)2 Now, area of square AGFE = Area of square ABCD + Area of square EBHI – Area of rectangle IFJH – Area of rectangle GDCJ = a2 + b2 – ab – ab = a2 – 2ab + b2 Here, area is in square units."
+      "According to figure 1, 2, 3, and 4, Area of square ABCD = a², Area of square EBHI = b² Area of rectangle GDCJ = ab, Area of rectangle IFJH = ab From , area of square AGFE = AG × GF = (a – b) (a – b) = (a – b)2 Now, area of square AGFE = Area of square ABCD + Area of square EBHI – Area of rectangle IFJH – Area of rectangle GDCJ = a² + b² – ab – ab = a² – 2ab + b² Here, area is in square units."
     ],
     "formulas": [
       {
@@ -612,8 +613,8 @@ window.MATH_9 = [
     ],
     "procedure": [
       "Take a cardboard of a convenient size and paste a coloured paper on it.",
-      "Cut out one square ABCD of side a units from a drawing sheet [see ].",
-      "Cut out one square AEFG of side b units (b < a) from another drawing sheet [see ]."
+      "Cut out one square ABCD of side a units from a drawing sheet .",
+      "Cut out one square AEFG of side b units (b < a) from another drawing sheet ."
     ],
     "observations": {
       "captureImage": true,
@@ -702,8 +703,8 @@ window.MATH_9 = [
     "unitName": "Numbers & Algebra",
     "subject": "Algebra",
     "book": "9m1",
-    "shortTitle": "Maths Activity 5",
-    "title": "Maths Activity 5",
+    "shortTitle": "Identity: a² − b²",
+    "title": "Identity: a² − b²",
     "aim": "Maths Activity 5",
     "simType": "math_lab",
     "simConfig": {
@@ -713,7 +714,7 @@ window.MATH_9 = [
       "unit": 1
     },
     "theory": [
-      "Area of square ABCD = a2 Area of square AEFG = b2 In , Area of square ABCD – Area of square AEFG = Area of trapezium EBCF + Area of trapezium GFCD = Area of rectangle EBGD []. = ED × DG Thus, a2 – b2 = (a+b) (a–b) Here, area is in square units."
+      "Area of square ABCD = a² Area of square AEFG = b² In , Area of square ABCD – Area of square AEFG = Area of trapezium EBCF + Area of trapezium GFCD = Area of rectangle EBGD []. = ED × DG Thus, a² – b² = (a+b) (a–b) Here, area is in square units."
     ],
     "formulas": [
       {
@@ -792,10 +793,10 @@ window.MATH_9 = [
     ],
     "procedure": [
       "Take a hardboard of a convenient size and paste a white paper on it.",
-      "Cut out a square of side a units from a coloured paper [see ].",
-      "Cut out a square of side b units from a coloured paper [see ].",
-      "Cut out a square of side c units from a coloured paper [see ].",
-      "Cut out two rectangles of dimensions a× b, two rectangles of dimensions b × c and two rectangles of dimensions c × a square units from a coloured paper [see ]."
+      "Cut out a square of side a units from a coloured paper .",
+      "Cut out a square of side b units from a coloured paper .",
+      "Cut out a square of side c units from a coloured paper .",
+      "Cut out two rectangles of dimensions a× b, two rectangles of dimensions b × c and two rectangles of dimensions c × a square units from a coloured paper ."
     ],
     "observations": {
       "captureImage": true,
@@ -884,8 +885,8 @@ window.MATH_9 = [
     "unitName": "Numbers & Algebra",
     "subject": "Algebra",
     "book": "9m1",
-    "shortTitle": "Maths Activity 6",
-    "title": "Maths Activity 6",
+    "shortTitle": "Identity: (a + b + c)²",
+    "title": "Identity: (a + b + c)²",
     "aim": "Maths Activity 6",
     "simType": "math_lab",
     "simConfig": {
@@ -895,7 +896,7 @@ window.MATH_9 = [
       "unit": 1
     },
     "theory": [
-      "From the arrangement of squares and rectangles in , a square ABCD is obtained whose side is (a+b+c) units. Area of square ABCD = (a+b+c)2 . Therefore, (a+b+c)2 = sum of all the squares and rectangles shown in to . = a2 + ab + ac + ab + b2 + bc + ac + bc + c2 = a2 + b2 + c2 + 2ab + 2bc + 2ca Here, area is in square units."
+      "From the arrangement of squares and rectangles in , a square ABCD is obtained whose side is (a+b+c) units. Area of square ABCD = (a+b+c)2 . Therefore, (a+b+c)2 = sum of all the squares and rectangles shown in to . = a² + ab + ac + ab + b² + bc + ac + bc + c² = a² + b² + c² + 2ab + 2bc + 2ca Here, area is in square units."
     ],
     "formulas": [
       {
@@ -1038,8 +1039,8 @@ window.MATH_9 = [
     "unitName": "Numbers & Algebra",
     "subject": "Algebra",
     "book": "9m1",
-    "shortTitle": "Maths Activity 7",
-    "title": "Maths Activity 7",
+    "shortTitle": "Identity: (a + b)³",
+    "title": "Identity: (a + b)³",
     "aim": "Maths Activity 7",
     "simType": "math_lab",
     "simConfig": {
@@ -1127,9 +1128,9 @@ window.MATH_9 = [
       }
     ],
     "procedure": [
-      "Make a cube of side (a – b) units (a > b)using acrylic sheet and cellotape/ adhesive [see ].",
+      "Make a cube of side (a – b) units (a > b)using acrylic sheet and cellotape/ adhesive .",
       "Make three cuboids each of dimensions (a–b) × a × b and one cube of side b units using acrylic sheet and cellotape [see and ].",
-      "Arrange the cubes and cuboids as shown in ."
+      "Arrange the cubes and cuboids"
     ],
     "observations": {
       "captureImage": true,
@@ -1218,8 +1219,8 @@ window.MATH_9 = [
     "unitName": "Numbers & Algebra",
     "subject": "Algebra",
     "book": "9m1",
-    "shortTitle": "Maths Activity 8",
-    "title": "Maths Activity 8",
+    "shortTitle": "Identity: (a − b)³",
+    "title": "Identity: (a − b)³",
     "aim": "Maths Activity 8",
     "simType": "math_lab",
     "simConfig": {
@@ -1303,9 +1304,9 @@ window.MATH_9 = [
     ],
     "procedure": [
       "Make a cube of side a units and another cube of side b units as shown in and by using acrylic sheet and cellotape/adhesive.",
-      "Make a cuboid of dimensions a × a × b [see ].",
-      "Make a cuboid of dimensions a × b × b [see ].",
-      "Arrange these cubes and cuboids as shown in ."
+      "Make a cuboid of dimensions a × a × b .",
+      "Make a cuboid of dimensions a × b × b .",
+      "Arrange these cubes and cuboids"
     ],
     "observations": {
       "captureImage": true,
@@ -1394,8 +1395,8 @@ window.MATH_9 = [
     "unitName": "Numbers & Algebra",
     "subject": "Algebra",
     "book": "9m1",
-    "shortTitle": "Maths Activity 9",
-    "title": "Maths Activity 9",
+    "shortTitle": "Identity: a³ + b³",
+    "title": "Identity: a³ + b³",
     "aim": "Maths Activity 9",
     "simType": "math_lab",
     "simConfig": {
@@ -1405,7 +1406,7 @@ window.MATH_9 = [
       "unit": 1
     },
     "theory": [
-      "Volume of cube in = a3 Volume of cube in = b3 Volume of cuboid in = a2b Volume of cuboid in = ab2 Volume of solid in = a3+b3 + a2b + ab2 = (a+b) (a2 + b2) Removing cuboids of volumes a2b and ab2, i.e., ab (a + b) from solid obtained in , we get the solid in . Volume of solid in = a3 + b3. Therefore, a3 + b3 = (a+b) (a2 + b2) – ab (a + b) = (a+b) (a2 + b2 – ab) Here, volumes are in cubic units."
+      "Volume of cube in = a3 Volume of cube in = b3 Volume of cuboid in = a2b Volume of cuboid in = ab2 Volume of solid in = a3+b3 + a2b + ab2 = (a+b) (a² + b²) Removing cuboids of volumes a2b and ab2, i.e., ab (a + b) from solid obtained in , we get the solid in . Volume of solid in = a3 + b3. Therefore, a3 + b3 = (a+b) (a² + b²) – ab (a + b) = (a+b) (a² + b² – ab) Here, volumes are in cubic units."
     ],
     "formulas": [
       {
@@ -1488,10 +1489,10 @@ window.MATH_9 = [
       }
     ],
     "procedure": [
-      "Make a cuboid of dimensions (a–b) × a × a (b < a), using acrylic sheet and cellotape/adhesive as shown in .",
-      "Make another cuboid of dimensions (a–b) × a × b, using acrylic sheet and cellotape/adhesive as shown in .",
-      "Make one more cuboid of dimensions (a–b) × b × b as shown in .",
-      "Make a cube of dimensions b × b × b using acrylic sheet as shown in ."
+      "Make a cuboid of dimensions (a–b) × a × a (b < a), using acrylic sheet and cellotape/adhesive",
+      "Make another cuboid of dimensions (a–b) × a × b, using acrylic sheet and cellotape/adhesive",
+      "Make one more cuboid of dimensions (a–b) × b × b",
+      "Make a cube of dimensions b × b × b using acrylic sheet"
     ],
     "observations": {
       "captureImage": true,
@@ -1580,8 +1581,8 @@ window.MATH_9 = [
     "unitName": "Numbers & Algebra",
     "subject": "Algebra",
     "book": "9m1",
-    "shortTitle": "Maths Activity 10",
-    "title": "Maths Activity 10",
+    "shortTitle": "Identity: a³ − b³",
+    "title": "Identity: a³ − b³",
     "aim": "Maths Activity 10",
     "simType": "math_lab",
     "simConfig": {
@@ -1591,7 +1592,7 @@ window.MATH_9 = [
       "unit": 1
     },
     "theory": [
-      "Volume of cuboid in = (a–b) × a × a cubic units. Volume of cuboid in = (a–b) × a × b cubic units. Volume of cuboid in = (a–b) × b × b cubic units. Volume of cube in = b3 cubic units. Volume of solid in = a3 cubic units. Removing a cube of size b3 cubic units from the solid in , we obtain a solid as shown in . Volume of solid in = (a–b) a2 + (a–b) ab + (a–b) b2 = (a–b) (a2 + ab + b2) Therefore, a3 – b3 = (a – b)(a2 + ab + b2)"
+      "Volume of cuboid in = (a–b) × a × a cubic units. Volume of cuboid in = (a–b) × a × b cubic units. Volume of cuboid in = (a–b) × b × b cubic units. Volume of cube in = b3 cubic units. Volume of solid in = a3 cubic units. Removing a cube of size b3 cubic units from the solid in , we obtain a solid Volume of solid in = (a–b) a² + (a–b) ab + (a–b) b² = (a–b) (a² + ab + b²) Therefore, a3 – b3 = (a – b)(a² + ab + b²)"
     ],
     "formulas": [
       {
@@ -1763,8 +1764,8 @@ window.MATH_9 = [
     "unitName": "Coordinate & Geometry",
     "subject": "Geometry",
     "book": "9m2",
-    "shortTitle": "Maths Activity 11",
-    "title": "Maths Activity 11",
+    "shortTitle": "Abscissa & Ordinate (Coordinates)",
+    "title": "Abscissa & Ordinate (Coordinates)",
     "aim": "Maths Activity 11",
     "simType": "math_lab",
     "simConfig": {
@@ -1829,9 +1830,9 @@ window.MATH_9 = [
     "procedure": [
       "Take a cardboard of a convenient size and paste a white paper on it.",
       "Take a graph paper and paste it on the white paper.",
-      "Draw two rectangular axes X′OX and Y′OY as shown in .",
-      "Plot the points A, B, C, ... with given coordinates (a, b), (c, d), (e, f), ..., respectively as shown in .",
-      "Join the points in a given order say A→B→C→D→.....→A [see ]."
+      "Draw two rectangular axes X′OX and Y′OY",
+      "Plot the points A, B, C, ... with given coordinates (a, b), (c, d), (e, f), ..., respectively",
+      "Join the points in a given order say A→B→C→D→.....→A ."
     ],
     "observations": {
       "captureImage": true,
@@ -1920,8 +1921,8 @@ window.MATH_9 = [
     "unitName": "Coordinate & Geometry",
     "subject": "Geometry",
     "book": "9m2",
-    "shortTitle": "Maths Activity 12",
-    "title": "Maths Activity 12",
+    "shortTitle": "Hidden Picture by Plotting Points",
+    "title": "Hidden Picture by Plotting Points",
     "aim": "Maths Activity 12",
     "simType": "math_lab",
     "simConfig": {
@@ -2005,10 +2006,10 @@ window.MATH_9 = [
     ],
     "procedure": [
       "Take a cardboard of a convenient size and paste a white paper on it.",
-      "Paste a full protractor (0° to 360º) on the cardboard, as shown in .",
+      "Paste a full protractor (0° to 360º) on the cardboard,",
       "Mark the centre of the protractor as O.",
       "Make a hole in the middle of each transparent strip containing two intersecting lines.",
-      "Now fix both the strips at O by putting a nail as shown in ."
+      "Now fix both the strips at O by putting a nail"
     ],
     "observations": {
       "captureImage": true,
@@ -2097,8 +2098,8 @@ window.MATH_9 = [
     "unitName": "Coordinate & Geometry",
     "subject": "Geometry",
     "book": "9m2",
-    "shortTitle": "Maths Activity 13",
-    "title": "Maths Activity 13",
+    "shortTitle": "Vertically Opposite Angles",
+    "title": "Vertically Opposite Angles",
     "aim": "Maths Activity 13",
     "simType": "math_lab",
     "simConfig": {
@@ -2187,8 +2188,8 @@ window.MATH_9 = [
     ],
     "procedure": [
       "Take a cardboard of a convenient size and paste a white paper on it.",
-      "Make a pair of triangles ABC and DEF in which AB = DE, BC = EF, AC = DF on a glazed paper and cut them out [see ].",
-      "Make a pair of triangles GHI, JKL in which GH = JK, GI = JL, ∠G = ∠J on a glazed paper and cut them out [see ]."
+      "Make a pair of triangles ABC and DEF in which AB = DE, BC = EF, AC = DF on a glazed paper and cut them out .",
+      "Make a pair of triangles GHI, JKL in which GH = JK, GI = JL, ∠G = ∠J on a glazed paper and cut them out ."
     ],
     "observations": {
       "captureImage": true,
@@ -2277,8 +2278,8 @@ window.MATH_9 = [
     "unitName": "Coordinate & Geometry",
     "subject": "Geometry",
     "book": "9m2",
-    "shortTitle": "Maths Activity 14",
-    "title": "Maths Activity 14",
+    "shortTitle": "Parallel Lines & Transversal Angles",
+    "title": "Parallel Lines & Transversal Angles",
     "aim": "Maths Activity 14",
     "simType": "math_lab",
     "simConfig": {
@@ -2366,7 +2367,7 @@ window.MATH_9 = [
     "procedure": [
       "Take a hardboard sheet of a convenient size and paste a white paper on it.",
       "Cut out a triangle from a drawing sheet, and paste it on the hardboard and name it as ∆ABC.",
-      "Mark its three angles as shown in 4. Cut out the angles respectively equal to ∠A, ∠B and ∠C from a drawing sheet using tracing paper [see ]."
+      "Mark its three angles as shown in 4. Cut out the angles respectively equal to ∠A, ∠B and ∠C from a drawing sheet using tracing paper ."
     ],
     "observations": {
       "captureImage": true,
@@ -2455,8 +2456,8 @@ window.MATH_9 = [
     "unitName": "Coordinate & Geometry",
     "subject": "Geometry",
     "book": "9m2",
-    "shortTitle": "Angle Sum Property of Triangle",
-    "title": "Angle Sum Property of Triangle",
+    "shortTitle": "Angle Sum of a Triangle (180°)",
+    "title": "Angle Sum of a Triangle (180°)",
     "aim": "Angle Sum Property of Triangle",
     "simType": "math_lab",
     "simConfig": {
@@ -2550,8 +2551,8 @@ window.MATH_9 = [
     ],
     "procedure": [
       "Take a hardboard sheet of a convenient size and paste a white paper on it.",
-      "Cut out a triangle from a drawing sheet/glazed paper and name it as ∆ABC and paste it on the hardboard, as shown in .",
-      "Produce the side BC of the triangle to a point D as shown in ."
+      "Cut out a triangle from a drawing sheet/glazed paper and name it as ∆ABC and paste it on the hardboard,",
+      "Produce the side BC of the triangle to a point D"
     ],
     "observations": {
       "captureImage": true,
@@ -2637,8 +2638,8 @@ window.MATH_9 = [
     "unitName": "Coordinate & Geometry",
     "subject": "Geometry",
     "book": "9m2",
-    "shortTitle": "Maths Activity 16",
-    "title": "Maths Activity 16",
+    "shortTitle": "Exterior Angle Property of Triangle",
+    "title": "Exterior Angle Property of Triangle",
     "aim": "Maths Activity 16",
     "simType": "math_lab",
     "simConfig": {
@@ -2732,8 +2733,8 @@ window.MATH_9 = [
     ],
     "procedure": [
       "Take a rectangular cardboard piece of a convenient size and paste a white paper on it.",
-      "Cut out a quadrilateral ABCD from a drawing sheet and paste it on the cardboard [see ].",
-      "Make cut-outs of all the four angles of the quadrilateral with the help of a tracing paper [see ]"
+      "Cut out a quadrilateral ABCD from a drawing sheet and paste it on the cardboard .",
+      "Make cut-outs of all the four angles of the quadrilateral with the help of a tracing paper"
     ],
     "observations": {
       "captureImage": true,
@@ -2822,8 +2823,8 @@ window.MATH_9 = [
     "unitName": "Coordinate & Geometry",
     "subject": "Geometry",
     "book": "9m2",
-    "shortTitle": "Maths Activity 17",
-    "title": "Maths Activity 17",
+    "shortTitle": "Angle Sum of a Quadrilateral (360°)",
+    "title": "Angle Sum of a Quadrilateral (360°)",
     "aim": "Maths Activity 17",
     "simType": "math_lab",
     "simConfig": {
@@ -2918,10 +2919,10 @@ window.MATH_9 = [
     ],
     "procedure": [
       "Take a piece of cardboard of a convenient size and paste a white paper on it.",
-      "Cut out a ∆ABC from a coloured paper and paste it on the cardboard [see ].",
+      "Cut out a ∆ABC from a coloured paper and paste it on the cardboard .",
       "Measure the lengths of the sides of ∆ABC.",
-      "Colour all the angles of the triangle ABC as shown in .",
-      "Make the cut-out of the angle opposite to the longest side using a tracing paper [see ]."
+      "Colour all the angles of the triangle ABC",
+      "Make the cut-out of the angle opposite to the longest side using a tracing paper ."
     ],
     "observations": {
       "captureImage": true,
@@ -3010,8 +3011,8 @@ window.MATH_9 = [
     "unitName": "Coordinate & Geometry",
     "subject": "Geometry",
     "book": "9m2",
-    "shortTitle": "Maths Activity 18",
-    "title": "Maths Activity 18",
+    "shortTitle": "Parallelograms on Same Base",
+    "title": "Parallelograms on Same Base",
     "aim": "Maths Activity 18",
     "simType": "math_lab",
     "simConfig": {
@@ -3021,7 +3022,7 @@ window.MATH_9 = [
       "unit": 2
     },
     "theory": [
-      "Take the cut-out angle and compare it with other two angles as shown in . ∠A is greater than both ∠B and ∠C. i.e., the angle opposite the longer side is greater than the angle opposite the other side."
+      "Take the cut-out angle and compare it with other two angles  ∠A is greater than both ∠B and ∠C. i.e., the angle opposite the longer side is greater than the angle opposite the other side."
     ],
     "formulas": [
       {
@@ -3100,7 +3101,7 @@ window.MATH_9 = [
     ],
     "procedure": [
       "Take a rectangular piece of plywood of convenient size and paste a graph paper on it.",
-      "Fix two horizontal wooden strips on it parallel to each other [see ]."
+      "Fix two horizontal wooden strips on it parallel to each other ."
     ],
     "observations": {
       "captureImage": true,
@@ -3189,8 +3190,8 @@ window.MATH_9 = [
     "unitName": "Coordinate & Geometry",
     "subject": "Geometry",
     "book": "9m2",
-    "shortTitle": "Maths Activity 19",
-    "title": "Maths Activity 19",
+    "shortTitle": "Parallelogram Diagonal Bisection",
+    "title": "Parallelogram Diagonal Bisection",
     "aim": "Maths Activity 19",
     "simType": "math_lab",
     "simConfig": {
@@ -3200,7 +3201,7 @@ window.MATH_9 = [
       "unit": 2
     },
     "theory": [
-      "Put a string along A1, A2, B8, B2 which forms a parallelogram A1A2B8B2. By counting number of squares, find the area of this parallelogram.",
+      "Put a string along A1, A², B8, B² which forms a parallelogram A1A2B8B2. By counting number of squares, find the area of this parallelogram.",
       "Keeping same base A1A2, make another parallelogram A1A2B9B3 and find the area of this parallelogram by counting the squares.",
       "Area of parallelogram in Step 1 = Area of parallelogram in Step 2."
     ],
@@ -3260,7 +3261,7 @@ window.MATH_9 = [
       "Fix any two horizontal wooden strips on it which are parallel to each other.",
       "Fix two points A and B on the paper along the first strip (base strip).",
       "Fix a pin at a point, say at C, on the second strip.",
-      "Join C to A and B as shown in ."
+      "Join C to A and B"
     ],
     "observations": {
       "captureImage": true,
@@ -3349,8 +3350,8 @@ window.MATH_9 = [
     "unitName": "Coordinate & Geometry",
     "subject": "Geometry",
     "book": "9m2",
-    "shortTitle": "Maths Activity 20",
-    "title": "Maths Activity 20",
+    "shortTitle": "Triangles on Same Base & Parallels",
+    "title": "Triangles on Same Base & Parallels",
     "aim": "Maths Activity 20",
     "simType": "math_lab",
     "simConfig": {
@@ -3528,8 +3529,8 @@ window.MATH_9 = [
     "unitName": "Circles, Mensuration & Stats",
     "subject": "Mensuration & Prob.",
     "book": "9m3",
-    "shortTitle": "Maths Activity 21",
-    "title": "Maths Activity 21",
+    "shortTitle": "Ratio of Areas: Triangle & Parallelogram",
+    "title": "Ratio of Areas: Triangle & Parallelogram",
     "aim": "Maths Activity 21",
     "simType": "math_lab",
     "simConfig": {
@@ -3622,10 +3623,10 @@ window.MATH_9 = [
     "procedure": [
       "Take a rectangular cardboard of a convenient size and paste a white paper on it.",
       "Cut out a circle of suitable radius on a coloured drawing sheet and paste on the cardboard.",
-      "Take two points B and C on the circle to obtain the arc BC [see ].",
+      "Take two points B and C on the circle to obtain the arc BC .",
       "Join the points B and C to the centre O to obtain an angle subtended by the arc BC at the centre O.",
-      "Take any point A on the remaining part of the circle. Join it to B and C to get ∠BAC subtended by the arc BC on any point A on the remaining part of the circle [see ].",
-      "Make a cut-out of ∠BOC and two cut- outs of angle BAC, using transparent sheet [see ]."
+      "Take any point A on the remaining part of the circle. Join it to B and C to get ∠BAC subtended by the arc BC on any point A on the remaining part of the circle .",
+      "Make a cut-out of ∠BOC and two cut- outs of angle BAC, using transparent sheet ."
     ],
     "observations": {
       "captureImage": true,
@@ -3655,7 +3656,7 @@ window.MATH_9 = [
       "Slight thickness of scissors cut or compass slippage can introduce 1–2% measurement error."
     ],
     "teacherNotes": [
-      "You may take different triangles\nPAB by taking different positions\nof point P and the two parallel\nstrips as shown in ."
+      "You may take different triangles\nPAB by taking different positions\nof point P and the two parallel\nstrips"
     ],
     "applications": [
       "This activity is useful in deriving formula\nfor the area of a triangle and also in solving\nproblems on mensuration.\nOne should study Mathematics because it is only through\nMathematics that nature can be conceived in hormonious\nform.\n– Birkhoff"
@@ -3884,8 +3885,8 @@ window.MATH_9 = [
     "unitName": "Circles, Mensuration & Stats",
     "subject": "Mensuration & Prob.",
     "book": "9m3",
-    "shortTitle": "Maths Activity 23",
-    "title": "Maths Activity 23",
+    "shortTitle": "Angles in Same Segment of Circle",
+    "title": "Angles in Same Segment of Circle",
     "aim": "Maths Activity 23",
     "simType": "math_lab",
     "simConfig": {
@@ -3895,7 +3896,7 @@ window.MATH_9 = [
       "unit": 3
     },
     "theory": [
-      "Put the cut-outs of ∠ACB and ∠ADB on each other such that vertex C falls on vertex D [see ]. In , ∠ACB covers ∠ADB completely. So, ∠ACB = ∠ADB."
+      "Put the cut-outs of ∠ACB and ∠ADB on each other such that vertex C falls on vertex D . In , ∠ACB covers ∠ADB completely. So, ∠ACB = ∠ADB."
     ],
     "formulas": [
       {
@@ -3959,10 +3960,10 @@ window.MATH_9 = [
     ],
     "procedure": [
       "Take a cardboard of suitable size and paste a white paper on it.",
-      "Take a sheet of glazed paper and draw a circle of radius a units on it [see ].",
+      "Take a sheet of glazed paper and draw a circle of radius a units on it .",
       "Make a cut-out of the circle and paste it on the cardboard.",
-      "Take two points A and B on the circle and join them to form chord AB [see ].",
-      "Now take two points C and D on the circle in the same segment and join AC, BC, AD and BD [see ].",
+      "Take two points A and B on the circle and join them to form chord AB .",
+      "Now take two points C and D on the circle in the same segment and join AC, BC, AD and BD .",
       "Take replicas of the angles ∠ACB and ∠ADB. 66 Laboratory Manual"
     ],
     "observations": {
@@ -4063,7 +4064,7 @@ window.MATH_9 = [
       "unit": 3
     },
     "theory": [
-      "Paste cut-outs of the opposite angles ∠1 and ∠3, ∠2 and ∠4 to make straight angles as shown in . Thus ∠1 + ∠3 = 180° and ∠2 + ∠4 = 180°."
+      "Paste cut-outs of the opposite angles ∠1 and ∠3, ∠2 and ∠4 to make straight angles Thus ∠1 + ∠3 = 180° and ∠2 + ∠4 = 180°."
     ],
     "formulas": [
       {
@@ -4127,8 +4128,8 @@ window.MATH_9 = [
     ],
     "procedure": [
       "Take a chart paper and draw a circle of radius on it.",
-      "In the circle, draw a quadrilateral so that all the four vertices of the quadrilateral lie on the circle. Name the angles and colour them as shown in .",
-      "Make the cut-outs of the angles as shown in . 68 Laboratory Manual"
+      "In the circle, draw a quadrilateral so that all the four vertices of the quadrilateral lie on the circle. Name the angles and colour them",
+      "Make the cut-outs of the angles 68 Laboratory Manual"
     ],
     "observations": {
       "captureImage": true,
@@ -4214,8 +4215,8 @@ window.MATH_9 = [
     "unitName": "Circles, Mensuration & Stats",
     "subject": "Mensuration & Prob.",
     "book": "9m3",
-    "shortTitle": "Maths Activity 25",
-    "title": "Maths Activity 25",
+    "shortTitle": "Area of Circle (πr²)",
+    "title": "Area of Circle (πr²)",
     "aim": "Maths Activity 25",
     "simType": "math_lab",
     "simConfig": {
@@ -4225,7 +4226,7 @@ window.MATH_9 = [
       "unit": 3
     },
     "theory": [
-      "Figure formed by the two trapeziums [see ] is a parallelogram ABCD.",
+      "Figure formed by the two trapeziums is a parallelogram ABCD.",
       "Side AB of the parallelogram = (a + b) units and its corresponding altitude = h units.",
       "Area of each trapezium 1 2 = (area of parallelogram) ( ) 1 2 a b h = + × Therefore, area of trapezium ( ) 1 2 a b h = + × 1 2 = (sum of parallel sides) × perpendicular distance. Here, area is in square units."
     ],
@@ -4291,8 +4292,8 @@ window.MATH_9 = [
     ],
     "procedure": [
       "Take a piece of hardboard for the base of the model.",
-      "Cut two congruent trapeziums of parallel sides a and b units [see ].",
-      "Place them on the hardboard as shown in . 70 Laboratory Manual"
+      "Cut two congruent trapeziums of parallel sides a and b units .",
+      "Place them on the hardboard 70 Laboratory Manual"
     ],
     "observations": {
       "captureImage": true,
@@ -4381,8 +4382,8 @@ window.MATH_9 = [
     "unitName": "Circles, Mensuration & Stats",
     "subject": "Mensuration & Prob.",
     "book": "9m3",
-    "shortTitle": "Maths Activity 26",
-    "title": "Maths Activity 26",
+    "shortTitle": "Surface Area of a Cube (6a²)",
+    "title": "Surface Area of a Cube (6a²)",
     "aim": "Maths Activity 26",
     "simType": "math_lab",
     "simConfig": {
@@ -4392,7 +4393,7 @@ window.MATH_9 = [
       "unit": 3
     },
     "theory": [
-      "Each face of the cube so obtained is a square of side a units. Therefore, area of one face of the cube is a2 square units.",
+      "Each face of the cube so obtained is a square of side a units. Therefore, area of one face of the cube is a² square units.",
       "Thus, the surface area of the cube with side a units = 6a2 square units."
     ],
     "formulas": [
@@ -4457,7 +4458,7 @@ window.MATH_9 = [
     ],
     "procedure": [
       "Make six identical squares each of side a units, using cardboard and join them as shown in using a cellotape.",
-      "Fold the squares along the dotted markings to form a cube [see ]. 72 Laboratory Manual"
+      "Fold the squares along the dotted markings to form a cube . 72 Laboratory Manual"
     ],
     "observations": {
       "captureImage": true,
@@ -4546,8 +4547,8 @@ window.MATH_9 = [
     "unitName": "Circles, Mensuration & Stats",
     "subject": "Mensuration & Prob.",
     "book": "9m3",
-    "shortTitle": "Maths Activity 27",
-    "title": "Maths Activity 27",
+    "shortTitle": "Surface Area of a Cuboid",
+    "title": "Surface Area of a Cuboid",
     "aim": "Maths Activity 27",
     "simType": "math_lab",
     "simConfig": {
@@ -4622,7 +4623,7 @@ window.MATH_9 = [
     "procedure": [
       "Make two identical rectangles of dimensions a units × b units, two identical rectangles of dimensions b units × c units and two identical rectangles of dimensions c units × a units, using a cardboard and cut them out.",
       "Arrange these six rectangles as shown in to obtain a net for the cuboid to be made.",
-      "Fold the rectangles along the dotted markings using cello-tape to form a cuboid [see ]. 74 Laboratory Manual"
+      "Fold the rectangles along the dotted markings using cello-tape to form a cuboid . 74 Laboratory Manual"
     ],
     "observations": {
       "captureImage": true,
@@ -4711,8 +4712,8 @@ window.MATH_9 = [
     "unitName": "Circles, Mensuration & Stats",
     "subject": "Mensuration & Prob.",
     "book": "9m3",
-    "shortTitle": "Cone from Sector of a Circle",
-    "title": "Cone from Sector of a Circle",
+    "shortTitle": "Cone from a Circular Sector",
+    "title": "Cone from a Circular Sector",
     "aim": "Cone from Sector of a Circle",
     "simType": "math_lab",
     "simConfig": {
@@ -4804,9 +4805,9 @@ window.MATH_9 = [
     ],
     "procedure": [
       "Take a wooden hardboard of a convenient size and paste a white paper on it.",
-      "Cut out a circle of radius l from a acrylic sheet [see ].",
-      "Cut out a sector of angle q degrees from the circle [see ].",
-      "Bring together both the radii of the sector to form a cone and paste the ends using a cellotape and fix it on the hardboard [see ]. 76 Laboratory Manual"
+      "Cut out a circle of radius l from a acrylic sheet .",
+      "Cut out a sector of angle q degrees from the circle .",
+      "Bring together both the radii of the sector to form a cone and paste the ends using a cellotape and fix it on the hardboard . 76 Laboratory Manual"
     ],
     "observations": {
       "captureImage": true,
@@ -4892,8 +4893,8 @@ window.MATH_9 = [
     "unitName": "Circles, Mensuration & Stats",
     "subject": "Mensuration & Prob.",
     "book": "9m3",
-    "shortTitle": "Maths Activity 29",
-    "title": "Maths Activity 29",
+    "shortTitle": "Volume of Cylinder vs Cone & Sphere",
+    "title": "Volume of Cylinder vs Cone & Sphere",
     "aim": "Maths Activity 29",
     "simType": "math_lab",
     "simConfig": {
@@ -4988,9 +4989,9 @@ window.MATH_9 = [
       }
     ],
     "procedure": [
-      "Take a hollow ball of radius, say, a units and cut this ball into two halves [see ].",
-      "Make a cone of radius a and height a by cutting a sector of a circle of suitable radius using acrylic sheet and place it on the cardboard [see ].",
-      "Make a cylinder of radius a and height a, by cutting a rectangular sheet of a suitable size. Stick it on the cardboard [see ]. 78 Laboratory Manual"
+      "Take a hollow ball of radius, say, a units and cut this ball into two halves .",
+      "Make a cone of radius a and height a by cutting a sector of a circle of suitable radius using acrylic sheet and place it on the cardboard .",
+      "Make a cylinder of radius a and height a, by cutting a rectangular sheet of a suitable size. Stick it on the cardboard . 78 Laboratory Manual"
     ],
     "observations": {
       "captureImage": true,
@@ -5079,8 +5080,8 @@ window.MATH_9 = [
     "unitName": "Circles, Mensuration & Stats",
     "subject": "Mensuration & Prob.",
     "book": "9m3",
-    "shortTitle": "Maths Activity 30",
-    "title": "Maths Activity 30",
+    "shortTitle": "CSA of Right Circular Cylinder (2πrh)",
+    "title": "CSA of Right Circular Cylinder (2πrh)",
     "aim": "Maths Activity 30",
     "simType": "math_lab",
     "simConfig": {
@@ -5145,8 +5146,8 @@ window.MATH_9 = [
       }
     ],
     "procedure": [
-      "Take a rectangular chart paper of length l units and breadth b units [see ].",
-      "Fold this paper along its breadth and join the two ends by using cellotape and obtain a cylinder as shown in . 80 Laboratory Manual"
+      "Take a rectangular chart paper of length l units and breadth b units .",
+      "Fold this paper along its breadth and join the two ends by using cellotape and obtain a cylinder 80 Laboratory Manual"
     ],
     "observations": {
       "captureImage": true,
@@ -5235,8 +5236,8 @@ window.MATH_9 = [
     "unitName": "Circles, Mensuration & Stats",
     "subject": "Mensuration & Prob.",
     "book": "9m3",
-    "shortTitle": "Surface Area of Sphere = 4πr²",
-    "title": "Surface Area of Sphere = 4πr²",
+    "shortTitle": "Surface Area of a Sphere (4πr²)",
+    "title": "Surface Area of a Sphere (4πr²)",
     "aim": "Surface Area of Sphere = 4πr²",
     "simType": "math_lab",
     "simConfig": {
@@ -5329,12 +5330,12 @@ window.MATH_9 = [
       }
     ],
     "procedure": [
-      "Take a spherical ball and find its diameter by placing it between two vertical boards (or wooden strips) [see ]. Denote the diameter as d.",
-      "Mark the topmost part of ball and fix a pin [see ].",
-      "Taking support of pin, wrap the ball (spirally) with string completely, so that on the ball no space is left uncovered [see ].",
+      "Take a spherical ball and find its diameter by placing it between two vertical boards (or wooden strips) . Denote the diameter as d.",
+      "Mark the topmost part of ball and fix a pin .",
+      "Taking support of pin, wrap the ball (spirally) with string completely, so that on the ball no space is left uncovered .",
       "Mark the starting and finishing points on the string, measure the length between these two marks and denote it by l. Slowly, unwind the string from the surface of ball.",
       "On the thick sheet of paper, draw 4 circles of radius ‘r’ (radius equal to the radius of ball). 82 Laboratory Manual",
-      "Start filling the circles [see ] one by one with string that you have wound around the ball.",
+      "Start filling the circles one by one with string that you have wound around the ball.",
       "Collect data from day to day life such as weights of students in a class and make a frequency distribution table. Case I : For classes of equal widths"
     ],
     "observations": {
@@ -5421,8 +5422,8 @@ window.MATH_9 = [
     "unitName": "Circles, Mensuration & Stats",
     "subject": "Mensuration & Prob.",
     "book": "9m3",
-    "shortTitle": "Histogram (Equal & Varying Widths)",
-    "title": "Histogram (Equal & Varying Widths)",
+    "shortTitle": "Histograms (Equal & Varying Widths)",
+    "title": "Histograms (Equal & Varying Widths)",
     "aim": "Histogram (Equal & Varying Widths)",
     "simType": "math_lab",
     "simConfig": {
@@ -5598,8 +5599,8 @@ window.MATH_9 = [
     "unitName": "Circles, Mensuration & Stats",
     "subject": "Mensuration & Prob.",
     "book": "9m3",
-    "shortTitle": "Experimental vs Theoretical Probability",
-    "title": "Experimental vs Theoretical Probability",
+    "shortTitle": "Experimental Probability (Spinner/Digits)",
+    "title": "Experimental Probability (Spinner/Digits)",
     "aim": "Experimental vs Theoretical Probability",
     "simType": "math_lab",
     "simConfig": {
@@ -5738,8 +5739,8 @@ window.MATH_9 = [
     "unitName": "Circles, Mensuration & Stats",
     "subject": "Mensuration & Prob.",
     "book": "9m3",
-    "shortTitle": "Maths Activity 34",
-    "title": "Maths Activity 34",
+    "shortTitle": "Experimental Probability of Coin/Dice",
+    "title": "Experimental Probability of Coin/Dice",
     "aim": "Maths Activity 34",
     "simType": "math_lab",
     "simConfig": {
@@ -5783,7 +5784,7 @@ window.MATH_9 = [
       }
     ],
     "procedure": [
-      "Divide the whole class in ten groups say G1, G2, G3, ..., G10 of a suitable size.",
+      "Divide the whole class in ten groups say G1, G², G3, ..., G10 of a suitable size.",
       "Allow each group to throw a die 100 times and ask them to note down the observations, i.e., the number of times the outcomes 1, 2, 3, 4, 5 or 6 come up.",
       "Count the number of times 1 has appeared in all the groups. Denote it by a. Similarly, count the number of times each of 2, 3, 4, 5 and 6 has appeared. Denote them by b, c, d, e and f respectively.",
       "Find the probability of each outcome ‘E’ using the formula : Number of times an outcome occured P(E)= Total number of trials"
@@ -5806,7 +5807,7 @@ window.MATH_9 = [
       ]
     },
     "results": [
-      "Concept of probability is used by several statistical institutions to estimate/\npredict next action based on available data.\nOutcome\\\nGroup\nNumber of times a number comes up on a die\nTotal\n1\n2\n3\n4\n5\n6\nG1\n----\n----\n----\n----\n----\n----\n100\nG2\n----\n----\n----\n----\n----\n----\n100\nG3\n----\n----\n----\n----\n----\n----\n100\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\nG10\n"
+      "Concept of probability is used by several statistical institutions to estimate/\npredict next action based on available data.\nOutcome\\\nGroup\nNumber of times a number comes up on a die\nTotal\n1\n2\n3\n4\n5\n6\nG1\n----\n----\n----\n----\n----\n----\n100\nG2\n----\n----\n----\n----\n----\n----\n100\nG3\n----\n----\n----\n----\n----\n----\n100\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\nG10"
     ],
     "precautions": [
       "Use a sharp pencil, straight ruler, and accurately zeroed protractor/compass.",
@@ -5819,7 +5820,7 @@ window.MATH_9 = [
       "Have students try at least two different dimension sets to confirm the result holds universally."
     ],
     "applications": [
-      "Concept of probability is used by several statistical institutions to estimate/\npredict next action based on available data.\nOutcome\\\nGroup\nNumber of times a number comes up on a die\nTotal\n1\n2\n3\n4\n5\n6\nG1\n----\n----\n----\n----\n----\n----\n100\nG2\n----\n----\n----\n----\n----\n----\n100\nG3\n----\n----\n----\n----\n----\n----\n100\n.\n.\n.\n.\n"
+      "Concept of probability is used by several statistical institutions to estimate/\npredict next action based on available data.\nOutcome\\\nGroup\nNumber of times a number comes up on a die\nTotal\n1\n2\n3\n4\n5\n6\nG1\n----\n----\n----\n----\n----\n----\n100\nG2\n----\n----\n----\n----\n----\n----\n100\nG3\n----\n----\n----\n----\n----\n----\n100\n.\n.\n.\n."
     ],
     "examGuide": {
       "topics": [
@@ -6041,7 +6042,7 @@ window.MATH_10 = [
     "book": "10m1",
     "shortTitle": "Quadratic Polynomial Graph (Parabola)",
     "title": "Quadratic Polynomial Graph (Parabola)",
-    "aim": "Quadratic Polynomial Graph (Parabola)",
+    "aim": "To draw the graph of a quadratic polynomial y = ax² + bx + c and observe its parabolic shape and zeroes.",
     "simType": "math_lab",
     "simConfig": {
       "cls": 10,
@@ -6050,10 +6051,9 @@ window.MATH_10 = [
       "unit": 1
     },
     "theory": [
-      "The shape of the curve obtained in each case is a parabola.",
-      "Parabola opens upward when coefficient of x2 is positive [see and ].",
-      "It opens downward when coefficient of x2 is negative [see ].",
-      "Maximum number of zeroes which a quadratic polynomial can have is 2."
+      "A quadratic polynomial has the general form p(x) = ax² + bx + c (where a ≠ 0). Plotting y = p(x) on a Cartesian plane always produces a smooth symmetric U-shaped curve called a parabola.",
+      "If a > 0, the parabola opens UPWARD (minimum at vertex). If a < 0, the parabola opens DOWNWARD (maximum at vertex).",
+      "The points where the parabola crosses or touches the x-axis give the real zeroes (roots) of the polynomial, governed by the discriminant D = b² − 4ac."
     ],
     "formulas": [
       {
@@ -6126,9 +6126,10 @@ window.MATH_10 = [
       }
     ],
     "procedure": [
-      "Take a pair of linear equations in two variables of the form a1x + b1y + c1 = 0 (1) a2x + b2y + c2 = 0, (2) where a1, b1, a2, b2, c1 and c2 are all real numbers; a1, b1, a2 and b2 are not simultaneously zero. There may be three cases : Case I : 1 1 2 2 a b a b ≠ Case II: 1 1 1 2 2 2 a b c a b c = = Case III: 1 1 1 2 2 2 a b c a b c = ≠",
-      "Obtain the ordered pairs satisfying the pair of linear equations (1) and (2) for each of the above cases.",
-      "Take a cardboard of a convenient size and paste a graph paper on it. Draw two perpendicular lines X′OX and YOY′ on the graph paper (see ). Plot the points obtained in Step 2 on different cartesian planes to obtain different graphs [see , and ]."
+      "Choose a quadratic polynomial such as y = x² − 2x − 3 (so a = 1 > 0, opens upward).",
+      "Prepare a table of x values from −3 to +5 and compute the corresponding y values.",
+      "Plot each ordered pair (x, y) on graph paper and join them with a smooth freehand U-shaped curve (never sharp straight lines!).",
+      "Read the x-intercepts where y = 0 (here x = −1 and x = 3) — those are the zeroes of the polynomial!"
     ],
     "observations": {
       "captureImage": true,
@@ -6215,8 +6216,8 @@ window.MATH_10 = [
     "unitName": "Numbers, Polynomials & AP",
     "subject": "Algebra",
     "book": "10m1",
-    "shortTitle": "Consistency of Linear Pair",
-    "title": "Consistency of Linear Pair",
+    "shortTitle": "Consistency of Linear Equations Pair",
+    "title": "Consistency of Linear Equations Pair",
     "aim": "Consistency of Linear Pair",
     "simType": "math_lab",
     "simConfig": {
@@ -6226,7 +6227,7 @@ window.MATH_10 = [
       "unit": 1
     },
     "theory": [
-      "Case I: We obtain the graph as shown in . The two lines are intersecting at one point P. Co-ordinates of the point P (x,y) give the unique solution for the pair of linear equations (1) and (2). Therefore, the pair of linear equations with 1 1 2 2 a b a b ≠ is consistent and has the unique solution. Case II: We obtain the graph as shown in . The two lines are coincident. Thus, the pair of linear equations has infinitely many solutions. Therefore, the pair of linear equations with 1 1 1 2 2 2 a b c a b c = = is also consistent as well as dependent. 104 Laboratory Manual Case III: We obtain the graph as shown in . The two lines are parallel to each other. This pair of equations has no solution, i.e., the pair of equations with 1 1 1 2 2 2 a b c a b c = ≠ is inconsistent."
+      "Case I: We obtain the graph The two lines are intersecting at one point P. Co-ordinates of the point P (x,y) give the unique solution for the pair of linear equations (1) and (2). Therefore, the pair of linear equations with 1 1 2 2 a b a b ≠ is consistent and has the unique solution. Case II: We obtain the graph The two lines are coincident. Thus, the pair of linear equations has infinitely many solutions. Therefore, the pair of linear equations with 1 1 1 2 2 2 a b c a b c = = is also consistent as well as dependent. 104 Laboratory Manual Case III: We obtain the graph The two lines are parallel to each other. This pair of equations has no solution, i.e., the pair of equations with 1 1 1 2 2 2 a b c a b c = ≠ is inconsistent."
     ],
     "formulas": [
       {
@@ -6280,9 +6281,9 @@ window.MATH_10 = [
     ],
     "procedure": [
       "Take a hardboard of a convenient size and paste a white chart paper on it.",
-      "Draw a square of side of length x units , on a pink glazed paper and paste it on the hardboard [see ] . Divide it into 36 unit squares with a marker.",
-      "Alongwith each side of the square (outside) paste rectangles of green glazed paper of dimensions x × 1, i.e., 6 × 1 and divide each of them into unit squares with the help of a marker [see ].",
-      "Draw 4 squares each of side 1 unit on a yellow glazed paper, cut them out and paste each unit square on each corner as shown in ."
+      "Draw a square of side of length x units , on a pink glazed paper and paste it on the hardboard  . Divide it into 36 unit squares with a marker.",
+      "Alongwith each side of the square (outside) paste rectangles of green glazed paper of dimensions x × 1, i.e., 6 × 1 and divide each of them into unit squares with the help of a marker .",
+      "Draw 4 squares each of side 1 unit on a yellow glazed paper, cut them out and paste each unit square on each corner"
     ],
     "observations": {
       "captureImage": true,
@@ -6368,8 +6369,8 @@ window.MATH_10 = [
     "unitName": "Numbers, Polynomials & AP",
     "subject": "Algebra",
     "book": "10m1",
-    "shortTitle": "Maths Activity 4",
-    "title": "Maths Activity 4",
+    "shortTitle": "Quadratic Formula / Completing Square",
+    "title": "Quadratic Formula / Completing Square",
     "aim": "Maths Activity 4",
     "simType": "math_lab",
     "simConfig": {
@@ -6379,8 +6380,8 @@ window.MATH_10 = [
       "unit": 1
     },
     "theory": [
-      "The first square represents total area x2 + 4x + 4.",
-      "The second square represents a total of 64 (60 + 4) unit squares. Thus, x2 + 4x + 4 = 64 or (x + 2)2 = (8)2 or (x + 2) = + 8 i.e., x = 6 or x = –10 Since x represents the length of the square, we cannot take x = –10 in this case, though it is also a solution."
+      "The first square represents total area x² + 4x + 4.",
+      "The second square represents a total of 64 (60 + 4) unit squares. Thus, x² + 4x + 4 = 64 or (x + 2)2 = (8)2 or (x + 2) = + 8 i.e., x = 6 or x = –10 Since x represents the length of the square, we cannot take x = –10 in this case, though it is also a solution."
     ],
     "formulas": [
       {
@@ -6533,8 +6534,8 @@ window.MATH_10 = [
     "unitName": "Numbers, Polynomials & AP",
     "subject": "Algebra",
     "book": "10m1",
-    "shortTitle": "Maths Activity 5",
-    "title": "Maths Activity 5",
+    "shortTitle": "Identify Arithmetic Progressions (AP)",
+    "title": "Identify Arithmetic Progressions (AP)",
     "aim": "Maths Activity 5",
     "simType": "math_lab",
     "simConfig": {
@@ -6621,7 +6622,7 @@ window.MATH_10 = [
     ],
     "procedure": [
       "Take a rectangular cardboard of a convenient size and paste a coloured paper on it. Draw a rectangle ABCD of length 11 units and breadth 10 units.",
-      "Divide this rectangle into unit squares as shown in .",
+      "Divide this rectangle into unit squares",
       "Starting from upper left-most corner, colour one square, 2 squares and so on as shown in the figure."
     ],
     "observations": {
@@ -6788,7 +6789,7 @@ window.MATH_10 = [
       "Take a piece of cardboard of a convenient size and paste a white paper on it.",
       "Draw a square of suitable size on it (10 cm × 10 cm).",
       "Divide this square into unit squares.",
-      "Fix a thermocol ball in each square with the help of a pin as shown in .",
+      "Fix a thermocol ball in each square with the help of a pin",
       "Enclose the balls as shown in the figure."
     ],
     "observations": {
@@ -6875,8 +6876,8 @@ window.MATH_10 = [
     "unitName": "Numbers, Polynomials & AP",
     "subject": "Algebra",
     "book": "10m1",
-    "shortTitle": "Maths Activity 7",
-    "title": "Maths Activity 7",
+    "shortTitle": "Sum of First n Odd Natural Numbers",
+    "title": "Sum of First n Odd Natural Numbers",
     "aim": "Maths Activity 7",
     "simType": "math_lab",
     "simConfig": {
@@ -6886,7 +6887,7 @@ window.MATH_10 = [
       "unit": 1
     },
     "theory": [
-      "Starting from the uppermost right corner, the number of balls in first enclosure (blue colour) = 1 (=1 2), 112 Laboratory Manual the number of balls in first 2 enclosures = 1 + 3 = 4 (=2 2), the number of balls in first 3 enclosures = 1 + 3 + 5 = 9 (=3 2), the number of balls in first 10 enclosures = 1 + 3 + 5 + ... + 19 = 100 (=102). This gives the sum of first ten odd natural numbers. This result can be generalised for the sum of first n odd numbers as: Sn = 1 + 3 + ......... + (2n – 1) = n2 (1)"
+      "Starting from the uppermost right corner, the number of balls in first enclosure (blue colour) = 1 (=1 2), 112 Laboratory Manual the number of balls in first 2 enclosures = 1 + 3 = 4 (=2 2), the number of balls in first 3 enclosures = 1 + 3 + 5 = 9 (=3 2), the number of balls in first 10 enclosures = 1 + 3 + 5 + ... + 19 = 100 (=102). This gives the sum of first ten odd natural numbers. This result can be generalised for the sum of first n odd numbers as: Sn = 1 + 3 + ......... + (2n – 1) = n² (1)"
     ],
     "formulas": [
       {
@@ -7057,8 +7058,8 @@ window.MATH_10 = [
     "unitName": "Numbers, Polynomials & AP",
     "subject": "Algebra",
     "book": "10m1",
-    "shortTitle": "Maths Activity 8",
-    "title": "Maths Activity 8",
+    "shortTitle": "Sum of First n Even Natural Numbers",
+    "title": "Sum of First n Even Natural Numbers",
     "aim": "Maths Activity 8",
     "simType": "math_lab",
     "simConfig": {
@@ -7153,7 +7154,7 @@ window.MATH_10 = [
     "procedure": [
       "Take a rectangular cardboard of a convenient size and paste a white paper on it. Draw a rectangle ABCD of length (2a+9d) units and breadth 10 units.",
       "Make some rectangular strips of equal length a units and breadth one unit and some strips of length d units and breadth 1 unit, using coloured drawing sheets.",
-      "Arrange/paste these strips on the rectangle ABCD as shown in ."
+      "Arrange/paste these strips on the rectangle ABCD"
     ],
     "observations": {
       "captureImage": true,
@@ -7242,8 +7243,8 @@ window.MATH_10 = [
     "unitName": "Numbers, Polynomials & AP",
     "subject": "Algebra",
     "book": "10m1",
-    "shortTitle": "Maths Activity 9",
-    "title": "Maths Activity 9",
+    "shortTitle": "Sum of First n Squares (n(n+1)(2n+1)/6)",
+    "title": "Sum of First n Squares (n(n+1)(2n+1)/6)",
     "aim": "Maths Activity 9",
     "simType": "math_lab",
     "simConfig": {
@@ -7312,8 +7313,8 @@ window.MATH_10 = [
     "procedure": [
       "Paste a chart paper on a cardboard of a convenient size.",
       "Paste the graph paper on the chart paper.",
-      "Draw the axes X′OX and Y′OY on the graph paper [see ].",
-      "Take two points A(a, b) and B(c,d) on the graph paper and join them to get a line segment AB [see ]."
+      "Draw the axes X′OX and Y′OY on the graph paper .",
+      "Take two points A(a, b) and B(c,d) on the graph paper and join them to get a line segment AB ."
     ],
     "observations": {
       "captureImage": true,
@@ -7402,8 +7403,8 @@ window.MATH_10 = [
     "unitName": "Numbers, Polynomials & AP",
     "subject": "Algebra",
     "book": "10m1",
-    "shortTitle": "Distance Formula",
-    "title": "Distance Formula",
+    "shortTitle": "Distance Formula (Coordinate Plane)",
+    "title": "Distance Formula (Coordinate Plane)",
     "aim": "Distance Formula",
     "simType": "math_lab",
     "simConfig": {
@@ -7564,8 +7565,8 @@ window.MATH_10 = [
     "unitName": "Coords, Similarity & Pythagoras",
     "subject": "Geometry",
     "book": "10m2",
-    "shortTitle": "Section Formula & Midpoint",
-    "title": "Section Formula & Midpoint",
+    "shortTitle": "Section Formula (Internal Division)",
+    "title": "Section Formula (Internal Division)",
     "aim": "Section Formula & Midpoint",
     "simType": "math_lab",
     "simConfig": {
@@ -7575,7 +7576,7 @@ window.MATH_10 = [
       "unit": 2
     },
     "theory": [
-      "Divide the line segment AB internally (in the ratio m:n) at the point C [see ].",
+      "Divide the line segment AB internally (in the ratio m:n) at the point C .",
       "Read the coordinates of the point C from the graph paper.",
       "Using section formula, find the coordinates of C.",
       "Coordinates of C obtained from Step 2 and Step 3 are the same."
@@ -7641,9 +7642,9 @@ window.MATH_10 = [
       }
     ],
     "procedure": [
-      "Take a cardboard of convenient size and paste a chart paper on it [see ].",
+      "Take a cardboard of convenient size and paste a chart paper on it .",
       "Paste a graph paper on the chart paper.",
-      "Draw the axes X′OX and Y′OY on the graph paper [see ]."
+      "Draw the axes X′OX and Y′OY on the graph paper ."
     ],
     "observations": {
       "captureImage": true,
@@ -7729,8 +7730,8 @@ window.MATH_10 = [
     "unitName": "Coords, Similarity & Pythagoras",
     "subject": "Geometry",
     "book": "10m2",
-    "shortTitle": "Maths Activity 12",
-    "title": "Maths Activity 12",
+    "shortTitle": "Area of Triangle (Coordinates)",
+    "title": "Area of Triangle (Coordinates)",
     "aim": "Maths Activity 12",
     "simType": "math_lab",
     "simConfig": {
@@ -7894,8 +7895,8 @@ window.MATH_10 = [
     "unitName": "Coords, Similarity & Pythagoras",
     "subject": "Geometry",
     "book": "10m2",
-    "shortTitle": "Maths Activity 13",
-    "title": "Maths Activity 13",
+    "shortTitle": "Similarity Criteria of Triangles",
+    "title": "Similarity Criteria of Triangles",
     "aim": "Maths Activity 13",
     "simType": "math_lab",
     "simConfig": {
@@ -7969,8 +7970,8 @@ window.MATH_10 = [
     ],
     "procedure": [
       "Take two wooden strips say AB and CD.",
-      "Join both the strips intersecting each other at right angles at the point O [see ].",
-      "Fix five nails at equal distances on each of the strips (on both sides of O) and name them, say A1, A2, ......., A5, B1, B2, ......., B5, C1, C2, ......., C5 and D1, D2, ......., D5 [see ]."
+      "Join both the strips intersecting each other at right angles at the point O .",
+      "Fix five nails at equal distances on each of the strips (on both sides of O) and name them, say A1, A², ......., A5, B1, B², ......., B5, C1, C², ......., C5 and D1, D², ......., D5 ."
     ],
     "observations": {
       "captureImage": true,
@@ -8059,8 +8060,8 @@ window.MATH_10 = [
     "unitName": "Coords, Similarity & Pythagoras",
     "subject": "Geometry",
     "book": "10m2",
-    "shortTitle": "Maths Activity 14",
-    "title": "Maths Activity 14",
+    "shortTitle": "System of Similar Squares",
+    "title": "System of Similar Squares",
     "aim": "Maths Activity 14",
     "simType": "math_lab",
     "simConfig": {
@@ -8071,8 +8072,8 @@ window.MATH_10 = [
     },
     "theory": [
       "On each of the strips AB and CD, nails are positioned equidistant to each other, such that A1A2 = A2A3 = A3A4 = A4A5, B1B2 = B2B3 = B3B4 = B4B5 C1C2 = C2C3 = C3C4 = C4C5, D1D2 = D2D3 = D3D4 = D4D5",
-      "Now in any one quadrilateral say A4C4B4D4 [see ]. A4O = OB4 = 4 units. Also, D4O = OC4 = 4 units, where 1 unit = distance between two consecutive nails. Therefore, diagonals bisect each other. Therefore, A4C4B4D4 is a parallelogram. Moreover, A4B4 = C4D4 = 4 × 2 = 8 units, i.e., diagonals are equal to each other. In addition to this, A4B4 is perpendicular to C4D4 (The strips are perpendicular to each other). Therefore, A4C4B4D4 is a square. 132 Laboratory Manual Similarly, we can say that A1C1B1D1, A2C2B2D2, A3C3B3D3 and A5C5B5D5 are all squares.",
-      "Now to show similarity of squares [see ], measure A1C1, A2C2, A3C3, A4C4, A5C5, C1B1, C2B2, C3B3, C4B4, C5B5 and so on. Also, find ratios of their corresponding sides such as 2 2 2 2 3 3 3 3 A C C B , A C C B , ..."
+      "Now in any one quadrilateral say A4C4B4D4 . A4O = OB4 = 4 units. Also, D4O = OC4 = 4 units, where 1 unit = distance between two consecutive nails. Therefore, diagonals bisect each other. Therefore, A4C4B4D4 is a parallelogram. Moreover, A4B4 = C4D4 = 4 × 2 = 8 units, i.e., diagonals are equal to each other. In addition to this, A4B4 is perpendicular to C4D4 (The strips are perpendicular to each other). Therefore, A4C4B4D4 is a square. 132 Laboratory Manual Similarly, we can say that A1C1B1D1, A2C2B2D2, A3C3B3D3 and A5C5B5D5 are all squares.",
+      "Now to show similarity of squares , measure A1C1, A2C2, A3C3, A4C4, A5C5, C1B1, C2B2, C3B3, C4B4, C5B5 and so on. Also, find ratios of their corresponding sides such as 2 2 2 2 3 3 3 3 A C C B , A C C B , ..."
     ],
     "formulas": [
       {
@@ -8125,8 +8126,8 @@ window.MATH_10 = [
       }
     ],
     "procedure": [
-      "Take three wooden strips say P, Q, R and cut one end of each strip [see ]. Using adhesive/tape, join three ends of each strip such that they all lie in different directions [see ].",
-      "Fix five nails at equal distances on each of the strips and name them P1, P2, ..., P5, Q1, Q2, ..., Q5 and R1, R2, ..., R5 on strips P, Q and R, respectively [see ]."
+      "Take three wooden strips say P, Q, R and cut one end of each strip . Using adhesive/tape, join three ends of each strip such that they all lie in different directions .",
+      "Fix five nails at equal distances on each of the strips and name them P1, P², ..., P5, Q1, Q², ..., Q5 and R1, R², ..., R5 on strips P, Q and R, respectively ."
     ],
     "observations": {
       "captureImage": true,
@@ -8215,8 +8216,8 @@ window.MATH_10 = [
     "unitName": "Coords, Similarity & Pythagoras",
     "subject": "Geometry",
     "book": "10m2",
-    "shortTitle": "Maths Activity 15",
-    "title": "Maths Activity 15",
+    "shortTitle": "System of Similar Triangles",
+    "title": "System of Similar Triangles",
     "aim": "Maths Activity 15",
     "simType": "math_lab",
     "simConfig": {
@@ -8481,7 +8482,7 @@ window.MATH_10 = [
       "Take a coloured paper of size 15 cm × 15 cm.",
       "On a white paper, draw a triangle ABC.",
       "Divide the side AB of ∆ABC into some equal parts [say 4 parts].",
-      "Through the points of division, draw line segments parallel to BC and through points of division of AC, draw line segments parallel to AB [see ]."
+      "Through the points of division, draw line segments parallel to BC and through points of division of AC, draw line segments parallel to AB ."
     ],
     "observations": {
       "captureImage": true,
@@ -8567,8 +8568,8 @@ window.MATH_10 = [
     "unitName": "Coords, Similarity & Pythagoras",
     "subject": "Geometry",
     "book": "10m2",
-    "shortTitle": "Maths Activity 17",
-    "title": "Maths Activity 17",
+    "shortTitle": "Ratio of Areas of Similar Triangles",
+    "title": "Ratio of Areas of Similar Triangles",
     "aim": "Maths Activity 17",
     "simType": "math_lab",
     "simConfig": {
@@ -8646,7 +8647,7 @@ window.MATH_10 = [
     ],
     "procedure": [
       "Take a cardboard of a convenient size and paste a white paper on it.",
-      "Make a triangle (equilateral) on a coloured paper of side x units and cut it out [see ]. Call it a unit triangle.",
+      "Make a triangle (equilateral) on a coloured paper of side x units and cut it out . Call it a unit triangle.",
       "Make sufficient number of triangles congruent to the unit triangle using coloured papers."
     ],
     "observations": {
@@ -8736,8 +8737,8 @@ window.MATH_10 = [
     "unitName": "Coords, Similarity & Pythagoras",
     "subject": "Geometry",
     "book": "10m2",
-    "shortTitle": "Maths Activity 18",
-    "title": "Maths Activity 18",
+    "shortTitle": "Ratio of Sides & Perimeters (Similar)",
+    "title": "Ratio of Sides & Perimeters (Similar)",
     "aim": "Maths Activity 18",
     "simType": "math_lab",
     "simConfig": {
@@ -8800,10 +8801,10 @@ window.MATH_10 = [
       }
     ],
     "procedure": [
-      "Take a cut-out of the given quadrilateral ABCD from a coloured chart paper and paste it on another chart paper [see ].",
-      "Divide the base (here AB) of the quadrilateral ABCD internally in the ratio (given by scale factor) at P [see ].",
+      "Take a cut-out of the given quadrilateral ABCD from a coloured chart paper and paste it on another chart paper .",
+      "Divide the base (here AB) of the quadrilateral ABCD internally in the ratio (given by scale factor) at P .",
       "With the help of ruler (scale), join the diagonal AC of the quadrilateral ABCD.",
-      "From P, draw a line-segment PQ||BC, with the help of compasses (set squares or paper folding) meeting AC at R [see ]."
+      "From P, draw a line-segment PQ||BC, with the help of compasses (set squares or paper folding) meeting AC at R ."
     ],
     "observations": {
       "captureImage": true,
@@ -8892,8 +8893,8 @@ window.MATH_10 = [
     "unitName": "Coords, Similarity & Pythagoras",
     "subject": "Geometry",
     "book": "10m2",
-    "shortTitle": "Maths Activity 19",
-    "title": "Maths Activity 19",
+    "shortTitle": "Construct Similar Quadrilateral",
+    "title": "Construct Similar Quadrilateral",
     "aim": "Maths Activity 19",
     "simType": "math_lab",
     "simConfig": {
@@ -8988,8 +8989,8 @@ window.MATH_10 = [
       }
     ],
     "procedure": [
-      "Take a glazed paper and draw a right angled triangle whose base is ‘b’ units and perpendicular is ‘a’ units as shown in .",
-      "Take another glazed paper and draw a right angled triangle whose base is ‘a’ units and perpendicular is ‘b’ units as shown in ."
+      "Take a glazed paper and draw a right angled triangle whose base is ‘b’ units and perpendicular is ‘a’ units",
+      "Take another glazed paper and draw a right angled triangle whose base is ‘a’ units and perpendicular is ‘b’ units"
     ],
     "observations": {
       "captureImage": true,
@@ -9078,8 +9079,8 @@ window.MATH_10 = [
     "unitName": "Coords, Similarity & Pythagoras",
     "subject": "Geometry",
     "book": "10m2",
-    "shortTitle": "Pythagoras Theorem",
-    "title": "Pythagoras Theorem",
+    "shortTitle": "Pythagoras Theorem (Cut-Out Proof)",
+    "title": "Pythagoras Theorem (Cut-Out Proof)",
     "aim": "Pythagoras Theorem",
     "simType": "math_lab",
     "simConfig": {
@@ -9091,7 +9092,7 @@ window.MATH_10 = [
     "theory": [
       "∆DPC is right angled at P.",
       "Area of 1 APD= 2 ba ∆ sq. units. Area of 1 PBC= 2 ab ∆ sq. units. Area of 2 1 PCD= 2 c ∆ sq. units.",
-      "Area of the trapezium ABCD = ar(∆APD) + ar(∆PBC) + ar(∆PCD) So, ( )( ) 2 1 1 1 1 2 2 2 2 a b a b ab ab c + + = + + ⎛ ⎝⎜ ⎞ ⎠⎟ ⎛ ⎝⎜ ⎞ ⎠⎟ 150 Laboratory Manual i.e., (a+b)2 = (ab + ab + c2) i.e., a2 + b2 + 2ab= (ab + ab + c2) i.e., a2 + b2 = c2 Hence, Pythagoras theorem is verified."
+      "Area of the trapezium ABCD = ar(∆APD) + ar(∆PBC) + ar(∆PCD) So, ( )( ) 2 1 1 1 1 2 2 2 2 a b a b ab ab c + + = + + ⎛ ⎝⎜ ⎞ ⎠⎟ ⎛ ⎝⎜ ⎞ ⎠⎟ 150 Laboratory Manual i.e., (a+b)2 = (ab + ab + c²) i.e., a² + b² + 2ab= (ab + ab + c²) i.e., a² + b² = c² Hence, Pythagoras theorem is verified."
     ],
     "formulas": [
       {
@@ -9241,8 +9242,8 @@ window.MATH_10 = [
     "unitName": "Circles, Mensuration & Stats",
     "subject": "Trig, Mensuration & Stats",
     "book": "10m3",
-    "shortTitle": "Maths Activity 21",
-    "title": "Maths Activity 21",
+    "shortTitle": "Pythagoras Theorem (Alternative Proof)",
+    "title": "Pythagoras Theorem (Alternative Proof)",
     "aim": "Maths Activity 21",
     "simType": "math_lab",
     "simConfig": {
@@ -9252,8 +9253,8 @@ window.MATH_10 = [
       "unit": 3
     },
     "theory": [
-      "Area of one right angled triangle = 1 sq.units 2 ab Area of four right angled triangles = 1 4 sq.units 2 ab × = 2ab sq. units. Area of the square of side (a – b) units = (a – b)2 sq. units = (a2 – 2ab + b2) sq. units.",
-      "Area of the square PQRS of side c units = c2 sq. units. Therefore, c2 = 2ab + a2 – 2ab + b2 or c2 = a2 + b2. Hence, the verification of Pythagoras theorem."
+      "Area of one right angled triangle = 1 sq.units 2 ab Area of four right angled triangles = 1 4 sq.units 2 ab × = 2ab sq. units. Area of the square of side (a – b) units = (a – b)2 sq. units = (a² – 2ab + b²) sq. units.",
+      "Area of the square PQRS of side c units = c² sq. units. Therefore, c² = 2ab + a² – 2ab + b² or c² = a² + b². Hence, the verification of Pythagoras theorem."
     ],
     "formulas": [
       {
@@ -9317,7 +9318,7 @@ window.MATH_10 = [
     ],
     "procedure": [
       "Take a coloured chart paper of a convenient size and draw a circle of a suitable radius on it. Cut out this circle and paste it on a cardboard.",
-      "Take points P, Q and R on the circle [see ].",
+      "Take points P, Q and R on the circle .",
       "Through the points P, Q and R form a number of creases and select those which touch the circle. These creases will be tangents to the circle."
     ],
     "observations": {
@@ -9407,8 +9408,8 @@ window.MATH_10 = [
     "unitName": "Circles, Mensuration & Stats",
     "subject": "Trig, Mensuration & Stats",
     "book": "10m3",
-    "shortTitle": "Maths Activity 22",
-    "title": "Maths Activity 22",
+    "shortTitle": "Tangent ⊥ Radius at Point of Contact",
+    "title": "Tangent ⊥ Radius at Point of Contact",
     "aim": "Maths Activity 22",
     "simType": "math_lab",
     "simConfig": {
@@ -9418,7 +9419,7 @@ window.MATH_10 = [
       "unit": 3
     },
     "theory": [
-      "Take triangles POP1 and POP2 Clearly OP1 > OP, OP2 > OP. In fact, OP is less than any other line segment joining O to any point on BC other than P, i.e., OP is the shortest of all these. Therefore, OP ⊥ BC. Hence, tangent to the circle at a point is perpendicular to the radius through that point. Similarly, it can be shown that OQ ⊥ AC and OR ⊥ AB."
+      "Take triangles POP1 and POP2 Clearly OP1 > OP, OP² > OP. In fact, OP is less than any other line segment joining O to any point on BC other than P, i.e., OP is the shortest of all these. Therefore, OP ⊥ BC. Hence, tangent to the circle at a point is perpendicular to the radius through that point. Similarly, it can be shown that OQ ⊥ AC and OR ⊥ AB."
     ],
     "formulas": [
       {
@@ -9472,7 +9473,7 @@ window.MATH_10 = [
     ],
     "procedure": [
       "Take a cardboard of a suitable size and paste a coloured sheet on it.",
-      "Draw a circle of suitable radius on a coloured sheet and cut it out [see ]."
+      "Draw a circle of suitable radius on a coloured sheet and cut it out ."
     ],
     "observations": {
       "captureImage": true,
@@ -9561,8 +9562,8 @@ window.MATH_10 = [
     "unitName": "Circles, Mensuration & Stats",
     "subject": "Trig, Mensuration & Stats",
     "book": "10m3",
-    "shortTitle": "Maths Activity 23",
-    "title": "Maths Activity 23",
+    "shortTitle": "Number of Tangents from a Point",
+    "title": "Number of Tangents from a Point",
     "aim": "Maths Activity 23",
     "simType": "math_lab",
     "simConfig": {
@@ -9572,9 +9573,9 @@ window.MATH_10 = [
       "unit": 3
     },
     "theory": [
-      "If the point P is outside the circle, there are two tangents PA and PB as shown in .",
-      "If the point P is on the circle, there is only one tangent at P [see ].",
-      "If the point P is inside the circle, there is no tangent at P to the circle. [see ]."
+      "If the point P is outside the circle, there are two tangents PA and PB",
+      "If the point P is on the circle, there is only one tangent at P .",
+      "If the point P is inside the circle, there is no tangent at P to the circle. ."
     ],
     "formulas": [
       {
@@ -9637,9 +9638,9 @@ window.MATH_10 = [
       }
     ],
     "procedure": [
-      "Draw a circle of any radius, say a units, with centre O on a coloured glazed paper of a convenient size [see ].",
+      "Draw a circle of any radius, say a units, with centre O on a coloured glazed paper of a convenient size .",
       "Take any point P outside the circle.",
-      "Place a ruler touching the point P and the circle, lift the paper and fold it to create a crease passing through P [see ]."
+      "Place a ruler touching the point P and the circle, lift the paper and fold it to create a crease passing through P ."
     ],
     "observations": {
       "captureImage": true,
@@ -9728,8 +9729,8 @@ window.MATH_10 = [
     "unitName": "Circles, Mensuration & Stats",
     "subject": "Trig, Mensuration & Stats",
     "book": "10m3",
-    "shortTitle": "Lengths of Two Tangents from External Point",
-    "title": "Lengths of Two Tangents from External Point",
+    "shortTitle": "Equal Lengths of External Tangents",
+    "title": "Equal Lengths of External Tangents",
     "aim": "Lengths of Two Tangents from External Point",
     "simType": "math_lab",
     "simConfig": {
@@ -9882,8 +9883,8 @@ window.MATH_10 = [
     "unitName": "Circles, Mensuration & Stats",
     "subject": "Trig, Mensuration & Stats",
     "book": "10m3",
-    "shortTitle": "Clinometer — Heights & Distances",
-    "title": "Clinometer — Heights & Distances",
+    "shortTitle": "Clinometer — Height of a Building",
+    "title": "Clinometer — Height of a Building",
     "aim": "Clinometer — Heights & Distances",
     "simType": "math_lab",
     "simConfig": {
@@ -9928,8 +9929,8 @@ window.MATH_10 = [
     "procedure": [
       "Draw a circle of radius say r units on a thick sheet of paper, cut it out and paste it on the cardboard.",
       "Cut the coloured threads of different sizes in pairs.",
-      "Fill up the circle by pasting one set of coloured threads of different sizes in concentric pattern so that there is no gap left in between the threads as shown in .",
-      "Arrange the other set of coloured threads starting from smallest to the largest in the pattern shown in . Last thread will be of same colour and same length as that of the outermost thread of the circle as shown in ."
+      "Fill up the circle by pasting one set of coloured threads of different sizes in concentric pattern so that there is no gap left in between the threads",
+      "Arrange the other set of coloured threads starting from smallest to the largest in the pattern shown in . Last thread will be of same colour and same length as that of the outermost thread of the circle"
     ],
     "observations": {
       "captureImage": true,
@@ -10015,8 +10016,8 @@ window.MATH_10 = [
     "unitName": "Circles, Mensuration & Stats",
     "subject": "Trig, Mensuration & Stats",
     "book": "10m3",
-    "shortTitle": "Maths Activity 26",
-    "title": "Maths Activity 26",
+    "shortTitle": "Area of a Circle (Sector Cut-Out)",
+    "title": "Area of a Circle (Sector Cut-Out)",
     "aim": "Maths Activity 26",
     "simType": "math_lab",
     "simConfig": {
@@ -10103,9 +10104,9 @@ window.MATH_10 = [
       }
     ],
     "procedure": [
-      "Take an acrylic sheet of a convenient size and cut out a circle of suitable radius from it [see ].",
-      "Cut out a sector of, say 120º angle, from the circle [see ].",
-      "Make a cone from this sector by joining the two ends along the radii of the sector as shown in ."
+      "Take an acrylic sheet of a convenient size and cut out a circle of suitable radius from it .",
+      "Cut out a sector of, say 120º angle, from the circle .",
+      "Make a cone from this sector by joining the two ends along the radii of the sector"
     ],
     "observations": {
       "captureImage": true,
@@ -10194,8 +10195,8 @@ window.MATH_10 = [
     "unitName": "Circles, Mensuration & Stats",
     "subject": "Trig, Mensuration & Stats",
     "book": "10m3",
-    "shortTitle": "Maths Activity 27",
-    "title": "Maths Activity 27",
+    "shortTitle": "Form a Frustum of a Cone",
+    "title": "Form a Frustum of a Cone",
     "aim": "Maths Activity 27",
     "simType": "math_lab",
     "simConfig": {
@@ -10269,7 +10270,7 @@ window.MATH_10 = [
     ],
     "procedure": [
       "Make a frustum of a cone by cutting a smaller cone from a bigger cone using an acrylic sheet as explained in Activity 27 [see and ].",
-      "Name the radii of the bigger cone and smaller cone as r1 and r2, respectively, slant heights of the bigger cone and smaller cone as l1 and l2 , respectively and heights as h1 and h2, respectively."
+      "Name the radii of the bigger cone and smaller cone as r1 and r², respectively, slant heights of the bigger cone and smaller cone as l1 and l² , respectively and heights as h1 and h², respectively."
     ],
     "observations": {
       "captureImage": true,
@@ -10299,7 +10300,7 @@ window.MATH_10 = [
       "Slight thickness of scissors cut or compass slippage can introduce 1–2% measurement error."
     ],
     "teacherNotes": [
-      "An alternative method to form a frustum\nDraw two concentric circles of radii r 1 and\nr2 (r 1 > r2) on a acrylic sheet. Mark a sector\nof the bigger circle and cut out the shaded\nregion [see ]. Now fold it and form a\nfrustum of a cone.\n\n166\nLaboratory Manual"
+      "An alternative method to form a frustum\nDraw two concentric circles of radii r 1 and\nr2 (r 1 > r2) on a acrylic sheet. Mark a sector\nof the bigger circle and cut out the shaded\nregion . Now fold it and form a\nfrustum of a cone.\n\n166\nLaboratory Manual"
     ],
     "applications": [
       "1. This activity may be used to\nexplain the concepts related to a\nfrustum of a cone.\n2. Frustum like shapes are very much\nin use in daily life such as buckets,\ntumblers, lamp shades, etc."
@@ -10358,8 +10359,8 @@ window.MATH_10 = [
     "unitName": "Circles, Mensuration & Stats",
     "subject": "Trig, Mensuration & Stats",
     "book": "10m3",
-    "shortTitle": "Frustum of a Cone (SA & Volume)",
-    "title": "Frustum of a Cone (SA & Volume)",
+    "shortTitle": "Surface Area & Volume of Frustum",
+    "title": "Surface Area & Volume of Frustum",
     "aim": "Frustum of a Cone (SA & Volume)",
     "simType": "math_lab",
     "simConfig": {
@@ -10412,7 +10413,7 @@ window.MATH_10 = [
       }
     ],
     "procedure": [
-      "Collect data on heights of the students of a school and make a frequency distribution table, containing, say, five classes as given below: Height a-b b-c c-d d-e e-f Frequency f 1 f 2 f 3 f 4 f 5",
+      "Collect data on heights of the students of a school and make a frequency distribution table, containing, say, five classes as given below: Height a-b b-c c-d d-e e-f Frequency f 1 f² f 3 f 4 f 5",
       "Form a cumulative frequency table of less than type of the above data as given below :"
     ],
     "observations": {
@@ -10499,8 +10500,8 @@ window.MATH_10 = [
     "unitName": "Circles, Mensuration & Stats",
     "subject": "Trig, Mensuration & Stats",
     "book": "10m3",
-    "shortTitle": "Cumulative Frequency Curve (Ogive)",
-    "title": "Cumulative Frequency Curve (Ogive)",
+    "shortTitle": "Less-Than Ogive Curve",
+    "title": "Less-Than Ogive Curve",
     "aim": "Cumulative Frequency Curve (Ogive)",
     "simType": "math_lab",
     "simConfig": {
@@ -10583,7 +10584,7 @@ window.MATH_10 = [
       }
     ],
     "procedure": [
-      "Collect data on heights of students of your school and make a frequency distribution table as given below : Height a-b b-c c-d d-e e-f Frequency f 1 f 2 f 3 f 4 f 5",
+      "Collect data on heights of students of your school and make a frequency distribution table as given below : Height a-b b-c c-d d-e e-f Frequency f 1 f² f 3 f 4 f 5",
       "Form a cumulative frequency table of more than type from the above data as given below:"
     ],
     "observations": {
@@ -10670,8 +10671,8 @@ window.MATH_10 = [
     "unitName": "Circles, Mensuration & Stats",
     "subject": "Trig, Mensuration & Stats",
     "book": "10m3",
-    "shortTitle": "Maths Activity 30",
-    "title": "Maths Activity 30",
+    "shortTitle": "More-Than Ogive Curve",
+    "title": "More-Than Ogive Curve",
     "aim": "Maths Activity 30",
     "simType": "math_lab",
     "simConfig": {
@@ -10756,7 +10757,7 @@ window.MATH_10 = [
     "procedure": [
       "Divide the students of the class into ten groups I, II, III, IV, V, VI, VII, VIII, IX and X of suitable size.",
       "Each group will throw a die 50 times and will observe the occurrence of each 1, 2, 3, 4, 5 and 6.",
-      "Count the total number of times (frequency) 1 comes up in each group and denote it by a1, a2, a3 ,...., a10, respectively.",
+      "Count the total number of times (frequency) 1 comes up in each group and denote it by a1, a², a3 ,...., a10, respectively.",
       "Calculate the experimental probability of 1 appearing in each group as 3 10 1 2 , , , ......, 50 50 50 50 a a a a",
       "Calculate the experimental probability of 1 based on the data of 1st group, 1st two groups, ....., all ten groups as 1 2 3 1 2 10 1 1 2 ... , , , ..., 50 100 150 500 a a a a a a a a a + + + + + + , respectively.",
       "Similarly, calculate the expermental probability of 2 based on the data of 1st group, 1st two groups, ......., all the ten groups as 1 50 b , 1 2 100 + b b , 1 2 3 150 + + b b b , ..., 1 2 10 ... 500 + + + b b b , respectively.",
@@ -10849,8 +10850,8 @@ window.MATH_10 = [
     "unitName": "Circles, Mensuration & Stats",
     "subject": "Trig, Mensuration & Stats",
     "book": "10m3",
-    "shortTitle": "Maths Activity 31",
-    "title": "Maths Activity 31",
+    "shortTitle": "Experimental Probability (Cards/Coins)",
+    "title": "Experimental Probability (Cards/Coins)",
     "aim": "Maths Activity 31",
     "simType": "math_lab",
     "simConfig": {
@@ -10861,7 +10862,7 @@ window.MATH_10 = [
     },
     "theory": [
       "The probabilities 1 2 3 1 2 10 1 1 2 ........ , , , ......, 50 100 150 500 a a a a a a a a a + + + + + + are coming closer to 1 6 and the last probability 1 2 10 ........ 500 a a a + + + is closest to 1 6 . Same will be the case for 1 1 2 , 50 100 b b b + , 1 2 3 , 150 b b b + + 1 2 10 ...... ...., 500 b b b + + + and so on.",
-      "The theoretical probability P(E) of an event E (say 1) = P(1) Number of outcomes favourable to E 1 Number of all possible outcomes of the experiment 6 = = Similarly, P (2) = P (3) = P (4) = P (5) = P (6) = 1 6 . From Steps (1) and (2), it can be seen that the experimental probability of each number 1, 2, 3, 4, 5 and 6 is very close to the theoretical probability 1 6 . Group No. Number of times a die is thrown in a group Total number of times a number comes up 1 2 3 4 5 I 50 a1 = b1 = c1 = d1 = e1 = f1 = II 50 a2 = b2= ---- --- ---- ---- III 50 ---- ---- ---- --- ---- ---- - - ---- ---- ---- --- ---- ---- - - ---- ---- ---- --- ---- ---- - - ---- ---- ---- --- ---- ---- - - ---- ---- ---- --- ---- ---- - - ---- ---- ---- --- ---- ---- - - ---- ---- ---- --- ---- ---- X 50 ---- ---- ---- --- ---- ---- Total = 500 ---- ---- ---- --- ---- ---- 6 176 Laboratory Manual",
+      "The theoretical probability P(E) of an event E (say 1) = P(1) Number of outcomes favourable to E 1 Number of all possible outcomes of the experiment 6 = = Similarly, P (2) = P (3) = P (4) = P (5) = P (6) = 1 6 . From Steps (1) and (2), it can be seen that the experimental probability of each number 1, 2, 3, 4, 5 and 6 is very close to the theoretical probability 1 6 . Group No. Number of times a die is thrown in a group Total number of times a number comes up 1 2 3 4 5 I 50 a1 = b1 = c1 = d1 = e1 = f1 = II 50 a² = b²= ---- --- ---- ---- III 50 ---- ---- ---- --- ---- ---- - - ---- ---- ---- --- ---- ---- - - ---- ---- ---- --- ---- ---- - - ---- ---- ---- --- ---- ---- - - ---- ---- ---- --- ---- ---- - - ---- ---- ---- --- ---- ---- - - ---- ---- ---- --- ---- ---- X 50 ---- ---- ---- --- ---- ---- Total = 500 ---- ---- ---- --- ---- ---- 6 176 Laboratory Manual",
       "The probabilities 1 100 a , 1 2 200 a a + , 1 2 3 300 a a a + + , ..., 1 2 10 ....... 1000 a a a + + + are coming closer and closer to 1 2 ."
     ],
     "formulas": [
@@ -10907,7 +10908,7 @@ window.MATH_10 = [
     "procedure": [
       "Divide the students of the class in 10 groups I, II, III, ..., X.",
       "Each group will toss a coin 100 times and will observe the occurrence of a head.",
-      "Count the total number of times (frequency) a head comes up in each group and denote these by a1, a2, ..., a10, respectively.",
+      "Count the total number of times (frequency) a head comes up in each group and denote these by a1, a², ..., a10, respectively.",
       "Calculate the experimental probability of a head in each group as 10 1 2 , ,..., 100 100 100 a a a",
       "Calculate the experimental probabilities of a head based on the data of 1st group, 1st two groups, ..., all ten groups as 1 100 a , 1 2 200 a a + , 1 2 3 300 a a a + + , ... , 1 2 10 ... 1000 a a a + + + , respectively."
     ],
@@ -10998,8 +10999,8 @@ window.MATH_10 = [
     "unitName": "Circles, Mensuration & Stats",
     "subject": "Trig, Mensuration & Stats",
     "book": "10m3",
-    "shortTitle": "Maths Activity 32",
-    "title": "Maths Activity 32",
+    "shortTitle": "Experimental Probability (Two Dice)",
+    "title": "Experimental Probability (Two Dice)",
     "aim": "Maths Activity 32",
     "simType": "math_lab",
     "simConfig": {

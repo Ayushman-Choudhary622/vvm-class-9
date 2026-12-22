@@ -775,7 +775,7 @@ window.EXPERIMENTS_9 = [
           "sample": 94
         },
         {
-          "id": "m2",
+          "id": "m²",
           "label": "Mass of cylinder + liquid in bag (M₂)",
           "unit": "g",
           "placeholder": "e.g. 142.6",
@@ -794,19 +794,19 @@ window.EXPERIMENTS_9 = [
           "id": "mass_liq",
           "label": "Mass of liquid (M = M₂ − M₁)",
           "unit": "g",
-          "formula": "m2 - m1"
+          "formula": "m² - m1"
         },
         {
           "id": "rho_gm",
           "label": "Density (ρ = M / V)",
           "unit": "g/mL",
-          "formula": "(m2 - m1) / vol"
+          "formula": "(m² - m1) / vol"
         },
         {
           "id": "rho_kg",
           "label": "Density in SI units (ρ × 1000)",
           "unit": "kg/m³",
-          "formula": "((m2 - m1) / vol) * 1000"
+          "formula": "((m² - m1) / vol) * 1000"
         }
       ],
       "qualitative": [
@@ -2590,7 +2590,7 @@ window.EXPERIMENTS_9 = [
           "sample": 18.5
         },
         {
-          "id": "m2",
+          "id": "m²",
           "label": "Mass of watch glass + salt",
           "unit": "g",
           "placeholder": "28.5",
@@ -2609,19 +2609,19 @@ window.EXPERIMENTS_9 = [
           "id": "salt_m",
           "label": "Mass of NaCl added",
           "unit": "g",
-          "formula": "m2 - m1"
+          "formula": "m² - m1"
         },
         {
           "id": "total_m",
           "label": "Total solution mass",
           "unit": "g",
-          "formula": "(m2 - m1) + w_vol"
+          "formula": "(m² - m1) + w_vol"
         },
         {
           "id": "pct",
           "label": "Mass % concentration",
           "unit": "%",
-          "formula": "((m2 - m1) / ((m2 - m1) + w_vol)) * 100"
+          "formula": "((m² - m1) / ((m² - m1) + w_vol)) * 100"
         }
       ],
       "qualitative": []
@@ -4150,7 +4150,7 @@ window.EXPERIMENTS_9 = [
           "sample": 223.3
         },
         {
-          "id": "m3",
+          "id": "m³",
           "label": "Final mass after precipitation (m₃)",
           "unit": "g",
           "placeholder": "335.3",
@@ -4159,7 +4159,7 @@ window.EXPERIMENTS_9 = [
       ],
       "calculations": [
         {
-          "id": "m2",
+          "id": "m²",
           "label": "Initial total mass m₂ = m₁ + reactants",
           "unit": "g",
           "formula": "m1 + m_react"
@@ -4168,7 +4168,7 @@ window.EXPERIMENTS_9 = [
           "id": "diff",
           "label": "Difference |m₃ − m₂|",
           "unit": "g",
-          "formula": "Math.abs(m3 - (m1 + m_react))"
+          "formula": "Math.abs(m³ - (m1 + m_react))"
         }
       ],
       "qualitative": [
@@ -4185,7 +4185,7 @@ window.EXPERIMENTS_9 = [
       ]
     },
     "results": [
-      "Initial mass before reaction (m₂ = {m2} g) equals final mass after reaction (m₃ = {m3} g), difference = {diff} g.",
+      "Initial mass before reaction (m₂ = {m²} g) equals final mass after reaction (m₃ = {m³} g), difference = {diff} g.",
       "Since m₂ = m₃ within experimental limits, the Law of Conservation of Mass stands verified."
     ],
     "precautions": [

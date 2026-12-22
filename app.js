@@ -67,6 +67,101 @@
   const $ = (sel, root = document) => root.querySelector(sel);
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[c]));
 
+  /* Textbook-quality square root vinculum renderer (unbroken top bar over whole expression!) */
+  function fmtMath(str) {
+    let s = esc(str);
+    // √(...)  with balanced inner parens handled up to 2 levels
+    s = s.replace(/√\(([^()]*(?:\([^()]*\)[^()]*)*)\)/g, '<span class="math-rad"><span class="rad-sym">√</span><span class="rad-body">$1</span></span>');
+    // √[...]
+    s = s.replace(/√\[([^\]]+)\]/g, '<span class="math-rad"><span class="rad-sym">√</span><span class="rad-body">$1</span></span>');
+    // Single token like √2, √L, √T, √μ, √n
+    s = s.replace(/√([A-Za-z0-9ₙ₋₁₂₃₄]+)/g, '<span class="math-rad"><span class="rad-sym">√</span><span class="rad-body">$1</span></span>');
+    return s;
+  }
+
+  /* Crisp Stage 1 Reference Figures so "From the figure..." ALWAYS shows the real figure! */
+  function renderTheoryFigure(exp) {
+    const t = (exp.shortTitle + ' ' + exp.aim).toLowerCase();
+    // 1. Theodorus Square Root Spiral (9th Maths Act 1)
+    if (t.includes('spiral')) {
+      let parts = '';
+      const ox = 200, oy = 165, u = 42;
+      let ang = 0, px = ox + u, py = oy;
+      parts += `<line x1="${ox}" y1="${oy}" x2="${px}" y2="${py}" stroke="#1e293b" stroke-width="3"/>`;
+      parts += `<text x="${ox-14}" y="${oy+16}" font-family="monospace" font-size="13" font-weight="700" fill="#1e293b">A</text>`;
+      parts += `<text x="${px+6}" y="${py+16}" font-family="monospace" font-size="13" font-weight="700" fill="#1e293b">B</text>`;
+      parts += `<text x="${(ox+px)/2}" y="${oy+18}" text-anchor="middle" font-family="monospace" font-size="11" fill="#475569">1</text>`;
+      const labels = ['C','D','E','F','G','H'];
+      for (let i = 1; i <= 5; i++) {
+        const prevAng = ang;
+        ang += Math.atan(1 / Math.sqrt(i));
+        const r = u * Math.sqrt(i + 1);
+        const nx = ox + Math.cos(-ang) * r, ny = oy + Math.sin(-ang) * r;
+        // Right angle small square cue
+        const dx = (ox - px) / Math.hypot(ox - px, oy - py) * 7, dy = (oy - py) / Math.hypot(ox - px, oy - py) * 7;
+        const lx = (nx - px) / Math.hypot(nx - px, ny - py) * 7, ly = (ny - py) / Math.hypot(nx - px, ny - py) * 7;
+        parts += `<polyline points="${px+dx},${py+dy} ${px+dx+lx},${py+dy+ly} ${px+lx},${py+ly}" fill="none" stroke="#d97706" stroke-width="1.5"/>`;
+        parts += `<line x1="${px}" y1="${py}" x2="${nx}" y2="${ny}" stroke="#0f766e" stroke-width="2.5"/>`;
+        parts += `<line x1="${ox}" y1="${oy}" x2="${nx}" y2="${ny}" stroke="#1d4ed8" stroke-width="2.5"/>`;
+        parts += `<circle cx="${nx}" cy="${ny}" r="3.2" fill="#1d4ed8"/>`;
+        parts += `<text x="${nx + Math.cos(-ang)*12}" y="${ny + Math.sin(-ang)*12 + 4}" text-anchor="middle" font-family="monospace" font-size="12" font-weight="700" fill="#1e293b">${labels[i-1]}</text>`;
+        const radTxt = i + 1 === 4 ? '√4 = 2' : `√${i+1}`;
+        parts += `<text x="${(ox+nx)/2 - 4}" y="${(oy+ny)/2 - 4}" text-anchor="middle" font-family="monospace" font-size="11" font-weight="700" fill="#be123c">${radTxt}</text>`;
+        px = nx; py = ny;
+      }
+      return `<div class="theory-fig-box"><svg viewBox="0 0 420 270">${parts}</svg><small>Reference Figure: Square Root Spiral (each outer leg = 1 unit, each corner = 90°)</small></div>`;
+    }
+    // 2. Separation of Sand, Salt & NH4Cl (Exp 11)
+    if (exp.simType === 'separation_3') {
+      return `<div class="theory-fig-box"><svg viewBox="0 0 600 165">
+        <g transform="translate(15,20)"><rect x="20" y="92" width="60" height="8" fill="#475569"/><path d="M22,90 Q50,115 78,90 Z" fill="#f1f5f9" stroke="#334155" stroke-width="2"/><polygon points="28,88 50,35 72,88" fill="rgba(226,232,240,0.6)" stroke="#334155" stroke-width="2"/><text x="50" y="130" text-anchor="middle" font-family="monospace" font-size="10.5" font-weight="700">1. Sublime NH₄Cl</text></g>
+        <text x="148" y="82" font-size="22" fill="#0f766e">→</text>
+        <g transform="translate(168,20)"><rect x="22" y="38" width="56" height="62" rx="6" fill="#bae6fd" stroke="#334155" stroke-width="2"/><rect x="26" y="86" width="48" height="10" fill="#c2a378"/><text x="50" y="130" text-anchor="middle" font-family="monospace" font-size="10.5" font-weight="700">2. Dissolve Salt</text></g>
+        <text x="298" y="82" font-size="22" fill="#0f766e">→</text>
+        <g transform="translate(318,20)"><polygon points="22,30 78,30 55,68 45,68" fill="#fff" stroke="#334155" stroke-width="2"/><ellipse cx="50" cy="48" rx="14" ry="5" fill="#c2a378"/><rect x="26" y="74" width="48" height="28" rx="4" fill="#e0f2fe" stroke="#334155" stroke-width="2"/><text x="50" y="130" text-anchor="middle" font-family="monospace" font-size="10.5" font-weight="700">3. Filter Sand</text></g>
+        <text x="448" y="82" font-size="22" fill="#0f766e">→</text>
+        <g transform="translate(468,20)"><path d="M20,76 Q50,108 80,76 Z" fill="#fff" stroke="#334155" stroke-width="2"/><ellipse cx="50" cy="76" rx="22" ry="5" fill="#f8fafc" stroke="#94a3b8"/><path d="M36,62 Q40,42 36,28 M50,60 Q54,40 50,24 M64,62 Q68,42 64,28" stroke="#64748b" stroke-width="2" fill="none" stroke-dasharray="3 2"/><text x="50" y="130" text-anchor="middle" font-family="monospace" font-size="10.5" font-weight="700">4. Evaporate Water</text></g>
+      </svg><small>Reference Figure: 4-Stage Sequential Separation Flowchart</small></div>`;
+    }
+    // 3. Sublimation funnel figure (Exp 6)
+    if (exp.simType === 'sublimation') {
+      return `<div class="theory-fig-box"><svg viewBox="0 0 360 190">
+        <line x1="125" y1="128" x2="105" y2="178" stroke="#334155" stroke-width="4"/><line x1="235" y1="128" x2="255" y2="178" stroke="#334155" stroke-width="4"/>
+        <rect x="115" y="122" width="130" height="7" fill="#64748b"/>
+        <path d="M130,106 Q180,140 230,106 Z" fill="#f8fafc" stroke="#334155" stroke-width="2.5"/>
+        <polygon points="140,104 180,34 220,104" fill="rgba(226,232,240,0.55)" stroke="#334155" stroke-width="2.5"/>
+        <circle cx="180" cy="24" r="9" fill="#fef3c7" stroke="#92400e" stroke-width="2"/>
+        <ellipse cx="180" cy="154" rx="10" ry="18" fill="#f97316"/>
+        <text x="238" y="30" font-family="monospace" font-size="11">Cotton plug</text>
+        <text x="236" y="75" font-family="monospace" font-size="11">Inverted funnel</text>
+        <text x="236" y="114" font-family="monospace" font-size="11">China dish</text>
+        <text x="200" y="162" font-family="monospace" font-size="11">Burner</text>
+      </svg><small>Reference Figure: Sublimation Apparatus</small></div>`;
+    }
+    // 4. Quadratic Parabola (10th Maths Act 2)
+    if (t.includes('parabola') || t.includes('quadratic')) {
+      let pts = '';
+      for (let gx = -5.2; gx <= 5.2; gx += 0.25) pts += `${200+gx*18},${136 - (gx*gx - 9)*4.2} `;
+      return `<div class="theory-fig-box"><svg viewBox="0 0 400 220">
+        <line x1="30" y1="136" x2="370" y2="136" stroke="#475569" stroke-width="2"/><line x1="200" y1="15" x2="200" y2="205" stroke="#475569" stroke-width="2"/>
+        <polyline points="${pts}" fill="none" stroke="#7c3aed" stroke-width="3.5"/>
+        <circle cx="146" cy="136" r="5" fill="#dc2626"/><circle cx="254" cy="136" r="5" fill="#dc2626"/>
+        <text x="146" y="156" text-anchor="middle" font-family="monospace" font-size="12" font-weight="700" fill="#dc2626">α</text>
+        <text x="254" y="156" text-anchor="middle" font-family="monospace" font-size="12" font-weight="700" fill="#dc2626">β</text>
+      </svg><small>Reference Figure: Parabola y = ax² + bx + c showing real zeroes α &amp; β</small></div>`;
+    }
+    // 5. Wave Pulse / Linear Mass Density reference diagram (Exp 42)
+    if (exp.simType === 'wave_pulse') {
+      return `<div class="theory-fig-box"><svg viewBox="0 0 460 130">
+        <rect x="20" y="25" width="12" height="80" fill="#334155"/><rect x="428" y="25" width="12" height="80" fill="#334155"/>
+        <path d="M32,75 L155,75 Q195,18 235,75 L428,75" fill="none" stroke="#1d4ed8" stroke-width="4"/>
+        <line x1="32" y1="108" x2="428" y2="108" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4 3"/>
+        <text x="230" y="122" text-anchor="middle" font-family="monospace" font-size="11.5" font-weight="700">Length L · Tension T · Linear Mass Density μ = m / L · Speed v = √(T/μ)</text>
+      </svg><small>Reference Figure: Transverse Pulse Travelling Along Stretched String</small></div>`;
+    }
+    return '';
+  }
+
   function unitColor(u) {
     if (u === 1) return { accent: '#0f766e', soft: '#e6f5f3' };
     if (u === 2) return { accent: '#15803d', soft: '#e8f6ec' };
@@ -471,10 +566,11 @@
 
       <div class="card prose-lg">
         <h3>Key Theory &amp; Scientific Principles</h3>
-        ${(exp.theory || []).map(p => `<p>${esc(p)}</p>`).join('')}
+        ${(exp.theory || []).map(p => `<p>${fmtMath(p)}</p>`).join('')}
+        ${renderTheoryFigure(exp)}
         ${(exp.formulas && exp.formulas.length) ? `
           <div class="formula-grid">
-            ${exp.formulas.map(f => `<div class="formula-box"><small>${esc(f.label)}</small><code>${esc(f.expr)}</code></div>`).join('')}
+            ${exp.formulas.map(f => `<div class="formula-box"><small>${esc(f.label)}</small><code>${fmtMath(f.expr)}</code></div>`).join('')}
           </div>
         ` : ''}
       </div>
@@ -769,6 +865,10 @@
 
       <div class="sim-layout">
         <div class="sim-stage">
+          <div class="fp-bar" id="fpShelf">
+            <span class="fp-bar-label">✋ Drag Tool to Canvas:</span>
+            ${(exp.materials || []).slice(0, 6).map(m => `<span class="fp-tool" data-mid="${esc(m.id)}" title="Drag onto the experiment canvas below">${realisticToolSvg(m)}<span>${esc(m.label.split('(')[0].trim().slice(0,18))}</span></span>`).join('')}
+          </div>
           <div id="simContainer"></div>
           <div class="captured-strip" id="capturedStrip"></div>
           <div style="margin-top:16px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;">
@@ -800,6 +900,49 @@
     `;
     renderCapStrip();
     mountSimulation($('#simContainer'), exp);
+    wireFirstPersonShelf(exp);
+  }
+
+  /* Lets students physically drag tools from their shelf straight onto the active experiment canvas! */
+  function wireFirstPersonShelf(exp) {
+    const shelf = $('#fpShelf');
+    const target = $('#simContainer');
+    if (!shelf || !target) return;
+    shelf.querySelectorAll('.fp-tool').forEach(tool => {
+      const mat = (exp.materials || []).find(m => m.id === tool.dataset.mid);
+      if (!mat) return;
+      tool.addEventListener('pointerdown', ev => {
+        ev.preventDefault();
+        const ghost = document.createElement('div');
+        ghost.className = 'drag-ghost';
+        ghost.innerHTML = realisticToolSvg(mat);
+        ghost.style.width = '76px'; ghost.style.height = '76px';
+        ghost.style.left = ev.clientX + 'px'; ghost.style.top = ev.clientY + 'px';
+        document.body.appendChild(ghost);
+        const onMove = me => {
+          ghost.style.left = me.clientX + 'px'; ghost.style.top = me.clientY + 'px';
+          const tr = target.getBoundingClientRect();
+          const inside = me.clientX >= tr.left && me.clientX <= tr.right && me.clientY >= tr.top && me.clientY <= tr.bottom;
+          target.classList.toggle('fp-drop-active', inside);
+        };
+        const onUp = ue => {
+          document.removeEventListener('pointermove', onMove);
+          document.removeEventListener('pointerup', onUp);
+          ghost.remove();
+          target.classList.remove('fp-drop-active');
+          const tr = target.getBoundingClientRect();
+          if (ue.clientX >= tr.left && ue.clientX <= tr.right && ue.clientY >= tr.top && ue.clientY <= tr.bottom) {
+            playChime(740, 0.09);
+            toast(`✓ Applied "${mat.label.split('(')[0].trim()}" to the experiment!`);
+            // Advance any primary action button inside the live simulation if present!
+            const actBtn = target.querySelector('.btn-primary:not([disabled])');
+            if (actBtn && !actBtn.textContent.includes('Capture')) actBtn.click();
+          }
+        };
+        document.addEventListener('pointermove', onMove);
+        document.addEventListener('pointerup', onUp);
+      });
+    });
   }
 
   window.toggleProcStep = function (i, el) {
@@ -1413,29 +1556,57 @@
   }
 
   /* =====================================================================
-     SIMULATION 10: SEPARATION OF SAND, SALT & NH4Cl
+     SIMULATION 10: REAL 4-STAGE SVG SEPARATION OF SAND, SALT & NH₄Cl
      ===================================================================== */
   function simSeparation3(box, exp) {
-    let st = 0;
-    const descs = [
-      'Heating mixture in china dish with inverted funnel + cotton plug → white NH₄Cl sublimes onto funnel walls! Residue left: Sand + Salt.',
-      'Pour water into beaker with Sand + Salt residue and stir well → Common salt dissolves cleanly; sand stays insoluble at the bottom.',
-      'Pour through folded filter paper in funnel → Sand stays trapped as RESIDUE; clear salt solution passes through as FILTRATE.',
-      'Heat salt-solution filtrate in china dish → Water evaporates away, leaving pure dry common salt (NaCl)!'
+    let st = 0, run = false;
+    const stagesMeta = [
+      { title: '1. Sublimation (Separate NH₄Cl)', btn: '🔥 Heat China Dish', desc: 'Heat mixture under inverted funnel + cotton plug. White NH₄Cl vapours rise and crystallise directly on the cool inner funnel wall!' },
+      { title: '2. Dissolution (Dissolve NaCl)', btn: '💧 Pour Water & Stir', desc: 'Add water to the Sand + Salt residue and stir thoroughly. Common salt dissolves cleanly; brown sand stays insoluble at the bottom.' },
+      { title: '3. Filtration (Separate Sand)', btn: '▽ Pour Through Filter', desc: 'Pour the mixture through folded filter paper in a funnel. Brown sand collects as RESIDUE; clear salt solution drips into the beaker as FILTRATE.' },
+      { title: '4. Evaporation (Recover Salt)', btn: '♨️ Evaporate Water', desc: 'Gently heat the clear salt-solution filtrate in the china dish until all water turns to steam, leaving pure dry white NaCl salt crystals!' }
     ];
     const render = () => {
+      const m = stagesMeta[st];
+      let svg = '';
+      if (st === 0) {
+        svg = `<line x1="205" y1="196" x2="180" y2="250" stroke="#334155" stroke-width="5"/><line x1="355" y1="196" x2="380" y2="250" stroke="#334155" stroke-width="5"/><rect x="195" y="190" width="170" height="8" fill="#64748b"/>
+          ${run?`<ellipse cx="280" cy="232" rx="16" ry="28" fill="#f97316"/><ellipse cx="280" cy="236" rx="8" ry="15" fill="#fde047"/>`:''}
+          <path d="M210,165 Q280,215 350,165 Z" fill="#f8fafc" stroke="#334155" stroke-width="3"/>
+          <ellipse cx="280" cy="166" rx="52" ry="8" fill="#c2a378"/>
+          <polygon points="220,164 280,55 340,164" fill="rgba(226,232,240,0.48)" stroke="#334155" stroke-width="3"/>
+          <circle cx="280" cy="44" r="11" fill="#f8fafc" stroke="#64748b" stroke-width="2"/>
+          ${run?`<circle cx="255" cy="138" r="6" fill="#fff"/><circle cx="305" cy="135" r="6" fill="#fff"/><circle cx="268" cy="112" r="5" fill="#fff"/><circle cx="294" cy="108" r="5" fill="#fff"/><circle cx="280" cy="86" r="5" fill="#fff"/><text x="280" y="24" text-anchor="middle" font-family="monospace" font-size="13" font-weight="700" fill="#0f766e">✓ White NH₄Cl crystals deposited on funnel walls!</text>`:`<text x="280" y="24" text-anchor="middle" font-family="monospace" font-size="12.5" fill="#475569">Drag Burner onto bench or click Heat below</text>`}`;
+      } else if (st === 1) {
+        svg = `<rect x="200" y="75" width="160" height="150" rx="12" fill="${run?'#bae6fd':'#fff'}" stroke="#334155" stroke-width="3"/>
+          <rect x="205" y="196" width="150" height="24" rx="4" fill="#c2a378"/>
+          ${run?`<line x1="280" y1="35" x2="292" y2="178" stroke="#64748b" stroke-width="6" stroke-linecap="round"/><text x="280" y="248" text-anchor="middle" font-family="monospace" font-size="12.5" font-weight="700" fill="#0f766e">✓ Salt dissolved into clear solution; sand settled!</text>`:`<rect x="235" y="180" width="90" height="16" rx="4" fill="#fff"/><text x="280" y="45" text-anchor="middle" font-family="monospace" font-size="12.5" fill="#475569">Click Pour Water &amp; Stir to dissolve NaCl</text>`}`;
+      } else if (st === 2) {
+        svg = `<polygon points="210,55 350,55 294,140 266,140" fill="#fff" stroke="#334155" stroke-width="3"/>
+          ${run?`<ellipse cx="280" cy="108" rx="34" ry="12" fill="#c2a378"/><text x="372" y="102" font-family="monospace" font-size="12" font-weight="700" fill="#92400e">Sand residue</text><line x1="280" y1="140" x2="280" y2="178" stroke="#38bdf8" stroke-width="4" stroke-dasharray="5 5"/>`:''}
+          <rect x="220" y="168" width="120" height="65" rx="8" fill="${run?'#bae6fd':'#fff'}" stroke="#334155" stroke-width="3"/>
+          <text x="280" y="252" text-anchor="middle" font-family="monospace" font-size="12.5" font-weight="700" fill="#0f766e">${run?'✓ Sand caught on filter paper · Salt filtrate below!':'Click Pour Through Filter to separate sand'}</text>`;
+      } else {
+        svg = `<line x1="210" y1="190" x2="185" y2="245" stroke="#334155" stroke-width="5"/><line x1="350" y1="190" x2="375" y2="245" stroke="#334155" stroke-width="5"/><rect x="195" y="184" width="170" height="8" fill="#64748b"/>
+          ${run?`<ellipse cx="280" cy="224" rx="16" ry="26" fill="#f97316"/><path d="M250,125 Q258,95 248,68 M280,122 Q288,92 278,62 M310,125 Q318,95 308,68" stroke="#64748b" stroke-width="2.5" fill="none" stroke-dasharray="4 3"/>`:''}
+          <path d="M208,155 Q280,208 352,155 Z" fill="#f8fafc" stroke="#334155" stroke-width="3"/>
+          ${run?`<ellipse cx="280" cy="158" rx="46" ry="10" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>`:`<rect x="222" y="146" width="116" height="14" rx="5" fill="#7dd3fc"/>`}
+          <text x="280" y="34" text-anchor="middle" font-family="monospace" font-size="12.5" font-weight="700" fill="#0f766e">${run?'✓ All water evaporated — pure dry NaCl salt recovered!':'Click Evaporate Water to recover common salt'}</text>`;
+      }
       box.innerHTML = `
-        <div class="seg-btns" style="margin-bottom:16px;">
-          ${exp.simConfig.stages.map((s,i)=>`<button class="seg-btn ${i===st?'active':''}" onclick="window._s3(${i})">${i+1}. ${esc(s)}</button>`).join('')}
+        <div class="seg-btns" style="margin-bottom:14px;">
+          ${stagesMeta.map((x,i)=>`<button class="seg-btn ${i===st?'active':''}" onclick="window._s3(${i})">${esc(x.title)}</button>`).join('')}
         </div>
-        <div style="padding:36px 26px;border-radius:18px;background:linear-gradient(135deg,#fff,#f0fdf4);border:2px solid var(--border);text-align:center;">
-          <div style="font-size:48px;margin-bottom:10px;">${['🔥▽','💧🥄','▽📄','♨️🧂'][st]}</div>
-          <h3 style="font-family:var(--font-display);font-size:26px;margin:0 0 10px;">Step ${st+1}: ${esc(exp.simConfig.stages[st])}</h3>
-          <p style="font-size:18px;color:var(--ink-soft);max-width:620px;margin:0 auto;">${esc(descs[st])}</p>
+        <svg id="sep3Svg" viewBox="0 0 560 265" style="width:100%;max-height:270px;background:#faf8f3;border-radius:16px;border:1px solid var(--border)">${svg}</svg>
+        <p style="font-size:16.5px;color:var(--ink-soft);margin:14px 0 12px;">${esc(m.desc)}</p>
+        <div class="sim-controls" style="justify-content:space-between;">
+          <button class="btn-primary" style="padding:11px 22px;" onclick="window._s3Run()">${run?'↺ Reset Step':'▶ ' + m.btn}</button>
+          <button class="btn-secondary" onclick="window._s3(${Math.min(3,st+1)})">${st<3?'Next Stage →':'All 4 Stages Done ✓'}</button>
         </div>
       `;
     };
-    window._s3 = i => { st = i; render(); };
+    window._s3 = i => { st = i; run = false; render(); };
+    window._s3Run = () => { run = !run; playChime(run?760:420, 0.1); render(); };
     render();
   }
 
@@ -2444,27 +2615,27 @@
         </div>
         ${(g.extraFormulas && g.extraFormulas.length) ? `
           <div class="formula-grid">
-            ${g.extraFormulas.map(f => `<div class="formula-box"><small>${esc(f.label)}</small><code>${esc(f.expr)}</code></div>`).join('')}
+            ${g.extraFormulas.map(f => `<div class="formula-box"><small>${esc(f.label)}</small><code>${fmtMath(f.expr)}</code></div>`).join('')}
           </div>
         ` : ''}
       </div>
 
       <div class="guide-deep">
         <h3>Clear Concept Guide (Read &amp; Understand Everything)</h3>
-        ${(g.deepNotes || []).map(n => `<div class="guide-note">${esc(n)}</div>`).join('')}
+        ${(g.deepNotes || []).map(n => `<div class="guide-note">${fmtMath(n)}</div>`).join('')}
       </div>
 
       ${(g.traps && g.traps.length) ? `
         <div class="trap-card">
           <h3>⚡ Common Exam Traps &amp; Misconceptions</h3>
-          <ul>${g.traps.map(t => `<li>${esc(t)}</li>`).join('')}</ul>
+          <ul>${g.traps.map(t => `<li>${fmtMath(t)}</li>`).join('')}</ul>
         </div>
       ` : ''}
 
       ${(g.viva && g.viva.length) ? `
         <div class="card">
           <h3>🎯 Tricky Viva / Previous-Year Style Questions</h3>
-          ${g.viva.map(v => `<div class="viva-item"><strong>Q: ${esc(v.q)}</strong><p><strong>→</strong> ${esc(v.a)}</p></div>`).join('')}
+          ${g.viva.map(v => `<div class="viva-item"><strong>Q: ${fmtMath(v.q)}</strong><p><strong>→</strong> ${fmtMath(v.a)}</p></div>`).join('')}
         </div>
       ` : ''}
 

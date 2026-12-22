@@ -601,6 +601,54 @@
   .cs-split-btns { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: auto; }
   @media (max-width: 1080px) { .bench-2d-wrap { grid-template-columns: 1fr; } }
 
+  /* ---------- Real Textbook Square Root (Vinculum Bar Over Whole Expression) ---------- */
+  .math-rad {
+    display: inline-flex; align-items: stretch; vertical-align: middle;
+    font-family: 'Cambria Math', 'Times New Roman', var(--font-display), serif;
+    line-height: 1.05; margin: 0 2px;
+  }
+  .math-rad .rad-sym {
+    font-size: 1.16em; line-height: 1; padding-right: 1px;
+    transform: translateY(1px); user-select: none;
+  }
+  .math-rad .rad-body {
+    border-top: 1.8px solid currentColor;
+    padding: 1px 4px 0 3px;
+    display: inline-block;
+  }
+  .theory-fig-box {
+    background: #fffef9; border: 2px solid var(--border); border-radius: 18px;
+    padding: 18px; margin: 18px 0 22px; text-align: center;
+    box-shadow: var(--shadow-sm);
+  }
+  .theory-fig-box small {
+    display: block; font-family: var(--font-mono); font-size: 12px;
+    letter-spacing: 0.03em; color: var(--ink-muted);
+    margin-top: 8px;
+  }
+  .theory-fig-box svg { max-width: 100%; max-height: 290px; height: auto; }
+
+  /* ---------- First-Person Interactive Perform Shelf ---------- */
+  .fp-bar {
+    display: flex; flex-wrap: wrap; align-items: center; gap: 10px;
+    padding: 12px 14px; margin-bottom: 14px;
+    background: linear-gradient(135deg, #f1f5f9, #e2e8f0);
+    border: 1.5px dashed #94a3b8; border-radius: 14px;
+  }
+  .fp-bar-label {
+    font-family: var(--font-mono); font-size: 11px; font-weight: 700;
+    text-transform: uppercase; color: #334155; letter-spacing: 0.06em; margin-right: 4px;
+  }
+  .fp-tool {
+    display: inline-flex; align-items: center; gap: 6px;
+    background: #fff; border: 1.5px solid var(--border-strong); border-radius: 10px;
+    padding: 5px 10px; font-size: 12.5px; font-weight: 700; color: var(--ink);
+    cursor: grab; touch-action: none; transition: all 0.15s; box-shadow: var(--shadow-sm);
+  }
+  .fp-tool:hover { border-color: var(--accent); transform: translateY(-2px); }
+  .fp-tool svg { width: 26px; height: 26px; }
+  .fp-drop-active { outline: 3px dashed #16a34a; outline-offset: 4px; background: rgba(220,252,231,0.35) !important; }
+
   /* ---------- Realistic 2D Pointer Drag End ---------- */
   .setup-layout {
     display: grid; grid-template-columns: minmax(0, 1fr) 390px; gap: 24px; align-items: start;

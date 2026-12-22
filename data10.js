@@ -15,7 +15,7 @@ window.EXPERIMENTS_10 = [
     "theory": [
       "Iron displaces copper ions from an aqueous solution of copper sulphate. It is a single displacement reaction of one metal by another metal. Iron is placed above copper in the activity series. Elements placed above in this series are more reactive than those placed below them. Thus iron is more reactive than copper. In this reaction, metallic iron is converted into ferrous ion (Fe2+) and cupric ion (Cu2 +) is converted into metallic copper.",
       "Fe (s) + Cu2 + (aq) → Fe2+ (aq) + Cu (s). Magnesium forms magnesium oxide on burning in presence of air. It is a combination reaction between two elements. Magnesium oxide is basic in nature and thus its aqueous solution turns red litmus blue.",
-      "2Mg (s) + O2 (g) → 2MgO (s) Laboratory Manual Science 16"
+      "2Mg (s) + O₂ (g) → 2MgO (s) Laboratory Manual Science 16"
     ],
     "formulas": [
       {
@@ -114,10 +114,10 @@ window.EXPERIMENTS_10 = [
     ],
     "procedure": [
       "Take two iron nails and clean them with a sand paper.",
-      "Take 20 mL of distilled water in a clean test tube and dissolve 1.0 g of copper sulphate in it. Add 2 or 3 drops of dil. sulphuric acid to it to check hydrolysis of CuSO4 in water. Label this test tube as A.",
+      "Take 20 mL of distilled water in a clean test tube and dissolve 1.0 g of copper sulphate in it. Add 2 or 3 drops of dil. sulphuric acid to it to check hydrolysis of CuSO₄ in water. Label this test tube as A.",
       "Transfer about 10 mL of copper sulphate solution from tube A to another clean test tube. Label this test tube as B.",
       "Tie one iron nail with a thread and immerse it carefully in copper sulphate solution in test tube B through a bored cork [as shown in the Fig 1.1(a)] for about 15 minutes [.1(a)]. Keep the another iron nail separately for comparison afterwards.",
-      "After 15 minutes take out the iron nail from the copper sulphate solution. .1 : (a) Iron nail dipped in copper sulphate solution; and (b) Iron nails and copper sulphate solutions are compared Test tube Copper sulphate solution (before experiment) Test tube stand Reaction mixture (after experimnet)",
+      "After 15 minutes take out the iron nail from the copper sulphate solution. .1 : (a) Iron nail dipped in copper sulphate solution; and (b) Iron nails and copper sulphate solutions are compared Test tube Copper sulphate solution (before experiment) Test tube stand Reaction mixture (after experiment)",
       "Compare the intensity of blue colour of copper sulphate solution before and after the experiment in tubes A and B, and also compare the colour of iron nail dipped in copper sulphate solution with the one kept separately [.1(b) and (c)]. Record your observations. (a) (b) Test tube Thread Copper sulphate solution Iron nail Stand Iron nail taken out from copper sulphate solution Iron nail (c) Colour of copper sulphate solution Colour of iron nail",
       "Take a magnesium ribbon (2 to 3 cm long) and clean it with a sand paper. This will remove the oxide layer deposited over the magnesium ribbon, which makes it passive.",
       "Hold the magnesium ribbon with a pair of tongs over a watch glass and burn it in air with a burner (.2). Watch the burning of magnesium ribbon using a pair of dark coloured goggles.",
@@ -153,7 +153,7 @@ window.EXPERIMENTS_10 = [
     "sourcesOfError": [],
     "teacherNotes": [
       "Oxides on account of their interacting capability with water are classified as acidic, basic and neutral oxides.",
-      "Magnesium oxide (MgO) dissolves in water to form magnesium hydroxide Mg(OH)2 (aq) which is a strong base. MgO (s) + H2O (l) → Mg (OH)2 (aq) Here the reaction is: O2– (s) + H2O (l) → 2OH– (aq).",
+      "Magnesium oxide (MgO) dissolves in water to form magnesium hydroxide Mg(OH)₂ (aq) which is a strong base. MgO (s) + H₂O (l) → Mg (OH)2 (aq) Here the reaction is: O₂– (s) + H₂O (l) → 2OH– (aq).",
       "It is advised to tilt the burner in order to collect the magnesium oxide (product)."
     ],
     "applications": [],
@@ -230,7 +230,7 @@ window.EXPERIMENTS_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "What is the total electron content of the species Mg2+ and O2– ? Name 5 more such species?",
+        "q": "What is the total electron content of the species Mg2+ and O₂– ? Name 5 more such species?",
         "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
       },
       {
@@ -267,9 +267,9 @@ window.EXPERIMENTS_10 = [
       "expId": 2
     },
     "theory": [
-      "Zinc metal reacts with dil. sulphuric acid and produces hydrogen gas. Zn (s) + H2SO4 (aq) → ZnSO4 (aq) + H2 (g) This is an example of a single displacement reaction of a non-metal by a metal.",
+      "Zinc metal reacts with dil. sulphuric acid and produces hydrogen gas. Zn (s) + H₂SO₄ (aq) → ZnSO₄ (aq) + H₂ (g) This is an example of a single displacement reaction of a non-metal by a metal.",
       "When a solution of sodium sulphate is mixed with a solution of barium chloride, the following double displacement reaction takes place:",
-      "Na2SO4 (aq) + BaCl2 (aq) → BaSO4 (s) + 2NaCl (aq) In this reaction, sulphate ions ( − 2 4 SO ) from sodium sulphate are displaced by chloride ions (Cl-) and chloride ions in barium chloride are displaced by sulphate ions. As a result, a white precipitate of barium sulphate is formed and sodium chloride remains in the solution.",
+      "Na₂SO₄ (aq) + BaCl₂ (aq) → BaSO₄ (s) + 2NaCl (aq) In this reaction, sulphate ions ( − 2 4 SO ) from sodium sulphate are displaced by chloride ions (Cl-) and chloride ions in barium chloride are displaced by sulphate ions. As a result, a white precipitate of barium sulphate is formed and sodium chloride remains in the solution.",
       "Ammonium chloride on heating in an open container is decomposedinto hydrogen chloride and produces ammonia gas. This is an example of decomposition reaction.",
       "HCl (g) ) g ( NH ) s ( Cl NH 3 Heat 4 +    → "
     ],
@@ -370,7 +370,7 @@ window.EXPERIMENTS_10 = [
     ],
     "procedure": [
       "Take few zinc granules in a test tube.",
-      "Add about 10 mL of dil. sulphuric acid to zinc granule. Effervescence comes out from the reaction mixture, as shown in .1.",
+      "Add about 10 mL of dil. sulphuric acid to zinc granule. Effervescence comes out from the reaction mixture, 1.",
       "Perform the tests as given in the observation table and record your observations.",
       "Take 3 mL of sodium sulphate solution in a test tube and label it as A.",
       "In another test tube, take 3 mL of barium chloride and label it as B. Sl.No. Experiment Observations",
@@ -380,7 +380,7 @@ window.EXPERIMENTS_10 = [
       "Mix the two solutions with gentle shaking.",
       "Observe the changes in colours of the solutions as per the steps given in observation table below.",
       "Take about 5 g of ammonium chloride in a clean and dry china dish.",
-      "Place the china dish on a wire gauge and keep it on a tripod stand."
+      "Place the china dish on a wire gauze and keep it on a tripod stand."
     ],
     "observations": {
       "captureImage": false,
@@ -412,8 +412,8 @@ window.EXPERIMENTS_10 = [
     "sourcesOfError": [],
     "teacherNotes": [
       "The combustion test must be performed very carefully. It is advised that this test may first be demonstrated in the laboratory.",
-      "The aqueous solutions of barium chloride and sodium sulphate can be prepared by dissolving 6.1 g BaCl2.2H2O and 3.2 g of Na2SO4.10H2O in water and then diluting them to 100 mL separately.",
-      "If this reaction takes place in a closed container, the hydrogen chloride and ammonia gases cannot escape. (This reaction can be performed by tightly plugging the top of the stem of the funnel by cotton.) These gases then recombine to form ammonium chloride (NH4Cl). Cool 3 4 NH (g) + HCl (g) NH Cl (s) → Thus, an equilibrium exists between ammonium chloride, ammonia and hydrogen chloride in a closed container. In this reaction, solid ammonium chloride is converted directly into gaseous state without changing into liquid. It is thus sublimation reaction.",
+      "The aqueous solutions of barium chloride and sodium sulphate can be prepared by dissolving 6.1 g BaCl₂.2H₂O and 3.2 g of Na₂SO₄.10H₂O in water and then diluting them to 100 mL separately.",
+      "If this reaction takes place in a closed container, the hydrogen chloride and ammonia gases cannot escape. (This reaction can be performed by tightly plugging the top of the stem of the funnel by cotton.) These gases then recombine to form ammonium chloride (NH₄Cl). Cool 3 4 NH (g) + HCl (g) NH Cl (s) → Thus, an equilibrium exists between ammonium chloride, ammonia and hydrogen chloride in a closed container. In this reaction, solid ammonium chloride is converted directly into gaseous state without changing into liquid. It is thus sublimation reaction.",
       "Preparation of Nessler’s Reagent : Dissolve 10 g of potassium iodide in 10 mL water (solution A). Dissolve 6 g mercury(II) chloride in 100 mL water (solution B). Dissolve 45 g potassium hydroxide in water and dilute to 80 mL (solution C). Add solution B to solution A dropwise, until a slight permanent precipitate is formed. Add solution C to it, mix and dilute with water to 200 mL. Allow it to stand overnight and decant the clear solution."
     ],
     "applications": [],
@@ -484,7 +484,7 @@ window.EXPERIMENTS_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "What may happen on mixing Pb(NO3)2 and KCl solutions? Predict (you may try to experimentally verify).",
+        "q": "What may happen on mixing Pb(NO₃)₂ and KCl solutions? Predict (you may try to experimentally verify).",
         "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
       },
       {
@@ -514,7 +514,7 @@ window.EXPERIMENTS_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "Can you think of decomposing water into its elemental components H2 and O2, using this method?",
+        "q": "Can you think of decomposing water into its elemental components H₂ and O₂, using this method?",
         "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
       }
     ]
@@ -534,7 +534,7 @@ window.EXPERIMENTS_10 = [
     },
     "theory": [
       "Most of the chemical reactions are accompanied by energy changes. In some reactions, energy is absorbed while in some energy is released in the form of heat. The chemical reactions in which energy is absorbed are called endothermic reactions and those in which energy is released are known as exothermic reactions. The reaction can be identified as exothermic or endothermic by measuring the change in temperature of the reaction mixture.",
-      "In this experiment the following chemical reactions can be carried out: (i) NaOH (aq) + HCl (g) → NaCl (g) + H2O (l); and (ii) Ba(OH)2.8H2O (s) + 2NH4Cl (s) → BaCl2 (aq) + 10H2O (l) + 2NH3 (aq)"
+      "In this experiment the following chemical reactions can be carried out: (i) NaOH (aq) + HCl (g) → NaCl (g) + H₂O (l); and (ii) Ba(OH)2.8H2O (s) + 2NH4Cl (s) → BaCl₂ (aq) + 10H₂O (l) + 2NH3 (aq)"
     ],
     "formulas": [
       {
@@ -702,13 +702,13 @@ window.EXPERIMENTS_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "The reaction between HCl and NaOH in its simplified version is H+ (aq) + OH– (aq) → H2O (l) (from acid) (from base) Can you assign a plausible explanation as to why the reaction should be exothermic?",
+        "q": "The reaction between HCl and NaOH in its simplified version is H+ (aq) + OH– (aq) → H₂O (l) (from acid) (from base) Can you assign a plausible explanation as to why the reaction should be exothermic?",
         "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Consider the changes; 2HCl (g) → H2 (g) + Cl2 (g); 2Mg (s) + O2 (g) → 2MgO (s). Which according to you is exothermic change?",
+        "q": "Consider the changes; 2HCl (g) → H₂ (g) + Cl₂ (g); 2Mg (s) + O₂ (g) → 2MgO (s). Which according to you is exothermic change?",
         "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
       },
       {
@@ -734,7 +734,7 @@ window.EXPERIMENTS_10 = [
     },
     "theory": [
       "An acid (HCl) reacts (i) with zinc metal to produce hydrogen gas, (ii) with carbonates and hydrogen carbonates to form carbon dioxide gas, and (iii) with sodium hydroxide (base) to neutralise and to produce sodium chloride (salt) and water.",
-      "Zn (s) + 2HCl (aq) → ZnCl2 (aq) + H2 (g) Na2CO3 (s) + 2HCl (aq) → 2NaCl (aq) + H2O (l) + CO2 (g) NaOH (aq) + HCl (aq) → NaCl (aq) + H2O (l)"
+      "Zn (s) + 2HCl (aq) → ZnCl2 (aq) + H₂ (g) Na₂CO₃ (s) + 2HCl (aq) → 2NaCl (aq) + H₂O (l) + CO₂ (g) NaOH (aq) + HCl (aq) → NaCl (aq) + H₂O (l)"
     ],
     "formulas": [
       {
@@ -866,7 +866,7 @@ window.EXPERIMENTS_10 = [
     ],
     "sourcesOfError": [],
     "teacherNotes": [
-      "Preparation of lime water: Shake 5 g calcium hydroxide Ca(OH)2, with 100 mL water. Allow it to stand for about 24 hours. Decant the supernatant liquid and use it for the tests. It is suggested to always use freshly prepared limewater."
+      "Preparation of lime water: Shake 5 g calcium hydroxide Ca(OH)₂, with 100 mL water. Allow it to stand for about 24 hours. Decant the supernatant liquid and use it for the tests. It is suggested to always use freshly prepared limewater."
     ],
     "applications": [],
     "examGuide": {
@@ -936,7 +936,7 @@ window.EXPERIMENTS_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "What is the utility of the reaction between NaHCO3 and HCl in daily life situation?",
+        "q": "What is the utility of the reaction between NaHCO₃ and HCl in daily life situation?",
         "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
       },
       {
@@ -962,7 +962,7 @@ window.EXPERIMENTS_10 = [
     },
     "theory": [
       "Sodium hydroxide is a base. It reacts with aluminium metal to produce hydrogen gas. It also neutalises the hydrochloric acid to produce sodium chloride salt and water.",
-      "2NaOH (aq) + 2Al (s) + 2H2O (l) →  2NaAlO2 (aq) + H2 (g) NaOH (aq) + HCl (aq) →  NaCl (aq) + H2O (l)"
+      "2NaOH (aq) + 2Al (s) + 2H₂O (l) →  2NaAlO2 (aq) + H₂ (g) NaOH (aq) + HCl (aq) →  NaCl (aq) + H₂O (l)"
     ],
     "formulas": [
       {
@@ -1356,7 +1356,7 @@ window.EXPERIMENTS_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "How does the hydrochloric acid solution proves to be a better conductor of electricity than acetic acid solution (CH3COOH)?",
+        "q": "How does the hydrochloric acid solution proves to be a better conductor of electricity than acetic acid solution (CH₃COOH)?",
         "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
       },
       {
@@ -1399,7 +1399,7 @@ window.EXPERIMENTS_10 = [
     "materials": [
       {
         "id": "m7_0",
-        "label": "Test solutions of samples (a) a dilute acid (HCl or H2SO4 or CH3COOH etc.); (...",
+        "label": "Test solutions of samples (a) a dilute acid (HCl or H₂SO₄ or CH₃COOH etc.); (...",
         "kind": "chemical"
       },
       {
@@ -1436,7 +1436,7 @@ window.EXPERIMENTS_10 = [
     "setupChecklist": [
       {
         "id": "c7_0",
-        "text": "Set up / prepare Test solutions of samples (a) a dilute acid (HCl or H2SO4 or CH3COOH etc.); (...",
+        "text": "Set up / prepare Test solutions of samples (a) a dilute acid (HCl or H₂SO₄ or CH₃COOH etc.); (...",
         "requires": "m7_0"
       },
       {
@@ -1571,7 +1571,7 @@ window.EXPERIMENTS_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "On opening the soda water bottle the dissolved CO2 comes out, would the pH of the solution increase or decrease as the gas comes out? Explain your answer either way. Laboratory Manual Science 42",
+        "q": "On opening the soda water bottle the dissolved CO₂ comes out, would the pH of the solution increase or decrease as the gas comes out? Explain your answer either way. Laboratory Manual Science 42",
         "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
       }
     ]
@@ -1590,8 +1590,8 @@ window.EXPERIMENTS_10 = [
       "expId": 8
     },
     "theory": [
-      "Bleaching powder is calcium oxochloride (CaOCl2). On treatment with small quantity of dilute acid, it liberates hypochlorous acid which can easily furnish oxygen (called nascent oxygen) and thus acts as an oxidising and bleaching agent.",
-      "2CaOCl2 (s) + H2SO4 (aq) → CaSO4 (aq) + CaCl2 (aq) + 2HClO (aq) HClO HCl + [O] (Nasent oxygen) → In this experiment, we shall make use of this bleaching reaction to identify the bleaching powder from the given samples of chemicals (four, say)."
+      "Bleaching powder is calcium oxochloride (CaOCl₂). On treatment with small quantity of dilute acid, it liberates hypochlorous acid which can easily furnish oxygen (called nascent oxygen) and thus acts as an oxidising and bleaching agent.",
+      "2CaOCl2 (s) + H₂SO₄ (aq) → CaSO4 (aq) + CaCl₂ (aq) + 2HClO (aq) HClO HCl + [O] (Nasent oxygen) → In this experiment, we shall make use of this bleaching reaction to identify the bleaching powder from the given samples of chemicals (four, say)."
     ],
     "formulas": [
       {
@@ -1775,10 +1775,10 @@ window.EXPERIMENTS_10 = [
       "expId": 9
     },
     "theory": [
-      "Washing soda (Na2CO3.10H2O) and baking soda (mainly NaHCO3) are white solids. Their aqueous solutions are alkaline and turn red litmus blue.",
+      "Washing soda (Na₂CO₃.10H₂O) and baking soda (mainly NaHCO₃) are white solids. Their aqueous solutions are alkaline and turn red litmus blue.",
       "Carbonates and hydrogencarbonates react with dilute acids and produce carbon dioxide gas which turns lime water milky.",
-      "→ 2- - 3 2 2 3 CO (aq)+H O (l) H CO (aq)+2OH (aq) HCO3 – (aq) + H2O (l) → H2CO3 (aq) + OH– (aq) Na2CO3 (s) + 2HCl (aq) → 2NaCl (aq) + H2O (l) + CO2 (g) NaHCO3 (s) + HCl (aq) → NaCl (aq) + H2O (l) + CO2 (g) Ca(OH)2 (aq) + CO2 (g) → CaCO3 (s) + H2O (l) On passing excess of CO2 through limewater, calcium hydrogencarbonate is formed. It is soluble in water and forms a colourless solution.",
-      "CaCO3 (s) + H2O (l) + CO2 (g) → Ca(HCO3)2 (aq). Lime water Milky Laboratory Manual Science 46 reaction of dil/hydrochloric acid on washing soda or baking soda is being passed through lime water"
+      "→ 2- - 3 2 2 3 CO (aq)+H O (l) H CO (aq)+2OH (aq) HCO3 – (aq) + H₂O (l) → H2CO3 (aq) + OH– (aq) Na₂CO₃ (s) + 2HCl (aq) → 2NaCl (aq) + H₂O (l) + CO₂ (g) NaHCO₃ (s) + HCl (aq) → NaCl (aq) + H₂O (l) + CO₂ (g) Ca(OH)₂ (aq) + CO₂ (g) → CaCO₃ (s) + H₂O (l) On passing excess of CO₂ through limewater, calcium hydrogencarbonate is formed. It is soluble in water and forms a colourless solution.",
+      "CaCO₃ (s) + H₂O (l) + CO₂ (g) → Ca(HCO₃)₂ (aq). Lime water Milky Laboratory Manual Science 46 reaction of dil/hydrochloric acid on washing soda or baking soda is being passed through lime water"
     ],
     "formulas": [
       {
@@ -1880,10 +1880,10 @@ window.EXPERIMENTS_10 = [
       "Add about 5 mL distilled water in each boiling tube. Gently shake the contents of the tubes.",
       "Put a drop of every salt’s solution on separate red litmus paper strips, using a glass rod. (Wash the glass rod used for one sample before using it for other sample.) Note the change in colour of the litmus paper, if any in each case.",
       "Add 1 mL of dil. hydrochloric acid in each test tube. Do you see any effervescence from any test tube? If yes, perform the lime water test as detailed below.",
-      "For performing lime water test, take the solution of test tube A in a boiling tube and set up the apparatus (delivery tube, thistle funnel etc.) as shown in .1.",
+      "For performing lime water test, take the solution of test tube A in a boiling tube and set up the apparatus (delivery tube, thistle funnel etc.) 1.",
       "Add dil. hydrochloric acid drop by drop to the solution through the thistle funnel.",
-      "Pass the liberated gas evolved through the lime water in a test tube. Does the lime water turns milky? If yes, then it shows the presence of CO2 gas.",
-      "Continue passing the liberated gas through the lime water. Does it again become colourless? This reconfirms that the liberated gas is CO2.",
+      "Pass the liberated gas evolved through the lime water in a test tube. Does the lime water turns milky? If yes, then it shows the presence of CO₂ gas.",
+      "Continue passing the liberated gas through the lime water. Does it again become colourless? This reconfirms that the liberated gas is CO₂.",
       "Repeat the lime water test on all samples that give effervescence in step 4. Do not forget to wash the boiling tube when you change the sample in it for performing the lime water test. Sl. Sample Colour Solubility Action on red Action of dil. Lime water No. in water litmus paper HCl acid (Soluble/ (Changes to (Effervescence Turns milky insoulble) blue or not) observed or not?) or not?"
     ],
     "observations": {
@@ -1911,7 +1911,7 @@ window.EXPERIMENTS_10 = [
       "Add dil. hydrochloric acid to the salt solution drop by drop. If the addition of dil. hydrochloric acid is not slow, a vigorous reaction may occur and the reaction mixture may come out of the reaction tube and pass into lime water.",
       "Handle hydrochloric acid and washing soda carefully. These should not touch your skin.",
       "Freshly prepared lime water should be used for performing lime water test NOTE FOR THE TEACHER",
-      "Students may be given three or four samples of salts, of which one of the salts is washing soda or baking soda. The remaining samples of salts should not be carbonates, hydrogencarbonates, sulphites or hydrogensulphites. These salts liberate either CO2 or SO2. Sulphur dioxide also turn lime water milky.",
+      "Students may be given three or four samples of salts, of which one of the salts is washing soda or baking soda. The remaining samples of salts should not be carbonates, hydrogencarbonates, sulphites or hydrogensulphites. These salts liberate either CO₂ or SO₂. Sulphur dioxide also turn lime water milky.",
       "Preparation of lime water: Shake 5 g calcium oxide CaO, with 100 mL water. Allow it to stand for about 24 hours. Decant the supernatant liquid and use it for the tests. It is suggested to always use freshly prepared limewater. Laboratory Manual Science 48"
     ],
     "sourcesOfError": [],
@@ -1960,7 +1960,7 @@ window.EXPERIMENTS_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "CO2 and SO2 both turn lime water milky and their aqueous solutions turn blue litmus paper red. How can you then distinguish between these?",
+        "q": "CO₂ and SO₂ both turn lime water milky and their aqueous solutions turn blue litmus paper red. How can you then distinguish between these?",
         "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
       },
       {
@@ -1987,7 +1987,7 @@ window.EXPERIMENTS_10 = [
     "theory": [
       "Blue crystals of copper sulphate contains water of crystallisation. These crystals dehydrate on heating to lose water of crystallisation at a particular temperature and also change their colour.",
       " → → 100ºC 250ºC 4 2 4 2 4 CuSO .5H O CuSO .H O CuSO If the dehydrated copper sulphate solid material is allowed to cool in air, then it regains blue colour after gaining water molecules from the atmosphere.",
-      "CuSO4 + 5H2O → CuSO4.5H2O"
+      "CuSO₄ + 5H₂O → CuSO₄.5H₂O"
     ],
     "formulas": [
       {
@@ -2040,7 +2040,7 @@ window.EXPERIMENTS_10 = [
       }
     ],
     "procedure": [
-      "Take some crystals of copper sulphate (CuSO4.5H2O) in a spatula. From atmosphere Blue Bluish white White White Blue Laboratory Manual Science 50",
+      "Take some crystals of copper sulphate (CuSO₄.5H₂O) in a spatula. From atmosphere Blue Bluish white White White Blue Laboratory Manual Science 50",
       "Heat these crystals on a burner by keeping the spatula directly over the flame of the burner.",
       "Note the change in colour of the copper sulphate crystals during the heating. Does it show a bluish white colour? If yes, keep on heating the crystals for some more time. After some time as temperature reaches around 250 °C, the copper sulphate crystals starts appearing white.",
       "Stop heating when it becomes complete white .",
@@ -2135,7 +2135,7 @@ window.EXPERIMENTS_10 = [
     },
     "theory": [
       "Different metals have different reactivities towards chemical reagents. Some metals are more reactive than others. The metals, which can lose electrons more readily to form positive ions are more reactive. Displacement reactions can be used to find out the relative reactivities of metals. A more reactive metal displaces a less reactive metal from its salt solution. For example, if a piece of zinc metal is dipped in a solution of copper sulphate, zinc will displace copper from copper sulphate. The blue colour of copper sulphate solution will gradually fade and finally, a colourless solution of zinc sulphate will be obtained.",
-      "Zn (s) + CuSO4 (aq) → ZnSO4 (aq) + Cu (s) Blue Colourless Reddish brown"
+      "Zn (s) + CuSO₄ (aq) → ZnSO₄ (aq) + Cu (s) Blue Colourless Reddish brown"
     ],
     "formulas": [
       {
@@ -2265,7 +2265,7 @@ window.EXPERIMENTS_10 = [
     ],
     "sourcesOfError": [],
     "teacherNotes": [
-      "One or two drops of conc. H2SO4 may be added during the preparation of salt solutions to avoid the hydrolysis of sulphate salts.",
+      "One or two drops of conc. H₂SO₄ may be added during the preparation of salt solutions to avoid the hydrolysis of sulphate salts.",
       "For obtaining granuels of different metals, sheets of metals may be cut into smaller pieces."
     ],
     "applications": [],
@@ -2348,8 +2348,8 @@ window.EXPERIMENTS_10 = [
     },
     "theory": [
       "Some metals react with water and produce metal hydroxides or oxides and liberate hydrogen gas. Metals like potassium and sodium react violently with cold water. The reaction is so violent that the liberated hydrogen immediately ignites. But all metals donot react with water.",
-      "2K (s) + 2H2O (l) → 2 KOH (aq) + H2 (g) 2Na (s) + 2H2O (l) → 2 NaOH (aq) + H2 (g) However calcium reacts less violently with cold water. That is Ca (s) + 2H2O (l) → Ca(OH)2 (aq) + H2 (g) Magnesium does not react with cold water. It reacts with hot water to form magnesium hydroxide and hydrogen. Metals like aluminium, zinc and iron donot react either with cold or hot water, but they react with steam to form a metal oxide and hydrogen.",
-      "2Al (s) + 3H2O (g) → Al2O3 (s) + 3H2 (g) 3Fe (s) + 4H2O (g) → Fe3O4 (s) + 4H2 (g). Metals like lead, copper, silver and gold donot react even with steam.",
+      "2K (s) + 2H₂O (l) → 2 KOH (aq) + H₂ (g) 2Na (s) + 2H₂O (l) → 2 NaOH (aq) + H₂ (g) However calcium reacts less violently with cold water. That is Ca (s) + 2H₂O (l) → Ca(OH)₂ (aq) + H₂ (g) Magnesium does not react with cold water. It reacts with hot water to form magnesium hydroxide and hydrogen. Metals like aluminium, zinc and iron donot react either with cold or hot water, but they react with steam to form a metal oxide and hydrogen.",
+      "2Al (s) + 3H2O (g) → Al₂O₃ (s) + 3H2 (g) 3Fe (s) + 4H2O (g) → Fe3O4 (s) + 4H2 (g). Metals like lead, copper, silver and gold donot react even with steam.",
       "In this experiment we shall study reactions of some metals with water under different conditions."
     ],
     "formulas": [
@@ -2455,7 +2455,7 @@ window.EXPERIMENTS_10 = [
       "Take out the metallic pieces from the test tubes that did not react with cold water in steps 2 and 3.",
       "Put these metallic pieces in test tubes half filled with hot water.",
       "Observe the test tubes to identify the metals that react with hot water. Also observe that which metal reacts fast with hot water? Also compare their order of reactivity by observing the bubbles of liberated hydrogen gas in the test tubes.",
-      "Did you find any metallic substance reacting neither with cold water nor hot water? These may or may not react with steam. Take such samples out from the test tubes. .1 : Action of steam on a metal H2 gas Boiling tube Glass wool Deleivery tube Clamp Burner Stand Gas jar Trough Metal Laboratory Manual Science 56 Sl.No. Metals Reaction conditions cold water hot water steam",
+      "Did you find any metallic substance reacting neither with cold water nor hot water? These may or may not react with steam. Take such samples out from the test tubes. .1 : Action of steam on a metal H₂ gas Boiling tube Glass wool Deleivery tube Clamp Burner Stand Gas jar Trough Metal Laboratory Manual Science 56 Sl.No. Metals Reaction conditions cold water hot water steam",
       "To see the reaction of metallic substances (as identified in step 8) with steam, arrange the apparatus as shown in Fig 12.1, and observe their reaction with steam.",
       "Arrange the metals in the decreasing order of reactivity with water under different conditions."
     ],
@@ -2561,7 +2561,7 @@ window.EXPERIMENTS_10 = [
       "expId": 13
     },
     "theory": [
-      "Many metals react with dil. hydrochloric and dil. sulphuric acid to form a salt. In this reaction hydrogen gas is evolved. The metal replaces the hydrogen atoms from the acid to form a salt. That is Metal + dilute acid → Metal salt + Hydrogen Mg (s) + 2HCl (aq) → MgCl2 (aq) + H2 (g) 2Al (s) + 6HCl (aq) → 2AlCl3 (aq) + 3H2 (g) Zn (s) + 2HCl (aq) → ZnCl2 (aq) + H2 (g) 2Fe (s) + 6HCl (aq) → 2FeCl3 (aq) + 3H2 (g) However all metals do not react with dil. HCl or dil. H2SO4. Hydrogen gas is rarely evolved when metal reacts with nitric acid. It is because HNO3 is a strong oxidising agent. It oxidises the hydrogen produced to water and reduces to any of oxides of nitrogen (such as N2O, NO2, NO).",
+      "Many metals react with dil. hydrochloric and dil. sulphuric acid to form a salt. In this reaction hydrogen gas is evolved. The metal replaces the hydrogen atoms from the acid to form a salt. That is Metal + dilute acid → Metal salt + Hydrogen Mg (s) + 2HCl (aq) → MgCl₂ (aq) + H₂ (g) 2Al (s) + 6HCl (aq) → 2AlCl3 (aq) + 3H2 (g) Zn (s) + 2HCl (aq) → ZnCl2 (aq) + H₂ (g) 2Fe (s) + 6HCl (aq) → 2FeCl3 (aq) + 3H2 (g) However all metals do not react with dil. HCl or dil. H₂SO₄. Hydrogen gas is rarely evolved when metal reacts with nitric acid. It is because HNO3 is a strong oxidising agent. It oxidises the hydrogen produced to water and reduces to any of oxides of nitrogen (such as N2O, NO₂, NO).",
       "However, magnesium and manganese metals react with dil. HNO3 to liberate hydrogen gas."
     ],
     "formulas": [
@@ -2593,7 +2593,7 @@ window.EXPERIMENTS_10 = [
       },
       {
         "id": "m13_4",
-        "label": "Sl.No. Metal Intensity of reaction with dil. HCl dil. H2SO4 dil. HNO3 A Magne...",
+        "label": "Sl.No. Metal Intensity of reaction with dil. HCl dil. H₂SO₄ dil. HNO3 A Magne...",
         "kind": "chemical"
       },
       {
@@ -2635,7 +2635,7 @@ window.EXPERIMENTS_10 = [
       },
       {
         "id": "c13_4",
-        "text": "Set up / prepare Sl.No. Metal Intensity of reaction with dil. HCl dil. H2SO4 dil. HNO3 A Magne...",
+        "text": "Set up / prepare Sl.No. Metal Intensity of reaction with dil. HCl dil. H₂SO₄ dil. HNO3 A Magne...",
         "requires": "m13_4"
       },
       {
@@ -2678,7 +2678,7 @@ window.EXPERIMENTS_10 = [
       ]
     },
     "results": [
-      "List the metals that react with dil. HCl, dil. H2SO4 and dil. HNO3 separately. Also arrange the metals A, B, C, D, and E in the order of decreasing reactivity in each case.",
+      "List the metals that react with dil. HCl, dil. H₂SO₄ and dil. HNO3 separately. Also arrange the metals A, B, C, D, and E in the order of decreasing reactivity in each case.",
       "Laboratory Manual Science 60"
     ],
     "precautions": [
@@ -2772,7 +2772,7 @@ window.EXPERIMENTS_10 = [
       "expId": 14
     },
     "theory": [
-      "Sulphur dioxide is prepared by the action of hot concentrated sulphuric acid on copper turnings. + → + + Heat 2 4 4 2 2 Cu (s) 2H SO (l) CuSO (aq) SO (g) 2H O Sulphur dioxide is acidic in nature. It decolourises acidified potassium permanganate (KMnO4) solution. Acidified potassium dichromate solution (K2Cr2O7) is also turned green by SO2. The reactions with KMnO4 and K2Cr2O7 are due to the reducing property of SO2 and oxidising nature of acidified KMnO4 and K2Cr2O7.",
+      "Sulphur dioxide is prepared by the action of hot concentrated sulphuric acid on copper turnings. + → + + Heat 2 4 4 2 2 Cu (s) 2H SO (l) CuSO (aq) SO (g) 2H O Sulphur dioxide is acidic in nature. It decolourises acidified potassium permanganate (KMnO₄) solution. Acidified potassium dichromate solution (K₂Cr₂O₇) is also turned green by SO₂. The reactions with KMnO₄ and K₂Cr₂O₇ are due to the reducing property of SO₂ and oxidising nature of acidified KMnO₄ and K₂Cr₂O₇.",
       "Or 4 2 2 2 4 4 2 4 2KMnO 5SO 2H O K SO 2MnSO 2H SO + + → + + . Similarly, 3 ] SO H [O] O H [SO 3[O] O 4H ) (SO Cr SO K SO H 4 O Cr K 4 2 2 2 2 3 4 2 4 2 4 2 7 2 2 × →  + + + + + →  + Or O H ) (SO Cr SO K 3SO SO H O Cr K 2 3 4 2 4 2 2 4 2 7 2 2 + + →  + + .",
       "Laboratory Manual Science 62"
     ],
@@ -2872,11 +2872,11 @@ window.EXPERIMENTS_10 = [
       }
     ],
     "procedure": [
-      "Place few pieces of copper turnings (about 5 g) in a round bottom flask and arrange the apparatus as shown in .1.",
+      "Place few pieces of copper turnings (about 5 g) in a round bottom flask and arrange the apparatus 1.",
       "Add 15 - 20 mL of conc. sulphuric acid to it through a thistle funnel.",
       "Place the cork in its position on the flask again and heat the contents gently. The gas formation starts after sometime.",
-      "Collect the gas in the gas jar and study its properties as per the steps given in the observation table. .1 : Preparation of sulphur dioxide gas Thistle funnel Conc. sulphuric acid Copper turning Delivery tube Air coming out Sulphur doxide gas Look at the sulphur dioxide filled gas jar. Take a gas jar filled with sulphur dioxide with its mouth closed with a lid. Invert it in water contained in a trough. Remove the lid carefully. Insert damp or wet litmus paper in the jar filled with sulphur dioxide. Take about 2 mL of potassium permaganate solution in a test tube, add about 1 mL of dilute H2SO4 and pass sulphur dioxide gas in this solution. Pass sulphur dioxide through another test tube containing acidified potassium dichromate solution Physical Properties Colour Solublity in water",
-      "Sl.No. Test Experiment Observation Inference (b) (a) Chemical Properties (b) (a) Acidic or basic nature Reaction with potassium permanganate (KMnO4) solution potassium dichromate (K2Cr2O7) solution"
+      "Collect the gas in the gas jar and study its properties as per the steps given in the observation table. .1 : Preparation of sulphur dioxide gas Thistle funnel Conc. sulphuric acid Copper turning Delivery tube Air coming out Sulphur doxide gas Look at the sulphur dioxide filled gas jar. Take a gas jar filled with sulphur dioxide with its mouth closed with a lid. Invert it in water contained in a trough. Remove the lid carefully. Insert damp or wet litmus paper in the jar filled with sulphur dioxide. Take about 2 mL of potassium permaganate solution in a test tube, add about 1 mL of dilute H₂SO₄ and pass sulphur dioxide gas in this solution. Pass sulphur dioxide through another test tube containing acidified potassium dichromate solution Physical Properties Colour Solublity in water",
+      "Sl.No. Test Experiment Observation Inference (b) (a) Chemical Properties (b) (a) Acidic or basic nature Reaction with potassium permanganate (KMnO₄) solution potassium dichromate (K₂Cr₂O₇) solution"
     ],
     "observations": {
       "captureImage": false,
@@ -2896,8 +2896,8 @@ window.EXPERIMENTS_10 = [
       ]
     },
     "results": [
-      "Infer the observations and note your inferences in observation table. On the basis of observations mention the physical and chemical properties of the liberated sulphur dioxide gas. Solubility of SO2 in water is a chemical property on account of the following reaction.",
-      "SO2 (g) + H2O (l) → H2SO3 (l) SO2 is both oxidising and reducing in its behaviour as, it can take as well as supply oxygen."
+      "Infer the observations and note your inferences in observation table. On the basis of observations mention the physical and chemical properties of the liberated sulphur dioxide gas. Solubility of SO₂ in water is a chemical property on account of the following reaction.",
+      "SO₂ (g) + H₂O (l) → H2SO3 (l) SO₂ is both oxidising and reducing in its behaviour as, it can take as well as supply oxygen."
     ],
     "precautions": [
       "Keep the apparatus for preparation of gas airtight.",
@@ -2907,7 +2907,7 @@ window.EXPERIMENTS_10 = [
     ],
     "sourcesOfError": [],
     "teacherNotes": [
-      "Sulphur dioxide can also be prepared by Na2SO3 (aq)+ dil. H2SO4 (aq) → Na2SO4 (aq) + H2O (l) + SO2 (g)"
+      "Sulphur dioxide can also be prepared by Na2SO3 (aq)+ dil. H₂SO₄ (aq) → Na₂SO₄ (aq) + H₂O (l) + SO₂ (g)"
     ],
     "applications": [],
     "examGuide": {
@@ -2965,19 +2965,19 @@ window.EXPERIMENTS_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "What are the different roles of H2SO4 in chemical reactions? Justify your answer with an example of each?",
+        "q": "What are the different roles of H₂SO₄ in chemical reactions? Justify your answer with an example of each?",
         "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Identify the role (oxidant or reductant) of each gas in the following reaction: 2H2S (g) + SO2 (g) → 3S (s) + 2H2O (l)",
+        "q": "Identify the role (oxidant or reductant) of each gas in the following reaction: 2H2S (g) + SO₂ (g) → 3S (s) + 2H₂O (l)",
         "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "Compare the reactions: (i) Cu(s) + 2H2SO4 (l) → CuSO4 (aq) + SO2 (g) + 2H2O (l) (ii) 4Zn (s) + 5H2SO4 (l) → 4ZnSO4 (aq) + H2S + 4H2O (l) What conclusion do you draw about the two metals here? Materials 65",
+        "q": "Compare the reactions: (i) Cu(s) + 2H2SO4 (l) → CuSO₄ (aq) + SO₂ (g) + 2H₂O (l) (ii) 4Zn (s) + 5H2SO4 (l) → 4ZnSO4 (aq) + H₂S + 4H2O (l) What conclusion do you draw about the two metals here? Materials 65",
         "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
       }
     ]
@@ -2996,10 +2996,10 @@ window.EXPERIMENTS_10 = [
       "expId": 15
     },
     "theory": [
-      "In a laboratory, carbon dioxide gas (CO2) may be prepared by the action of dilute acids on calcium carbonate. Calcium carbonate is usually taken in the form of marble chips.",
+      "In a laboratory, carbon dioxide gas (CO₂) may be prepared by the action of dilute acids on calcium carbonate. Calcium carbonate is usually taken in the form of marble chips.",
       "(g) CO O H (aq) CaCl (aq) 2HCl (s) CaCO 2 2 2 3 + + →  + Carbon dioxide gas is acidic in nature. It is also an oxidising agent.",
-      "It turns a red litmus paper blue and turns lime water [Ca(OH)2 (aq)] milky. (l) O H (s) CaCO (g) CO (aq) Ca(OH) 2 3 2 2 + →  + .",
-      "On passing excess of CO2 through lime water, calcium hydrogencarbonate is formed. It is soluble in water and forms a colourless solution.",
+      "It turns a red litmus paper blue and turns lime water [Ca(OH)₂ (aq)] milky. (l) O H (s) CaCO (g) CO (aq) Ca(OH) 2 3 2 2 + →  + .",
+      "On passing excess of CO₂ through lime water, calcium hydrogencarbonate is formed. It is soluble in water and forms a colourless solution.",
       "(aq). ) Ca(HCO (g) CO (l) O H (s) CaCO 2 3 2 2 3 →  + +"
     ],
     "formulas": [
@@ -3098,7 +3098,7 @@ window.EXPERIMENTS_10 = [
       }
     ],
     "procedure": [
-      "Take about 10 g of small pieces of marble chips in a woulfe’s bottle and set up the apparatus as shown in .1.",
+      "Take about 10 g of small pieces of marble chips in a woulfe’s bottle and set up the apparatus 1.",
       "Add, dropwise, 10 mL of dil. hydrochloric acid to the woulfe’s bottle through the thistle funnel.",
       "Do you see any reaction taking place in the woulfe’s bottle? Do you see any gas formation?",
       "Collect the liberated gas in gas jar to perform the colour, odour, solubility in water, combustibility and acidic tests. Record your observations in the observation table.",
@@ -3134,7 +3134,7 @@ window.EXPERIMENTS_10 = [
     "teacherNotes": [
       "Preparation of lime water: Shake about 5 g of calcium oxide, CaO, with 100 mL water. Allow it to stand for 24 hours. Decant the supernatant liquid and use it for the tests. Always use freshly prepared limewater.",
       "It is not necessary to set up the Woulfe’s apparatus for preparing the carbon dioxide gas. This set up is needed for collecting the gas in a jar. The reaction may also be carried out in a test tube.",
-      "In this experiment dil. H2SO4 may also be used in place of dil. HCl. It forms CaSO4 on reacting with marble chips. In this reaction, initially CO2 is liberated but with time a layer of CaSO4 deposits on CaCO3 and this will stop the reaction and no CO2 will form."
+      "In this experiment dil. H₂SO₄ may also be used in place of dil. HCl. It forms CaSO4 on reacting with marble chips. In this reaction, initially CO₂ is liberated but with time a layer of CaSO4 deposits on CaCO₃ and this will stop the reaction and no CO₂ will form."
     ],
     "applications": [],
     "examGuide": {
@@ -3210,13 +3210,13 @@ window.EXPERIMENTS_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "Can the reaction Ca(OH)2 (aq) + CO2 (g) → CaCO3 (s) + H2O (l) be called acid-base reaction?",
+        "q": "Can the reaction Ca(OH)₂ (aq) + CO₂ (g) → CaCO₃ (s) + H₂O (l) be called acid-base reaction?",
         "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
       },
       {
         "type": "short",
         "source": "end",
-        "q": "What happens when excess of CO2 is passed through lime water? Write the chemical equation for the reaction involved.",
+        "q": "What happens when excess of CO₂ is passed through lime water? Write the chemical equation for the reaction involved.",
         "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
       },
       {
@@ -3345,7 +3345,7 @@ window.EXPERIMENTS_10 = [
       "Dissolve about 3 g of copper sulphate crystals in 100 mL distilled water and pour this solution in the electrolytic cell. Add to it about 1 mL of dil. sulphuric acid to make the solution acidified.",
       "Clean the ends of the connecting wires using a sand paper.",
       "Connect two wires with the two copper strips to be considered as positive electrode (impure copper strip) and negative electrode (pure copper strip). Pass these strips through the two holes of the car dboar d(.1).",
-      "Connect the two copper strips with a combination of two dry cells (in a cell holder) through a plug key as shown in .1. [In place of cells a battery of 3 V or a battery eliminator may also be used.] Do not plug the key.",
+      "Connect the two copper strips with a combination of two dry cells (in a cell holder) through a plug key 1. [In place of cells a battery of 3 V or a battery eliminator may also be used.] Do not plug the key.",
       "Immerse the two copper strips into the solution and cover the beaker with the cardboard.",
       "Insert the key into the plug to allow the electric current to pass through the electrolytic solution.",
       "Observe the electrolytic solution after sometime. Do you find any change in the thickness(es) of the two copper strips? Note your observations. If not, allow the current to flow through the electrolyte Cardboard .1 : An electrolysis process Positive electorde Pure copper strip Copper sulphate solution Beaker Impure copper strip mud Negative electorde for more time till you observe a change in the thickness of the two copper strips."
@@ -3380,7 +3380,7 @@ window.EXPERIMENTS_10 = [
     "sourcesOfError": [],
     "teacherNotes": [
       "Instead of impure and pure copper strips, loops of copper wire can also used as two electrodes. The purpose of electrolysis is electroplating. In fact any conducting material can be used as cathode over which the copper can be deposited.",
-      "Oxidation is also described as loss of electrons and takes place at anode for example in the reaction under discussion. Cu (s) + SO4 2– (aq) → CuSO4 (aq) + 2e–",
+      "Oxidation is also described as loss of electrons and takes place at anode for example in the reaction under discussion. Cu (s) + SO4 2– (aq) → CuSO₄ (aq) + 2e–",
       "Reduction is gain of electrons and takes place at cathode and here it occurs in the following manner. Cu2+ +2e- → Cu(s)",
       "A little quantity of dil. sulphuric acid is added to acidify the copper sulphate solution to avoid its hydrolysis, failing which the precipitation of copper hydroxide will take place. Laboratory Manual Science 72"
     ],
@@ -3464,9 +3464,9 @@ window.EXPERIMENTS_10 = [
       "expId": 17
     },
     "theory": [
-      "Ethanoic acid (CH3COOH) is an organic acid containing (-COOH) functional group. It has an odour of vinegar. It turns blue litmus paper red and reacts with (a) sodium hydrogencarbonate and sodium carbonate to evolve carbon dioxide gas.",
-      "CH3COOH (l) + NaHCO3 (s) → CH3COONa (aq) + CO2 (g) + H2O (l) 2CH3COOH (l) + Na2CO3 (s) → 2CH3COONa (aq) + CO2 (g) + H2O (l) (b) sodium hydroxide to produce sodium ethanoate and water.",
-      "CH3COOH + NaOH (aq) → CH3COONa (aq) + H2O."
+      "Ethanoic acid (CH₃COOH) is an organic acid containing (-COOH) functional group. It has an odour of vinegar. It turns blue litmus paper red and reacts with (a) sodium hydrogencarbonate and sodium carbonate to evolve carbon dioxide gas.",
+      "CH₃COOH (l) + NaHCO₃ (s) → CH3COONa (aq) + CO₂ (g) + H₂O (l) 2CH3COOH (l) + Na₂CO₃ (s) → 2CH3COONa (aq) + CO₂ (g) + H₂O (l) (b) sodium hydroxide to produce sodium ethanoate and water.",
+      "CH₃COOH + NaOH (aq) → CH3COONa (aq) + H₂O."
     ],
     "formulas": [
       {
@@ -3588,7 +3588,7 @@ window.EXPERIMENTS_10 = [
     ],
     "precautions": [
       "Handle ethanoic acid carefully.",
-      "Add only small amount (0.01 g) of NaHCO3 or Na2CO3 to ethanoic acid to control the intensity of CO2 evolved."
+      "Add only small amount (0.01 g) of NaHCO₃ or Na₂CO₃ to ethanoic acid to control the intensity of CO₂ evolved."
     ],
     "sourcesOfError": [],
     "teacherNotes": [],
@@ -3673,7 +3673,7 @@ window.EXPERIMENTS_10 = [
       "expId": 18
     },
     "theory": [
-      "Carboxylic acid react with alcohols in presence of conc. H2SO4 to form esters with a loss of water molecule. For example when ethanoic acid reacts with ethanol, the ethyl ethaonate ester is formed.",
+      "Carboxylic acid react with alcohols in presence of conc. H₂SO₄ to form esters with a loss of water molecule. For example when ethanoic acid reacts with ethanol, the ethyl ethaonate ester is formed.",
       "Ester has a fruity odour which is distinct from those of carboxylic acid and alcohol."
     ],
     "formulas": [
@@ -3695,7 +3695,7 @@ window.EXPERIMENTS_10 = [
       },
       {
         "id": "m18_2",
-        "label": "few drops of conc. H2SO4",
+        "label": "few drops of conc. H₂SO₄",
         "kind": "chemical"
       },
       {
@@ -3747,7 +3747,7 @@ window.EXPERIMENTS_10 = [
       },
       {
         "id": "c18_2",
-        "text": "Set up / prepare few drops of conc. H2SO4",
+        "text": "Set up / prepare few drops of conc. H₂SO₄",
         "requires": "m18_2"
       },
       {
@@ -3773,7 +3773,7 @@ window.EXPERIMENTS_10 = [
     ],
     "procedure": [
       "In a clean test tube take 3 mL ethanoic acid.",
-      "Add about 3 mL ethanol to it. Also add four to five drops of conc. H2SO4 to the reaction mixture. Put a cork loosely over the mouth of the test tube.",
+      "Add about 3 mL ethanol to it. Also add four to five drops of conc. H₂SO₄ to the reaction mixture. Put a cork loosely over the mouth of the test tube.",
       "Take about 150 mL water in the beaker. Heat it to about 60 °C.",
       "Put the test tube in the warm water. (The reaction mixture would also get heated. This is the warming of reaction mixture on a water bath.)",
       "Shake the reaction mixture occassionaly.",
@@ -3799,10 +3799,10 @@ window.EXPERIMENTS_10 = [
       ]
     },
     "results": [
-      "Comment on the difference in odours of ethanoic acid, ethanol and ester. Esters are formed when -OH of carboxylic acid are replaced by -OR (here R represent an alkyl group). In this reaction conc. H2SO4 is used as a catalyst."
+      "Comment on the difference in odours of ethanoic acid, ethanol and ester. Esters are formed when -OH of carboxylic acid are replaced by -OR (here R represent an alkyl group). In this reaction conc. H₂SO₄ is used as a catalyst."
     ],
     "precautions": [
-      "Be careful while using conc. H2SO4.",
+      "Be careful while using conc. H₂SO₄.",
       "The organic compounds are extremely volatile and alcohol is combustible so never heat it directly on a flame. Always use water bath for heating the reaction mixture."
     ],
     "sourcesOfError": [],
@@ -3860,7 +3860,7 @@ window.EXPERIMENTS_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "Name any subsatnce other than conc. H2SO4 that can be used as a catalyst.",
+        "q": "Name any subsatnce other than conc. H₂SO₄ that can be used as a catalyst.",
         "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
       },
       {
@@ -3888,7 +3888,7 @@ window.EXPERIMENTS_10 = [
       "An oxidation process involves gain of oxygen by the elements or compounds. Alcohol can be oxidised to form various products under different conditions.",
       "1. Complete combustion: On burning alcohol (ethanol)in an excess supply of oxygen (present in air) with a flame, gives carbon dioxide and water.",
       "CH3CH2OH + 3O2 → → → → → 2CO2 + 3H2O 2. Oxidation using an oxidising agent: alcohol on oxidation with an oxidising agent (such as alkaline potassium permanganate solution) get oxidised to a carboxylic acid.",
-      "CH3CH2OH  → 4 Heat with alkalineKMnO CH3COOH + H2O. The completion of reaction is characterised by the decolourisation of potassium permanganate solution."
+      "CH3CH2OH  → 4 Heat with alkalineKMnO CH₃COOH + H₂O. The completion of reaction is characterised by the decolourisation of potassium permanganate solution."
     ],
     "formulas": [
       {
@@ -3904,12 +3904,12 @@ window.EXPERIMENTS_10 = [
       },
       {
         "id": "m19_1",
-        "label": "1% solution of alkaline KMnO4",
+        "label": "1% solution of alkaline KMnO₄",
         "kind": "chemical"
       },
       {
         "id": "m19_2",
-        "label": "NaHCO3",
+        "label": "NaHCO₃",
         "kind": "apparatus"
       },
       {
@@ -3956,12 +3956,12 @@ window.EXPERIMENTS_10 = [
       },
       {
         "id": "c19_1",
-        "text": "Set up / prepare 1% solution of alkaline KMnO4",
+        "text": "Set up / prepare 1% solution of alkaline KMnO₄",
         "requires": "m19_1"
       },
       {
         "id": "c19_2",
-        "text": "Set up / prepare NaHCO3",
+        "text": "Set up / prepare NaHCO₃",
         "requires": "m19_2"
       },
       {
@@ -3988,7 +3988,7 @@ window.EXPERIMENTS_10 = [
     "procedure": [
       "Perform the reactions as mentioned in the Observation Table. For warming ethanol in a test tube (step 2), adopt the following: (i) Take about 150 mL water in a beaker. Heat it to about 60 °C. (ii) Put the test tube in the warm water. (The reaction mixture would also get heated. This is the warming of mixture on a water bath.)",
       "Complete combustion: Take ethanol as fuel in a spirit lamp. Burn it as usual and cover the lamp with an inverted funnel (.1). Fix the stem of the inverted funnel with a rubber tubing which is attached to a jet on another end. Pass the evolved vapours through freshly prepared lime water. Do you observe any condensation of water vapours on the inner surface of the inverted funnel?",
-      "Oxidation using an oxidising agent: Take 3 mL of ethanol in a boiling tube confined to a water bath. To this add two or three drops of 1% alkaline KMnO4 solution. Warm the tube till the reaction mixture decolourises. Filter it and then add a pinch of sodium hydrogen-carbonate (NaHCO3)."
+      "Oxidation using an oxidising agent: Take 3 mL of ethanol in a boiling tube confined to a water bath. To this add two or three drops of 1% alkaline KMnO₄ solution. Warm the tube till the reaction mixture decolourises. Filter it and then add a pinch of sodium hydrogen-carbonate (NaHCO₃)."
     ],
     "observations": {
       "captureImage": false,
@@ -4017,8 +4017,8 @@ window.EXPERIMENTS_10 = [
     ],
     "sourcesOfError": [],
     "teacherNotes": [
-      "The alkaline potassium permanganate solution can be prepared by dissolving 1 pellet of KOH and 2-3 small crystals of KMnO4 in 20 mL distilled water.",
-      "If KMnO4 solution is concentrated or is added in excess, the occurrence of reaction may not be observed, as it will not be decolourised."
+      "The alkaline potassium permanganate solution can be prepared by dissolving 1 pellet of KOH and 2-3 small crystals of KMnO₄ in 20 mL distilled water.",
+      "If KMnO₄ solution is concentrated or is added in excess, the occurrence of reaction may not be observed, as it will not be decolourised."
     ],
     "applications": [],
     "examGuide": {
@@ -4052,7 +4052,7 @@ window.EXPERIMENTS_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "On adding diluted potassium permanganate solution to an alcohol, it decolourises initially and then on its excess addition, the colour of KMnO4 persists. How?",
+        "q": "On adding diluted potassium permanganate solution to an alcohol, it decolourises initially and then on its excess addition, the colour of KMnO₄ persists. How?",
         "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
       },
       {
@@ -4265,7 +4265,7 @@ window.EXPERIMENTS_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "Can we use Na2CO3 instead of NaOH? Explain.",
+        "q": "Can we use Na₂CO₃ instead of NaOH? Explain.",
         "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
       },
       {
@@ -4401,7 +4401,7 @@ window.EXPERIMENTS_10 = [
     ],
     "procedure": [
       "Take four 100 mL beakers and label them as beakers A, B, C, and D. Weigh 1 g each of the four different soap samples in a physical balance. Put them into four different beakers.",
-      "Add 20 mL of distilled water in all the beakers containing the soap Laboratory Manual Science 86 .1 : (a) Test tubes containing different soap solutions (b) Showing the shaking of the test tube (c) To compare the foaming capacity of different samples of soap (a) (b) (c) samples. Dissolve the soap in water by stirring the mixture with a glass rod. If a soap sample takes longer time to dissolve in distilled water, uniformly heat the contents of the beaker over a wire gauge.",
+      "Add 20 mL of distilled water in all the beakers containing the soap Laboratory Manual Science 86 .1 : (a) Test tubes containing different soap solutions (b) Showing the shaking of the test tube (c) To compare the foaming capacity of different samples of soap (a) (b) (c) samples. Dissolve the soap in water by stirring the mixture with a glass rod. If a soap sample takes longer time to dissolve in distilled water, uniformly heat the contents of the beaker over a wire gauze.",
       "Take a test tube stand and place the four test tubes in it and label them as tubes A, B, C, and D. Pour 1 mL each of the above-prepared soap solutions in corresponding test tubes. [.1(a)].",
       "Add 5 mL of distilled water in each test tube.",
       "Take test tube labelled as tube A and shake it ten times by placing thumb on its mouth [see .1(b)].",
@@ -4436,7 +4436,7 @@ window.EXPERIMENTS_10 = [
       "The mass of the soap samples must be determined very carefully using a physical balance. In case of any need, take help from your teacher.",
       "Shake every tube for equal number of times and in a similar manner.",
       "Measure the length of the foam produced immediately after its production.",
-      "Use wire gauge to heat the beaker containing soap sample(s) uniformly. Laboratory Manual Science 88"
+      "Use wire gauze to heat the beaker containing soap sample(s) uniformly. Laboratory Manual Science 88"
     ],
     "sourcesOfError": [],
     "teacherNotes": [
@@ -4537,7 +4537,7 @@ window.EXPERIMENTS_10 = [
     },
     "theory": [
       "Hardness of water is caused by the presence of the salts of calcium and magnesium (hydrogencarbonates, chlorides and sulphates) in water. These salts are soluble in water. When soap is added to hard water, it reacts with the salts to form a scum, which is insoluble and floats on top of the water surface. The scum is formed due to the formation of insoluble calcium or magnesium salts of the fatty acid used in the soap formation. The soap in solution then becomes ineffective.",
-      "Ca(HCO3)2 (aq) + 2Na+-stearate (aq) → Ca(stearate)2 (s) + 2NaHCO3 (aq) Sodium stearate Scum (soap) CaSO4 (aq) + 2Na+-stearate (aq) → Ca(stearate)2 (s) + Na2SO4(aq) Scum The salts of calcium and magnesium show similar reactions. Therefore, the presence of calcium and magnesium salts in water precipitates the soap thereby reducing its cleansing power and foaming capacity.",
+      "Ca(HCO₃)₂ (aq) + 2Na+-stearate (aq) → Ca(stearate)2 (s) + 2NaHCO3 (aq) Sodium stearate Scum (soap) CaSO4 (aq) + 2Na+-stearate (aq) → Ca(stearate)2 (s) + Na₂SO₄(aq) Scum The salts of calcium and magnesium show similar reactions. Therefore, the presence of calcium and magnesium salts in water precipitates the soap thereby reducing its cleansing power and foaming capacity.",
       "Laboratory Manual Science 90 (a) (b) (c)"
     ],
     "formulas": [
@@ -4970,7 +4970,7 @@ window.EXPERIMENTS_10 = [
       "expId": 24
     },
     "theory": [
-      "Photosynthesis is the process by which green plants synthesize carbohydrates by using carbon dioxide (CO2), water, sunlight and chlorophylls present in the leaves. Light is one of the essential requirements for photosynthesis. The energy contained in solar radiation is absorbed by the photosynthetic pigments and is converted into utilizable chemical energy during photosynthesis."
+      "Photosynthesis is the process by which green plants synthesize carbohydrates by using carbon dioxide (CO₂), water, sunlight and chlorophylls present in the leaves. Light is one of the essential requirements for photosynthesis. The energy contained in solar radiation is absorbed by the photosynthetic pigments and is converted into utilizable chemical energy during photosynthesis."
     ],
     "formulas": [
       {
@@ -5021,7 +5021,7 @@ window.EXPERIMENTS_10 = [
       },
       {
         "id": "m24_8",
-        "label": "a wire gauge",
+        "label": "a wire gauze",
         "kind": "apparatus"
       },
       {
@@ -5068,7 +5068,7 @@ window.EXPERIMENTS_10 = [
       }
     ],
     "procedure": [
-      "Take a de-starched plant (from the list given above). Using strips of thick black paper and paper clips, cover a part of an intact leaf of the plant as shown in .1(a). You may cover several leaves of the same plant with black strips and clips. The World of the Living 97",
+      "Take a de-starched plant (from the list given above). Using strips of thick black paper and paper clips, cover a part of an intact leaf of the plant 1(a). You may cover several leaves of the same plant with black strips and clips. The World of the Living 97",
       "Place the set-up in bright sunlight for about two hours.",
       "Take about 150 mL water in a beaker and boil it.",
       "Pluck the experimental leaves from the potted plant and remove the black paper strips from them. Keep these leaves in boiling water for some time till the leaves become soft. Stop heating the water. Remove the beaker from the tripod stand. Allow it to cool to about 60 °C.",
@@ -5189,7 +5189,7 @@ window.EXPERIMENTS_10 = [
       "expId": 25
     },
     "theory": [
-      "Plants are known as autotrophs as they synthesize or produce their own food (carbohydrate) by the process of photosynthesis. Besides light and water, carbon dioxide (CO2) is essential for this process. Carbon dioxide is taken up from the atmosphere through the stomata present in the leaves.",
+      "Plants are known as autotrophs as they synthesize or produce their own food (carbohydrate) by the process of photosynthesis. Besides light and water, carbon dioxide (CO₂) is essential for this process. Carbon dioxide is taken up from the atmosphere through the stomata present in the leaves.",
       "During photosynthesis, carbon dioxide is reduced to form carbohydrates (glucose). If any one of the raw materials is not available, photosynthesis will not occur."
     ],
     "formulas": [
@@ -5290,7 +5290,7 @@ window.EXPERIMENTS_10 = [
     "procedure": [
       "Take a de-starched potted plant (from the list given above).",
       "Fill one-fifth of the boiling tube with KOH solution. Laboratory Manual Science 100",
-      "Insert one half of an intact leaf of the de-starched plant into the boiling tube through a split cork as shown in .1. Ensure that the leaf does not touch the solution.",
+      "Insert one half of an intact leaf of the de-starched plant into the boiling tube through a split cork 1. Ensure that the leaf does not touch the solution.",
       "Fix the tube to the stand with a clamp. Make the boiling tube air tight by applying a thin smear of petroleum jelly.",
       "Keep the set up in bright sunlight for about one and half hours.",
       "Take about 150 mL water in a beaker and boil it.",
@@ -5384,7 +5384,7 @@ window.EXPERIMENTS_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "If carbon dioxide gas is essential for photosynthesis, do you think that plants growing in places with high CO2 concentration have an advantage over plants growing in less polluted areas? Laboratory Manual Science 102",
+        "q": "If carbon dioxide gas is essential for photosynthesis, do you think that plants growing in places with high CO₂ concentration have an advantage over plants growing in less polluted areas? Laboratory Manual Science 102",
         "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
       }
     ]
@@ -5503,8 +5503,8 @@ window.EXPERIMENTS_10 = [
     ],
     "procedure": [
       "Take about fourty germinating seeds in a conical flask.",
-      "Fix the cork to the mouth of the conical flask and with the help of a thread, suspend the tube containing KOH solution (as shown in .1).",
-      "Insert one end of a clean delivery tube in the conical flask through the cork. Dip the other end of the delivery tube in a beaker filled with water as shown in .1. There will be a rise of water level inside the delivery tube at the end dipped in the water due to capillary action. Mark the position of water level in the tube. This is the initial reading (h1)of water level in the delivery tube. (Mark the initial position of water level on the delivery tube with a sketch pen.)",
+      "Fix the cork to the mouth of the conical flask and with the help of a thread, suspend the tube containing KOH solution (1).",
+      "Insert one end of a clean delivery tube in the conical flask through the cork. Dip the other end of the delivery tube in a beaker filled with water 1. There will be a rise of water level inside the delivery tube at the end dipped in the water due to capillary action. Mark the position of water level in the tube. This is the initial reading (h1)of water level in the delivery tube. (Mark the initial position of water level on the delivery tube with a sketch pen.)",
       "Make the conical flask air-tight by applying a thin smear of petroleum jelly so that the gas evolved during the process of respiration by the germinating seeds does not leak out.",
       "Keep this set-up undisturbed for about forty five minutes in the bright sunlight.",
       "Do you find any change in the water level inside the delivery tube after forty five minutes? Does it increase? Note and record the final water level (h2) in the delivery tube. (Mark the final level of water in the delivery tube with a sketch pen.)",
@@ -5512,7 +5512,7 @@ window.EXPERIMENTS_10 = [
       "Place about twenty germinating seeds in a boiling tube containing some water in it.",
       "Fit a two-bore rubber cork to the mouth of the boiling tube. Make the set up air-tight by applying a thin smear of petroleum jelly so that the gas evolved during the process of respiration by the germinating seeds does not leak out.",
       "Fix a thistle funnel through one of the bores in the cork (.2). The lower end of thistle funnel must dip in water.",
-      "Pass a delivery tube through the second bore of the cork. Attach a rubber tubing to the delivery tube, fold it backwards and fix a pinch cock. Using a clamp, fix the boiling tube to a stand, as shown in .2.",
+      "Pass a delivery tube through the second bore of the cork. Attach a rubber tubing to the delivery tube, fold it backwards and fix a pinch cock. Using a clamp, fix the boiling tube to a stand, 2.",
       "Place the set-up in bright sunlight for about one hour."
     ],
     "observations": {
@@ -5547,7 +5547,7 @@ window.EXPERIMENTS_10 = [
       "KOH solution kept in the test tube inside the air-tight conical flask absorbs the evolved carbon dioxide released by germinating seeds thereby creating a partial vaccum in the conical flask. So an equal volume of water rises up in the tube. This indicates that the germinating seeds are actively respiring and evolving carbon dioxide gas during the process of respiration.",
       "This experiment can aslo be performed using flower buds.",
       "Phenol red is a very sensitive indicator. Initially when diluted with water it is pink in colour. After carbon dioxide gas is passed through it, its colour turns to pale yellow. Phenol red is pink in neutral and alkaline medium. However its colour is pale yellow in acidic medium.",
-      "In place of phenol red indicator, lime water [Ca(OH)2 (aq.)] can also be used. Lime water is a colourless solution. It becomes milky when carbon dioxide gas is passed through it (this is due to the formation of calcium carbonate), However on passing excess of carbon dioxide gas through the lime water, calcium hydrogencarbonate is formed. It is soluble in water and forms a colourless solution. Preparation of lime water: Shake about 5 g of calcium hydroxide, Ca(OH)2 in 100 mL water. Allow it to stand for 24 hours. Decant the supernatant liquid and use it for the tests. Always use freshly prepared lime water. The World of the Living 107"
+      "In place of phenol red indicator, lime water [Ca(OH)₂ (aq.)] can also be used. Lime water is a colourless solution. It becomes milky when carbon dioxide gas is passed through it (this is due to the formation of calcium carbonate), However on passing excess of carbon dioxide gas through the lime water, calcium hydrogencarbonate is formed. It is soluble in water and forms a colourless solution. Preparation of lime water: Shake about 5 g of calcium hydroxide, Ca(OH)₂ in 100 mL water. Allow it to stand for 24 hours. Decant the supernatant liquid and use it for the tests. Always use freshly prepared lime water. The World of the Living 107"
     ],
     "applications": [],
     "examGuide": {
@@ -5750,7 +5750,7 @@ window.EXPERIMENTS_10 = [
       "Fix a cork in the mouth of this completely filled test tube. While fitting cork, some fruit juice may spill over. Make the test tube air-tight by applying a thin smear of petroleum jelly.",
       "Insert a delivery tube through the single- bore cork in this completely filled test tube through the cork (.1).",
       "Clamp the test tube to a laboratory stand.",
-      "Dip the other end of the delivery tube in the freshly prepared lime water kept in a .1 : Set-up to study liberation of carbon dioxide gas during fermentation beaker, as shown in .1.",
+      "Dip the other end of the delivery tube in the freshly prepared lime water kept in a .1 : Set-up to study liberation of carbon dioxide gas during fermentation beaker, 1.",
       "Keep the set-up undisturbed in bright sunlight for about sixty minutes.",
       "Do you see any gas bubbles passing through the lime water? Does it turn milky? Record your observations.",
       "Note and record the smell of the fruit juice mixture in the test tube at the end of the experiment."
@@ -5782,7 +5782,7 @@ window.EXPERIMENTS_10 = [
     ],
     "sourcesOfError": [],
     "teacherNotes": [
-      "During the experiment, fermentation has taken place under anaerobic conditions in which glucose in the fruit juice (or sugar solution) is broken down into ethanol and carbon dioxide. Lime water [Ca(OH)2 (aq.)] is a colourless solution. It becomes milky when carbon dioxide gas is passed through it. This is due to the formation of calcium carbonate. However, on passing excess of carbon dioxide gas through the lime water, calcium hydrogencarbonate is formed. It is soluble in water and forms a colourless solution. Preaparation of lime water: Stir about 5 g of calcium hydroxide, Ca(OH)2, with 100 mL water. Allow it to stand for 24 hours. Decant the supernatant liquid and use it for the tests. Always use freashly prepared limewater.",
+      "During the experiment, fermentation has taken place under anaerobic conditions in which glucose in the fruit juice (or sugar solution) is broken down into ethanol and carbon dioxide. Lime water [Ca(OH)₂ (aq.)] is a colourless solution. It becomes milky when carbon dioxide gas is passed through it. This is due to the formation of calcium carbonate. However, on passing excess of carbon dioxide gas through the lime water, calcium hydrogencarbonate is formed. It is soluble in water and forms a colourless solution. Preaparation of lime water: Stir about 5 g of calcium hydroxide, Ca(OH)₂, with 100 mL water. Allow it to stand for 24 hours. Decant the supernatant liquid and use it for the tests. Always use freashly prepared limewater.",
       "The liberation of carbon dioxide may also be verified by dipping the delivery tube in freshly prepared KOH solution (in place of lime water). The carbon dioxide gas released in the fermentation process of fruit juice (or sugar solution) is absorbed by the KOH solution. A partial vacuum is produced inside the delivery tube and the level of KOH solution in the delivery tube rises.",
       "The liberation of carbon dioxide may also be verified by dipping the delivery tube in a test tube containing phenol red indicator solution. On passing the carbon dioxide gas through it, the pink indicator turns into pale yellow.",
       "Fermentation is not always limited to anaerobic organisms. For example, even in the presence of abundant oxygen, yeast cells prefer fermentation rather than oxidative phosphorylation, as long as sugars are readily available for consumption. Sugars are the common substrates for fermentation, and most common fermentation products are ethanol and lactic acid. The World of the Living 111"
@@ -6160,7 +6160,7 @@ window.EXPERIMENTS_10 = [
       "Keep the raisins for about an hour in sufficient water taken in a beaker. (It is expected that the raisins would be completely swollen within an hour.)",
       "Note the temperature (θ )of water in the beaker.",
       "Using forceps, remove the swollen raisins from the beaker; gently roll them on a blotting paper to remove the water sticking to their surface.",
-      "Weigh the swollen raisins to find their final mass (m2)."
+      "Weigh the swollen raisins to find their final mass (m²)."
     ],
     "observations": {
       "captureImage": false,
@@ -6355,7 +6355,7 @@ window.EXPERIMENTS_10 = [
       "Take water in two test tubes to about two-third of their heights. Mark these test tubes as A and B. The World of the Living 119",
       "Insert one plant into each test tube and introduce cotton swabs in such a way that roots dip in water and the stem with leaves project out of the test tube.",
       "Seal the mouth of two test tubes using additional cotton and adhesive tape such that no water trickles out of the test tube even when they are inverted.",
-      "Fix tube A vertically upright in a laboratory stand as shown in .1(a). Fix the other test tube B upside down in another laboratory stand, as shown in .1(b). Ensure that the water in second tube does not trickle down. (a) .1 : The two plants in the begining of the experiment on day 1 (b)",
+      "Fix tube A vertically upright in a laboratory stand 1(a). Fix the other test tube B upside down in another laboratory stand, 1(b). Ensure that the water in second tube does not trickle down. (a) .1 : The two plants in the begining of the experiment on day 1 (b)",
       "Place the two laboratory stands near a window such that direct sunlight falls on the two plants. .2 : The two plants at the end of the experiment on day 4 (say) (a) Sunlight Sunlight Sunlight Sunlight (b) Laboratory Manual Science 120",
       "Observe the plants in each test tube on day 2, day 3, and day 4. Record your observations. Note the direction of growth of stem and primary root. Indicate the features having +ve (or –ve) phototropism and +ve (or –ve) geotropism."
     ],
@@ -7040,7 +7040,7 @@ window.EXPERIMENTS_10 = [
     ],
     "procedure": [
       "Fix a white sheet of paper on the drawing board using either adhesive tape or drawing pins.",
-      "Draw a thin line SS′ in the middle of the paper. Also draw a normal ON to the line SS′ at point O as shown in .2.",
+      "Draw a thin line SS′ in the middle of the paper. Also draw a normal ON to the line SS′ at point O 2.",
       "Draw a thin line PO at any angle to the line SS′. Place the mirror vertically on line SS′ with the help of a support so that its polished surface faces line PO.",
       "Vertically fix two pins P1 and P2 with their tips, separated by a suitable distance of about 5 to 6 cm at two points on line PO. Look at the images P’1 and P’2 of pins P1 and P2 respectively from the same side of the plane mirror.",
       "Fix two pins P3 and P4, vertically such that their feet appear to be in the same straight line as that of images P’1 and P’2. Look through the feet of pins P1 and P2, whether the feet of images (not shown in the .2 of pins P3 and P4, as seen in the mirror appear to be on the same straight line. If it is so, you have correctly fixed the pins P3 and P4.",
@@ -7261,13 +7261,13 @@ window.EXPERIMENTS_10 = [
     ],
     "procedure": [
       "Fix a white sheet of paper on a drawing board with the help of adhesive tape or drawing pins. At the centre of the white sheet, draw a thin line CP of about 10 - 12 cm length.",
-      "Place the tip of the compass at point C and draw an arc to represent a concave mirror MM′ as shown in .3(a). Here, C represents the centre of curvature, point P the pole, and distance CP the radius of curvature R of the concave mirror.",
+      "Place the tip of the compass at point C and draw an arc to represent a concave mirror MM′ 3(a). Here, C represents the centre of curvature, point P the pole, and distance CP the radius of curvature R of the concave mirror.",
       "Draw rays from a distant object AB assumed to be placed at infinity in .3(a). Draw two lines, representing incident rays with arrows (c) (to show the direction of the ray), on the surface of the concave mirror MM′ at points of incidence D and N respectively.",
       "Join points D and N to point C by a dotted straight line. Then, lines CD and CN are normal to the curved surface MM′ at the points D and N respectively. Here ∠ADC = ∠BNC = ∠i, the angle of incidence at points D and N. Measure these angles of incidence in each case.",
       "The incident light rays AD and BN will be reflected by the mirror MM′ at angles equal to angles of incidence (= ∠i) at points D and N. For this, draw a line DF with an arrow, meeting the principal axis at F, such that ∠CDF equals to ∠ADC. The ∠CDF is the angle of reflection at the point D (that is, ∠CDF = ∠r). Similarly, draw a line from the point N, meeting the principal axis at a point, such that the angle of reflection for the incident ray BN with the normal CN is equal to ∠BNC (= ∠i). Does this reflected ray from point N also meet the principal axis at point F? If so, draw the line NF (as the reflected ray) and mark ∠CNF = ∠r, the angle of reflection at the point of incidence N. Then, the point F is the principal focus of the concave mirror.",
       "Measure the lengths CF and FP. Is CF = FP? (Ideally, the point F must lie mid-way between the points C and P.)",
       "Draw a line CP with an arrow to represent the incident ray falling normally on the mirror MM′ at the pole of the mirror, P. This ray, after reflection, will pass through the principal focus F. Draw the line PC with an arrow at the point of incidence P. In this situation, the reflected ray PC retraces its path in opposite direction to the incident ray.",
-      "The reflected rays DF, NF, and PC meet at the principal focus F. Thus the image of the distant object AB (placed at infinity) is formed at the point F, as shown in .3(a).",
+      "The reflected rays DF, NF, and PC meet at the principal focus F. Thus the image of the distant object AB (placed at infinity) is formed at the point F, 3(a).",
       "Repeat the above steps, using the New Cartesian Sign Convention (.1) and considering relevant rays for locating the image. Draw neat ray diagrams for each position of the object placed beyond the centre of curvature C [.3(b)]; at the centre of curvature C [.3(c)]; between the centre of curvature C and principal focus F [.3(d)]; at the principal focus F [.3(e)]; and between the pole P and the principal focus F [.3(f)].",
       "Measure the height h and h′, using the scale, of the object AB and its image A′B′ respectively, formed by the concave mirror MM′ in the ray diagram drawn in each case of Figs. 35.3(b) to (f). Record them in the observation table.",
       "Describe the nature, postion and relative size of the image, formed Laboratory Manual Science 140 Sl. Ray Position Position Nature Size of Size of Magnifi- No. diagram of the of the of the the object the image cation object image image h (cm) h′ (cm) (h′/h)",
@@ -7685,7 +7685,7 @@ window.EXPERIMENTS_10 = [
       "Fix the concave mirror vertically in the mirror holder (or stand) and place it on one side edge of the table. Note and record the position of the concave mirror in the observation table.",
       "Mount a small candle vertically on a stand and light it. Place it in front of the concave mirror on the left hand side (.2). Adjust the height of the centre of the concave mirror nearly equal to the height of the flame of the candle. Here we consider the flame to be the object AB. Measure and record the height h of the candle flame. (It is important that the flame must not flicker. This will ensure the height h of the flame uniform throughout the experiment. Switch off the fans such that wind does not disturb the flame. Perform the experiment at a dark place.) .2 : Locating the image of a lighted candle flame placed beyond the centre of curvature of a concave mirror Laboratory Manual Science 148 Sl. Position of Position of Position of Distance Distance Size Magni- No. the pole the flame, the screen, between between of the fication P of pole P and pole P and image, mirror, flame, screen, c l s x = l - c y = s - c h′ (h′ /h) (cm) (cm) (cm) (cm) (cm) (cm)",
       "Place the lighted candle in front of the concave mirror MM′ beyond its centre of curvature C (.2). Note and record the position of the candle. Find the distance, x (say) between the pole P of the mirror and candle flame (object). Here x > 2f.",
-      "Place the rice paper (or semi-transparent) screen, fitted to a stand between the centre of curvature C and focus F of the mirror (see .2). The lower level of the screen must be so arranged that it remains just above the principal axis of the mirror. It is suggested to prepare a screen as shown in .2.",
+      "Place the rice paper (or semi-transparent) screen, fitted to a stand between the centre of curvature C and focus F of the mirror (see .2). The lower level of the screen must be so arranged that it remains just above the principal axis of the mirror. It is suggested to prepare a screen 2.",
       "To locate a sharp image A′B′ of candle flame, adjust the position of the screen. Note and record the position of the screen. Find the distance between the pole P of the mirror and the screen, y (say). Here 2f > y > f. Also measure and record the height h′ of the image of the candle flame obtained on the screen.",
       "Repeat the experiment two more times by slightly changing x by changing the position of either the concave mirror or the lighted candle. Locate the sharp image of the flame and record the position and height of the image in each case."
     ],
@@ -7926,7 +7926,7 @@ window.EXPERIMENTS_10 = [
       "Fix the concave mirror vertically in the mirror holder and place it on one side edge of the table. Note and record the position the concave mirror in the observation table.",
       "Mount a small candle vertically on a stand and light it. Place it in front of the concave mirror on the left hand side (.2). Adjust the height of the centre of the concave mirror nearly equal to the height of the flame of the candle. Here we consider the flame to be the object AB. Measure and record the height h of the candle flame. (It is important that the flame must not flicker. This will ensure the height h of the flame uniform throughout the experiment. Switch off the fans so that wind does not disturb the flame. Perform the experiment at a dark place.) .2 : Locating the image of a lighted candle flame placed in between the centre of curvature and focus of a concave mirror Sl. Position of Position of Position of Distance Distance Size Magnification No. the pole P the flame, the screen, between between of the mirror, c l s pole P and pole P and image, (h′ /h) flame screen (cm) (cm) (cm) x = l – c (cm) y = s – c (cm) h’ (cm)",
       "Place the lighted candle in front of the concave mirror between the centre of curvature C and focus F of the concave mirror MM′ (.2). Note and record the position of the candle. Find the distance, x between the pole P of the mirror and candle flame (object). Here 2f > x > f.",
-      "Place the semi transparent rice paper screen beyond the centre of curvature C of the mirror (.2). [The lower level of screen must be so arranged that it remains just above the principal axis of the mirror. It is suggested to prepare a screen as shown in .2.] Locate a sharp image A′B′ of candle flame by adjusting the position of the screen. Note and record the position of the screen. Find the distance between the pole P of the mirror and the screen, y. Here y > 2f. Also measure and record the height h′ of the image of the candle flame obtained on the screen.",
+      "Place the semi transparent rice paper screen beyond the centre of curvature C of the mirror (.2). [The lower level of screen must be so arranged that it remains just above the principal axis of the mirror. It is suggested to prepare a screen 2.] Locate a sharp image A′B′ of candle flame by adjusting the position of the screen. Note and record the position of the screen. Find the distance between the pole P of the mirror and the screen, y. Here y > 2f. Also measure and record the height h′ of the image of the candle flame obtained on the screen.",
       "Repeat the experiment two more times by slightly changing x, by changing the position of either concave mirror or the lighted candle. Locate the sharp image of the flame and record the position (y) and height h′ of the image in each case."
     ],
     "observations": {
@@ -8317,7 +8317,7 @@ window.EXPERIMENTS_10 = [
       "expId": 40
     },
     "theory": [
-      "When a ray of light passes from air to glass through a rectangular glass slab, it bends towards the normal at the surface of the air-glass boundary (AD), as shown in .1. The phenomenon of change in the direction of a ray of light when it enters from one medium to the other is known as refraction. In Fig.",
+      "When a ray of light passes from air to glass through a rectangular glass slab, it bends towards the normal at the surface of the air-glass boundary (AD), 1. The phenomenon of change in the direction of a ray of light when it enters from one medium to the other is known as refraction. In Fig.",
       "40.1, the angle XON between the incident ray XO and normal NOM at the point of incidence O is the angle of incidence (∠i). The angle MOO′ between the refracted ray OO′ and the normal NOM is the angle of refraction (∠r). Then, the refracted ray OO′ strikes the face BC of the glass slab that forms the glass-air boundary at the opposite face of the glass slab ABCD. It undergoes refraction again. The deviation of the ray of light this time is away from the normal M′O′N′ at the point of incidence O′. The refracted ray O′Y is known as the emergent ray with respect to the incident ray XO incident at the face rays in the case of refraction through a glass slab Laboratory Manual Science 162 AD. The angle between the emergent ray O′Y and the normal M′O′N′ to the face BC (that is angle M′O′Y) is known as angle of emergence (∠e)."
     ],
     "formulas": [
@@ -8409,7 +8409,7 @@ window.EXPERIMENTS_10 = [
       "Remove the rectangular glass slab. Draw a thin line XO (with an arrow) inclined to the face AD of the glass slab at any angle preferably between 30º and 60º. It is advisable to take point O in the middle of the line AD. Replace the glass slab exactly over the boundary mark on the paper.",
       "Fix two pins P1 and P2 vertically about 5 cm apart, by gently pressing their heads with thumb on the line XO. Observe the images of pins P1 and P2 through the face BC of the rectangular glass slab. While observing the images of the pins P1 and P2 through the face BC of the glass slab, fix two more pins at points P3 and P4 such that feet of all the pins appear to be in a straight line. In other words, the pins P3 and P4 are collinear with the images of pins P1 and P2. .2 : The images of pins P1 and P2 appear to be at I1 and I2 when viewed through the face BC while I3 and I4, show the position of the images of pins P3 and P4 when viewed through the face AD",
       "You can also verify the collinearity of pins P3 and P4 with the images of pins P1 and P2 by looking all four pins through the face AD.",
-      "Remove the pins and the glass slab and mark the positions of the feet of all the four pins. Join points that mark the positions of the pins P3 and P4 and extend the line up to point O’ where it meets the face BC. Also join the points O and O′ as shown in .2, where XOO′Y shows the path of a ray of light passing through the glass slab. The line XP1P2O represents the incident ray. Line OO′ shows the path of refracted ray in glass slab while line O′P3P4Y shows the emergent ray.",
+      "Remove the pins and the glass slab and mark the positions of the feet of all the four pins. Join points that mark the positions of the pins P3 and P4 and extend the line up to point O’ where it meets the face BC. Also join the points O and O′ 2, where XOO′Y shows the path of a ray of light passing through the glass slab. The line XP1P2O represents the incident ray. Line OO′ shows the path of refracted ray in glass slab while line O′P3P4Y shows the emergent ray.",
       "Draw the normal NOM to the face AD at the point of incidence O and similarly the normal M′O′N′, to the face BC at point O′. Measure the angle of incidence XON (∠i), angle of refraction MOO′ (∠r), and angle of emergence M′O′Y (∠e). Record the values of angles ∠i, ∠r, and ∠e in the observation table.",
       "Repeat the experiment for two more angles of incidence in the range 30º to 60º and record the values of angles ∠i, ∠r, and ∠e in each case."
     ],
@@ -8540,7 +8540,7 @@ window.EXPERIMENTS_10 = [
     },
     "theory": [
       "When a ray of light passes from air to glass through a rectangular glass slab, it bends towards the normal to the surface of the air-glass boundary (AD).",
-      "as shown in .1. The phenomenon of change in the direction of a ray of light when it enters form one medium to the other is known as refraction.",
+      "1. The phenomenon of change in the direction of a ray of light when it enters form one medium to the other is known as refraction.",
       "In .1, the angle XON between the incident ray XO and normal NOM at the point of incidence O is the angle of incidence (∠i). The angle MOO¢ between the refracted ray OO′ and the normal NOM is the angle of refraction (∠r). Then, the refracted ray OO′ strikes the face BC of the glass slab that forms the glass-air boundary at the opposite face of the glass slab ABCD. It undergoes refraction again.",
       "The deviation of the ray of light this time is away from the normal M′O′N′ at the point of incidence O′. The refracted ray O′Y is known as the emergent ray with respect to the incident ray XO incident at the face AD. The angle between the emergent ray O′Y and the normal M′O′N′ to the face BC (that is angle rays in case of refraction through a glass slab Laboratory Manual Science 166 M′O′Y) is known as angle of emergence (∠e). Line OO′ represent the path of refracted ray in rectangular glass slab.",
       "The refractive index n of glass with respect to air is defined as Speedof light in vaccumor air( ) Speedof light in glass( ) c n v = (1) Using Snell’s law of refraciton of light, and from .1, the refractive index (n) of glass can also be expressed as:",
@@ -8684,7 +8684,7 @@ window.EXPERIMENTS_10 = [
       ]
     },
     "results": [
-      "• The path of different rays of light through a rectangular glass slab is as shown in .2 (attach all sheets).",
+      "• The path of different rays of light through a rectangular glass slab is 2 (attach all sheets).",
       "• Are the values of refractive index of glass with respect to air at air- glass boundary AD and glass-air boundary BC same? The mean value of refractive index n is _____ ."
     ],
     "precautions": [
@@ -8876,12 +8876,12 @@ window.EXPERIMENTS_10 = [
     ],
     "procedure": [
       "Fix a white sheet of paper on a drawing board. Draw a thin line XY at the middle of the paper.",
-      "Draw a thin line NEN’ normal (perpendicular) to the line XY at point of incidence E (say). Also draw a line DE making any angle, preferabaly between 30º and 60º as shown in .2.",
+      "Draw a thin line NEN’ normal (perpendicular) to the line XY at point of incidence E (say). Also draw a line DE making any angle, preferabaly between 30º and 60º 2.",
       "Place the prism with one of its refracting surfaces (say AB) along the line XY. Mark the boundary ABC of the glass prism holding it firmly with your hand.",
       "Fix two pins P1 and P2 vertically, by gently pressing their heads with thumb, on line DE at a distance of about 6 cm from each other. View the images of pins P1 and P2 from the opposite face AC of the prism.",
       "Fix two more pins P3 and P4 vertically such that the feet of pins P3 and P4 appear to be on the same straight line as the feet of the images of the pins P1 and P2 as viewed through the face AC of the prism. .2 : The images of pins P1 and P2 appear to be at I1 and I2 when viewes through the face AC of the glass prism. Rays DE, EF, and FG represent the incident, refracted and emergent rays respectively. ∠DEN is the angle of incidence (∠i) and ∠FHI is the angle of deviation (∠d) Y Laboratory Manual Science 172",
       "Remove the pins and prism. Mark the position of feet of pins P3 and P4 on the sheet of paper. Draw a straight line to join the points that mark the position of pins P3 and P4. Extend this line so that it meets the face AC of the prism at point F. The line FG represents the path of the emergent ray.",
-      "Extend the direction of incident ray DE till it meets the face AFC. Also extend (backwards) the emergent ray FG as shown in .2. These two extended lines meet at point H.",
+      "Extend the direction of incident ray DE till it meets the face AFC. Also extend (backwards) the emergent ray FG 2. These two extended lines meet at point H.",
       "Measure ∠DEN as the angle of incidence (∠i ) and ∠FHM as the angle of deviation (∠d). Record these angles in the observation table.",
       "Repeat the experiment for one more angle of incidence, preferably between 30º and 60º."
     ],
@@ -9081,9 +9081,9 @@ window.EXPERIMENTS_10 = [
       }
     ],
     "procedure": [
-      "Fix a white sheet of paper on a drawing board. Draw a thin line of about 15 - 18 cm length in the middle of the white sheet. Mark a point O at the centre of this line. Make a convex lens LLabout this point O. Assume O as the optical centre of the lens. Mark points F1 and F2 on either side of the lens such that OF1 = OF2. (Let F1 and F2 be two principal focii of the lens.) Also mark points 2F1 and 2F2 on the line at double the distances OF1 and OF2 (.3). .4 : The position, size and the nature of the image formed by a convex lens for various positions of the object",
-      "Draw an object AB of suitable height h, shown to be placed at infinity as shown in .4(a).",
-      "Draw thin lines, representing incident rays coming from the object AB parallel to the pricipal axis F1OF2, striking the surface of the convex lens LL′ at the points of incidence D, E etc. These rays after refraction through the convex lens LL′ emerge as refracted rays DF2, EF2 and so on. These rays intersect at the focus F2 of the lens on the other side and a diminished image of the distant object is formed at the point F2, as shown in .4(a). (a) (b) (C) (d) (e) (f) Laboratory Manual Science 178 .4 At focus F2 At infinity Real (b) Beyond 2F1 Between F2 and 2F2 At 2F1 Real and inverted Sl. Ray Postion of Position of Nature of Size of the Size of Magnifi- No. diagram the object the image the image object, the image, cation h h’ (h’/h) (cm) (cm)",
+      "Fix a white sheet of paper on a drawing board. Draw a thin line of about 15 - 18 cm length in the middle of the white sheet. Mark a point O at the centre of this line. Make a convex lens LLabout this point O. Assume O as the optical centre of the lens. Mark points F1 and F2 on either side of the lens such that OF1 = OF². (Let F1 and F2 be two principal focii of the lens.) Also mark points 2F1 and 2F2 on the line at double the distances OF1 and OF² (.3). .4 : The position, size and the nature of the image formed by a convex lens for various positions of the object",
+      "Draw an object AB of suitable height h, shown to be placed at infinity 4(a).",
+      "Draw thin lines, representing incident rays coming from the object AB parallel to the pricipal axis F1OF2, striking the surface of the convex lens LL′ at the points of incidence D, E etc. These rays after refraction through the convex lens LL′ emerge as refracted rays DF², EF² and so on. These rays intersect at the focus F2 of the lens on the other side and a diminished image of the distant object is formed at the point F2, 4(a). (a) (b) (C) (d) (e) (f) Laboratory Manual Science 178 .4 At focus F2 At infinity Real (b) Beyond 2F1 Between F2 and 2F2 At 2F1 Real and inverted Sl. Ray Postion of Position of Nature of Size of the Size of Magnifi- No. diagram the object the image the image object, the image, cation h h’ (h’/h) (cm) (cm)",
       "Real and inverted",
       "(c) At 2F2 Real and inverted",
       "(d) Between F1 and 2F1 Beyond 2F2",
@@ -9133,7 +9133,7 @@ window.EXPERIMENTS_10 = [
     ],
     "sourcesOfError": [],
     "teacherNotes": [
-      "Normally we use equiconvex lens in a school laboratory. If this lens is not equiconvex then the condition OF1 = OF2 will not hold good.",
+      "Normally we use equiconvex lens in a school laboratory. If this lens is not equiconvex then the condition OF1 = OF² will not hold good.",
       "The ray diagrams for the image formation of the object by a convex lens can also be drawn on a graph paper and measurement of the lengths h and h′ of the size of the object and its image taken more conveniently."
     ],
     "applications": [],
@@ -10193,9 +10193,9 @@ window.EXPERIMENTS_10 = [
     "procedure": [
       "Note the range and least count of the given ammeter and the voltmeter.",
       "Fresh connecting wires have an insulating layer on it. Similarly the connecting wires lying unused for some time may also develop an insulating layer. (How?) It is therefore important to clean the ends of connecting wires using a sand paper.",
-      "Draw a circuit diagram for studying the Ohm’s law as shown in .1 in your notebook. Observe how different components like the ammeter, voltmeter, resistor, and the plug key are connected with the cells (or battery eliminator).",
+      "Draw a circuit diagram for studying the Ohm’s law 1 in your notebook. Observe how different components like the ammeter, voltmeter, resistor, and the plug key are connected with the cells (or battery eliminator).",
       "Set up the circuit by connecting different components with the help of connecting wires. Initially connect only one cell in the circuit (that is make cell connections between points A and B). In case a battery eleminator is used, keep the rating of the eliminator at the minimum (say at 2 V).",
-      "Make sure that the positive and negative terminals of the ammeter and voltmeter are correctly connected in the circuit as shown in .1. Get the circuit set up by you checked by the teacher, before inserting the key into the plug.",
+      "Make sure that the positive and negative terminals of the ammeter and voltmeter are correctly connected in the circuit 1. Get the circuit set up by you checked by the teacher, before inserting the key into the plug.",
       "Insert the key in the plug to let the current establish in the circuit. Note the readings of the ammeter and voltmeter and record them. The voltmeter measures the potential difference (V) across the two ends X and Y of the resistor, and the ammeter measures the current I through it. Remove the key from the plug to avoid unnecessary heating of wires. (How does it happen? Think it in accordance with the Joule’s law of heating.)",
       "Now instead of using one cell in the circuit, connect two cells in the circuit (that is make cell connections between points A and C, in case .1 : An electric circuit for studying Ohm’s law Sl. Number of cells Current through Potential difference Resistance of the No. used in the the resistor, I across the ends of resistor, circuit the resistor, V R = V/I (A) (V) (Ω)",
       "4 a battery eliminator is used, increase its rating. Insert the key in the circuit. Note and record the voltmeter and ammeter readings.",
@@ -10342,7 +10342,7 @@ window.EXPERIMENTS_10 = [
     "materials": [
       {
         "id": "m49_0",
-        "label": "Two SWG-20 (standard wire gauge) constantan (or manganin) wires of lengths 10...",
+        "label": "Two SWG-20 (standard wire gauze) constantan (or manganin) wires of lengths 10...",
         "kind": "apparatus"
       },
       {
@@ -10389,7 +10389,7 @@ window.EXPERIMENTS_10 = [
     "setupChecklist": [
       {
         "id": "c49_0",
-        "text": "Set up / prepare Two SWG-20 (standard wire gauge) constantan (or manganin) wires of lengths 10...",
+        "text": "Set up / prepare Two SWG-20 (standard wire gauze) constantan (or manganin) wires of lengths 10...",
         "requires": "m49_0"
       },
       {
@@ -10426,11 +10426,11 @@ window.EXPERIMENTS_10 = [
     "procedure": [
       "Note the range and least count of the given ammeter and the voltmeter.",
       "Fresh connecting wires have an insulating layer at the top. Similarly the connecting wires lying unused for some time may also develop an insulating layer. (How?) It is therefore important to clean the ends of connecting wires using a sand paper.",
-      "Draw a circuit diagram for studying the factors that affect the resistance of a resistor, as shown in .1 in your notebook. Observe how different components like the ammeter, voltmeter, and the plug key are connected with the cells or battery eliminator. Note that a resistor is to be connected in the circuit between points A and B.",
+      "Draw a circuit diagram for studying the factors that affect the resistance of a resistor, 1 in your notebook. Observe how different components like the ammeter, voltmeter, and the plug key are connected with the cells or battery eliminator. Note that a resistor is to be connected in the circuit between points A and B.",
       "Set up the circuit by connecting different components with the help of connecting wires. Connect all the four cells in the circuit. In case if a battery eleminator is used, keep the rating of the eliminator at about 6 V.",
       "Label the given wires (resistors) as following: SWG-20 constantan (or manganin) wire of length 10 cm as wire 1, SWG 20 constantan (or manganin) wire of length 20 cm as wire 2, SWG-24 constantan (or manganin) wire of length 10 cm as wire 3, and SWG-20 (or SWG-24) nichrome wire of length 10 cm as wire 4. .1 : (a) Electric circuit for studying the factors that affects the resistance of a resistor; (b) Different wires to be used as resistor (a) (b) Laboratory Manual Science 206 Sl. Label of the Resistor Current through Potential difference Resistance No. connected between the resistor, I across the ends of of the resistor, points A and B resistor, V R = V/I (mA) (A) (V) (Ω)",
-      "Wire 4 All the wires must be attached to connectors such as crocodile clips, as shown in .1(b). This will ensure that the entire length of the wire will come in the circuit as a resitor.",
-      "Connect wire 1 between points A and B. Make sure that the positive and negative terminals of the ammeter and voltmeter are correctly connected in the circuit as shown in .1. Get the circuit checked by the teacher, before inserting the key into the plug.",
+      "Wire 4 All the wires must be attached to connectors such as crocodile clips, 1(b). This will ensure that the entire length of the wire will come in the circuit as a resitor.",
+      "Connect wire 1 between points A and B. Make sure that the positive and negative terminals of the ammeter and voltmeter are correctly connected in the circuit 1. Get the circuit checked by the teacher, before inserting the key into the plug.",
       "Insert the key in plug to let the current establish in the circuit. Note the readings of the ammeter and voltmeter and record them. Ensure that the key is removed from the plug just after taking the ammeter and voltmeter readings to avoid unnecessary heating of wires.",
       "Now replace the wire 1 by the wire 2. Insert the key in the plug and measure the current through wire 2 and measure the potential difference across the ends of the wire 2. Notice the difference in the values of current and potential difference. Remove the key.",
       "Repeat step 8 for wires 3 and 4."
@@ -10484,7 +10484,7 @@ window.EXPERIMENTS_10 = [
       "The number of cells to be used in the circuit is not fixed. The number of cells or the rating of the battery eliminator will, however, depend on the wires to be used as resistors in the circuit to give an appreciable amount of current to be measured by the ammeter.",
       "In place of dry cells a battery eliminator or a 9 V battery may be used. In case a battery eliminator is used, it is suggested to guide students accordingly while connecting it in the circuit and taking observations.",
       "In case your school laboratory possesses the voltmeter and ammeter of ranges other than the prescribed ranges, then the resistors may be chosen such that an appreciable deflection may appear on the ammeter and voltmeter scales.",
-      "In this experiment it is suggested to use SWG-20 and SWG-24 constantan (or manganin) and nichrome wires. However this is suggestive and not mandatory. In case, these are not available other wires may also be used. It is suggested that the choice of wires should be judicious to get an appreciable deflection on the scales of the ammeter and voltmeter available in the laboratory. Further the area of cross-section of each wire should also be provided to the students. Appendix - J may be consulted for this purpose. In case if the standard wire gauge of the wires are not known, the diameter of the wire may be determined using a screw gauge. Laboratory Manual Science 208"
+      "In this experiment it is suggested to use SWG-20 and SWG-24 constantan (or manganin) and nichrome wires. However this is suggestive and not mandatory. In case, these are not available other wires may also be used. It is suggested that the choice of wires should be judicious to get an appreciable deflection on the scales of the ammeter and voltmeter available in the laboratory. Further the area of cross-section of each wire should also be provided to the students. Appendix - J may be consulted for this purpose. In case if the standard wire gauze of the wires are not known, the diameter of the wire may be determined using a screw gauge. Laboratory Manual Science 208"
     ],
     "applications": [],
     "examGuide": {
@@ -10640,9 +10640,9 @@ window.EXPERIMENTS_10 = [
     "procedure": [
       "Note the range and least count of the given ammeter and the voltmeter.",
       "Fresh connecting wires also have an insulating enamel layer at the top. Similarly the connecting wires lying unused for some time may also develop an insulating layer. (How?) It is therefore important to clean the ends of connecting wires using a sand paper.",
-      "Draw a circuit diagram for the series combination of resistors as shown in .2 in your notebook. Observe how different components like the ammeter, voltmeter, combination of resistors in series (of known resistances R1 and R2) and the plug key are connected with the cell(s) (or battery eliminator).",
-      "Place the given resistors one after the other and join the ends labelled B and C as shown in .1. Set up the circuit by connecting different components with the help of connecting wires as shown in the circuit diagram.",
-      "Make sure that the positive and negative terminals of the ammeter and voltmeter are correctly connected in the circuit as shown in .2. Get the circuit set up by you checked by the teacher, before inserting the key into the plug.",
+      "Draw a circuit diagram for the series combination of resistors 2 in your notebook. Observe how different components like the ammeter, voltmeter, combination of resistors in series (of known resistances R1 and R2) and the plug key are connected with the cell(s) (or battery eliminator).",
+      "Place the given resistors one after the other and join the ends labelled B and C 1. Set up the circuit by connecting different components with the help of connecting wires as shown in the circuit diagram.",
+      "Make sure that the positive and negative terminals of the ammeter and voltmeter are correctly connected in the circuit 2. Get the circuit set up by you checked by the teacher, before inserting the key into the plug.",
       "Insert the key in the plug to let the current establish in the circuit. Note the readings of the ammeter and voltmeter and record them. The voltmeter measures the potential difference (V) across the two ends A and D of the series combination of two resistors, and the ammeter measures the current I through the series combination. Remove the key from the plug to avoid unnecessary heating of wires (How does it happen? Think it in accordance with the Joule’s law of heating.)",
       "Repeat the activity for three different values of current through the circuit and record the readings of the ammeter and voltmeter in each case. The current through the circuit may either be decreased or increased by changing the number of cells in the circuit (or by changing the settings of the battery eliminator terminal)."
     ],
@@ -10842,7 +10842,7 @@ window.EXPERIMENTS_10 = [
     "procedure": [
       "Note the range and least count of the given ammeter and the voltemeter.",
       "Fresh connecting wires also have an insulating enamel layer at the top. Similarly the connecting wires lying unused for some time may also develop an insulating layer. (How?) It is therefore important to clean the ends of connecting wires using a sand paper.",
-      "Draw a circuit diagram for the series combination of resistors as shown in .2 in your notebook. Observe how different components like the ammeter, voltmeter, combination of resistors in parallel (of resistances R1 and R2) and the plug key are connected with the cell(s) (or battery eliminator).",
+      "Draw a circuit diagram for the series combination of resistors 2 in your notebook. Observe how different components like the ammeter, voltmeter, combination of resistors in parallel (of resistances R1 and R2) and the plug key are connected with the cell(s) (or battery eliminator).",
       "Place the given resistors side by side and join end A with the end C, and end B with end D (.1). Set up the circuit by connecting different components with the help of connecting wires as shown in the circuit diagram (.2).",
       "Make sure that the positive and negative terminals of the ammeter and voltmeter are correctly connected in the circuit. Get the circuit set up checked by the teacher, before inserting the key into the plug.",
       "Insert the key in the plug to let the current establish in the circuit. Note the readings of the ammeter and voltmeter and record them. The voltmeter measures the potential difference (V) across the two .2 : Circuit diagram for the series combination of two resistors AB and CD Sl. Number Current Potential difference Equivalent Average value of No. of cells in through across the parallel Resistance of Rp the circuit the parallel combination, Vp combination, Rp combination Rp = Vp/Ip Ip (A) (V) (Ω) (Ω)",
@@ -10971,7 +10971,7 @@ window.EXPERIMENTS_10 = [
       "expId": 52
     },
     "theory": [
-      "A field of force that exists around a bar magnet is called its magnetic field. We see that when iron filings are sprinkled around a bar magnet, they arrange in a particular pattern as shown in .1. The lines along which the iron filings orient themselves represent magnetic field lines. These lines are closed curves and do not intersect each other. These field lines are crowded around the poles of the magnet. The degree of their closeness represent that the magnetic field is stronger at poles.",
+      "A field of force that exists around a bar magnet is called its magnetic field. We see that when iron filings are sprinkled around a bar magnet, they arrange in a particular pattern 1. The lines along which the iron filings orient themselves represent magnetic field lines. These lines are closed curves and do not intersect each other. These field lines are crowded around the poles of the magnet. The degree of their closeness represent that the magnetic field is stronger at poles.",
       "The magnetic field lines around a bar magnet can be obtained using a compass needle. (A compass needle is a small magent. Its one end, which points towards north is called its north pole and the other end, which points towards south is called south pole.)"
     ],
     "formulas": [
@@ -11048,7 +11048,7 @@ window.EXPERIMENTS_10 = [
       "(a) To observe the pattern of iron filings around a bar magnet",
       "Fix a sheet of white paper on a drawing board using adhesive tape or drawing pins of brass.",
       "Place a bar magnet on this sheet in the middle of it.",
-      "Sprinkle iron filings around the bar magnet and gently tap the drawing board till a pattern, as shown in .1, is formed.",
+      "Sprinkle iron filings around the bar magnet and gently tap the drawing board till a pattern, 1, is formed.",
       "Observe the pattern. What does it show? Notice that the iron filings are crowded around the poles of the bar magnet.",
       "Remove the iron filings from the paper. (b) To draw the magnetic field lines around a bar magnet",
       "Identify the north and south poles of the bar magnet. Place the bar magnet in the middle of the paper. Mark the position of north and south poles and also draw the boundary of the bar magnet.",
@@ -11056,7 +11056,7 @@ window.EXPERIMENTS_10 = [
       "You will observe that the south end of the compass needle aligns itself towards the north pole of the bar magnet.",
       "Mark the positions of its two ends of the compass needle.",
       "Move the compass to a new position such that its south end occupies the position previously occupied by its north pole.",
-      "In this way, proceed step-by- step till you reach the south pole of the magnet, as shown in .2."
+      "In this way, proceed step-by- step till you reach the south pole of the magnet, 2."
     ],
     "observations": {
       "captureImage": true,
@@ -11289,9 +11289,9 @@ window.EXPERIMENTS_10 = [
     "procedure": [
       "Note the range and least count of the given ammeter.",
       "Fresh connecting wires also have an insulating enamel layer at the top. Similarly the connecting wires lying unused for some time may Laboratory Manual Science 222 also develop an insulating layer. It is therefore important to clean the ends of connecting wires using a sand paper.",
-      "Draw a circuit diagram connecting a variable resistance (a rheostat), an ammeter, battery (or a battery eliminator), plug key with the thick copper wire XY as shown in .1. .1 : An electric circuit to draw the magnetic field lines of a current carrying straight wire",
+      "Draw a circuit diagram connecting a variable resistance (a rheostat), an ammeter, battery (or a battery eliminator), plug key with the thick copper wire XY 1. .1 : An electric circuit to draw the magnetic field lines of a current carrying straight wire",
       "Fix a sheet of white paper on a rectangular wooden plank using adhesive tape. Make a small hole O at the centre of the white sheet such that it overlaps the hole on the plank. Insert the thick copper wire XY through the hole O. Place the plank horizontally on the table as shown.",
-      "Set up the circuit, as shown in .1, by connecting different components. The position of the thick copper wire XY must be normal to the plane of the rectangular cardboard. The upper end X of the thick copper wire may be fixed on a laboratory (wooden) stand. This will ensure the position of the wire XY to be vertical.",
+      "Set up the circuit, 1, by connecting different components. The position of the thick copper wire XY must be normal to the plane of the rectangular cardboard. The upper end X of the thick copper wire may be fixed on a laboratory (wooden) stand. This will ensure the position of the wire XY to be vertical.",
       "Make sure that the positive and negative terminals of the battery (or battery eliminator) and ammeter are correctly connected in the circuit. Get the circuit set up by you checked by the teacher, before inserting the key into the plug.",
       "Insert the key in the plug to let the current flow in the circuit. Change the position of the variable of the rheostat such that a current of about 2 A flows through the thick copper wire XY. Note and record the reading of the ammeter.",
       "Place a compass at a point (say P) over the white sheet placed on the rectangular cardboard. Observe the direction of the compass needle. By convention, the direction of the north pole of the compass needle would give the direction of the magnetic field produced by the electric current through the straight wire at point P.",
@@ -11493,7 +11493,7 @@ window.EXPERIMENTS_10 = [
     "procedure": [
       "Note the range and least count of the given ammeter.",
       "Clean connecting wires using the sand paper.",
-      "Using connecting wires, set an electric circuit comprising of an elctromagnet, a battery, a variable resistance (a rheostat), plug, and an ammeter such that the axis of electromagnet lies closer and parallel to one of the side edge of the table, as shown in .1. Initally keep the sliding contact of the rheostat around its maximum. In such a situation, the magnitude of current through the coil will be minimum on inserting the key into the plug. .1 : The needle of the compass deflects when placed near an electromagnet",
+      "Using connecting wires, set an electric circuit comprising of an elctromagnet, a battery, a variable resistance (a rheostat), plug, and an ammeter such that the axis of electromagnet lies closer and parallel to one of the side edge of the table, 1. Initally keep the sliding contact of the rheostat around its maximum. In such a situation, the magnitude of current through the coil will be minimum on inserting the key into the plug. .1 : The needle of the compass deflects when placed near an electromagnet",
       "From one of the end of the electromagnet, draw a line PQ of more than 20 cm on the table along the axis of the electromagnet. Mark the divisons R, S, T, U at a regular inteval of 5 cm (say) on the line PQ.",
       "Place the compass needle on line PQ at point R near an end of the electromagnet such that the centre of compass coincides with the mark of point R. Rotate the compass such that its needle lies at 0°.",
       "Insert the key into the plug to allow the current flow through the coil wound round the soft iron core of the electromagnet. The core will become magnetized and will produce magnetic field around it. This will produce a deflection in the compass needle. By means of changing the position of variable connector on the rheostat, adjust the value of current through the coil such that a deflection of about 30° appears in the compass needle placed at point R. Note and record the value of current through the coil and deflection in the compass needle.",
@@ -11613,7 +11613,7 @@ window.EXPERIMENTS_10 = [
       "expId": 55
     },
     "theory": [
-      "A current carrying conductor placed in a magnetic field experiences a force (.1). If the direction of the field and that of current are mutually perpendicular to each other, then the force acting on the conductor will be perpendicular to both and that can be determined using the Fleming’s left-hand rule (.2). To study the force on a current-carrying conductor, an alminium rod (AB) can be placed in a magnetic field of a horse shoe magnet, as shown in .1. When current establishes in the conductor (aluminium rod), it gets displaced which verifies the existance of a force on the conductor. In this experiment we shall study the dependence of force on the conductor upon the direction of the magnetic field, and upon the magnitude and direction of the current through the conductor.",
+      "A current carrying conductor placed in a magnetic field experiences a force (.1). If the direction of the field and that of current are mutually perpendicular to each other, then the force acting on the conductor will be perpendicular to both and that can be determined using the Fleming’s left-hand rule (.2). To study the force on a current-carrying conductor, an alminium rod (AB) can be placed in a magnetic field of a horse shoe magnet, 1. When current establishes in the conductor (aluminium rod), it gets displaced which verifies the existance of a force on the conductor. In this experiment we shall study the dependence of force on the conductor upon the direction of the magnetic field, and upon the magnitude and direction of the current through the conductor.",
       "experiences a force perpendicular to its length and the magnetic field Laboratory Manual Science 232"
     ],
     "formulas": [
@@ -11714,7 +11714,7 @@ window.EXPERIMENTS_10 = [
     "procedure": [
       "Using clean connecting wires connect a conductor (a small aluminium rod) in series with dry cell holder (or a battery or a battery eliminator), an ammeter and a plug key. Do not insert the key into the plug.",
       "Suspend the aluminium rod on a wooden laboratory stand such that its length AB remains horizontal. Also place a strong horse shoe magnet on another wooden laboratory stand such that its north and south poles lie in the same vertical plane.",
-      "Align the two laboratory stands such that the aluminium rod lies between the two poles of the magnet with the magnetic field directed upwards, as shown in .1. Hold a cardboard just behind the magnet and aluminium rod assembly. Fix a graph paper on it to mark the deflection in aluminium rod. For this mark the initial position of the aluminium rod on the graph paper.",
+      "Align the two laboratory stands such that the aluminium rod lies between the two poles of the magnet with the magnetic field directed upwards, 1. Hold a cardboard just behind the magnet and aluminium rod assembly. Fix a graph paper on it to mark the deflection in aluminium rod. For this mark the initial position of the aluminium rod on the graph paper.",
       "Connect the aluminum rod in series with one cell (or set the battery eliminator on 2 V terminals) and insert the key into the plug to allow the current flow through the conductor. (Let the current flow through point B to A in the conductor.) Note and record the ammeter reading.",
       "Do you see any displacement in the conductor? In which direction it moves? Does it move towards the left? Examine that this displacement is in accordance with the fleming’s left-hand rule. For this stretch the thumb, fore finger and middle finger of your left hand such that they .2 : Fleming’s left-hand rule Thumb - Motion Field Current Force Field Current Sl. No. of cells Voltage of Current Displacement of aluminium rod (mm) No. cells used supply (V) through when current flows through it along the rod AB BA (deflection AB (deflection towards left) towards right)",
       "4 6.0 are mutually perpenducular (.2). Adjust your fore finger in such a way that it points in the direction of magnetic field (upwards), and the middle finger points in the direction of current (B to A) then your thumb must point towards the left direction. Measure the displacement of the aluminium rod AB, using the graph paper placed behind (step 3).",
@@ -11910,14 +11910,14 @@ window.EXPERIMENTS_10 = [
     ],
     "procedure": [
       "A. Existance of induced current in a coil due to the relative motion between a coil and magnet",
-      "Take a coil AB and connect it with a galvanometer as shown in .1.",
+      "Take a coil AB and connect it with a galvanometer 1.",
       "Take a strong bar magnet and move its north pole (or south pole) towards an end (say B) of the coil. Observe the position of needle of galvanometer. Is there any deflection in it? There is a momentary deflection in the galvanometer needle in one direction (say in right direction). What does this indicate? This indicates the presence of a current in the coil AB.",
       "Stop moving the bar magnet. What do you observe now? Does the galvanometer shows any reading? No. The deflection of the galvanometer becomes zero when the motion of the bar magnet stops. What does it mean?",
       "Now withdraw the north pole of the magnet away from the coil and observe the deflection in galvanometer. The galvanometer needle now deflects in the opposite side (that is in left side), depicting that the current is now set up in the direction opposite to the first.",
       "Move South Pole of the magnet towards the end B of the coil and observe the deflection in the galvanometer needle. .2 : Current is induced in coil-2 when current in coil-1 is changed Laboratory Manual Science 238",
       "Place the magnet stationary at a point near to the coil retaining its north pole towards the end B of the coil and observe it. The galvanometer needle deflects towards the right when the coil is moved towards the north pole of the magnet. Similarly, the needle moves towards the left when the coil is moved away. Deflection of galvanometer drops to zero when coil is kept stationary.",
       "Finally keep the coil and the magnet both stationery and observe the deflection. There is no deflection in the galvanometer. It is thus clear that motion of a magnet with respect to the coil produces an induced potential difference which sets up an induced electric current in the circuit as has been noticed by the deflection of galvanometer in above steps. Record your observations. B. Existance of induced current in a coil due to a change in the current through another coil placed close to it",
-      "Connect a coil (coil-1, say) of copper wire with a source (a cell or a battery), through a rheostat, an ammeter and a plug key, as shown in .2. Use clean connecting wires to make the circuit.",
+      "Connect a coil (coil-1, say) of copper wire with a source (a cell or a battery), through a rheostat, an ammeter and a plug key, 2. Use clean connecting wires to make the circuit.",
       "Bring another coil (coil-2) connected with a galvanometer close to the coil-1 circuit.",
       "Plug the key and allow a current to flow through coil-1. What do you observe? Does the galvanometer needle connected with coil-2 deflects. Yes it momentarily deflects. It stops at the zero mark as soon as the current in coil-1 becomes steady. (Adjust the variable connector of the rheostat to allow an appreciable current to flow through the coil-",
       "Note that a rheostat is basically a resistor of variable resistance. It is connected in series in a circuit to change the resistance in the circuit.)"
