@@ -866,19 +866,25 @@
 
   /* ---------- STAGE 3: PERFORM (All Interactive Simulation Engines) ---------- */
   function renderPerform(body, exp) {
+    const mats = (exp.materials || []).slice(0, 6);
+    const procCount = (exp.procedure || []).length;
     body.innerHTML = `
-      <div class="stage-eyebrow">Stage 3 of 8 · Interactive Virtual Bench</div>
+      <div class="stage-eyebrow">Stage 3 of 8 · Interactive First-Person Virtual Bench</div>
       <h1 class="stage-title">Perform: ${esc(exp.shortTitle)}</h1>
 
       <div class="sim-layout">
         <div class="sim-stage">
           <div class="fp-bar" id="fpShelf">
-            <span class="fp-bar-label">✋ Drag Tool to Canvas:</span>
-            ${(exp.materials || []).slice(0, 6).map(m => `<span class="fp-tool" data-mid="${esc(m.id)}" title="Drag onto the experiment canvas below">${realisticToolSvg(m)}<span>${esc(m.label.split('(')[0].trim().slice(0,18))}</span></span>`).join('')}
+            <div class="fp-bar-head">
+              <span class="fp-bar-label">✋ Drag (or tap) each tool onto the canvas below to perform hands-on:</span>
+              <span class="fp-progress-pill" id="fpProgPill">0 / ${mats.length} placed</span>
+            </div>
+            ${mats.map(m => `<span class="fp-tool" data-mid="${esc(m.id)}" title="${esc(m.label)}">${realisticToolSvg(m)}<span>${esc(m.label.split('(')[0].trim().slice(0,22))}</span></span>`).join('')}
           </div>
           <div id="simContainer"></div>
+          <div class="fp-bench-log" id="fpBenchLog"></div>
           <div class="captured-strip" id="capturedStrip"></div>
-          <div style="margin-top:16px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;">
+          <div style="margin-top:16px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;" id="fpActionRow">
             ${exp.observations?.captureImage ? `
               <label class="btn-secondary" style="cursor:pointer;">
                 📁 Upload Real Photo
@@ -889,10 +895,13 @@
         </div>
 
         <aside class="proc-sidebar">
-          <h3>Procedure Steps</h3>
-          <p style="font-size:13px;color:var(--ink-muted);margin:-8px 0 12px;">Click steps to tick them as you perform.</p>
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:4px;">
+            <h3 style="margin:0;">Procedure Steps</h3>
+            <span class="proc-progress-badge" id="procProgBadge">${state.checkedSteps.size} / ${procCount}</span>
+          </div>
+          <p style="font-size:13px;color:var(--ink-muted);margin:2px 0 12px;">Auto-ticks as you place tools — click any step to toggle.</p>
           ${(exp.procedure || []).map((st, i) => `
-            <div class="proc-step ${state.checkedSteps.has(i) ? 'checked' : ''}" onclick="toggleProcStep(${i}, this)">
+            <div class="proc-step ${state.checkedSteps.has(i) ? 'checked' : ''}" data-pidx="${i}" onclick="toggleProcStep(${i}, this)">
               <span class="pn">${state.checkedSteps.has(i) ? '✓' : i + 1}</span>
               <span>${esc(st)}</span>
             </div>
@@ -907,19 +916,79 @@
     `;
     renderCapStrip();
     mountSimulation($('#simContainer'), exp);
+    // Universal snapshot capture fallback so EVERY visual experiment lets students capture into Stage 4
+    const sc = $('#simContainer');
+    const ar = $('#fpActionRow');
+    if (sc && ar && !sc.innerHTML.includes('captureSvgElement')) {
+      const svg = sc.querySelector('svg');
+      if (svg) {
+        if (!svg.id) svg.id = 'activeSimSvg';
+        const btn = document.createElement('button');
+        btn.className = 'btn-secondary';
+        btn.textContent = '📷 Capture Bench Snapshot';
+        btn.onclick = () => {
+          const liveSvg = $('#simContainer svg');
+          if (liveSvg) captureSvgElement(liveSvg, exp.shortTitle);
+        };
+        ar.prepend(btn);
+      }
+    }
     wireFirstPersonShelf(exp);
   }
 
-  /* Lets students physically drag tools from their shelf straight onto the active experiment canvas! */
+  /* Lets students physically drag (or tap) tools from their shelf straight onto the active experiment canvas! */
   function wireFirstPersonShelf(exp) {
     const shelf = $('#fpShelf');
     const target = $('#simContainer');
+    const pill = $('#fpProgPill');
+    const log = $('#fpBenchLog');
     if (!shelf || !target) return;
-    shelf.querySelectorAll('.fp-tool').forEach(tool => {
+    const tools = [...shelf.querySelectorAll('.fp-tool')];
+    const usedSet = new Set();
+
+    const applyTool = (tool, mat) => {
+      if (usedSet.has(mat.id)) return;
+      usedSet.add(mat.id);
+      tool.classList.add('fp-used');
+      if (pill) {
+        pill.textContent = `${usedSet.size} / ${tools.length} placed`;
+        if (usedSet.size === tools.length) pill.classList.add('all-done');
+      }
+      const cleanName = mat.label.split('(')[0].trim();
+      playChime(660 + usedSet.size * 45, 0.08);
+      if (log) {
+        log.textContent = `✓ Applied "${cleanName}" to the bench (${usedSet.size}/${tools.length} tools ready)`;
+        log.classList.add('show');
+      }
+      toast(`✓ Applied "${cleanName}"!`);
+      // Auto-tick the next unchecked procedure step so the student feels real forward momentum
+      const procEls = [...document.querySelectorAll('.proc-step')];
+      const nextUnchecked = procEls.find(el => !el.classList.contains('checked'));
+      if (nextUnchecked) {
+        const idx = Number(nextUnchecked.dataset.pidx);
+        state.checkedSteps.add(idx);
+        nextUnchecked.classList.add('checked');
+        const pn = nextUnchecked.querySelector('.pn');
+        if (pn) pn.textContent = '✓';
+        const badge = $('#procProgBadge');
+        if (badge) badge.textContent = `${state.checkedSteps.size} / ${procEls.length}`;
+      }
+      // Safely trigger a simulation action button only when it starts/advances (never Reset or Capture!)
+      const actBtn = [...target.querySelectorAll('.btn-primary:not([disabled])')].find(b => {
+        const tx = b.textContent.toLowerCase();
+        return !tx.includes('capture') && !tx.includes('reset') && !tx.includes('off') && !tx.includes('↺');
+      });
+      if (actBtn && usedSet.size === 1) actBtn.click();
+    };
+
+    tools.forEach(tool => {
       const mat = (exp.materials || []).find(m => m.id === tool.dataset.mid);
       if (!mat) return;
       tool.addEventListener('pointerdown', ev => {
+        if (usedSet.has(mat.id)) return;
         ev.preventDefault();
+        const startX = ev.clientX, startY = ev.clientY;
+        let dragged = false;
         const ghost = document.createElement('div');
         ghost.className = 'drag-ghost';
         ghost.innerHTML = realisticToolSvg(mat);
@@ -927,6 +996,7 @@
         ghost.style.left = ev.clientX + 'px'; ghost.style.top = ev.clientY + 'px';
         document.body.appendChild(ghost);
         const onMove = me => {
+          if (Math.hypot(me.clientX - startX, me.clientY - startY) > 6) dragged = true;
           ghost.style.left = me.clientX + 'px'; ghost.style.top = me.clientY + 'px';
           const tr = target.getBoundingClientRect();
           const inside = me.clientX >= tr.left && me.clientX <= tr.right && me.clientY >= tr.top && me.clientY <= tr.bottom;
@@ -938,13 +1008,8 @@
           ghost.remove();
           target.classList.remove('fp-drop-active');
           const tr = target.getBoundingClientRect();
-          if (ue.clientX >= tr.left && ue.clientX <= tr.right && ue.clientY >= tr.top && ue.clientY <= tr.bottom) {
-            playChime(740, 0.09);
-            toast(`✓ Applied "${mat.label.split('(')[0].trim()}" to the experiment!`);
-            // Advance any primary action button inside the live simulation if present!
-            const actBtn = target.querySelector('.btn-primary:not([disabled])');
-            if (actBtn && !actBtn.textContent.includes('Capture')) actBtn.click();
-          }
+          const droppedOnBench = ue.clientX >= tr.left && ue.clientX <= tr.right && ue.clientY >= tr.top && ue.clientY <= tr.bottom;
+          if (droppedOnBench || !dragged) applyTool(tool, mat);
         };
         document.addEventListener('pointermove', onMove);
         document.addEventListener('pointerup', onUp);
@@ -957,6 +1022,9 @@
     else { state.checkedSteps.add(i); playChime(523, 0.06); }
     el.classList.toggle('checked', state.checkedSteps.has(i));
     el.querySelector('.pn').textContent = state.checkedSteps.has(i) ? '✓' : (i + 1);
+    const badge = $('#procProgBadge');
+    const total = document.querySelectorAll('.proc-step').length;
+    if (badge) badge.textContent = `${state.checkedSteps.size} / ${total}`;
   };
 
   function mountSimulation(box, exp) {
@@ -2834,36 +2902,124 @@
     render();
   }
 
+  function lerpHex(c1, c2, t) {
+    const p = h => [parseInt(h.slice(1,3),16), parseInt(h.slice(3,5),16), parseInt(h.slice(5,7),16)];
+    const a = p(c1), b = p(c2);
+    const m = (i) => Math.round(a[i] + (b[i] - a[i]) * Math.max(0, Math.min(1, t)));
+    return `rgb(${m(0)},${m(1)},${m(2)})`;
+  }
+
   function simChem10(box, exp) {
+    const id = exp.id;
+    const isSoap = [20, 21, 22].includes(id);
+    const isThermo = id === 3;
+    const isHeat = [2, 10, 14, 15, 18, 19].includes(id);
+    const isMetal = [1, 11, 12, 13].includes(id);
     const palettes = {
-      1: { before: '#3b82f6', after: '#86efac', ppt: '#b45309', label: 'CuSO₄ (Blue) → FeSO₄ (Pale Green) + Brown Cu deposit!' },
-      2: { before: '#f1f5f9', after: '#ffffff', ppt: '#e2e8f0', label: 'Clear solutions → Thick WHITE BaSO₄ precipitate!' },
-      3: { before: '#e0f2fe', after: '#fecaca', ppt: '', label: 'Exothermic heat released — thermometer rises!' },
-      4: { before: '#f8fafc', after: '#f472b6', ppt: '', label: 'Neutralisation / H₂ bubbles / Phenolphthalein colour shift!' },
-      5: { before: '#f472b6', after: '#f8fafc', ppt: '', label: 'NaOH turns pink → neutralised to colourless with HCl!' },
-      8: { before: '#fef9c3', after: '#dbeafe', ppt: '', label: 'Bleaching powder releases Cl₂ — bleaches moist litmus!' },
-      10: { before: '#2563eb', after: '#f8fafc', ppt: '', label: 'Blue CuSO₄·5H₂O → White anhydrous CuSO₄ + water drops!' },
-      14: { before: '#fb923c', after: '#4ade80', ppt: '', label: 'SO₂ turns orange K₂Cr₂O₇ paper bright GREEN!' },
-      15: { before: '#f1f5f9', after: '#f8fafc', ppt: '#cbd5e1', label: 'CO₂ turns clear lime water MILKY (CaCO₃↓)!' }
+      1: { before: '#2563eb', after: '#86efac', ppt: '#b45309', gas: false, label: 'Fe + CuSO₄(blue) → FeSO₄(pale green) + reddish-brown Cu on nail!' },
+      2: { before: '#e2e8f0', after: '#f8fafc', ppt: '#cbd5e1', gas: true, label: 'Clear Na₂SO₄ + BaCl₂ → Thick WHITE BaSO₄↓ precipitate!' },
+      3: { before: '#dbeafe', after: '#fca5a5', ppt: '', gas: false, label: 'Exothermic CaO+H₂O (+ΔT) vs Endothermic NH₄Cl+H₂O (−ΔT)!' },
+      4: { before: '#f8fafc', after: '#e0f2fe', ppt: '', gas: true, label: 'HCl + Zn/Na₂CO₃ → Rapid H₂/CO₂ bubbles + indicator shift!' },
+      5: { before: '#ec4899', after: '#f8fafc', ppt: '', gas: false, label: 'NaOH + phenolphthalein (pink) → colourless on adding HCl!' },
+      8: { before: '#fef08a', after: '#f8fafc', ppt: '#fde68a', gas: true, label: 'Bleaching powder releases Cl₂ — bleaches moist litmus white!' },
+      9: { before: '#e0f2fe', after: '#fbcfe8', ppt: '', gas: true, label: 'Na₂CO₃ vs NaHCO₃: brisk CO₂ effervescence & alkalinity test!' },
+      10: { before: '#2563eb', after: '#f1f5f9', ppt: '', gas: false, label: 'Blue CuSO₄·5H₂O → White anhydrous CuSO₄ + water droplets!' },
+      11: { before: '#3b82f6', after: '#cbd5e1', ppt: '#b45309', gas: true, label: 'Higher reactivity metal displaces lower metal (Mg>Al>Zn>Fe>Cu)!' },
+      12: { before: '#e0f2fe', after: '#bae6fd', ppt: '', gas: true, label: 'Metal + Water → Bubbles rate rises with reactivity & heat!' },
+      13: { before: '#f1f5f9', after: '#dcfce7', ppt: '', gas: true, label: 'Metal + Dil. Acid → H₂ gas pops near burning splint!' },
+      14: { before: '#fb923c', after: '#22c55e', ppt: '', gas: true, label: 'SO₂ turns orange K₂Cr₂O₇ paper bright GREEN!' },
+      15: { before: '#f1f5f9', after: '#ffffff', ppt: '#e2e8f0', gas: true, label: 'CO₂ gas turns clear lime water Ca(OH)₂ MILKY (CaCO₃↓)!' },
+      17: { before: '#f8fafc', after: '#fef3c7', ppt: '', gas: true, label: 'Ethanoic acid: vinegar smell, turns blue litmus red, CO₂ fizz!' },
+      18: { before: '#fef3c7', after: '#fed7aa', ppt: '', gas: true, label: 'CH₃COOH + C₂H₅OH (+H₂SO₄) → Sweet fruity ESTER layer!' },
+      19: { before: '#c084fc', after: '#f8fafc', ppt: '', gas: false, label: 'Alk. KMnO₄ (purple) decolourises as ethanol oxidises to acid!' },
+      20: { before: '#fef08a', after: '#f8fafc', ppt: '#fffbeb', gas: false, label: 'Oil + NaOH (heat) → Soap cake precipitated by NaCl (salting out)!' },
+      21: { before: '#e0f2fe', after: '#dbeafe', ppt: '', gas: false, label: 'Shaking compares foam/lather column height across soap samples!' },
+      22: { before: '#e0f2fe', after: '#f1f5f9', ppt: '#e2e8f0', gas: false, label: 'Soft water → rich lather | Hard water → white curdy Ca²⁺/Mg²⁺ scum!' }
     };
-    const p = palettes[exp.id] || { before: '#bae6fd', after: '#86efac', ppt: '#fef08a', label: (exp.results || [exp.aim])[0] };
-    let progress = 0;
+    const p = palettes[id] || { before: '#bae6fd', after: '#86efac', ppt: '#fef08a', gas: true, label: (exp.results || [exp.aim])[0] };
+    let progress = 0, mode = 0; // mode used for exo/endo or metal choice
+    const metals = [{n:'Mg',rate:10,col:'#cbd5e1'},{n:'Zn',rate:6,col:'#94a3b8'},{n:'Fe',rate:3.5,col:'#64748b'},{n:'Cu',rate:0,col:'#b45309'}];
     const render = () => {
-      const col = progress > 50 ? p.after : p.before;
+      const t = progress / 100;
+      const col = lerpHex(p.before, p.after, t);
+      let svgBody = '';
+      if (isSoap) {
+        const foamL = Math.round(t * (id === 22 ? 66 : 58));
+        const foamR = Math.round(t * (id === 22 ? 12 : 34));
+        svgBody = `
+          <rect x="0" y="218" width="560" height="42" fill="#d6cab8"/>
+          <g transform="translate(155,22)">
+            <rect x="0" y="0" width="58" height="156" rx="28" fill="#f8fafc" stroke="#334155" stroke-width="3"/>
+            <rect x="4" y="80" width="50" height="72" rx="24" fill="#7dd3fc" fill-opacity="0.72"/>
+            ${foamL>2?`<rect x="4" y="${80-foamL}" width="50" height="${foamL}" rx="12" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>`:''}
+            <text x="29" y="176" text-anchor="middle" font-family="monospace" font-size="11.5" font-weight="700">${id===22?'Soft Water':'Soap A'}</text>
+            <text x="29" y="190" text-anchor="middle" font-family="monospace" font-size="10" fill="#15803d">${foamL} mm foam</text>
+          </g>
+          <g transform="translate(345,22)">
+            <rect x="0" y="0" width="58" height="156" rx="28" fill="#f8fafc" stroke="#334155" stroke-width="3"/>
+            <rect x="4" y="80" width="50" height="72" rx="24" fill="${id===22?'#cbd5e1':'#93c5fd'}" fill-opacity="0.75"/>
+            ${foamR>2?`<rect x="4" y="${80-foamR}" width="50" height="${foamR}" rx="10" fill="${id===22?'#f1f5f9':'#fff'}" stroke="#94a3b8" stroke-width="1.5"/>`:''}
+            ${id===22 && t>0.3 ? `<rect x="6" y="132" width="46" height="18" rx="8" fill="#e2e8f0" stroke="#94a3b8"/>` : ''}
+            <text x="29" y="176" text-anchor="middle" font-family="monospace" font-size="11.5" font-weight="700">${id===22?'Hard Water':'Soap B'}</text>
+            <text x="29" y="190" text-anchor="middle" font-family="monospace" font-size="10" fill="#be123c">${id===22?'Curdy scum!':foamR+' mm foam'}</text>
+          </g>
+          <text x="280" y="246" text-anchor="middle" font-family="monospace" font-size="11.5" font-weight="700" fill="#0f172a">${t>0.4?esc(p.label.slice(0,72)):'Shake test tubes (drag slider) to compare lather & scum!'}</text>`;
+      } else if (isThermo) {
+        const exo = mode === 0;
+        const temp = exo ? +(25 + t * 19).toFixed(1) : +(25 - t * 11).toFixed(1);
+        const hCol = exo ? 46 + t * 72 : 46 - t * 28;
+        const liqCol = exo ? lerpHex('#dbeafe', '#fecaca', t) : lerpHex('#dbeafe', '#a5f3fc', t);
+        svgBody = `
+          <rect x="0" y="214" width="560" height="46" fill="#d6cab8"/>
+          <path d="M185,84 L185,204 Q185,212 195,212 L365,212 Q375,212 375,204 L375,84 Z" fill="${liqCol}" stroke="#334155" stroke-width="3.5"/>
+          <rect x="272" y="26" width="16" height="156" rx="8" fill="#fff" stroke="#334155" stroke-width="2.5"/>
+          <rect x="276" y="${174-hCol}" width="8" height="${hCol}" fill="#dc2626"/>
+          <circle cx="280" cy="182" r="13" fill="#dc2626"/>
+          <rect x="395" y="72" width="132" height="58" rx="12" fill="#0f172a"/>
+          <text x="461" y="95" text-anchor="middle" font-family="monospace" font-size="10.5" fill="#94a3b8">${exo?'EXOTHERMIC':'ENDOTHERMIC'}</text>
+          <text x="461" y="120" text-anchor="middle" font-family="monospace" font-size="22" font-weight="700" fill="${exo?'#f87171':'#38bdf8'}">${temp} °C</text>
+          <text x="280" y="246" text-anchor="middle" font-family="monospace" font-size="12" font-weight="700" fill="#0f172a">${exo?'CaO + H₂O releases heat (ΔT = +'+ (temp-25).toFixed(1) +' °C)':'NH₄Cl + H₂O absorbs heat (ΔT = '+ (temp-25).toFixed(1) +' °C)'}</text>`;
+      } else if (isHeat) {
+        const flameH = t > 0.05 ? 18 + t * 24 : 0;
+        svgBody = `
+          <rect x="0" y="214" width="560" height="46" fill="#d6cab8"/>
+          <rect x="135" y="168" width="24" height="46" fill="#475569"/>
+          ${flameH?`<path d="M147,${168-flameH} Q135,${160-flameH/2} 147,168 Q159,${160-flameH/2} 147,${168-flameH}" fill="#f97316"/>`:''}
+          <g transform="translate(152,112) rotate(-24)">
+            <rect x="0" y="0" width="132" height="36" rx="18" fill="${col}" stroke="#334155" stroke-width="3"/>
+            ${id===10 && t>0.3?`<circle cx="96" cy="10" r="3.5" fill="#38bdf8"/><circle cx="110" cy="18" r="3" fill="#38bdf8"/><circle cx="102" cy="24" r="3.2" fill="#38bdf8"/>`:''}
+          </g>
+          <path d="M268,72 L352,72 L352,172" fill="none" stroke="#64748b" stroke-width="5" stroke-linecap="round"/>
+          <rect x="330" y="114" width="44" height="98" rx="18" fill="${id===14?lerpHex('#fb923c','#22c55e',t):id===15?lerpHex('#e0f2fe','#ffffff',t):'#e0f2fe'}" stroke="#334155" stroke-width="3"/>
+          ${p.gas && t>0.18 ? [0,1,2,3].map(i=>`<circle cx="${345+(i%2)*14}" cy="${182-i*14-t*14}" r="4" fill="#fff" opacity="0.85"/>`).join('') : ''}
+          <text x="280" y="246" text-anchor="middle" font-family="monospace" font-size="11.5" font-weight="700" fill="#0f172a">${t>0.35?esc(p.label.slice(0,74)):'Apply heat & watch gas / colour / droplet formation!'}</text>`;
+      } else {
+        const met = metals[mode] || metals[2];
+        const bubCount = isMetal ? Math.round(t * met.rate * 1.4) : (p.gas ? Math.round(t * 7) : 0);
+        svgBody = `
+          <rect x="0" y="214" width="560" height="46" fill="#d6cab8"/>
+          <rect x="195" y="64" width="170" height="148" rx="14" fill="#fff" stroke="#334155" stroke-width="3.5"/>
+          <rect x="198" y="96" width="164" height="113" rx="10" fill="${col}" fill-opacity="0.84"/>
+          ${isMetal ? (id===1
+            ? `<rect x="272" y="42" width="16" height="54" rx="4" fill="#64748b" stroke="#1e293b" stroke-width="2"/><rect x="272" y="96" width="16" height="94" rx="3" fill="${lerpHex('#64748b','#b45309',t)}" stroke="#1e293b" stroke-width="2"/>`
+            : `<rect x="272" y="42" width="16" height="148" rx="4" fill="${met.col}" stroke="#1e293b" stroke-width="2"/>`) : `<path d="M276,20 L284,20 L282,52 L278,52 Z" fill="#475569"/>${t>0.05 && t<0.95?`<circle cx="280" cy="${60+(progress%35)}" r="4.5" fill="${p.after}"/>`:''}`}
+          ${p.ppt && t>0.3 ? `<rect x="204" y="${204-t*22}" width="152" height="${t*22}" rx="6" fill="${p.ppt}" opacity="0.9"/>` : ''}
+          ${Array.from({length:bubCount},(_,i)=>`<circle cx="${220+(i*27)%115}" cy="${192-((i*19+progress*0.7)%85)}" r="${3.5+(i%2)}" fill="#fff" opacity="0.88"/>`).join('')}
+          <text x="280" y="246" text-anchor="middle" font-family="monospace" font-size="11.5" font-weight="700" fill="#0f172a">${t>0.35?esc(p.label.slice(0,74)):'Mix reagent (slide forward) to observe live colour & gas changes!'}</text>`;
+      }
       box.innerHTML = `
-        <svg viewBox="0 0 560 250" style="width:100%;max-height:250px;background:#faf8f3;border-radius:16px;border:1px solid var(--border)">
-          <rect x="200" y="60" width="160" height="145" rx="14" fill="${col}" fill-opacity="0.78" stroke="#334155" stroke-width="3.5" style="transition:fill 0.55s ease"/>
-          ${progress>30 && p.ppt ? `<rect x="206" y="176" width="148" height="24" rx="6" fill="${p.ppt}"/>` : ''}
-          ${progress>30 ? [225,255,285,315,335].map((x,i)=>`<circle cx="${x}" cy="${160-(i%3)*24-progress*0.25}" r="5" fill="#fff" opacity="0.8"/>`).join('') : ''}
-          <text x="280" y="232" text-anchor="middle" font-family="monospace" font-size="12.5" font-weight="700" fill="#1e293b">${progress>50 ? esc(p.label.slice(0,72)) : 'Add reagent / slide reaction forward to see colour change!'}</text>
-        </svg>
+        <svg id="chem10Svg" viewBox="0 0 560 260" style="width:100%;max-height:270px;background:#f8fafc;border-radius:16px;border:2px solid var(--border)">${svgBody}</svg>
         <div class="sim-controls">
-          <div class="ctrl-group"><label>Reaction Progress (${progress}%)</label><input type="range" min="0" max="100" value="${progress}" oninput="window._c10P(this.value)"/></div>
-          <button class="btn-primary" style="padding:10px 18px;font-size:15px;" onclick="window._c10P(${progress>50?0:100})">${progress>50?'↺ Reset':'▶ Mix &amp; Watch Colour Change'}</button>
+          ${isThermo ? `<div class="chem-tube-tabs"><button class="chem-tube-tab ${mode===0?'active':''}" onclick="window._c10M(0)">🔥 Exothermic (NaOH/CaO)</button><button class="chem-tube-tab ${mode===1?'active':''}" onclick="window._c10M(1)">❄️ Endothermic (NH₄Cl)</button></div>` : ''}
+          ${isMetal && id !== 1 ? `<div class="chem-tube-tabs">${metals.map((m,i)=>`<button class="chem-tube-tab ${mode===i?'active':''}" onclick="window._c10M(${i})">${m.n}</button>`).join('')}</div>` : ''}
+          <div class="ctrl-group"><label>${isSoap?'Shaking Intensity':isHeat?'Heating Progress':'Reaction Progress'} (${progress}%)</label><input type="range" min="0" max="100" value="${progress}" oninput="window._c10P(this.value)"/></div>
+          <button class="btn-primary" style="padding:10px 18px;font-size:15px;" onclick="window._c10P(${progress>55?0:100})">${progress>55?'↺ Reset Bench':'▶ Run Reaction'}</button>
+          <button class="btn-secondary" style="padding:10px 16px;font-size:14px;" onclick="captureSvgElement(document.getElementById('chem10Svg'), '${esc(exp.shortTitle)}')">📷 Capture</button>
         </div>
       `;
     };
-    window._c10P = v => { progress = Number(v); playChime(progress>50?740:460, 0.08); render(); };
+    window._c10P = v => { progress = Number(v); playChime(progress>55?740:480, 0.06); render(); };
+    window._c10M = m => { mode = m; progress = Math.max(progress, 70); render(); };
     render();
   }
 
@@ -3564,8 +3720,8 @@
       case 'pythagoras': {
         const av = Math.max(2, Math.min(5, Math.round(p1))), bv = Math.max(2, Math.min(5, Math.round(p2)));
         const cv = Math.hypot(av, bv);
-        const sc = Math.min(18, Math.floor(92 / Math.max(av, bv)));
-        const ox = 200, oy = 162;
+        const sc = Math.min(13.5, Math.floor(68 / Math.max(av, bv)));
+        const ox = 205, oy = 178;
         const B = [ox, oy], A = [ox, oy - av*sc], C = [ox + bv*sc, oy];
         // Hypotenuse square outward normal
         const ux = (C[0]-A[0]), uy = (C[1]-A[1]);
@@ -3769,39 +3925,138 @@
   }
 
   function simElectrolysis10(box, exp) {
-    let on = false;
+    let on = false, volts = 6;
+    const isWater = exp.id === 16;
     const render = () => {
-      const isWater = exp.id === 16;
+      const h2h = on && isWater ? Math.min(72, 18 + volts * 5) : 0;
+      const o2h = Math.round(h2h / 2);
+      const glow = on ? Math.min(1, 0.35 + volts / 14) : 0;
       box.innerHTML = `
-        <svg viewBox="0 0 560 260" style="width:100%;background:#faf8f3;border-radius:16px;border:1px solid var(--border)">
-          <rect x="165" y="75" width="230" height="150" rx="12" fill="#e0f2fe" stroke="#334155" stroke-width="3"/>
-          <rect x="215" y="55" width="18" height="140" fill="#334155"/><rect x="327" y="55" width="18" height="140" fill="#334155"/>
-          <text x="224" y="212" text-anchor="middle" font-family="monospace" font-size="12" font-weight="700">Cathode (−)</text>
-          <text x="336" y="212" text-anchor="middle" font-family="monospace" font-size="12" font-weight="700">Anode (+)</text>
-          ${on ? [0,1,2,3,4,5].map(i=>`<circle cx="${218+(i%2)*10}" cy="${175-i*18}" r="5" fill="#fff"/>`).join('') : ''}
-          ${on ? [0,1,2].map(i=>`<circle cx="${336}" cy="${170-i*26}" r="5" fill="#fff"/>`).join('') : ''}
-          <circle cx="280" cy="36" r="20" fill="${on?'#fde047':'#cbd5e1'}" stroke="#334155" stroke-width="2.5"/>
-          <text x="280" y="246" text-anchor="middle" font-family="monospace" font-size="13" font-weight="700">${on ? (isWater?'H₂ : O₂ = 2 : 1 Gas Bubbles Evolving!':'Circuit CLOSED — Bulb Glows (Electrolyte Conducts!)') : 'Switch OFF — Close circuit to test'}</text>
+        <svg id="elec10Svg" viewBox="0 0 560 265" style="width:100%;max-height:275px;background:#faf8f3;border-radius:16px;border:2px solid var(--border)">
+          <rect x="0" y="218" width="560" height="47" fill="#d6cab8"/>
+          <rect x="165" y="88" width="230" height="130" rx="12" fill="#e0f2fe" stroke="#334155" stroke-width="3"/>
+          ${isWater
+            ? `<rect x="208" y="42" width="34" height="128" rx="8" fill="rgba(255,255,255,0.6)" stroke="#334155" stroke-width="2.2"/>
+               <rect x="210" y="44" width="30" height="${h2h}" rx="5" fill="#fde047" opacity="0.85"/>
+               <rect x="318" y="42" width="34" height="128" rx="8" fill="rgba(255,255,255,0.6)" stroke="#334155" stroke-width="2.2"/>
+               <rect x="320" y="44" width="30" height="${o2h}" rx="5" fill="#7dd3fc" opacity="0.85"/>
+               <text x="225" y="34" text-anchor="middle" font-family="monospace" font-size="11.5" font-weight="700">H₂ (${h2h?Math.round(h2h/2)+' mL':'0'})</text>
+               <text x="335" y="34" text-anchor="middle" font-family="monospace" font-size="11.5" font-weight="700">O₂ (${o2h?Math.round(o2h/2)+' mL':'0'})</text>`
+            : `<circle cx="280" cy="40" r="24" fill="${on?'#fde047':'#cbd5e1'}" opacity="${on?glow:1}" stroke="#334155" stroke-width="2.5"/>
+               <text x="280" y="45" text-anchor="middle" font-size="16">💡</text>`}
+          <rect x="218" y="96" width="14" height="106" fill="#334155"/><rect x="328" y="96" width="14" height="106" fill="#334155"/>
+          <text x="225" y="213" text-anchor="middle" font-family="monospace" font-size="10.5" font-weight="700">Cathode (−)</text>
+          <text x="335" y="213" text-anchor="middle" font-family="monospace" font-size="10.5" font-weight="700">Anode (+)</text>
+          ${on ? [0,1,2,3,4,5].map(i=>`<circle cx="${219+(i%2)*10}" cy="${182-i*16}" r="4.2" fill="#fff"/>`).join('') : ''}
+          ${on ? [0,1,2].map(i=>`<circle cx="${335}" cy="${178-i*24}" r="4.2" fill="#fff"/>`).join('') : ''}
+          <text x="280" y="248" text-anchor="middle" font-family="monospace" font-size="12.5" font-weight="700">${on ? (isWater?`V = ${volts}V · H₂ : O₂ volume = 2 : 1 exactly!`:`V = ${volts}V · Ions carry charge — bulb glows!`) : 'Switch OFF — close circuit to start electrolysis'}</text>
         </svg>
-        <div class="sim-controls"><button class="btn-primary" onclick="window._el10()">${on?'Turn Switch OFF':'⚡ Turn Power ON'}</button></div>
+        <div class="sim-controls">
+          <button class="btn-primary" onclick="window._el10()">${on?'⏹ Switch OFF':'⚡ Switch Power ON'}</button>
+          <div class="ctrl-group"><label>Battery Voltage (${volts} V)</label><input type="range" min="3" max="12" value="${volts}" oninput="window._elV(this.value)"/></div>
+          <button class="btn-secondary" onclick="captureSvgElement(document.getElementById('elec10Svg'), '${esc(exp.shortTitle)}')">📷 Capture</button>
+        </div>
       `;
     };
     window._el10 = () => { on = !on; playChime(on?820:420); render(); };
+    window._elV = v => { volts = Number(v); render(); };
     render();
   }
 
   function simBio10(box, exp) {
-    let run = false;
+    const id = exp.id;
+    let step = 0, mode = 0; // step: 0..100 progress slider
     const render = () => {
+      const t = step / 100;
+      let svg = '', hint = 'Slide progress forward or click Run Experiment to observe!';
+      if (id === 24 || id === 25) {
+        const starchCol = lerpHex('#dcfce7', '#1e1b4b', Math.max(0, (t - 0.5) * 2));
+        const maskCol = lerpHex('#4ade80', '#fde68a', Math.max(0, (t - 0.5) * 2));
+        svg = `<rect x="0" y="218" width="560" height="42" fill="#d6cab8"/>
+          <g transform="translate(175,42)">
+            ${id===25?`<path d="M-25,176 C-25,12 225,12 225,176 Z" fill="rgba(186,230,253,0.28)" stroke="#0284c7" stroke-width="2.8"/><rect x="135" y="148" width="44" height="22" rx="6" fill="#fef08a" stroke="#78350f"/><text x="157" y="163" text-anchor="middle" font-size="9" font-weight="700">KOH</text>`:`<circle cx="42" cy="-2" r="22" fill="#fde047" opacity="${0.35+t*0.6}"/>`}
+            <path d="M100,174 C100,115 28,95 28,68 C28,42 100,26 100,82 C100,26 172,42 172,68 C172,95 100,115 100,174 Z" fill="${starchCol}" stroke="#14532d" stroke-width="2.5"/>
+            <rect x="66" y="48" width="68" height="36" rx="4" fill="${t<0.5?'#1e293b':maskCol}" stroke="#0f172a" stroke-width="1.5"/>
+            <text x="100" y="70" text-anchor="middle" font-family="monospace" font-size="10" font-weight="700" fill="${t<0.5?'#fff':'#78350f'}">${id===25?'NO CO₂':'DARK'}</text>
+          </g>
+          <text x="280" y="246" text-anchor="middle" font-family="monospace" font-size="11.5" font-weight="700">${t<0.5?(id===25?'Step 1: KOH absorbs CO₂ inside bell jar':'Step 1: Black strip blocks sunlight'):(id===25?'Iodine Test: NO CO₂ → leaf stays brown-yellow!':'Iodine Test: Exposed = BLUE-BLACK (starch!), Covered = brown!')}</text>`;
+        hint = id===25?'KOH absorbs CO₂ → no starch formed':'Uncovered part makes starch → turns blue-black with iodine!';
+      } else if (id === 26 || id === 27) {
+        const lw = lerpHex('#e0f2fe', '#ffffff', t);
+        svg = `<rect x="0" y="218" width="560" height="42" fill="#d6cab8"/>
+          <polygon points="105,212 205,212 175,92 135,92" fill="${id===27?'#fef3c7':'#ecfdf5'}" stroke="#334155" stroke-width="3"/>
+          ${id===26
+            ? [128,148,168,138,158,176].map((x,i)=>`<ellipse cx="${x}" cy="${196-(i%2)*10}" rx="9" ry="6" fill="#84cc16" stroke="#365314"/>`).join('')
+            : `<rect x="115" y="152" width="80" height="56" rx="6" fill="#fde68a"/>${t>0.15?[128,148,168,154].map((x,i)=>`<circle cx="${x}" cy="${168-i*6-t*16}" r="4.5" fill="#fff"/>`).join(''):''}`}
+          <path d="M155,92 L155,58 L370,58 L370,168" fill="none" stroke="#64748b" stroke-width="6" stroke-linecap="round"/>
+          <rect x="342" y="102" width="56" height="110" rx="22" fill="${lw}" stroke="#334155" stroke-width="3"/>
+          ${t>0.2?[358,370,382].map((x,i)=>`<circle cx="${x}" cy="${186-i*14-t*12}" r="4.5" fill="#cbd5e1"/>`).join(''):''}
+          <text x="155" y="238" text-anchor="middle" font-family="monospace" font-size="11" font-weight="700">${id===26?'Germinating Seeds':'Yeast + Sugar (35°C)'}</text>
+          <text x="370" y="238" text-anchor="middle" font-family="monospace" font-size="11" font-weight="700">Lime Water (${t>0.4?'MILKY!':'Clear'})</text>`;
+        hint = 'CO₂ gas bubbles through bent tube → turns clear lime water milky (CaCO₃↓)!';
+      } else if (id === 28) {
+        const tubeA = lerpHex('#e0f2fe', '#1e1b4b', Math.max(0,(t-0.35)*1.5));
+        const tubeB = lerpHex('#e0f2fe', '#fde68a', Math.max(0,(t-0.35)*1.5));
+        svg = `<rect x="0" y="218" width="560" height="42" fill="#d6cab8"/>
+          <g transform="translate(155,24)"><rect width="62" height="142" rx="28" fill="#fff" stroke="#334155" stroke-width="3"/>
+            <rect x="4" y="56" width="54" height="82" rx="24" fill="${tubeA}"/>
+            <text x="31" y="164" text-anchor="middle" font-family="monospace" font-size="11" font-weight="700">Tube A</text>
+            <text x="31" y="178" text-anchor="middle" font-family="monospace" font-size="9.5" fill="#1d4ed8">Starch+Water</text></g>
+          <g transform="translate(340,24)"><rect width="62" height="142" rx="28" fill="#fff" stroke="#334155" stroke-width="3"/>
+            <rect x="4" y="56" width="54" height="82" rx="24" fill="${tubeB}"/>
+            <text x="31" y="164" text-anchor="middle" font-family="monospace" font-size="11" font-weight="700">Tube B</text>
+            <text x="31" y="178" text-anchor="middle" font-family="monospace" font-size="9.5" fill="#15803d">Starch+Saliva</text></g>
+          <text x="280" y="246" text-anchor="middle" font-family="monospace" font-size="11.5" font-weight="700">${t>0.5?'Iodine added: A turns BLUE-BLACK (starch!) · B stays BROWN (maltose!)':'Incubate at 37°C then add iodine drops'}</text>`;
+        hint = 'Salivary amylase in Tube B breaks starch into sugar — no blue-black colour!';
+      } else if (id === 29) {
+        const rx = 10 + t * 8, ry = 7 + t * 6;
+        const m1 = 5.0, m2 = +(m1 + t * 3.2).toFixed(2), pct = (((m2-m1)/m1)*100).toFixed(1);
+        svg = `<rect x="0" y="218" width="560" height="42" fill="#d6cab8"/>
+          <rect x="120" y="92" width="180" height="120" rx="14" fill="#bae6fd" stroke="#334155" stroke-width="3"/>
+          ${[[165,165],[210,180],[245,155],[190,145],[235,186]].map(([x,y])=>`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="#7c2d12" stroke="#451a03" stroke-width="1.5"/>`).join('')}
+          <rect x="345" y="76" width="170" height="114" rx="14" fill="#0f172a"/>
+          <text x="430" y="102" text-anchor="middle" font-family="monospace" font-size="11" fill="#94a3b8">MASS &amp; IMBIBITION</text>
+          <text x="430" y="132" text-anchor="middle" font-family="monospace" font-size="22" font-weight="700" fill="#fde047">${m2.toFixed(2)} g</text>
+          <text x="430" y="158" text-anchor="middle" font-family="monospace" font-size="12" fill="#6ee7b7">Initial m₁ = ${m1.toFixed(1)} g</text>
+          <text x="430" y="178" text-anchor="middle" font-family="monospace" font-size="12" fill="#7dd3fc">Water = +${pct}%</text>`;
+        hint = 'Endosmosis swells dry raisins: % water imbibed = (m₂ − m₁)/m₁ × 100';
+      } else if (id === 30) {
+        const sunX = mode === 0 ? 110 : 450;
+        const bend = (mode === 0 ? -1 : 1) * (15 + t * 52);
+        svg = `<rect x="0" y="218" width="560" height="42" fill="#d6cab8"/>
+          <circle cx="${sunX}" cy="58" r="26" fill="#fde047" stroke="#f59e0b" stroke-width="3"/>
+          <polygon points="240,214 320,214 308,164 252,164" fill="#b45309" stroke="#78350f" stroke-width="2.5"/>
+          <path d="M280,164 Q280,115 ${280+bend},82" fill="none" stroke="#16a34a" stroke-width="7" stroke-linecap="round"/>
+          <ellipse cx="${280+bend+10}" cy="76" rx="14" ry="7" fill="#22c55e" transform="rotate(${bend*0.4} ${280+bend} 76)"/>
+          <path d="M280,168 Q284,188 276,204" fill="none" stroke="#78350f" stroke-width="3.5"/>
+          <text x="280" y="246" text-anchor="middle" font-family="monospace" font-size="12" font-weight="700">Stem bends ${mode===0?'LEFT':'RIGHT'} toward light (+ve Phototropism) · Roots grow down (+ve Geotropism)</text>`;
+        hint = 'Move the window sunlight left/right to observe auxin-driven stem bending!';
+      } else {
+        const names = ['Potato (Eyes / Buds)', 'Bryophyllum (Leaf Margin)', 'Water Hyacinth (Offset)'];
+        const spr = 10 + t * 44;
+        svg = `<rect x="0" y="218" width="560" height="42" fill="#d6cab8"/>
+          ${mode===0
+            ? `<ellipse cx="280" cy="148" rx="108" ry="62" fill="#d6b48a" stroke="#78350f" stroke-width="3"/>${[[230,112],[280,96],[335,120]].map(([x,y])=>`<line x1="${x}" y1="${y}" x2="${x}" y2="${y-spr}" stroke="#16a34a" stroke-width="5" stroke-linecap="round"/><circle cx="${x}" cy="${y-spr}" r="7" fill="#4ade80"/>`).join('')}`
+            : mode===1
+              ? `<ellipse cx="280" cy="148" rx="115" ry="52" fill="#22c55e" stroke="#14532d" stroke-width="3"/>${[[205,112],[280,96],[355,112]].map(([x,y])=>`<line x1="${x}" y1="${y}" x2="${x}" y2="${y-spr*0.8}" stroke="#15803d" stroke-width="4"/><circle cx="${x}" cy="${y-spr*0.8}" r="8" fill="#86efac"/>`).join('')}`
+              : `<rect x="90" y="138" width="380" height="72" rx="10" fill="#bae6fd"/><line x1="185" y1="142" x2="${185+t*150}" y2="142" stroke="#16a34a" stroke-width="6"/><circle cx="185" cy="126" r="24" fill="#22c55e"/><circle cx="${185+t*150}" cy="126" r="${12+t*12}" fill="#4ade80"/>`}
+          <text x="280" y="246" text-anchor="middle" font-family="monospace" font-size="12.5" font-weight="700">${names[mode]} — Sprout Growth: ${Math.round(t*100)}%</text>`;
+        hint = 'Switch plant specimen tabs and drag growth slider to watch vegetative budding!';
+      }
       box.innerHTML = `
-        <div class="obs-grid">
-          <div class="card" style="background:#f8fafc;margin:0;"><h3>Control Setup</h3><p style="font-size:17px;">Normal baseline condition (reference comparison).</p><strong style="color:var(--ink-muted);">${run?'✓ No unexpected change':'Pending run'}</strong></div>
-          <div class="card" style="background:${run?'#f0fdf4':'#fff'};border-color:${run?'#4ade80':'var(--border)'};margin:0;"><h3>Experimental Setup</h3><p style="font-size:17px;">${esc(run ? (exp.results||[exp.aim])[0] : exp.aim)}</p><strong style="color:var(--green);">${run?'✓ Verified Outcome!':'Pending run'}</strong></div>
+        <svg id="bio10Svg" viewBox="0 0 560 260" style="width:100%;max-height:270px;background:#faf8f3;border-radius:16px;border:2px solid var(--border)">${svg}</svg>
+        <div class="sim-controls">
+          ${id===30?`<div class="chem-tube-tabs"><button class="chem-tube-tab ${mode===0?'active':''}" onclick="window._b10M(0)">☀️ Sun Left</button><button class="chem-tube-tab ${mode===1?'active':''}" onclick="window._b10M(1)">☀️ Sun Right</button></div>`:''}
+          ${id===32?`<div class="chem-tube-tabs"><button class="chem-tube-tab ${mode===0?'active':''}" onclick="window._b10M(0)">🥔 Potato</button><button class="chem-tube-tab ${mode===1?'active':''}" onclick="window._b10M(1)">🌿 Bryophyllum</button><button class="chem-tube-tab ${mode===2?'active':''}" onclick="window._b10M(2)">💧 Offset</button></div>`:''}
+          <div class="ctrl-group"><label>Progress / Time (${step}%)</label><input type="range" min="0" max="100" value="${step}" oninput="window._b10S(this.value)"/></div>
+          <button class="btn-primary" style="padding:10px 18px;" onclick="window._b10S(${step>60?0:100})">${step>60?'↺ Reset Lab':'▶ Run Experiment'}</button>
+          <button class="btn-secondary" style="padding:10px 16px;" onclick="captureSvgElement(document.getElementById('bio10Svg'), '${esc(exp.shortTitle)}')">📷 Capture</button>
         </div>
-        <div class="sim-controls"><button class="btn-primary" onclick="window._b10Run()">${run?'↺ Reset Lab':'▶ Run & Observe Result'}</button></div>
+        <p style="font-size:13.5px;color:var(--ink-soft);margin:8px 0 0;">${esc(hint)}</p>
       `;
     };
-    window._b10Run = () => { run = !run; playChime(run?740:440); render(); };
+    window._b10S = v => { step = Number(v); playChime(step>60?740:460, 0.06); render(); };
+    window._b10M = m => { mode = m; step = Math.max(step, 70); render(); };
     render();
   }
 
@@ -3830,20 +4085,44 @@
   }
 
   function simOpticsSpherical(box, exp, kind) {
-    let uMag = 45; const f = 20;
+    let uMag = exp.shortTitle.includes('f < u') ? 30 : (exp.shortTitle.includes('u = 2f') ? 40 : 52);
+    const f = 20, pxPerCm = 3.1, ox = 300, oy = 128, ho = 42;
     const render = () => {
       const u = -uMag;
-      const vRaw = kind === 'convex' ? 1 / ((1/f) + (1/u)) : 1 / ((-1/f) - (1/u));
-      const v = Number.isFinite(vRaw) && Math.abs(vRaw) < 400 ? vRaw.toFixed(1) : '∞';
-      const nature = uMag <= f ? 'Virtual, Erect, Magnified' : (Math.abs(uMag - 2*f) < 2 ? 'Real, Inverted, Same Size' : (uMag > 2*f ? 'Real, Inverted, Diminished' : 'Real, Inverted, Magnified'));
+      const fSigned = kind === 'convex' ? f : -f;
+      const denom = kind === 'convex' ? (1/fSigned) + (1/u) : (1/fSigned) - (1/u);
+      const vRaw = Math.abs(denom) > 0.002 ? 1/denom : Infinity;
+      const vShow = Number.isFinite(vRaw) && Math.abs(vRaw) < 280 ? vRaw.toFixed(1) : '∞';
+      const objX = ox + u * pxPerCm;
+      const imgX = Number.isFinite(vRaw) ? Math.max(24, Math.min(576, ox + vRaw * pxPerCm)) : null;
+      const m = Number.isFinite(vRaw) ? (kind === 'convex' ? vRaw / u : -vRaw / u) : null;
+      const imgH = m !== null ? Math.max(-88, Math.min(88, ho * m)) : 0;
+      const isVirt = kind === 'convex' ? uMag < f : uMag < f;
+      const nature = Math.abs(uMag - f) < 1 ? 'At ∞ (Parallel Rays)' : (isVirt ? 'Virtual, Erect, Magnified' : (Math.abs(uMag - 2*f) < 1.5 ? 'Real, Inverted, Same Size' : (uMag > 2*f ? 'Real, Inverted, Diminished' : 'Real, Inverted, Magnified')));
+      let rays = '';
+      if (kind === 'convex') {
+        rays += `<line x1="${objX}" y1="${oy-ho}" x2="${ox}" y2="${oy-ho}" stroke="#f59e0b" stroke-width="2.2"/>`;
+        rays += `<line x1="${ox}" y1="${oy-ho}" x2="${imgX??580}" y2="${imgX?oy-imgH:oy+40}" stroke="#f59e0b" stroke-width="2.2" ${isVirt?'stroke-dasharray="5 3"':''}/>`;
+        rays += `<line x1="${objX}" y1="${oy-ho}" x2="${imgX??580}" y2="${imgX?oy-imgH:oy+40}" stroke="#10b981" stroke-width="2.1"/>`;
+      } else {
+        rays += `<line x1="${objX}" y1="${oy-ho}" x2="${ox}" y2="${oy-ho}" stroke="#f59e0b" stroke-width="2.2"/>`;
+        if (imgX !== null) rays += `<line x1="${ox}" y1="${oy-ho}" x2="${imgX}" y2="${oy-imgH}" stroke="#f59e0b" stroke-width="2.2" ${isVirt?'stroke-dasharray="5 3"':''}/>`;
+        rays += `<line x1="${objX}" y1="${oy-ho}" x2="${ox}" y2="${oy}" stroke="#10b981" stroke-width="2"/>`;
+        if (imgX !== null) rays += `<line x1="${ox}" y1="${oy}" x2="${imgX}" y2="${oy-imgH}" stroke="#10b981" stroke-width="2" ${isVirt?'stroke-dasharray="5 3"':''}/>`;
+      }
       box.innerHTML = `
-        <svg id="sphSvg" viewBox="0 0 600 250" style="width:100%;max-height:250px;background:#faf8f3;border-radius:16px;border:1px solid var(--border)">
-          <line x1="20" y1="125" x2="580" y2="125" stroke="#64748b" stroke-width="2"/>
-          ${kind==='convex' ? `<ellipse cx="300" cy="125" rx="14" ry="88" fill="#bae6fd" stroke="#0284c7" stroke-width="3"/>` : `<path d="M315,40 Q285,125 315,210" fill="none" stroke="#1e293b" stroke-width="7"/>`}
-          <circle cx="${300-f*3}" cy="125" r="4" fill="#dc2626"/><text x="${300-f*3}" y="145" text-anchor="middle" font-size="11" font-family="monospace">F</text>
-          <circle cx="${300-f*6}" cy="125" r="4" fill="#dc2626"/><text x="${300-f*6}" y="145" text-anchor="middle" font-size="11" font-family="monospace">2F/C</text>
-          <line x1="${300-uMag*3}" y1="125" x2="${300-uMag*3}" y2="70" stroke="#1d4ed8" stroke-width="5"/>
-          <text x="300" y="232" text-anchor="middle" font-family="monospace" font-size="13" font-weight="700">u = −${uMag} cm | f = ${kind==='convex'?'+':'−'}${f} cm | v ≈ ${v} cm | ${nature}</text>
+        <svg id="sphSvg" viewBox="0 0 600 264" style="width:100%;max-height:270px;background:#faf8f3;border-radius:16px;border:2px solid var(--border)">
+          <line x1="20" y1="${oy}" x2="580" y2="${oy}" stroke="#64748b" stroke-width="2"/>
+          ${kind==='convex'
+            ? `<ellipse cx="${ox}" cy="${oy}" rx="12" ry="88" fill="#bae6fd" stroke="#0284c7" stroke-width="3"/>`
+            : `<path d="M${ox+14},38 Q${ox-16},${oy} ${ox+14},218" fill="none" stroke="#1e293b" stroke-width="7"/>`}
+          ${[-2*f,-f,f,2*f].map(d=>`<circle cx="${ox+d*pxPerCm}" cy="${oy}" r="3.8" fill="#dc2626"/><text x="${ox+d*pxPerCm}" y="${oy+16}" text-anchor="middle" font-size="10.5" font-family="monospace" font-weight="700">${Math.abs(d)===f?'F':'2F'}</text>`).join('')}
+          ${rays}
+          <line x1="${objX}" y1="${oy}" x2="${objX}" y2="${oy-ho}" stroke="#1d4ed8" stroke-width="4.5"/>
+          <polygon points="${objX},${oy-ho-8} ${objX-5},${oy-ho+2} ${objX+5},${oy-ho+2}" fill="#1d4ed8"/>
+          <text x="${objX}" y="${oy+16}" text-anchor="middle" font-size="10" font-family="monospace" fill="#1d4ed8" font-weight="700">Obj</text>
+          ${imgX !== null && Math.abs(uMag-f) >= 1 ? `<line x1="${imgX}" y1="${oy}" x2="${imgX}" y2="${oy-imgH}" stroke="#be123c" stroke-width="4" ${isVirt?'stroke-dasharray="5 3"':''}/><text x="${imgX}" y="${oy-imgH+(imgH>0?-8:16)}" text-anchor="middle" font-size="10" font-family="monospace" fill="#be123c" font-weight="700">Img</text>` : ''}
+          <text x="300" y="248" text-anchor="middle" font-family="monospace" font-size="12" font-weight="700">u=−${uMag} cm · f=${kind==='convex'?'+':'−'}${f} cm · v≈${vShow} cm · ${nature}</text>
         </svg>
         <div class="sim-controls">
           <div class="ctrl-group"><label>Object Distance |u| (${uMag} cm, f = ${f} cm)</label><input type="range" min="10" max="75" value="${uMag}" oninput="window._spU(this.value)"/></div>
@@ -3883,17 +4162,25 @@
   function simOpticsPrism(box) {
     let i = 45;
     const render = () => {
-      const dev = +(37 + Math.pow((i - 49)/10, 2) * 3.8).toFixed(1);
+      const n = 1.5, A = 60;
+      const r1 = Math.asin(Math.sin(i*Math.PI/180)/n) * 180 / Math.PI;
+      const r2 = A - r1;
+      const eRad = Math.asin(Math.min(0.99, n * Math.sin(r2*Math.PI/180)));
+      const e = +(eRad * 180 / Math.PI).toFixed(1);
+      const dev = +(i + e - A).toFixed(1);
+      const inY = 175 - (i - 30) * 1.1;
+      const outY = 132 + (dev - 36) * 1.6;
+      const cols = ['#ef4444','#f97316','#eab308','#22c55e','#3b82f6','#6366f1','#a855f7'];
       box.innerHTML = `
-        <svg id="prSvg" viewBox="0 0 560 270" style="width:100%;max-height:270px;background:#faf8f3;border-radius:16px;border:1px solid var(--border)">
-          <polygon points="280,45 160,220 400,220" fill="rgba(186,230,253,0.45)" stroke="#0284c7" stroke-width="3"/>
-          <line x1="90" y1="150" x2="215" y2="140" stroke="#1d4ed8" stroke-width="4"/>
-          <line x1="215" y1="140" x2="345" y2="140" stroke="#0f766e" stroke-width="4"/>
-          <line x1="345" y1="140" x2="475" y2="195" stroke="#15803d" stroke-width="4"/>
-          <text x="280" y="250" text-anchor="middle" font-family="monospace" font-size="13" font-weight="700">Prism A = 60° | ∠i = ${i}° | Deviation δ ≈ ${dev}° (min near 49°!)</text>
+        <svg id="prSvg" viewBox="0 0 560 270" style="width:100%;max-height:270px;background:#faf8f3;border-radius:16px;border:2px solid var(--border)">
+          <polygon points="280,42 155,216 405,216" fill="rgba(186,230,253,0.45)" stroke="#0284c7" stroke-width="3"/>
+          <line x1="65" y1="${inY}" x2="215" y2="138" stroke="#1e293b" stroke-width="4"/>
+          <line x1="215" y1="138" x2="345" y2="${132+(r1-26)*0.6}" stroke="#0f766e" stroke-width="3.2"/>
+          ${cols.map((c,k)=>`<line x1="345" y1="${132+(r1-26)*0.6}" x2="495" y2="${outY-18+k*9}" stroke="${c}" stroke-width="3"/>`).join('')}
+          <text x="280" y="252" text-anchor="middle" font-family="monospace" font-size="12" font-weight="700">A=60° · ∠i=${i}° · ∠r₁=${r1.toFixed(1)}° · ∠e=${e}° · Deviation δ=${dev}° (min ≈ 37° near 49°!)</text>
         </svg>
         <div class="sim-controls">
-          <div class="ctrl-group"><label>Angle of Incidence ∠i (${i}°)</label><input type="range" min="30" max="70" value="${i}" oninput="window._prI(this.value)"/></div>
+          <div class="ctrl-group"><label>Angle of Incidence ∠i (${i}°)</label><input type="range" min="32" max="70" value="${i}" oninput="window._prI(this.value)"/></div>
           <button class="btn-primary" style="padding:10px 18px;font-size:15px;" onclick="captureSvgElement(document.getElementById('prSvg'), 'Prism Deviation ∠i=${i}°')">📷 Capture Ray Diagram</button>
         </div>
       `;
@@ -3903,21 +4190,41 @@
   }
 
   function simElectric10(box, exp) {
-    let V = 6, r1 = 5, r2 = 10, mode = exp.id === 51 ? 'parallel' : 'series';
+    let V = 6, r1 = 6, r2 = 12, mode = exp.id === 51 ? 'parallel' : 'series', sw = true;
     const render = () => {
       const Req = exp.id >= 50 ? (mode === 'series' ? r1 + r2 : +((r1*r2)/(r1+r2)).toFixed(2)) : r1;
-      const I = +(V / Req).toFixed(2);
+      const I = sw ? +(V / Req).toFixed(2) : 0;
+      const wires = mode === 'parallel' && exp.id >= 50
+        ? `<rect x="210" y="42" width="140" height="22" rx="4" fill="#fde68a" stroke="#b45309" stroke-width="2"/><text x="280" y="57" text-anchor="middle" font-family="monospace" font-size="11" font-weight="700">R₁=${r1}Ω</text>
+           <line x1="175" y1="53" x2="210" y2="53" stroke="#1e293b" stroke-width="3"/><line x1="350" y1="53" x2="385" y2="53" stroke="#1e293b" stroke-width="3"/>
+           <rect x="210" y="84" width="140" height="22" rx="4" fill="#bbf7d0" stroke="#15803d" stroke-width="2"/><text x="280" y="99" text-anchor="middle" font-family="monospace" font-size="11" font-weight="700">R₂=${r2}Ω</text>
+           <line x1="175" y1="53" x2="175" y2="95" stroke="#1e293b" stroke-width="3"/><line x1="385" y1="53" x2="385" y2="95" stroke="#1e293b" stroke-width="3"/>
+           <line x1="175" y1="95" x2="210" y2="95" stroke="#1e293b" stroke-width="3"/><line x1="350" y1="95" x2="385" y2="95" stroke="#1e293b" stroke-width="3"/>`
+        : `<rect x="195" y="54" width="${exp.id>=50?76:165}" height="24" rx="4" fill="#fde68a" stroke="#b45309" stroke-width="2"/><text x="${exp.id>=50?233:277}" y="70" text-anchor="middle" font-family="monospace" font-size="11" font-weight="700">R₁=${r1}Ω</text>
+           ${exp.id>=50?`<line x1="271" y1="66" x2="294" y2="66" stroke="#1e293b" stroke-width="3"/><rect x="294" y="54" width="76" height="24" rx="4" fill="#bbf7d0" stroke="#15803d" stroke-width="2"/><text x="332" y="70" text-anchor="middle" font-family="monospace" font-size="11" font-weight="700">R₂=${r2}Ω</text>`:''}`;
       box.innerHTML = `
-        <div class="readout-row" style="margin-top:0;">
+        <svg id="elecCircSvg" viewBox="0 0 560 225" style="width:100%;max-height:240px;background:#faf8f3;border-radius:16px;border:2px solid var(--border)">
+          <path d="${mode==='parallel' && exp.id>=50 ? 'M110,66 L175,66 M385,66 L450,66 L450,175 L110,175 L110,66' : 'M110,66 L195,66 M370,66 L450,66 L450,175 L110,175 L110,66'}" fill="none" stroke="#1e293b" stroke-width="3.2"/>
+          ${wires}
+          <circle cx="450" cy="122" r="20" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2.5"/><text x="450" y="126" text-anchor="middle" font-family="monospace" font-size="12" font-weight="700">A</text>
+          <text x="480" y="126" font-family="monospace" font-size="11" font-weight="700" fill="#1d4ed8">${I}A</text>
+          <rect x="240" y="156" width="80" height="38" rx="8" fill="#0f172a"/><text x="280" y="180" text-anchor="middle" font-family="monospace" font-size="13" font-weight="700" fill="#fde047">${V} V</text>
+          <circle cx="110" cy="122" r="18" fill="${sw?'#dcfce7':'#fee2e2'}" stroke="${sw?'#16a34a':'#dc2626'}" stroke-width="2.5"/><text x="110" y="126" text-anchor="middle" font-family="monospace" font-size="10.5" font-weight="700">${sw?'ON':'OFF'}</text>
+          ${sw?[0,1,2,3].map(i=>`<circle cx="${145+i*88}" cy="175" r="4" fill="#2563eb"/>`).join(''):''}
+          <text x="280" y="213" text-anchor="middle" font-family="monospace" font-size="12" font-weight="700">Req = ${Req} Ω · I = V/R = ${I} A · Power P = VI = ${(V*I).toFixed(1)} W</text>
+        </svg>
+        <div class="readout-row" style="margin-top:10px;">
           <div class="readout"><small>Voltage (V)</small><strong>${V} V</strong></div>
           <div class="readout"><small>Current (I)</small><strong>${I} A</strong></div>
-          <div class="readout"><small>Equiv. Resistance</small><strong>${Req} Ω</strong></div>
-          <div class="readout"><small>Power (P = VI)</small><strong>${(V*I).toFixed(1)} W</strong></div>
+          <div class="readout"><small>Equiv. R</small><strong>${Req} Ω</strong></div>
+          <div class="readout"><small>Power</small><strong>${(V*I).toFixed(1)} W</strong></div>
         </div>
         <div class="sim-controls">
-          <div class="ctrl-group"><label>Power Supply V (${V} V)</label><input type="range" min="1" max="12" value="${V}" oninput="window._eV(this.value)"/></div>
+          <button class="btn-primary" style="padding:9px 15px;" onclick="window._eSw()">${sw?'⏹ Open Switch':'⚡ Close Switch'}</button>
+          <div class="ctrl-group"><label>Battery V (${V} V)</label><input type="range" min="1" max="12" value="${V}" oninput="window._eV(this.value)"/></div>
           <div class="ctrl-group"><label>R₁ (${r1} Ω)</label><input type="range" min="2" max="20" value="${r1}" oninput="window._eR1(this.value)"/></div>
           ${exp.id>=50?`<div class="ctrl-group"><label>R₂ (${r2} Ω)</label><input type="range" min="2" max="20" value="${r2}" oninput="window._eR2(this.value)"/></div><div class="seg-btns"><button class="seg-btn ${mode==='series'?'active':''}" onclick="window._eM('series')">Series</button><button class="seg-btn ${mode==='parallel'?'active':''}" onclick="window._eM('parallel')">Parallel</button></div>`:''}
+          <button class="btn-secondary" style="padding:9px 14px;" onclick="captureSvgElement(document.getElementById('elecCircSvg'), 'Circuit Exp ${exp.id}')">📷 Capture</button>
         </div>
       `;
     };
@@ -3925,29 +4232,60 @@
     window._eR1 = v => { r1 = Number(v); render(); };
     window._eR2 = v => { r2 = Number(v); render(); };
     window._eM = m => { mode = m; render(); };
+    window._eSw = () => { sw = !sw; playChime(sw?780:380); render(); };
     render();
   }
 
   function simMagnet10(box, exp) {
-    let pos = 0, flipped = false;
+    let pos = 0, flipped = false, turns = 8;
     const render = () => {
-      const defl = exp.id === 56 ? (pos === 0 ? 0 : (pos > 0 ? 35 : -35)) : (flipped ? -45 : 45);
+      let inner = '';
+      if (exp.id === 56) {
+        const defl = pos === 0 ? 0 : Math.max(-52, Math.min(52, pos * 5));
+        const rad = (defl - 90) * Math.PI / 180;
+        inner = `<rect x="${90+pos*6}" y="106" width="68" height="36" rx="4" fill="#dc2626"/><text x="${124+pos*6}" y="130" text-anchor="middle" fill="#fff" font-family="monospace" font-size="14" font-weight="700">N</text>
+          <rect x="${158+pos*6}" y="106" width="68" height="36" rx="4" fill="#1d4ed8"/><text x="${192+pos*6}" y="130" text-anchor="middle" fill="#fff" font-family="monospace" font-size="14" font-weight="700">S</text>
+          ${[0,1,2,3,4].map(i=>`<ellipse cx="${265+i*12}" cy="124" rx="7" ry="40" fill="none" stroke="#b45309" stroke-width="4"/>`).join('')}
+          <path d="M265,84 L388,84 L388,96 M313,164 L388,164 L388,152" fill="none" stroke="#b45309" stroke-width="2.6"/>
+          <circle cx="430" cy="124" r="54" fill="#fff" stroke="#1e293b" stroke-width="3.5"/>
+          <line x1="430" y1="124" x2="${430+Math.cos(rad)*42}" y2="${124+Math.sin(rad)*42}" stroke="#dc2626" stroke-width="3.5" stroke-linecap="round"/>
+          <text x="430" y="160" text-anchor="middle" font-family="monospace" font-size="11" font-weight="700">G: ${defl}°</text>
+          <text x="280" y="232" text-anchor="middle" font-family="monospace" font-size="12.5" font-weight="700">${defl===0?'Move magnet in/out to induce current in coil!':`Faraday Induction! Galvanometer needle deflects ${defl}°`}</text>`;
+      } else if (exp.id === 53) {
+        inner = `<rect x="135" y="70" width="290" height="108" rx="14" fill="#f1f5f9" stroke="#64748b" stroke-width="2.5"/>
+          ${[26,50,74].map(r=>`<ellipse cx="280" cy="124" rx="${r*1.8}" ry="${r*0.58}" fill="none" stroke="#7c3aed" stroke-width="2.2" stroke-dasharray="6 3"/>`).join('')}
+          <line x1="280" y1="16" x2="280" y2="212" stroke="#1e293b" stroke-width="7"/>
+          <text x="280" y="236" text-anchor="middle" font-family="monospace" font-size="12.5" font-weight="700">Current ${flipped?'DOWN ↓ (Clockwise circles)':'UP ↑ (Anticlockwise circles — Right-Hand Thumb Rule!)'}</text>`;
+      } else if (exp.id === 54) {
+        inner = `<rect x="165" y="108" width="230" height="32" rx="6" fill="#64748b" stroke="#1e293b" stroke-width="2.5"/>
+          ${Array.from({length:turns},(_,i)=>`<ellipse cx="${182+i*(196/turns)}" cy="124" rx="7" ry="26" fill="none" stroke="#b45309" stroke-width="3.5"/>`).join('')}
+          <text x="280" y="192" text-anchor="middle" font-family="monospace" font-size="12" fill="#0f766e" font-weight="700">📎 Paperclips attracted: ${flipped?0:turns*2}</text>
+          <text x="280" y="234" text-anchor="middle" font-family="monospace" font-size="12.5" font-weight="700">Solenoid (${turns} turns) · Power ${flipped?'OFF (No magnetism)':'ON (Strong Electromagnet!)'}</text>`;
+      } else if (exp.id === 55) {
+        const kick = flipped ? -36 : 36;
+        inner = `<path d="M190,56 L190,185 Q190,210 215,210 L345,210 Q370,210 370,185 L370,56" fill="none" stroke="#475569" stroke-width="22"/>
+          <rect x="${268+kick}" y="82" width="24" height="72" rx="5" fill="#f59e0b" stroke="#78350f" stroke-width="2.5"/>
+          <text x="280" y="236" text-anchor="middle" font-family="monospace" font-size="12.5" font-weight="700">Conductor kicks ${flipped?'LEFT ←':'RIGHT →'} (Fleming's Left-Hand Rule!)</text>`;
+      } else {
+        inner = `<rect x="190" y="100" width="90" height="44" rx="5" fill="${flipped?'#1d4ed8':'#dc2626'}"/><text x="235" y="128" text-anchor="middle" fill="#fff" font-family="monospace" font-size="16" font-weight="700">${flipped?'S':'N'}</text>
+          <rect x="280" y="100" width="90" height="44" rx="5" fill="${flipped?'#dc2626':'#1d4ed8'}"/><text x="325" y="128" text-anchor="middle" fill="#fff" font-family="monospace" font-size="16" font-weight="700">${flipped?'N':'S'}</text>
+          <path d="M195,100 C195,28 365,28 365,100" fill="none" stroke="#7c3aed" stroke-width="2.5" stroke-dasharray="5 3"/>
+          <path d="M195,144 C195,216 365,216 365,144" fill="none" stroke="#7c3aed" stroke-width="2.5" stroke-dasharray="5 3"/>
+          <text x="280" y="238" text-anchor="middle" font-family="monospace" font-size="12.5" font-weight="700">Field lines: ${flipped?'Reversed! S ← N':'Outside N → S · Inside S → N (Closed loops!)'}</text>`;
+      }
       box.innerHTML = `
-        <svg id="mgSvg" viewBox="0 0 560 250" style="width:100%;max-height:250px;background:#faf8f3;border-radius:16px;border:1px solid var(--border)">
-          <rect x="${150+pos*6}" y="100" width="90" height="44" rx="5" fill="#dc2626"/><text x="${195+pos*6}" y="128" text-anchor="middle" fill="#fff" font-family="monospace" font-size="16" font-weight="700">N</text>
-          <rect x="${240+pos*6}" y="100" width="90" height="44" rx="5" fill="#1d4ed8"/><text x="${285+pos*6}" y="128" text-anchor="middle" fill="#fff" font-family="monospace" font-size="16" font-weight="700">S</text>
-          <path d="M160,100 C160,30 320,30 320,100" fill="none" stroke="#7c3aed" stroke-width="2.5" stroke-dasharray="5 3"/>
-          <path d="M160,144 C160,214 320,214 320,144" fill="none" stroke="#7c3aed" stroke-width="2.5" stroke-dasharray="5 3"/>
-          <text x="280" y="238" text-anchor="middle" font-family="monospace" font-size="13" font-weight="700">${exp.id===56?`Galvanometer Deflection: ${defl}° ${defl===0?'(Move magnet to induce!)':'(Induced Current!)'}`:`Compass / Field Direction: ${flipped?'Reversed!':'Normal N → S'}`}</text>
-        </svg>
+        <svg id="mgSvg" viewBox="0 0 560 250" style="width:100%;max-height:255px;background:#faf8f3;border-radius:16px;border:2px solid var(--border)">${inner}</svg>
         <div class="sim-controls">
-          ${exp.id===56?`<div class="ctrl-group"><label>Move Magnet Speed/Position</label><input type="range" min="-10" max="10" value="${pos}" oninput="window._mgP(this.value)"/></div>`:`<button class="btn-primary" onclick="window._mgF()">⇄ Reverse Polarity / Current</button>`}
+          ${exp.id===56?`<div class="ctrl-group"><label>Move Magnet Speed/Pos (${pos})</label><input type="range" min="-10" max="10" value="${pos}" oninput="window._mgP(this.value)"/></div>`:''}
+          ${exp.id===54?`<div class="ctrl-group"><label>Coil Turns (${turns})</label><input type="range" min="4" max="14" value="${turns}" oninput="window._mgT(this.value)"/></div>`:''}
+          ${exp.id!==56?`<button class="btn-primary" onclick="window._mgF()">⇄ ${exp.id===54?'Toggle Current ON/OFF':'Reverse Polarity / Current'}</button>`:''}
           <button class="btn-secondary" onclick="captureSvgElement(document.getElementById('mgSvg'), 'Magnetic Field Exp ${exp.id}')">📷 Capture</button>
         </div>
       `;
     };
     window._mgP = v => { pos = Number(v); render(); };
-    window._mgF = () => { flipped = !flipped; render(); };
+    window._mgT = v => { turns = Number(v); render(); };
+    window._mgF = () => { flipped = !flipped; playChime(flipped?440:720); render(); };
     render();
   }
 

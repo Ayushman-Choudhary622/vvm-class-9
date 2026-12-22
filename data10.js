@@ -15,7 +15,7 @@ window.EXPERIMENTS_10 = [
     "theory": [
       "Iron displaces copper ions from an aqueous solution of copper sulphate. It is a single displacement reaction of one metal by another metal. Iron is placed above copper in the activity series. Elements placed above in this series are more reactive than those placed below them. Thus iron is more reactive than copper. In this reaction, metallic iron is converted into ferrous ion (Fe2+) and cupric ion (Cu2 +) is converted into metallic copper.",
       "Fe (s) + Cu2 + (aq) → Fe2+ (aq) + Cu (s). Magnesium forms magnesium oxide on burning in presence of air. It is a combination reaction between two elements. Magnesium oxide is basic in nature and thus its aqueous solution turns red litmus blue.",
-      "2Mg (s) + O₂ (g) → 2MgO (s) Laboratory Manual Science 16"
+      "2Mg (s) + O₂ (g) → 2MgO (s)"
     ],
     "formulas": [
       {
@@ -248,7 +248,7 @@ window.EXPERIMENTS_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "Why is it suggested to wear dark coloured goggles while watching the burning of magnesium ribbon in air? Laboratory Manual Science 18",
+        "q": "Why is it suggested to wear dark coloured goggles while watching the burning of magnesium ribbon in air?",
         "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
       }
     ]
@@ -478,7 +478,7 @@ window.EXPERIMENTS_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "Fill in the blanks: (a) Sodium sulphate and barium chloride are _______ (ionic/ covalent) compounds. Laboratory Manual Science 22 (b) As the white precipitate of barium sulphate is formed __________ (immediately/sometime after mixing the two solutions), the reaction between ___________ (ionic/ covalent) compounds is ______________ (instantaneous/ slow).",
+        "q": "Fill in the blanks: (a) Sodium sulphate and barium chloride are _______ (ionic/ covalent) compounds. (b) As the white precipitate of barium sulphate is formed __________ (immediately/sometime after mixing the two solutions), the reaction between ___________ (ionic/ covalent) compounds is ______________ (instantaneous/ slow).",
         "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
       },
       {
@@ -580,7 +580,7 @@ window.EXPERIMENTS_10 = [
       },
       {
         "id": "m3_7",
-        "label": "a glass rod. Laboratory Manual Science 26 Sl. Reactants of Inital temperature...",
+        "label": "a glass rod. Sl. Reactants of Inital temperature...",
         "kind": "chemical"
       }
     ],
@@ -714,7 +714,7 @@ window.EXPERIMENTS_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "What precautions did you take while measuring the temperature of a reaction mixture? Laboratory Manual Science 28",
+        "q": "What precautions did you take while measuring the temperature of a reaction mixture?",
         "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
       }
     ]
@@ -942,7 +942,7 @@ window.EXPERIMENTS_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "How can the deposits of carbonates and hydrogencarbonates on the metal surface be cleaned? Laboratory Manual Science 32",
+        "q": "How can the deposits of carbonates and hydrogencarbonates on the metal surface be cleaned?",
         "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
       }
     ]
@@ -1081,7 +1081,7 @@ window.EXPERIMENTS_10 = [
       "Always carry out the test for hydrogen with a very small volume of gas.",
       "Handle hydrochloric acid and sodium hydroxide solutions very carefully.",
       "Shake the solutions and reaction mixtures carefully without spilling.",
-      "Care must be taken while performing the combustion test. Laboratory Manual Science 34"
+      "Care must be taken while performing the combustion test."
     ],
     "sourcesOfError": [],
     "teacherNotes": [],
@@ -1265,7 +1265,7 @@ window.EXPERIMENTS_10 = [
       }
     ],
     "procedure": [
-      "Using a sand paper, clean the insulation layers from the ends of connecting wires. Laboratory Manual Science 36 .1 : Continuity test through an electrolyte",
+      "Using a sand paper, clean the insulation layers from the ends of connecting wires. .1 : Continuity test through an electrolyte",
       "Take a dry rubber cork and fix two iron nails in it at a distance. The two nails will work as two electrodes. Also connect these two nails, separately, with connecting wires.",
       "Draw a circuit diagram for performing a continuity test in an clectric circuit that contains either an acid or a base or a salt solution as a part of it (see .1). Observe how different components like the dry cells (or battery or battery eliminator), torch bulb, a plug key, and the solution are connected in the circuit.",
       "Take nearly 100 mL distilled water in each of the four beakers (250 mL). Label them as beakers A, B, C, and D respectively.",
@@ -1303,7 +1303,7 @@ window.EXPERIMENTS_10 = [
       "The ends of the connecting wires must be cleaned and connected tightly with the other components of the circuit.",
       "The acidic concentration in the distilled water must be highly dilute otherwise the nails will start reacting with the acid.",
       "The nails must be partially dipped inside the liquid while performing electric continuity test.",
-      "The rubber cork must be washed and dried after every test and before dipping it in another liquid solution. Laboratory Manual Science 38"
+      "The rubber cork must be washed and dried after every test and before dipping it in another liquid solution."
     ],
     "sourcesOfError": [],
     "teacherNotes": [
@@ -1419,7 +1419,7 @@ window.EXPERIMENTS_10 = [
       },
       {
         "id": "m7_4",
-        "label": "a glass rod. Laboratory Manual Science 40 Sl. No. Sample Approximate pH 1. Di...",
+        "label": "a glass rod. Sl. No. Sample Approximate pH 1. Di...",
         "kind": "chemical"
       },
       {
@@ -1456,7 +1456,7 @@ window.EXPERIMENTS_10 = [
       },
       {
         "id": "c7_4",
-        "text": "Set up / prepare a glass rod. Laboratory Manual Science 40 Sl. No. Sample Approximate pH 1. Di...",
+        "text": "Set up / prepare a glass rod. Sl. No. Sample Approximate pH 1. Di...",
         "requires": "m7_4"
       },
       {
@@ -1571,7 +1571,7 @@ window.EXPERIMENTS_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "On opening the soda water bottle the dissolved CO₂ comes out, would the pH of the solution increase or decrease as the gas comes out? Explain your answer either way. Laboratory Manual Science 42",
+        "q": "On opening the soda water bottle the dissolved CO₂ comes out, would the pH of the solution increase or decrease as the gas comes out? Explain your answer either way.",
         "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
       }
     ]
@@ -1694,7 +1694,7 @@ window.EXPERIMENTS_10 = [
     ],
     "precautions": [
       "Handle the sample solutions and sulphuric acid carefully. These must not touch your skin.",
-      "Glass rod used for one sample solution should be used for the other sample solution only after washing it with water. Laboratory Manual Science 44"
+      "Glass rod used for one sample solution should be used for the other sample solution only after washing it with water."
     ],
     "sourcesOfError": [],
     "teacherNotes": [
@@ -1778,7 +1778,7 @@ window.EXPERIMENTS_10 = [
       "Washing soda (Na₂CO₃.10H₂O) and baking soda (mainly NaHCO₃) are white solids. Their aqueous solutions are alkaline and turn red litmus blue.",
       "Carbonates and hydrogencarbonates react with dilute acids and produce carbon dioxide gas which turns lime water milky.",
       "→ 2- - 3 2 2 3 CO (aq)+H O (l) H CO (aq)+2OH (aq) HCO3 – (aq) + H₂O (l) → H2CO3 (aq) + OH– (aq) Na₂CO₃ (s) + 2HCl (aq) → 2NaCl (aq) + H₂O (l) + CO₂ (g) NaHCO₃ (s) + HCl (aq) → NaCl (aq) + H₂O (l) + CO₂ (g) Ca(OH)₂ (aq) + CO₂ (g) → CaCO₃ (s) + H₂O (l) On passing excess of CO₂ through limewater, calcium hydrogencarbonate is formed. It is soluble in water and forms a colourless solution.",
-      "CaCO₃ (s) + H₂O (l) + CO₂ (g) → Ca(HCO₃)₂ (aq). Lime water Milky Laboratory Manual Science 46 reaction of dil/hydrochloric acid on washing soda or baking soda is being passed through lime water"
+      "CaCO₃ (s) + H₂O (l) + CO₂ (g) → Ca(HCO₃)₂ (aq). Lime water Milky reaction of dil/hydrochloric acid on washing soda or baking soda is being passed through lime water"
     ],
     "formulas": [
       {
@@ -1912,7 +1912,7 @@ window.EXPERIMENTS_10 = [
       "Handle hydrochloric acid and washing soda carefully. These should not touch your skin.",
       "Freshly prepared lime water should be used for performing lime water test NOTE FOR THE TEACHER",
       "Students may be given three or four samples of salts, of which one of the salts is washing soda or baking soda. The remaining samples of salts should not be carbonates, hydrogencarbonates, sulphites or hydrogensulphites. These salts liberate either CO₂ or SO₂. Sulphur dioxide also turn lime water milky.",
-      "Preparation of lime water: Shake 5 g calcium oxide CaO, with 100 mL water. Allow it to stand for about 24 hours. Decant the supernatant liquid and use it for the tests. It is suggested to always use freshly prepared limewater. Laboratory Manual Science 48"
+      "Preparation of lime water: Shake 5 g calcium oxide CaO, with 100 mL water. Allow it to stand for about 24 hours. Decant the supernatant liquid and use it for the tests. It is suggested to always use freshly prepared limewater."
     ],
     "sourcesOfError": [],
     "teacherNotes": [],
@@ -2040,7 +2040,7 @@ window.EXPERIMENTS_10 = [
       }
     ],
     "procedure": [
-      "Take some crystals of copper sulphate (CuSO₄.5H₂O) in a spatula. From atmosphere Blue Bluish white White White Blue Laboratory Manual Science 50",
+      "Take some crystals of copper sulphate (CuSO₄.5H₂O) in a spatula. From atmosphere Blue Bluish white White White Blue",
       "Heat these crystals on a burner by keeping the spatula directly over the flame of the burner.",
       "Note the change in colour of the copper sulphate crystals during the heating. Does it show a bluish white colour? If yes, keep on heating the crystals for some more time. After some time as temperature reaches around 250 °C, the copper sulphate crystals starts appearing white.",
       "Stop heating when it becomes complete white .",
@@ -2176,7 +2176,7 @@ window.EXPERIMENTS_10 = [
       },
       {
         "id": "m11_6",
-        "label": "Laboratory Manual Science 52 Fig 11.1 : Zinc metal dipped in Zinc sulphate (A)",
+        "label": " Fig 11.1 : Zinc metal dipped in Zinc sulphate (A)",
         "kind": "chemical"
       },
       {
@@ -2228,7 +2228,7 @@ window.EXPERIMENTS_10 = [
       },
       {
         "id": "c11_6",
-        "text": "Set up / prepare Laboratory Manual Science 52 Fig 11.1 : Zinc metal dipped in Zinc sulphate (A)",
+        "text": "Set up / prepare Fig 11.1 : Zinc metal dipped in Zinc sulphate (A)",
         "requires": "m11_6"
       }
     ],
@@ -2328,7 +2328,7 @@ window.EXPERIMENTS_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "Why can we safely preserve iron (II) sulphate in a copper vessel whereas the same can’t be safely preserved in zinc vessel? Laboratory Manual Science 54",
+        "q": "Why can we safely preserve iron (II) sulphate in a copper vessel whereas the same can’t be safely preserved in zinc vessel?",
         "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
       }
     ]
@@ -2455,7 +2455,7 @@ window.EXPERIMENTS_10 = [
       "Take out the metallic pieces from the test tubes that did not react with cold water in steps 2 and 3.",
       "Put these metallic pieces in test tubes half filled with hot water.",
       "Observe the test tubes to identify the metals that react with hot water. Also observe that which metal reacts fast with hot water? Also compare their order of reactivity by observing the bubbles of liberated hydrogen gas in the test tubes.",
-      "Did you find any metallic substance reacting neither with cold water nor hot water? These may or may not react with steam. Take such samples out from the test tubes. .1 : Action of steam on a metal H₂ gas Boiling tube Glass wool Deleivery tube Clamp Burner Stand Gas jar Trough Metal Laboratory Manual Science 56 Sl.No. Metals Reaction conditions cold water hot water steam",
+      "Did you find any metallic substance reacting neither with cold water nor hot water? These may or may not react with steam. Take such samples out from the test tubes. .1 : Action of steam on a metal H₂ gas Boiling tube Glass wool Deleivery tube Clamp Burner Stand Gas jar Trough Metal Sl.No. Metals Reaction conditions cold water hot water steam",
       "To see the reaction of metallic substances (as identified in step 8) with steam, arrange the apparatus as shown in Fig 12.1, and observe their reaction with steam.",
       "Arrange the metals in the decreasing order of reactivity with water under different conditions."
     ],
@@ -2542,7 +2542,7 @@ window.EXPERIMENTS_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "Which metal did not react with water even in the form of steam? Laboratory Manual Science 58",
+        "q": "Which metal did not react with water even in the form of steam?",
         "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
       }
     ]
@@ -2679,7 +2679,7 @@ window.EXPERIMENTS_10 = [
     },
     "results": [
       "List the metals that react with dil. HCl, dil. H₂SO₄ and dil. HNO3 separately. Also arrange the metals A, B, C, D, and E in the order of decreasing reactivity in each case.",
-      "Laboratory Manual Science 60"
+      ""
     ],
     "precautions": [
       "The exposed surface area of the metals should be approximately same.",
@@ -2774,7 +2774,7 @@ window.EXPERIMENTS_10 = [
     "theory": [
       "Sulphur dioxide is prepared by the action of hot concentrated sulphuric acid on copper turnings. + → + + Heat 2 4 4 2 2 Cu (s) 2H SO (l) CuSO (aq) SO (g) 2H O Sulphur dioxide is acidic in nature. It decolourises acidified potassium permanganate (KMnO₄) solution. Acidified potassium dichromate solution (K₂Cr₂O₇) is also turned green by SO₂. The reactions with KMnO₄ and K₂Cr₂O₇ are due to the reducing property of SO₂ and oxidising nature of acidified KMnO₄ and K₂Cr₂O₇.",
       "Or 4 2 2 2 4 4 2 4 2KMnO 5SO 2H O K SO 2MnSO 2H SO + + → + + . Similarly, 3 ] SO H [O] O H [SO 3[O] O 4H ) (SO Cr SO K SO H 4 O Cr K 4 2 2 2 2 3 4 2 4 2 4 2 7 2 2 × →  + + + + + →  + Or O H ) (SO Cr SO K 3SO SO H O Cr K 2 3 4 2 4 2 2 4 2 7 2 2 + + →  + + .",
-      "Laboratory Manual Science 62"
+      ""
     ],
     "formulas": [
       {
@@ -2903,7 +2903,7 @@ window.EXPERIMENTS_10 = [
       "Keep the apparatus for preparation of gas airtight.",
       "Concentrated sulphuric acid should be handled carefully. It should not touch your skin.",
       "Avoid adding large quantity of acid at a time, otherwise a vigorous reaction may occur. Care should be taken while handling hydrochloric acid. It should not touch the skin.",
-      "Do not inhale sulphur dioxide. (i) (ii) 2. Laboratory Manual Science 64"
+      "Do not inhale sulphur dioxide. (i) (ii) 2."
     ],
     "sourcesOfError": [],
     "teacherNotes": [
@@ -3186,7 +3186,7 @@ window.EXPERIMENTS_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "Why is lighted candle put off when inserted in the jar of carbon dioxide? Laboratory Manual Science 68",
+        "q": "Why is lighted candle put off when inserted in the jar of carbon dioxide?",
         "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
       },
       {
@@ -3243,7 +3243,7 @@ window.EXPERIMENTS_10 = [
     "theory": [
       "An electrolyte is a compound that, in solution or in the molten state, dissociate into ions and conduct an electric current. On passing an electric current from an external source, these ions migrate towards the oppositely charged electrodes. Positive ions migrate to the negative electrode and negative ions to the positive electrode and they discharge at respective electrodes. This phenomenon is called electrolysis and the container in which electrolysis occur is called electrolytic cell.",
       "In this experiment, we take an aqueous solution of copper sulphate as an electrolyte; a strip of pure copper metal as cathode; and a strip of impure copper as an anode. When an electric current is passed through the aqueous solution of copper sulphate, copper ions (Cu2+) migrate towards the pure copper strip cathode, get discharge and deposit over it. Sulphate ( − 2 4 SO ) ions move towards the impure copper anode, dissolve its copper into the solution as copper ions and thus keep their concentration constant in the solution.",
-      "Laboratory Manual Science 70"
+      ""
     ],
     "formulas": [
       {
@@ -3382,7 +3382,7 @@ window.EXPERIMENTS_10 = [
       "Instead of impure and pure copper strips, loops of copper wire can also used as two electrodes. The purpose of electrolysis is electroplating. In fact any conducting material can be used as cathode over which the copper can be deposited.",
       "Oxidation is also described as loss of electrons and takes place at anode for example in the reaction under discussion. Cu (s) + SO4 2– (aq) → CuSO₄ (aq) + 2e–",
       "Reduction is gain of electrons and takes place at cathode and here it occurs in the following manner. Cu2+ +2e- → Cu(s)",
-      "A little quantity of dil. sulphuric acid is added to acidify the copper sulphate solution to avoid its hydrolysis, failing which the precipitation of copper hydroxide will take place. Laboratory Manual Science 72"
+      "A little quantity of dil. sulphuric acid is added to acidify the copper sulphate solution to avoid its hydrolysis, failing which the precipitation of copper hydroxide will take place."
     ],
     "applications": [],
     "examGuide": {
@@ -3564,7 +3564,7 @@ window.EXPERIMENTS_10 = [
       }
     ],
     "procedure": [
-      "Study the physical and chemical properties of ethanoic acid according to the following table and record your observations. Laboratory Manual Science 74 Sl.No. Test Experiment Observations Inference Smell the sample of ethanoic acid Add 1 mL of the given sample of acid in 2 mL water. Put a drop of ethanoic acid over a (i) blue litmus paper and (ii) red litmus paper Take 1 mL of the ethanoic acid and add to it a pinch of sodium hydrogen-carbonate. Take 1 mL of the ethanoic acid and add to it a pinch of sodium carbonate. Take 5 mL of the ethanoic acid and add 2-3 drops of p h e n o l p h - t h a l e i n solution to it. Then add sodium hydroxide solution to the mixture drop by drop. Shake the mixture gently. Count the number of drops of sodium hydroxide needed for appearance of pink colour in the reaction mixture. Solubility test Chemical Porperty Litmus test Reaction with sodium hydrogen- carbonate Reaction with sodium carbonate Reaction with aqueous sodium hydroxide solution. (b) (a) (b) (c) Smell Physical Property"
+      "Study the physical and chemical properties of ethanoic acid according to the following table and record your observations. Sl.No. Test Experiment Observations Inference Smell the sample of ethanoic acid Add 1 mL of the given sample of acid in 2 mL water. Put a drop of ethanoic acid over a (i) blue litmus paper and (ii) red litmus paper Take 1 mL of the ethanoic acid and add to it a pinch of sodium hydrogen-carbonate. Take 1 mL of the ethanoic acid and add to it a pinch of sodium carbonate. Take 5 mL of the ethanoic acid and add 2-3 drops of p h e n o l p h - t h a l e i n solution to it. Then add sodium hydroxide solution to the mixture drop by drop. Shake the mixture gently. Count the number of drops of sodium hydroxide needed for appearance of pink colour in the reaction mixture. Solubility test Chemical Porperty Litmus test Reaction with sodium hydrogen- carbonate Reaction with sodium carbonate Reaction with aqueous sodium hydroxide solution. (b) (a) (b) (c) Smell Physical Property"
     ],
     "observations": {
       "captureImage": false,
@@ -3654,7 +3654,7 @@ window.EXPERIMENTS_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "What type of reaction takes place between ethanoic acid and sodium hydroxide solution? Laboratory Manual Science 76",
+        "q": "What type of reaction takes place between ethanoic acid and sodium hydroxide solution?",
         "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
       }
     ]
@@ -3808,7 +3808,7 @@ window.EXPERIMENTS_10 = [
     "sourcesOfError": [],
     "teacherNotes": [
       "Ethanoic acid is often available as glacial acetic acid, which is 98% pure. The vinegar used at home is only approximately 2% ethanoic acid solution in water.",
-      "The reaction mixture is poured into aqueous solution of sodium hydrogencarbonate to neutralise the unreacted acid. And Ethanol gets diluted in water. This is needed so that the smell of ester is not masked by smell of unreacted acid and alcohol. Laboratory Manual Science 78"
+      "The reaction mixture is poured into aqueous solution of sodium hydrogencarbonate to neutralise the unreacted acid. And Ethanol gets diluted in water. This is needed so that the smell of ester is not masked by smell of unreacted acid and alcohol."
     ],
     "applications": [],
     "examGuide": {
@@ -4064,7 +4064,7 @@ window.EXPERIMENTS_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "Why should the reaction of alcohol with potassium permaganate be considered as an oxidation reaction for an alcohol? Laboratory Manual Science 82",
+        "q": "Why should the reaction of alcohol with potassium permaganate be considered as an oxidation reaction for an alcohol?",
         "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
       }
     ]
@@ -4219,7 +4219,7 @@ window.EXPERIMENTS_10 = [
     "teacherNotes": [
       "If castor oil is not available, any other edible oil may be taken.",
       "For commercial preparation of soap certain additives like colour, perfume, fillers are added. Fillers harden the soap and make the cutting of the soap easy.",
-      "Common salt is used to favour precipitation of soap. Laboratory Manual Science 84",
+      "Common salt is used to favour precipitation of soap.",
       "Notice that in a saponification reaction, glycerol (commonly known gas glycerine) may be obtained as a by product."
     ],
     "applications": [],
@@ -4401,7 +4401,7 @@ window.EXPERIMENTS_10 = [
     ],
     "procedure": [
       "Take four 100 mL beakers and label them as beakers A, B, C, and D. Weigh 1 g each of the four different soap samples in a physical balance. Put them into four different beakers.",
-      "Add 20 mL of distilled water in all the beakers containing the soap Laboratory Manual Science 86 .1 : (a) Test tubes containing different soap solutions (b) Showing the shaking of the test tube (c) To compare the foaming capacity of different samples of soap (a) (b) (c) samples. Dissolve the soap in water by stirring the mixture with a glass rod. If a soap sample takes longer time to dissolve in distilled water, uniformly heat the contents of the beaker over a wire gauze.",
+      "Add 20 mL of distilled water in all the beakers containing the soap .1 : (a) Test tubes containing different soap solutions (b) Showing the shaking of the test tube (c) To compare the foaming capacity of different samples of soap (a) (b) (c) samples. Dissolve the soap in water by stirring the mixture with a glass rod. If a soap sample takes longer time to dissolve in distilled water, uniformly heat the contents of the beaker over a wire gauze.",
       "Take a test tube stand and place the four test tubes in it and label them as tubes A, B, C, and D. Pour 1 mL each of the above-prepared soap solutions in corresponding test tubes. [.1(a)].",
       "Add 5 mL of distilled water in each test tube.",
       "Take test tube labelled as tube A and shake it ten times by placing thumb on its mouth [see .1(b)].",
@@ -4436,7 +4436,7 @@ window.EXPERIMENTS_10 = [
       "The mass of the soap samples must be determined very carefully using a physical balance. In case of any need, take help from your teacher.",
       "Shake every tube for equal number of times and in a similar manner.",
       "Measure the length of the foam produced immediately after its production.",
-      "Use wire gauze to heat the beaker containing soap sample(s) uniformly. Laboratory Manual Science 88"
+      "Use wire gauze to heat the beaker containing soap sample(s) uniformly."
     ],
     "sourcesOfError": [],
     "teacherNotes": [
@@ -4538,7 +4538,7 @@ window.EXPERIMENTS_10 = [
     "theory": [
       "Hardness of water is caused by the presence of the salts of calcium and magnesium (hydrogencarbonates, chlorides and sulphates) in water. These salts are soluble in water. When soap is added to hard water, it reacts with the salts to form a scum, which is insoluble and floats on top of the water surface. The scum is formed due to the formation of insoluble calcium or magnesium salts of the fatty acid used in the soap formation. The soap in solution then becomes ineffective.",
       "Ca(HCO₃)₂ (aq) + 2Na+-stearate (aq) → Ca(stearate)2 (s) + 2NaHCO3 (aq) Sodium stearate Scum (soap) CaSO4 (aq) + 2Na+-stearate (aq) → Ca(stearate)2 (s) + Na₂SO₄(aq) Scum The salts of calcium and magnesium show similar reactions. Therefore, the presence of calcium and magnesium salts in water precipitates the soap thereby reducing its cleansing power and foaming capacity.",
-      "Laboratory Manual Science 90 (a) (b) (c)"
+      " (a) (b) (c)"
     ],
     "formulas": [
       {
@@ -4667,7 +4667,7 @@ window.EXPERIMENTS_10 = [
     "results": [
       "Infer from the observations that which solution of the soap sample produces the maximum length of foam (lather).",
       "For cleansing purpose, the foam needs to be produced which depends on free availability of hydrophobic portion of soaps (or alkyl groups).",
-      "In hard water it is trapped due to scum or precipitation, this makes the hard water unsuitable for washing. Laboratory Manual Science 92"
+      "In hard water it is trapped due to scum or precipitation, this makes the hard water unsuitable for washing."
     ],
     "precautions": [
       "Use same sample of soap for soft water and hard water.",
@@ -4951,7 +4951,7 @@ window.EXPERIMENTS_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "Do guard cells have rigid or elastic walls? Justify your answer. .2 : An open monocot stoma (grass) Guard cells Stomatal pore Laboratory Manual Science 96",
+        "q": "Do guard cells have rigid or elastic walls? Justify your answer. .2 : An open monocot stoma (grass) Guard cells Stomatal pore",
         "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
       }
     ]
@@ -5068,7 +5068,7 @@ window.EXPERIMENTS_10 = [
       }
     ],
     "procedure": [
-      "Take a de-starched plant (from the list given above). Using strips of thick black paper and paper clips, cover a part of an intact leaf of the plant 1(a). You may cover several leaves of the same plant with black strips and clips. The World of the Living 97",
+      "Take a de-starched plant (from the list given above). Using strips of thick black paper and paper clips, cover a part of an intact leaf of the plant 1(a). You may cover several leaves of the same plant with black strips and clips.",
       "Place the set-up in bright sunlight for about two hours.",
       "Take about 150 mL water in a beaker and boil it.",
       "Pluck the experimental leaves from the potted plant and remove the black paper strips from them. Keep these leaves in boiling water for some time till the leaves become soft. Stop heating the water. Remove the beaker from the tripod stand. Allow it to cool to about 60 °C.",
@@ -5100,7 +5100,7 @@ window.EXPERIMENTS_10 = [
     ],
     "precautions": [
       "Alcohol is highly inflammable and hence it should not be heated directly on the flame.",
-      "Satisfactory results will not be obtained if the plant is not completely de-starched. Laboratory Manual Science 98"
+      "Satisfactory results will not be obtained if the plant is not completely de-starched."
     ],
     "sourcesOfError": [],
     "teacherNotes": [
@@ -5170,7 +5170,7 @@ window.EXPERIMENTS_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "Can this experiment be performed with a de-starched leaf detached from the plant? Give reasons. The World of the Living 99",
+        "q": "Can this experiment be performed with a de-starched leaf detached from the plant? Give reasons.",
         "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
       }
     ]
@@ -5289,7 +5289,7 @@ window.EXPERIMENTS_10 = [
     ],
     "procedure": [
       "Take a de-starched potted plant (from the list given above).",
-      "Fill one-fifth of the boiling tube with KOH solution. Laboratory Manual Science 100",
+      "Fill one-fifth of the boiling tube with KOH solution.",
       "Insert one half of an intact leaf of the de-starched plant into the boiling tube through a split cork 1. Ensure that the leaf does not touch the solution.",
       "Fix the tube to the stand with a clamp. Make the boiling tube air tight by applying a thin smear of petroleum jelly.",
       "Keep the set up in bright sunlight for about one and half hours.",
@@ -5320,7 +5320,7 @@ window.EXPERIMENTS_10 = [
     },
     "results": [
       "Based on the results, reason out why only a part of the leaf turns blue or blue-black after treatment with iodine.",
-      "The World of the Living 101"
+      ""
     ],
     "precautions": [
       "Care must be taken while handling KOH and alcohol.",
@@ -5384,7 +5384,7 @@ window.EXPERIMENTS_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "If carbon dioxide gas is essential for photosynthesis, do you think that plants growing in places with high CO₂ concentration have an advantage over plants growing in less polluted areas? Laboratory Manual Science 102",
+        "q": "If carbon dioxide gas is essential for photosynthesis, do you think that plants growing in places with high CO₂ concentration have an advantage over plants growing in less polluted areas?",
         "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
       }
     ]
@@ -5430,7 +5430,7 @@ window.EXPERIMENTS_10 = [
       },
       {
         "id": "m26_3",
-        "label": "a conical flask The World of the Living 103 (100 mL)",
+        "label": "a conical flask (100 mL)",
         "kind": "chemical"
       },
       {
@@ -5482,7 +5482,7 @@ window.EXPERIMENTS_10 = [
       },
       {
         "id": "c26_3",
-        "text": "Set up / prepare a conical flask The World of the Living 103 (100 mL)",
+        "text": "Set up / prepare a conical flask (100 mL)",
         "requires": "m26_3"
       },
       {
@@ -5508,7 +5508,7 @@ window.EXPERIMENTS_10 = [
       "Make the conical flask air-tight by applying a thin smear of petroleum jelly so that the gas evolved during the process of respiration by the germinating seeds does not leak out.",
       "Keep this set-up undisturbed for about forty five minutes in the bright sunlight.",
       "Do you find any change in the water level inside the delivery tube after forty five minutes? Does it increase? Note and record the final water level (h2) in the delivery tube. (Mark the final level of water in the delivery tube with a sketch pen.)",
-      "You have drawn lines on the delivery tube for recording the initial and final water levels in it. As a matter of courtesy to those using this tube later, please clean the tube. .1 : Production of carbon dioxide gas during respiration in a conical flask Delivery tube KOH solution Germinating Seeds water Laboratory Manual Science 104",
+      "You have drawn lines on the delivery tube for recording the initial and final water levels in it. As a matter of courtesy to those using this tube later, please clean the tube. .1 : Production of carbon dioxide gas during respiration in a conical flask Delivery tube KOH solution Germinating Seeds water",
       "Place about twenty germinating seeds in a boiling tube containing some water in it.",
       "Fit a two-bore rubber cork to the mouth of the boiling tube. Make the set up air-tight by applying a thin smear of petroleum jelly so that the gas evolved during the process of respiration by the germinating seeds does not leak out.",
       "Fix a thistle funnel through one of the bores in the cork (.2). The lower end of thistle funnel must dip in water.",
@@ -5547,7 +5547,7 @@ window.EXPERIMENTS_10 = [
       "KOH solution kept in the test tube inside the air-tight conical flask absorbs the evolved carbon dioxide released by germinating seeds thereby creating a partial vaccum in the conical flask. So an equal volume of water rises up in the tube. This indicates that the germinating seeds are actively respiring and evolving carbon dioxide gas during the process of respiration.",
       "This experiment can aslo be performed using flower buds.",
       "Phenol red is a very sensitive indicator. Initially when diluted with water it is pink in colour. After carbon dioxide gas is passed through it, its colour turns to pale yellow. Phenol red is pink in neutral and alkaline medium. However its colour is pale yellow in acidic medium.",
-      "In place of phenol red indicator, lime water [Ca(OH)₂ (aq.)] can also be used. Lime water is a colourless solution. It becomes milky when carbon dioxide gas is passed through it (this is due to the formation of calcium carbonate), However on passing excess of carbon dioxide gas through the lime water, calcium hydrogencarbonate is formed. It is soluble in water and forms a colourless solution. Preparation of lime water: Shake about 5 g of calcium hydroxide, Ca(OH)₂ in 100 mL water. Allow it to stand for 24 hours. Decant the supernatant liquid and use it for the tests. Always use freshly prepared lime water. The World of the Living 107"
+      "In place of phenol red indicator, lime water [Ca(OH)₂ (aq.)] can also be used. Lime water is a colourless solution. It becomes milky when carbon dioxide gas is passed through it (this is due to the formation of calcium carbonate), However on passing excess of carbon dioxide gas through the lime water, calcium hydrogencarbonate is formed. It is soluble in water and forms a colourless solution. Preparation of lime water: Shake about 5 g of calcium hydroxide, Ca(OH)₂ in 100 mL water. Allow it to stand for 24 hours. Decant the supernatant liquid and use it for the tests. Always use freshly prepared lime water."
     ],
     "applications": [],
     "examGuide": {
@@ -5774,7 +5774,7 @@ window.EXPERIMENTS_10 = [
     },
     "results": [
       "Observe the change in smell of the fruit juice mixture after keeping it in bright sunlight. What does it show? Analyse the results and comment on the anaerobic nature of the set experiment and formation of ethanol and carbon dioxide.",
-      "Fruit juice and yeast Delivery tube Lime water Bubbles Laboratory Manual Science 110"
+      "Fruit juice and yeast Delivery tube Lime water Bubbles"
     ],
     "precautions": [
       "Apparatus must be airtight to provide anaerobic conditions.",
@@ -5785,7 +5785,7 @@ window.EXPERIMENTS_10 = [
       "During the experiment, fermentation has taken place under anaerobic conditions in which glucose in the fruit juice (or sugar solution) is broken down into ethanol and carbon dioxide. Lime water [Ca(OH)₂ (aq.)] is a colourless solution. It becomes milky when carbon dioxide gas is passed through it. This is due to the formation of calcium carbonate. However, on passing excess of carbon dioxide gas through the lime water, calcium hydrogencarbonate is formed. It is soluble in water and forms a colourless solution. Preaparation of lime water: Stir about 5 g of calcium hydroxide, Ca(OH)₂, with 100 mL water. Allow it to stand for 24 hours. Decant the supernatant liquid and use it for the tests. Always use freashly prepared limewater.",
       "The liberation of carbon dioxide may also be verified by dipping the delivery tube in freshly prepared KOH solution (in place of lime water). The carbon dioxide gas released in the fermentation process of fruit juice (or sugar solution) is absorbed by the KOH solution. A partial vacuum is produced inside the delivery tube and the level of KOH solution in the delivery tube rises.",
       "The liberation of carbon dioxide may also be verified by dipping the delivery tube in a test tube containing phenol red indicator solution. On passing the carbon dioxide gas through it, the pink indicator turns into pale yellow.",
-      "Fermentation is not always limited to anaerobic organisms. For example, even in the presence of abundant oxygen, yeast cells prefer fermentation rather than oxidative phosphorylation, as long as sugars are readily available for consumption. Sugars are the common substrates for fermentation, and most common fermentation products are ethanol and lactic acid. The World of the Living 111"
+      "Fermentation is not always limited to anaerobic organisms. For example, even in the presence of abundant oxygen, yeast cells prefer fermentation rather than oxidative phosphorylation, as long as sugars are readily available for consumption. Sugars are the common substrates for fermentation, and most common fermentation products are ethanol and lactic acid."
     ],
     "applications": [
       "Fermentation has intense industrial applications. Breweries, baking industries and pharmaceutical industries make use of this process extensively."
@@ -5850,7 +5850,7 @@ window.EXPERIMENTS_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "Which by-product of fermentation is useful in brewing industry? Laboratory Manual Science 112",
+        "q": "Which by-product of fermentation is useful in brewing industry?",
         "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
       }
     ]
@@ -5967,7 +5967,7 @@ window.EXPERIMENTS_10 = [
       }
     ],
     "procedure": [
-      "Rinse your mouth with fresh water. Using a spatula or spoon, collect some saliva from the mouth cavity. Filter the saliva through a cotton swab and take 1 mL of it in a test tube. Add 10 mL distilled water to it. The World of the Living 113 Label this test tube as saliva solution. Keep it in the test tube stand.",
+      "Rinse your mouth with fresh water. Using a spatula or spoon, collect some saliva from the mouth cavity. Filter the saliva through a cotton swab and take 1 mL of it in a test tube. Add 10 mL distilled water to it. Label this test tube as saliva solution. Keep it in the test tube stand.",
       "Take 2 mL of 1% starch solution in each of two test tubes. Label the test tubes as A and B. Keep both test tubes in the test tube stand.",
       "Add 1 mL diluted saliva to test tube B. Shake thoroughly. Do not add anything to test tube A.",
       "After about five minutes using a dropper, take five drops of solution from test tube A on a glazed tile (or in a petri dish) and add two drops of 1% iodine solution. Mix the two with a glass rod. Observe the colour of the mixture and record your observation. Wash the glass rod after mixing.",
@@ -6001,7 +6001,7 @@ window.EXPERIMENTS_10 = [
     ],
     "sourcesOfError": [],
     "teacherNotes": [
-      "Iodine is an indicator that turns starch into blue-black colour. In test tube A starch was not hydrolysed since amylase was not present. In tube B amylase broke down starch into simpler carbohydrates. Laboratory Manual Science 114 Since no starch is available in tube B after some time, it does not turn blue-black with iodine solution.",
+      "Iodine is an indicator that turns starch into blue-black colour. In test tube A starch was not hydrolysed since amylase was not present. In tube B amylase broke down starch into simpler carbohydrates. Since no starch is available in tube B after some time, it does not turn blue-black with iodine solution.",
       "Iodine crystals are insoluble in water but soluble in potassium iodide solution."
     ],
     "applications": [],
@@ -6071,7 +6071,7 @@ window.EXPERIMENTS_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "Which one of the following is an indicator in the experiment? (i) starch solution; (ii) amylase; (iii) saliva; (iv) iodine solution. The World of the Living 115",
+        "q": "Which one of the following is an indicator in the experiment? (i) starch solution; (ii) amylase; (iii) saliva; (iv) iodine solution.",
         "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
       }
     ]
@@ -6092,7 +6092,7 @@ window.EXPERIMENTS_10 = [
     "theory": [
       "Imbibition is a special type of diffusion in which movement of water takes place due to difference in water molecule concentration between the adsorbant and the imbibant. For imbibition to occur an adsorbent is required. For example, the dry plant or dry seeds (adsorbent) when placed in water increase enormously in volume. Water molecule concentration difference between the adsorbent and the liquid imbibed is essential for imbibition. In addition, for any adsorbent to imbibe any liquid, affinity between the adsorbent and the imbibent is necessary. For example, the cellulose material of dry wood (adsorbent) has strong affinity for water (imbibent). This results in swelling of wood when kept in water. The rate of imbibition varies with the variations in temperature.",
       "In this experiment we shall study the phenomenon of imbibition using dry raisins. Water molecules enter the dry raisins as a result of which they swell. The difference in mass between swollen and dry raisins gives the amount of water absorbed by the raisins. When expressed in terms of percentage, it is called mass percentage of water imbibed by raisins.",
-      "100 raisins the of mass initial raisins the by absorbed water the of mass imbibed water of % Mass × = Laboratory Manual Science 116"
+      "100 raisins the of mass initial raisins the by absorbed water the of mass imbibed water of % Mass × ="
     ],
     "formulas": [
       {
@@ -6196,7 +6196,7 @@ window.EXPERIMENTS_10 = [
     },
     "results": [
       "The mass percent of water absorbed by the raisins at temperature ____ K is ____ %. Analyse the reasons of water imbibed by the raisins.",
-      "The World of the Living 117"
+      ""
     ],
     "precautions": [
       "Ensure that the raisins are dipped in water completely.",
@@ -6269,7 +6269,7 @@ window.EXPERIMENTS_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "What is the effect of temperature on rate of imbibition? Laboratory Manual Science 118",
+        "q": "What is the effect of temperature on rate of imbibition?",
         "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
       }
     ]
@@ -6352,11 +6352,11 @@ window.EXPERIMENTS_10 = [
       }
     ],
     "procedure": [
-      "Take water in two test tubes to about two-third of their heights. Mark these test tubes as A and B. The World of the Living 119",
+      "Take water in two test tubes to about two-third of their heights. Mark these test tubes as A and B.",
       "Insert one plant into each test tube and introduce cotton swabs in such a way that roots dip in water and the stem with leaves project out of the test tube.",
       "Seal the mouth of two test tubes using additional cotton and adhesive tape such that no water trickles out of the test tube even when they are inverted.",
       "Fix tube A vertically upright in a laboratory stand 1(a). Fix the other test tube B upside down in another laboratory stand, 1(b). Ensure that the water in second tube does not trickle down. (a) .1 : The two plants in the begining of the experiment on day 1 (b)",
-      "Place the two laboratory stands near a window such that direct sunlight falls on the two plants. .2 : The two plants at the end of the experiment on day 4 (say) (a) Sunlight Sunlight Sunlight Sunlight (b) Laboratory Manual Science 120",
+      "Place the two laboratory stands near a window such that direct sunlight falls on the two plants. .2 : The two plants at the end of the experiment on day 4 (say) (a) Sunlight Sunlight Sunlight Sunlight (b)",
       "Observe the plants in each test tube on day 2, day 3, and day 4. Record your observations. Note the direction of growth of stem and primary root. Indicate the features having +ve (or –ve) phototropism and +ve (or –ve) geotropism."
     ],
     "observations": {
@@ -6387,7 +6387,7 @@ window.EXPERIMENTS_10 = [
     "teacherNotes": [
       "The stem in test tube A grows vertically upwards and bends towards the light. The stem in test tube B shows a curvature and bends upwards towards the light and away from the gravitational force, thus showing +ve phototropism and –ve geotropism. Roots in both the test tubes grow downwards thus exhibiting positive geotropism. Roots in test tube B curve and grow towards the gravitational force thus exhibiting +ve geotropism.",
       "Experiment can also be set up with germinating seedlings of grams. Gram seedlings (20 -30) can be grown in a pot or in a small vessel and placed near a window. The young seedlings curve towards the direction of light.",
-      "While it is easy to observe the response of stems, it is rather difficult to observe the response of roots. The World of the Living 121"
+      "While it is easy to observe the response of stems, it is rather difficult to observe the response of roots."
     ],
     "applications": [],
     "examGuide": {
@@ -6438,7 +6438,7 @@ window.EXPERIMENTS_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "In what way does +ve geotropic response of roots help plants? Laboratory Manual Science 122",
+        "q": "In what way does +ve geotropic response of roots help plants?",
         "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
       }
     ]
@@ -6493,7 +6493,7 @@ window.EXPERIMENTS_10 = [
     ],
     "procedure": [
       "Focus the slide under high power of compound microscope.",
-      "Observe the stages in binary fission and budding (Figs. 31.1 and 31.2). The World of the Living 123",
+      "Observe the stages in binary fission and budding (Figs. 31.1 and 31.2).",
       "Draw diagrams of the stages in binary fission and budding."
     ],
     "observations": {
@@ -6520,7 +6520,7 @@ window.EXPERIMENTS_10 = [
     "sourcesOfError": [],
     "teacherNotes": [
       "Charts may be used to reinforce the knowledge about different stages in binary fission and budding.",
-      "A few points pertaining to binary fission and budding are given as follows: (a) Binary fission in Amoeba or Paramoecium (i) Amoeba is irregular in outline and possesses a nucleus. (ii) Paramoecium is also a unicellular organism but its shape is like a slipper. (iii) While viewing the permanent slide under high power, it is advised to locate and demonstrate the stages of binary fission. (b) Budding in yeast or Hydra (i) Yeast cells are spherical or oval in shape. (ii) While viewing the permanent slide under high power, it is advised to locate and demonstrate the stages of budding and chain of buds. (iii) In Hydra, buds appear laterally from the parent organism. .1 : Binary fission in Amoeba .2 : Budding in yeast Nucleus Parent cell Daughter cells Nucleus Parent cell Bud Laboratory Manual Science 124"
+      "A few points pertaining to binary fission and budding are given as follows: (a) Binary fission in Amoeba or Paramoecium (i) Amoeba is irregular in outline and possesses a nucleus. (ii) Paramoecium is also a unicellular organism but its shape is like a slipper. (iii) While viewing the permanent slide under high power, it is advised to locate and demonstrate the stages of binary fission. (b) Budding in yeast or Hydra (i) Yeast cells are spherical or oval in shape. (ii) While viewing the permanent slide under high power, it is advised to locate and demonstrate the stages of budding and chain of buds. (iii) In Hydra, buds appear laterally from the parent organism. .1 : Binary fission in Amoeba .2 : Budding in yeast Nucleus Parent cell Daughter cells Nucleus Parent cell Bud"
     ],
     "applications": [],
     "examGuide": {
@@ -6571,7 +6571,7 @@ window.EXPERIMENTS_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "Are binary fission and budding faster processes of reproduction when compared to sexual reproduction. Justify. The World of the Living 125",
+        "q": "Are binary fission and budding faster processes of reproduction when compared to sexual reproduction. Justify.",
         "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
       }
     ]
@@ -6645,7 +6645,7 @@ window.EXPERIMENTS_10 = [
       }
     ],
     "procedure": [
-      "Examine a potato tuber carefully [.1(a)]. You will observe small pots or ‘eyes’ are actually the nodes of the stem. Laboratory Manual Science 126",
+      "Examine a potato tuber carefully [.1(a)]. You will observe small pots or ‘eyes’ are actually the nodes of the stem.",
       "With the help of hand lens (magnifying lens), observe each ‘eye’. You will find a small adventitious bud in each eye.",
       "Observe the origin of shoots from the surface of tuber. Draw sketches of a tuber without shoots and another with shoots.",
       "Observe the lamina of Bryophyllum leaf, particularly the leaf margins [.1(b)]. .1 : Vegetative propagation in (a) potato; (b) Bryophyllum; and (c) an aquatic plant",
@@ -6653,7 +6653,7 @@ window.EXPERIMENTS_10 = [
       "Draw a diagram of Bryophyllum leaf with tiny plants attached to its margins.",
       "Carefully observe the aquatic plant [.1(c)].",
       "Note the formation of a new plant and the region of attachment of both plants.",
-      "Draw a diagram of the aquatic plant depicting the exact origin of the yound plants. Eyes Germinating eye buds Adventitious buds New plant Parent plant The World of the Living 127"
+      "Draw a diagram of the aquatic plant depicting the exact origin of the yound plants. Eyes Germinating eye buds Adventitious buds New plant Parent plant"
     ],
     "observations": {
       "captureImage": false,
@@ -6725,7 +6725,7 @@ window.EXPERIMENTS_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "Find out the method of propagation in banana, sugarcane, and ginger. Laboratory Manual Science 128",
+        "q": "Find out the method of propagation in banana, sugarcane, and ginger.",
         "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
       }
     ]
@@ -6748,7 +6748,7 @@ window.EXPERIMENTS_10 = [
       "Calyx and corolla are called accessory parts of the flower while andoecium and gynoecium are called the reproductive parts.",
       "Stamens are the male reproductive organs where pollen grains are formed and carpels are the female reproductive parts, which enclose the ovules.",
       "All floral parts are inserted on the thalamus which is a flattened or knob like structure of the stalk of flower (pedicel). Floral parts are present in successive whorls, sepals form the outer most whorl followed by petals, stamens and carpels.",
-      "Flowers show lot of variation in their shape, size, colour, number of sepals, petals, Sepal Petal Anther Ovary Style Stigma Filament The World of the Living 129 stamens and carpels. Various scientific terms are used to describe the stucture of a flower. A short list of terms is provided here. The students are required to understand the definition of these terms before describing a flower."
+      "Flowers show lot of variation in their shape, size, colour, number of sepals, petals, Sepal Petal Anther Ovary Style Stigma Filament stamens and carpels. Various scientific terms are used to describe the stucture of a flower. A short list of terms is provided here. The students are required to understand the definition of these terms before describing a flower."
     ],
     "formulas": [
       {
@@ -6849,7 +6849,7 @@ window.EXPERIMENTS_10 = [
       "To prevent drying of flowers, keep the twigs in a beaker containing water.",
       "Examine the position of flower on the twig. Determine whether it is axillary or terminal; solitary or an inflorescence.",
       "Study the following characters of the flower and record the features: (a) Flower pedicellate (with stalk) or sessile (without stalk). (b) Complete – a flower with sepals, petals, stamens and carpels. Incomplete – a flower which lacks one or more floral whorls. (c) Unisexual – a flower with only stamens or carpels. bisexual – a flower with both stamens and carpels. (d) Sepals (calyx), .2(a): They form the outer whorl of the flower. They are small, green leaf like structures. In some flowers sepals may be coloured. Count the number of sepals; observe their colour; find out whether the sepals are free (polyseplous) or fused (gamoseplous). (e) Petals (corolla), .2(b): Count the number of petals; observe their colour and shape; find out whether petals are free (polypetalous) or fused (gamopetalous). (f) Stamens (Androecium), .2(c): Mount one stamen on the stage of the dissecting microscope and observe its various parts such as a stalk (short or long) called the filament, and a terminal bi-lobed anther. (g) Pistil (Gynoecium), .2(d): Mount the pistil on the stage of the dissecting microscope and observe its various parts such as the basal swollen portion (ovary), a style and a flattened tip, the stigma. Inside the ovary are one or more ovules attached to a flattenned cellular cushion known as placenta.",
-      "Cut a cross section of the anther. Mount the section in a drop of water taken on a slide. Observe it under the dissecting microscope. Laboratory Manual Science 130 Locate pollen grains in the slide and the cavities in anther called pollen sacs.",
+      "Cut a cross section of the anther. Mount the section in a drop of water taken on a slide. Observe it under the dissecting microscope. Locate pollen grains in the slide and the cavities in anther called pollen sacs.",
       "Cut a cross section of ovary, mount the section in a drop of water taken on a slide. Observe it under the dissection microscope. Count the number of chambers (locules) and locate ovules.",
       "Draw diagrams of a flower showing sepal, petal, stamen and pistil.",
       "Observe the permanent slides of transverse sections of anther and ovary. Identify diferent parts using the charts provided. Draw their diagrams in your notebook. .2 : (a) Sepals (calyx); (b) Petals (corolla); (c) Stamens (Androecium); and (d) Pistil (Gynoecium) (a) (c) (d) Anther Filament Stigma Style Ovary"
@@ -7046,7 +7046,7 @@ window.EXPERIMENTS_10 = [
       "Fix two pins P3 and P4, vertically such that their feet appear to be in the same straight line as that of images P’1 and P’2. Look through the feet of pins P1 and P2, whether the feet of images (not shown in the .2 of pins P3 and P4, as seen in the mirror appear to be on the same straight line. If it is so, you have correctly fixed the pins P3 and P4.",
       "Remove all the pins and the mirror. Mark the positions of feet of pins P3 and P4. Draw a thin line OQ joining the points that mark the position of feet of pins P3 and P4. Also extend this line till it meets the line SS¢. This extended line should meet the surface SS¢ at the point O. The line OQ shows the path of the reflected ray corresponding to the incident ray along the line PO, at the point of incidence.",
       "Measure angles PON (∠i) and NOQ (∠r) and record the values in observation table.",
-      "Repeat the experiment for two more angles of incidence. .2 : Verification of laws of reflection Laboratory Manual Science 134"
+      "Repeat the experiment for two more angles of incidence. .2 : Verification of laws of reflection"
     ],
     "observations": {
       "captureImage": true,
@@ -7159,7 +7159,7 @@ window.EXPERIMENTS_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "A pin is fixed at a distance of 5 cm in front of a plane mirror. Where and at what distance will the image be formed? Laboratory Manual Science 136",
+        "q": "A pin is fixed at a distance of 5 cm in front of a plane mirror. Where and at what distance will the image be formed?",
         "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
       }
     ]
@@ -7270,7 +7270,7 @@ window.EXPERIMENTS_10 = [
       "The reflected rays DF, NF, and PC meet at the principal focus F. Thus the image of the distant object AB (placed at infinity) is formed at the point F, 3(a).",
       "Repeat the above steps, using the New Cartesian Sign Convention (.1) and considering relevant rays for locating the image. Draw neat ray diagrams for each position of the object placed beyond the centre of curvature C [.3(b)]; at the centre of curvature C [.3(c)]; between the centre of curvature C and principal focus F [.3(d)]; at the principal focus F [.3(e)]; and between the pole P and the principal focus F [.3(f)].",
       "Measure the height h and h′, using the scale, of the object AB and its image A′B′ respectively, formed by the concave mirror MM′ in the ray diagram drawn in each case of Figs. 35.3(b) to (f). Record them in the observation table.",
-      "Describe the nature, postion and relative size of the image, formed Laboratory Manual Science 140 Sl. Ray Position Position Nature Size of Size of Magnifi- No. diagram of the of the of the the object the image cation object image image h (cm) h′ (cm) (h′/h)",
+      "Describe the nature, postion and relative size of the image, formed Sl. Ray Position Position Nature Size of Size of Magnifi- No. diagram of the of the of the the object the image cation object image image h (cm) h′ (cm) (h′/h)",
       "(a) At infinity At the Real and focus, F inverted"
     ],
     "observations": {
@@ -7375,7 +7375,7 @@ window.EXPERIMENTS_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "What is the advantage of joining the point C with the point of incidence D, while drawing ray diagrams for the image formation by a concave mirror? Laboratory Manual Science 142",
+        "q": "What is the advantage of joining the point C with the point of incidence D, while drawing ray diagrams for the image formation by a concave mirror?",
         "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
       }
     ]
@@ -7454,7 +7454,7 @@ window.EXPERIMENTS_10 = [
     "procedure": [
       "Fix a concave mirror in the mirror holder and place it on the table near an open window. Turn the face of mirror towards a distant object (a tree or an electricity pole or a distant building).",
       "Place the screen fitted to a stand in front of the concave mirror. Move the screen back and forth until a sharp, clear and inverted image of the distant object is formed on it (.2). A clear and bright image could be obtained if the distant object, say a tree or a building, is illuminated with sunlight and the screen is placed in the shade. A bright image of the sun could also be obtained if the sunlight is made to fall directly on the concave mirror.",
-      "Mark the position of the centre of the stand holding the mirror and the screen when a sharp image of the distant object has been obtained on the screen. Measure the horizontal distance between the centre of the concave mirror and the screen with the help of a measuring scale. Record your observations in the observation table. Principal axis Rays from a distant tree f Laboratory Manual Science 144",
+      "Mark the position of the centre of the stand holding the mirror and the screen when a sharp image of the distant object has been obtained on the screen. Measure the horizontal distance between the centre of the concave mirror and the screen with the help of a measuring scale. Record your observations in the observation table. Principal axis Rays from a distant tree f",
       "Repeat the experiment two more times by obtaining the images of two different distant objects. Measure the distances between the concave mirror and the screen in each case. Record them in the observation table.",
       "Find the mean value of the focal length."
     ],
@@ -7581,7 +7581,7 @@ window.EXPERIMENTS_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "What type of mirror is used as shaving mirror or in vanity boxes? Laboratory Manual Science 146",
+        "q": "What type of mirror is used as shaving mirror or in vanity boxes?",
         "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
       }
     ]
@@ -7634,7 +7634,7 @@ window.EXPERIMENTS_10 = [
       },
       {
         "id": "m37_3",
-        "label": "a measusring scale",
+        "label": "a measuring scale",
         "kind": "chemical"
       },
       {
@@ -7666,7 +7666,7 @@ window.EXPERIMENTS_10 = [
       },
       {
         "id": "c37_3",
-        "text": "Set up / prepare a measusring scale",
+        "text": "Set up / prepare a measuring scale",
         "requires": "m37_3"
       },
       {
@@ -7683,7 +7683,7 @@ window.EXPERIMENTS_10 = [
     "procedure": [
       "Hold concave mirror in hand and determine the approximate focal length f of the concave mirror by obtaining sharp image of a distant object (such as the sun or a tree or an electricity pole or a building) on a wall or a screen and measuring the distance between the image and the concave mirror. (This method is explained in detail in ) Record it in the observation table. The radius of curvature R of the concave mirror may be taken as twice of its focal length f.",
       "Fix the concave mirror vertically in the mirror holder (or stand) and place it on one side edge of the table. Note and record the position of the concave mirror in the observation table.",
-      "Mount a small candle vertically on a stand and light it. Place it in front of the concave mirror on the left hand side (.2). Adjust the height of the centre of the concave mirror nearly equal to the height of the flame of the candle. Here we consider the flame to be the object AB. Measure and record the height h of the candle flame. (It is important that the flame must not flicker. This will ensure the height h of the flame uniform throughout the experiment. Switch off the fans such that wind does not disturb the flame. Perform the experiment at a dark place.) .2 : Locating the image of a lighted candle flame placed beyond the centre of curvature of a concave mirror Laboratory Manual Science 148 Sl. Position of Position of Position of Distance Distance Size Magni- No. the pole the flame, the screen, between between of the fication P of pole P and pole P and image, mirror, flame, screen, c l s x = l - c y = s - c h′ (h′ /h) (cm) (cm) (cm) (cm) (cm) (cm)",
+      "Mount a small candle vertically on a stand and light it. Place it in front of the concave mirror on the left hand side (.2). Adjust the height of the centre of the concave mirror nearly equal to the height of the flame of the candle. Here we consider the flame to be the object AB. Measure and record the height h of the candle flame. (It is important that the flame must not flicker. This will ensure the height h of the flame uniform throughout the experiment. Switch off the fans such that wind does not disturb the flame. Perform the experiment at a dark place.) .2 : Locating the image of a lighted candle flame placed beyond the centre of curvature of a concave mirror Sl. Position of Position of Position of Distance Distance Size Magni- No. the pole the flame, the screen, between between of the fication P of pole P and pole P and image, mirror, flame, screen, c l s x = l - c y = s - c h′ (h′ /h) (cm) (cm) (cm) (cm) (cm) (cm)",
       "Place the lighted candle in front of the concave mirror MM′ beyond its centre of curvature C (.2). Note and record the position of the candle. Find the distance, x (say) between the pole P of the mirror and candle flame (object). Here x > 2f.",
       "Place the rice paper (or semi-transparent) screen, fitted to a stand between the centre of curvature C and focus F of the mirror (see .2). The lower level of the screen must be so arranged that it remains just above the principal axis of the mirror. It is suggested to prepare a screen 2.",
       "To locate a sharp image A′B′ of candle flame, adjust the position of the screen. Note and record the position of the screen. Find the distance between the pole P of the mirror and the screen, y (say). Here 2f > y > f. Also measure and record the height h′ of the image of the candle flame obtained on the screen.",
@@ -7740,7 +7740,7 @@ window.EXPERIMENTS_10 = [
       "titled “To draw the images of an object formed by a concave mirror when placed at various positions” aims to learn qualitatively about the formation of images of an object and good to do before this experiment to practise. It is therefore advised that students are suggested to this activity first.",
       "A semi-transparent rice paper screen is good to use in this experiment. A screen may also be prepared by spreading few drops of an edible oil on a paper.",
       "The focal length of the concave mirror must preferably be between 15 cm and 20 cm.",
-      "This method gives a rough and intuitive description for locating the image formed by the concave mirror. Laboratory Manual Science 150"
+      "This method gives a rough and intuitive description for locating the image formed by the concave mirror."
     ],
     "applications": [],
     "examGuide": {
@@ -7845,7 +7845,7 @@ window.EXPERIMENTS_10 = [
       "The position, nature and size of the image of an object formed by a concave mirror can be studied, using new cartesian sign conventions and drawing ray diagrams. The ray diagrams for obtaining image formed by a concave mirror of an object when placed at various locations position are given in . The position, nature, and size of the image formed depend on the position of the object with respect to the pole P of the concave mirror MM′.",
       "object AB formed by a concave mirror when the object is placed between the centre of curvature C and focus point F of the concave mirror.",
       "A real, inverted image can be obtained on a screen. The image of the flame of a lighted candle placed between the centre of curvature and focus of a concave mirror can also be focused and obtained on the screen. The nature, position, and size of the image and the flame (object) can be noted and measured from pole P of the concave mirror.",
-      "formed by a concave mirror MM′ (having focal length f and radius of curvature R), when the object AB is placed between the centre of curvature C and focus point F: A real, inverted and larger size image A′B′ lies beyond the centre of curvature C Laboratory Manual Science 152"
+      "formed by a concave mirror MM′ (having focal length f and radius of curvature R), when the object AB is placed between the centre of curvature C and focus point F: A real, inverted and larger size image A′B′ lies beyond the centre of curvature C"
     ],
     "formulas": [
       {
@@ -7963,7 +7963,7 @@ window.EXPERIMENTS_10 = [
     },
     "results": [
       "On the basis of your observations, answer the following: • What is the position of the screen with respect to the concave mirror when the object (the flame of the lighted candle) is placed in between of the centre of curvature and focus of the concave mirror? Is the position of the screen less than, more than, or equal to the radius of curvature R (=2f)? Explain on the basis of your observations.",
-      "Laboratory Manual Science 154 • Is the size of the image of the candle flame less than, more than, or equal to the size of the object candle flame? Interpret the result in terms of magnification produced by the concave mirror.",
+      " • Is the size of the image of the candle flame less than, more than, or equal to the size of the object candle flame? Interpret the result in terms of magnification produced by the concave mirror.",
       "• What is the nature of the image obtained on the screen? Is it real or virtual? Is it inverted or erect? Is it magnified (enlarged) or diminished?"
     ],
     "precautions": [
@@ -8063,7 +8063,7 @@ window.EXPERIMENTS_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "Why do we require a calm atmosphere to perform this experiment? Laboratory Manual Science 156",
+        "q": "Why do we require a calm atmosphere to perform this experiment?",
         "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
       }
     ]
@@ -8163,7 +8163,7 @@ window.EXPERIMENTS_10 = [
     "procedure": [
       "Hold concave mirror in hand and determine the approximate focal length fa of the concave mirror by obtaining sharp image of a distant object (such as the sun or a tree or an electricity pole or a building) on a wall or a screen and measuring the distance between the image and the concave mirror. (This method is explained in detail in .) Record it in the observation table. The radius of curvature R of the concave mirror may be taken as twice of its focal length f.",
       "Fix the concave mirror vertically in the mirror holder (or stand) and place it on one side edge of the table. Note and record the position the concave mirror (c) in the observation table.",
-      "Mount a small candle vertically on a stand and light it. Place it in front of the concave mirror on the left hand side (.2). Adjust the centre of the concave mirror at a height which is slightly more than the height of the flame of the candle. Here we consider the flame as object AB. Measure and record the height h of the candle flame. (It is important that the flame must not flicker. Switch off the fans so that wind does not disturb the flame. Perform the experiment at a dark place.) .2 : Image of a lighted candle flame placed at the centre of curvature of a concave mirror is formed at the centre of curvature itself Laboratory Manual Science 158 Sl. Position of Height of Position of Distance Nature Height Magnification No. the pole P the candle the flame/ between of the of the of the flame, screen, pole P and image image, (h′ /h) mirror, flame/ c h s screen h′ (cm) (cm) (cm) R = s - c (cm) (cm)",
+      "Mount a small candle vertically on a stand and light it. Place it in front of the concave mirror on the left hand side (.2). Adjust the centre of the concave mirror at a height which is slightly more than the height of the flame of the candle. Here we consider the flame as object AB. Measure and record the height h of the candle flame. (It is important that the flame must not flicker. Switch off the fans so that wind does not disturb the flame. Perform the experiment at a dark place.) .2 : Image of a lighted candle flame placed at the centre of curvature of a concave mirror is formed at the centre of curvature itself Sl. Position of Height of Position of Distance Nature Height Magnification No. the pole P the candle the flame/ between of the of the of the flame, screen, pole P and image image, (h′ /h) mirror, flame/ c h s screen h′ (cm) (cm) (cm) R = s - c (cm) (cm)",
       "Place the lighted candle in front of the concave mirror MM′ at a distance nearly equal to 2f or R from the pole P of the mirror (.2). From , we know that the image of an object placed at the centre of curvature of a concave mirror is also formed at the centre of curvature.",
       "Place the semi-transparent rice paper screen stand just above the candle flame (.2). The level of screen must be slightly higher than the flame (otherwise the screen may burn). Recall that in this experiment it is suggested to keep the object flame AB below the principal axis of the concave mirror MM′. In this situation, the image of the flame will be formed just above the principal axis of the mirror (.1). Thus you can safely place the candle and screen in the same vertical plane.",
       "Adjust the position of the candle flame and screen (together) to get a sharp image A′B′ of candle flame on the screen. (Keep the screen and flame in the same vertical plane.) Note and record the position (s) of the candle/screen. This is the position of the centre of curvature of the given concave mirror. Find the radius of curvature R as the distance between the pole P of the mirror and screen/candle flame.",
@@ -8221,7 +8221,7 @@ window.EXPERIMENTS_10 = [
       "titled “To draw the images of an object formed by a concave mirror when placed at various positions” aims to learn qualitatively about the formation of images of an object and good to do before this experiment to practise. It is therefore advised that students may be suggested to this activity first.",
       "A rice paper screen is good to use in this experiment. However a semi-transparent sheet may also be used. A screen may be prepared by spreading few drops of an edible oil on a paper.",
       "The focal length of the concave mirror must preferably be between 15 cm and 20 cm.",
-      "Students may find this experiment difficult to perform, as it is quite difficult and cumbersome to mount both the screen and Laboratory Manual Science 160 the lighted candle at the same position on the table. It is advised that the stand of the screen must be so chosen that the lighted candle may be placed in the centre of it (see .2). The candle to be used must also be very small (small candles used for decorating celebration cakes may be used)."
+      "Students may find this experiment difficult to perform, as it is quite difficult and cumbersome to mount both the screen and the lighted candle at the same position on the table. It is advised that the stand of the screen must be so chosen that the lighted candle may be placed in the centre of it (see .2). The candle to be used must also be very small (small candles used for decorating celebration cakes may be used)."
     ],
     "applications": [],
     "examGuide": {
@@ -8318,7 +8318,7 @@ window.EXPERIMENTS_10 = [
     },
     "theory": [
       "When a ray of light passes from air to glass through a rectangular glass slab, it bends towards the normal at the surface of the air-glass boundary (AD), 1. The phenomenon of change in the direction of a ray of light when it enters from one medium to the other is known as refraction. In Fig.",
-      "40.1, the angle XON between the incident ray XO and normal NOM at the point of incidence O is the angle of incidence (∠i). The angle MOO′ between the refracted ray OO′ and the normal NOM is the angle of refraction (∠r). Then, the refracted ray OO′ strikes the face BC of the glass slab that forms the glass-air boundary at the opposite face of the glass slab ABCD. It undergoes refraction again. The deviation of the ray of light this time is away from the normal M′O′N′ at the point of incidence O′. The refracted ray O′Y is known as the emergent ray with respect to the incident ray XO incident at the face rays in the case of refraction through a glass slab Laboratory Manual Science 162 AD. The angle between the emergent ray O′Y and the normal M′O′N′ to the face BC (that is angle M′O′Y) is known as angle of emergence (∠e)."
+      "40.1, the angle XON between the incident ray XO and normal NOM at the point of incidence O is the angle of incidence (∠i). The angle MOO′ between the refracted ray OO′ and the normal NOM is the angle of refraction (∠r). Then, the refracted ray OO′ strikes the face BC of the glass slab that forms the glass-air boundary at the opposite face of the glass slab ABCD. It undergoes refraction again. The deviation of the ray of light this time is away from the normal M′O′N′ at the point of incidence O′. The refracted ray O′Y is known as the emergent ray with respect to the incident ray XO incident at the face rays in the case of refraction through a glass slab AD. The angle between the emergent ray O′Y and the normal M′O′N′ to the face BC (that is angle M′O′Y) is known as angle of emergence (∠e)."
     ],
     "formulas": [
       {
@@ -8449,7 +8449,7 @@ window.EXPERIMENTS_10 = [
       "• The paths of different rays of light through a glass slab are shown in • Report on the relation between the angle of incidence, angle of refraction and the angle of emergence based on different sets of observations taken.",
       "• As ∠r < ∠i in each case, the ray entering from air to glass (denser medium) bends towards normal. • As ∠i = ∠e , the emergent ray emerging out of the rectangular glass slab, is parallel to, but laterally displaced with respect to the incident ray.",
       "• Angle of refraction ∠r increases with increase in angle of incidence ∠i. Sl. Angle of Angle of Angle of Deviation No.",
-      "incidence refraction emergence ∠i = (∠XON) ∠r = (∠MOO′) ∠e = (∠M′O′Y) ∠i ~ ∠e 1. 2. 3. Laboratory Manual Science 164"
+      "incidence refraction emergence ∠i = (∠XON) ∠r = (∠MOO′) ∠e = (∠M′O′Y) ∠i ~ ∠e 1. 2. 3."
     ],
     "precautions": [
       "The glass slab should be perfectly rectangular with all its faces smooth.",
@@ -8542,7 +8542,7 @@ window.EXPERIMENTS_10 = [
       "When a ray of light passes from air to glass through a rectangular glass slab, it bends towards the normal to the surface of the air-glass boundary (AD).",
       "1. The phenomenon of change in the direction of a ray of light when it enters form one medium to the other is known as refraction.",
       "In .1, the angle XON between the incident ray XO and normal NOM at the point of incidence O is the angle of incidence (∠i). The angle MOO¢ between the refracted ray OO′ and the normal NOM is the angle of refraction (∠r). Then, the refracted ray OO′ strikes the face BC of the glass slab that forms the glass-air boundary at the opposite face of the glass slab ABCD. It undergoes refraction again.",
-      "The deviation of the ray of light this time is away from the normal M′O′N′ at the point of incidence O′. The refracted ray O′Y is known as the emergent ray with respect to the incident ray XO incident at the face AD. The angle between the emergent ray O′Y and the normal M′O′N′ to the face BC (that is angle rays in case of refraction through a glass slab Laboratory Manual Science 166 M′O′Y) is known as angle of emergence (∠e). Line OO′ represent the path of refracted ray in rectangular glass slab.",
+      "The deviation of the ray of light this time is away from the normal M′O′N′ at the point of incidence O′. The refracted ray O′Y is known as the emergent ray with respect to the incident ray XO incident at the face AD. The angle between the emergent ray O′Y and the normal M′O′N′ to the face BC (that is angle rays in case of refraction through a glass slab M′O′Y) is known as angle of emergence (∠e). Line OO′ represent the path of refracted ray in rectangular glass slab.",
       "The refractive index n of glass with respect to air is defined as Speedof light in vaccumor air( ) Speedof light in glass( ) c n v = (1) Using Snell’s law of refraciton of light, and from .1, the refractive index (n) of glass can also be expressed as:",
       "= sin sin i n r The refractive index of the material of a glass slab is constant for a given colour (or wavelength) and for the given media. The speed of light is greater in a rarer medium (air) than a denser medium (glass). Then, a ray of light, travelling from a rarer medium (air) to a denser medium (glass), slows down and bends towards the normal at the air-glass boundary (.1). When it travels from a denser (glass) to rarer medium (air), it speeds up and bends away from the normal at the glass- air boundary. For air-glass boundary AD, the angle of incidence is angle XON (or ∠i ), and the angle of refraction is angle MOO′ (or ∠r). At the glass-air boundary BC, the angle of incidence is the angle OO′N′ (or ∠r′) and angle of refraction (or the angle of emergence, ∠e) is angle M′O′Y."
     ],
@@ -8645,7 +8645,7 @@ window.EXPERIMENTS_10 = [
       "Remove the rectangular glass slab. Draw a thin line XO (with an arrow) inclined to the face AD of the glass slab at any angle preferably between 30º to 60º. It is advisable to take point O in the middle of the line AD. Replace the glass slab exactly over the boundary mark on the paper.",
       "Fix two pins P1 and P2 vertically, by gently pressing their heads with thumb on the line XO. Observe the images of pins P1 and P2 through the face BC of the rectangular glass slab. While observing the images of the pins P1 and P2 through the face BC of the glass slab, fix two more pins at points P3 and P4 such that feet of all the pins appear to be in a straight line. In other words, the pins P3 and P4 are collinear with the images of pins P1 and P2.",
       "You can also verify the collinearity of pins P3 and P4 with the images of pins P1 and P2 by looking all four pins through the face AD.",
-      "Remove the pins and the glass slab and mark the positions of the feet of all the four pins. Join points that mark the positions of the pins P3 and P4 and extend the line up to point O′ where it meets the face BC. Laboratory Manual Science 168 Also join the points O and O′ as shown in Fig. PX8.2, where XOO′Y shows the path of a ray of light passing through the glass slab. The line XP1P2O represents the incident ray. Line OO′ shows the path of refracted ray in glass slab while line O′P3P4Y shows the emergent ray.",
+      "Remove the pins and the glass slab and mark the positions of the feet of all the four pins. Join points that mark the positions of the pins P3 and P4 and extend the line up to point O′ where it meets the face BC. Also join the points O and O′ as shown in Fig. PX8.2, where XOO′Y shows the path of a ray of light passing through the glass slab. The line XP1P2O represents the incident ray. Line OO′ shows the path of refracted ray in glass slab while line O′P3P4Y shows the emergent ray.",
       "Draw the normal NOM to the face AD at the point of incidence O and similarly the normal M′O′N′, to the face BC at point O′. Measure and record values of the angles ∠XON, ∠MOO′, ∠OO′N′, and ∠M′O′Y.",
       "Find the values of sine of angles ∠XON (= ∠i ), ∠MOO′ (= ∠r), ∠OO′N′ (= ∠r′ ), and ∠M′O′Y (= ∠e), using the Tables of natural sines. Using Eqs. (1) and (2), calculate the refractive index of the glass at air-glass boundary AD and at glass-air boundary BC.",
       "Repeat the experiment for two more angles of incidence in the range 30º to 60º.",
@@ -8769,7 +8769,7 @@ window.EXPERIMENTS_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "Is Snell’s law obeyed in case of normal incidence of light on a rectangular glass slab? Laboratory Manual Science 170",
+        "q": "Is Snell’s law obeyed in case of normal incidence of light on a rectangular glass slab?",
         "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
       }
     ]
@@ -8879,7 +8879,7 @@ window.EXPERIMENTS_10 = [
       "Draw a thin line NEN’ normal (perpendicular) to the line XY at point of incidence E (say). Also draw a line DE making any angle, preferabaly between 30º and 60º 2.",
       "Place the prism with one of its refracting surfaces (say AB) along the line XY. Mark the boundary ABC of the glass prism holding it firmly with your hand.",
       "Fix two pins P1 and P2 vertically, by gently pressing their heads with thumb, on line DE at a distance of about 6 cm from each other. View the images of pins P1 and P2 from the opposite face AC of the prism.",
-      "Fix two more pins P3 and P4 vertically such that the feet of pins P3 and P4 appear to be on the same straight line as the feet of the images of the pins P1 and P2 as viewed through the face AC of the prism. .2 : The images of pins P1 and P2 appear to be at I1 and I2 when viewes through the face AC of the glass prism. Rays DE, EF, and FG represent the incident, refracted and emergent rays respectively. ∠DEN is the angle of incidence (∠i) and ∠FHI is the angle of deviation (∠d) Y Laboratory Manual Science 172",
+      "Fix two more pins P3 and P4 vertically such that the feet of pins P3 and P4 appear to be on the same straight line as the feet of the images of the pins P1 and P2 as viewed through the face AC of the prism. .2 : The images of pins P1 and P2 appear to be at I1 and I2 when viewes through the face AC of the glass prism. Rays DE, EF, and FG represent the incident, refracted and emergent rays respectively. ∠DEN is the angle of incidence (∠i) and ∠FHI is the angle of deviation (∠d) Y",
       "Remove the pins and prism. Mark the position of feet of pins P3 and P4 on the sheet of paper. Draw a straight line to join the points that mark the position of pins P3 and P4. Extend this line so that it meets the face AC of the prism at point F. The line FG represents the path of the emergent ray.",
       "Extend the direction of incident ray DE till it meets the face AFC. Also extend (backwards) the emergent ray FG 2. These two extended lines meet at point H.",
       "Measure ∠DEN as the angle of incidence (∠i ) and ∠FHM as the angle of deviation (∠d). Record these angles in the observation table.",
@@ -8990,7 +8990,7 @@ window.EXPERIMENTS_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "Why does the white light not split into different colours when it passes through a glass slab? Laboratory Manual Science 174",
+        "q": "Why does the white light not split into different colours when it passes through a glass slab?",
         "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
       }
     ]
@@ -9083,7 +9083,7 @@ window.EXPERIMENTS_10 = [
     "procedure": [
       "Fix a white sheet of paper on a drawing board. Draw a thin line of about 15 - 18 cm length in the middle of the white sheet. Mark a point O at the centre of this line. Make a convex lens LLabout this point O. Assume O as the optical centre of the lens. Mark points F1 and F2 on either side of the lens such that OF1 = OF². (Let F1 and F2 be two principal focii of the lens.) Also mark points 2F1 and 2F2 on the line at double the distances OF1 and OF² (.3). .4 : The position, size and the nature of the image formed by a convex lens for various positions of the object",
       "Draw an object AB of suitable height h, shown to be placed at infinity 4(a).",
-      "Draw thin lines, representing incident rays coming from the object AB parallel to the pricipal axis F1OF2, striking the surface of the convex lens LL′ at the points of incidence D, E etc. These rays after refraction through the convex lens LL′ emerge as refracted rays DF², EF² and so on. These rays intersect at the focus F2 of the lens on the other side and a diminished image of the distant object is formed at the point F2, 4(a). (a) (b) (C) (d) (e) (f) Laboratory Manual Science 178 .4 At focus F2 At infinity Real (b) Beyond 2F1 Between F2 and 2F2 At 2F1 Real and inverted Sl. Ray Postion of Position of Nature of Size of the Size of Magnifi- No. diagram the object the image the image object, the image, cation h h’ (h’/h) (cm) (cm)",
+      "Draw thin lines, representing incident rays coming from the object AB parallel to the pricipal axis F1OF2, striking the surface of the convex lens LL′ at the points of incidence D, E etc. These rays after refraction through the convex lens LL′ emerge as refracted rays DF², EF² and so on. These rays intersect at the focus F2 of the lens on the other side and a diminished image of the distant object is formed at the point F2, 4(a). (a) (b) (C) (d) (e) (f) .4 At focus F2 At infinity Real (b) Beyond 2F1 Between F2 and 2F2 At 2F1 Real and inverted Sl. Ray Postion of Position of Nature of Size of the Size of Magnifi- No. diagram the object the image the image object, the image, cation h h’ (h’/h) (cm) (cm)",
       "Real and inverted",
       "(c) At 2F2 Real and inverted",
       "(d) Between F1 and 2F1 Beyond 2F2",
@@ -9193,7 +9193,7 @@ window.EXPERIMENTS_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "An object is placed on the left side of a lens (having 10 cm focal length) at a distance of 20 cm. What will be the sign of object distance? Laboratory Manual Science 180",
+        "q": "An object is placed on the left side of a lens (having 10 cm focal length) at a distance of 20 cm. What will be the sign of object distance?",
         "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
       }
     ]
@@ -9272,7 +9272,7 @@ window.EXPERIMENTS_10 = [
     ],
     "procedure": [
       "Fix a thin convex lens on a lens holder and place it on the table or platform near an open window through which sufficient sunlight enters. Turn the face of lens towards a distant object (a tree or an electricity pole or a distant building).",
-      "Place the screen fixed to a stand on the other side of the lens. Adjust the position of screen (by moving it back and forth in front of the convex lens) to get a sharp, clear and inverted image of the distant object on it (.2). A clear and bright image could also be obtained .2 : Determination of focal length of a thin convex lens if the distant object, say a tree or a building, is illuminated with sunlight and the screen is kept in the shade. A bright image of the sun could also be obtained if the sunlight is made to fall directly on the lens. Laboratory Manual Science 182",
+      "Place the screen fixed to a stand on the other side of the lens. Adjust the position of screen (by moving it back and forth in front of the convex lens) to get a sharp, clear and inverted image of the distant object on it (.2). A clear and bright image could also be obtained .2 : Determination of focal length of a thin convex lens if the distant object, say a tree or a building, is illuminated with sunlight and the screen is kept in the shade. A bright image of the sun could also be obtained if the sunlight is made to fall directly on the lens.",
       "Mark the position of the centre of the stands holding the lens and that of the screen when a sharp image of the distant object has been obtained on the screen. Measure the horizontal distance between the centre of the convex lens and the screen with the help of a measuring scale. Record your observations in the observation table.",
       "Repeat the experiment two more times by obtaining the images of two different distant objects. Measure the distance between the convex lens and the screen in each case. Record them in the observation table.",
       "Find the average or mean value of the focal length."
@@ -9407,7 +9407,7 @@ window.EXPERIMENTS_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "Which type of lens is used by the watch-makers while repairing fine parts of a wrist watch? Laboratory Manual Science 184",
+        "q": "Which type of lens is used by the watch-makers while repairing fine parts of a wrist watch?",
         "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
       }
     ]
@@ -9506,7 +9506,7 @@ window.EXPERIMENTS_10 = [
     "procedure": [
       "Hold a thin convex lens in hand and determine its approximate focal length f by obtaining a sharp image of a distant object (such as the sun, or a tree or an electricity pole or a building) on a wall or a screen and measuring the distance between the image and the thin convex lens.",
       "Fix the thin convex lens LL′ vertically in a lens holder (or stand) and place it near the middle of the table. Note and record the postion (l) of the thin convex lens in the observation table.",
-      "Mount a small candle vertically on a stand and light it. Place it in front of the convex lens (.2). Adjust the height of the centre of lens nearly equal to the height of the flame of the candle. Here the flame is considered as the object AB. Measure and record the height h of the candle flame. (It is important that the flame must not flicker. This will ensure the height h of the flame uniform through out the experiment. (Switch off the fans. Perform the experiment at a dark place). .2 : Locating the image of a lighted candle flame placed beyond twice the focal length of a thin convex lens Laboratory Manual Science 186 Sl. Position of Position of Position of Distance Distance Size Magni- No. the optical of the the screen, between O between O of the fication centre O of flame, on the other and flame and image, image, the lens, l c side of lens, x = l ~ c y = s ~ l h′ (h′/h) (cm) (cm) s (cm) (cm) (cm) (cm)",
+      "Mount a small candle vertically on a stand and light it. Place it in front of the convex lens (.2). Adjust the height of the centre of lens nearly equal to the height of the flame of the candle. Here the flame is considered as the object AB. Measure and record the height h of the candle flame. (It is important that the flame must not flicker. This will ensure the height h of the flame uniform through out the experiment. (Switch off the fans. Perform the experiment at a dark place). .2 : Locating the image of a lighted candle flame placed beyond twice the focal length of a thin convex lens Sl. Position of Position of Position of Distance Distance Size Magni- No. the optical of the the screen, between O between O of the fication centre O of flame, on the other and flame and image, image, the lens, l c side of lens, x = l ~ c y = s ~ l h′ (h′/h) (cm) (cm) s (cm) (cm) (cm) (cm)",
       "Place the lighted candle in front of the convex lens LL′ beyond twice the approximate focal length (2f) of the thin convex lens (.2). Note and record the position of the lighted candle (c). Find the distance, x (say) between the optical centre O of the lens and candle flame (object).",
       "Place the semi-transparent rice paper screen, fitted to a stand between, at a distance of more than the approximate focal length f on the other side of the LL′.",
       "To locate a sharp image A′B′ of the candle flame AB in the thin convex lens from the other side of the lens, adjust the position of the screen. Note and record the position of the screen, s. Find the distance between the optical centre O of the lens and the screen, y (say). Also measure and record the height h′ of the image of the flame of the lighted candle obtained on the screen.",
@@ -9563,7 +9563,7 @@ window.EXPERIMENTS_10 = [
       "titled “To draw the images of an object formed by a convex lens when placed at various positions” aims to learn qualitatively about the formation of images of an object and it is better to perform it before.",
       "A semi-transparent or rice paper screen is good to use in this experiment. A screen may also be prepared by spreading few drops of an edible oil on a paper.",
       "The focal length of the thin convex lens must preferably be between 15 to 20 cm.",
-      "This method is not very accurate, but gives a quantitative description for recording the positions of the lighted candle, convex lens and the screen. Laboratory Manual Science 188"
+      "This method is not very accurate, but gives a quantitative description for recording the positions of the lighted candle, convex lens and the screen."
     ],
     "applications": [],
     "examGuide": {
@@ -9649,7 +9649,7 @@ window.EXPERIMENTS_10 = [
     "theory": [
       "The position, nature and size of the image of an object formed by a thin convex lens can be studied, using new cartesian sign convention and drawing ray diagrams. The ray diagrams for obtaining image formed by a thin convex lens, of an object when placed at various positions are given in . The position,nature and size of the image formed depend on the position of the object with respect to the optical centre O of the convex lens LL′.",
       "image of an object AB formed by a thin convex lens when the object is placed at a distance of 2f from the optical center O of a thin convex lens.",
-      "A real, inverted image can be obtained on a screen. The image of the flame of a lighted candle formed for the above situation (.1) can also be focused and obtained on a screen on the other side of the lens. The nature, formed by a thin convex lens LL′ (having focal length f) of an object AB when placed at 2F1 at a distance of 2 f of the thin convex lens. A real, inverted and equal size image A′B′ lies at 2F2 on the other side of the lens Laboratory Manual Science 190 position, and size of the image can be noted and measured from the optical centre O of the thin concex lens."
+      "A real, inverted image can be obtained on a screen. The image of the flame of a lighted candle formed for the above situation (.1) can also be focused and obtained on a screen on the other side of the lens. The nature, formed by a thin convex lens LL′ (having focal length f) of an object AB when placed at 2F1 at a distance of 2 f of the thin convex lens. A real, inverted and equal size image A′B′ lies at 2F2 on the other side of the lens position, and size of the image can be noted and measured from the optical centre O of the thin concex lens."
     ],
     "formulas": [
       {
@@ -9858,7 +9858,7 @@ window.EXPERIMENTS_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "Why do we require a calm atmosphere to perform this experiment? Laboratory Manual Science 194",
+        "q": "Why do we require a calm atmosphere to perform this experiment?",
         "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
       }
     ]
@@ -9958,7 +9958,7 @@ window.EXPERIMENTS_10 = [
     "procedure": [
       "Hold a thin convex lens in hand and determine its approximate focal length f by obtaining a sharp image of a distant object (such as the sun, or a tree or an electricity pole or a building) on a wall or a screen and measuring the distance between the image and the thin convex lens.",
       "Fix the thin convex lens LL′ vertically in a lens holder (or stand) and place it near the middle of the table. Note and record the postion (l) of the thin convex lens in the observation table.",
-      "Mount a small candle vertically on a stand and light it. Place it in front of the convex lens (.2). Adjust the height of the centre of lens nearly equal to the height of the flame of the candle. Here the flame is considered as the object AB. Measure and record the height h of the candle flame. (It is important that the flame does not flicker. It will ensure the height h of the flame uniform through out the .2 : Locating the image of a lighted candle flame placed between 2f and f from the optical centre of a thin convex lens Laboratory Manual Science 196 Sl. Position of Position of Position of Distance Distance Size Magni No. the optical of the the screen, between O between O of the fication centre O of flame, on the other and flame and image, image, the lens, l c side of lens, x = l ∼ c y = s ∼ l h′ (h′ /h) (cm) (cm) s (cm) (cm) (cm) (cm)",
+      "Mount a small candle vertically on a stand and light it. Place it in front of the convex lens (.2). Adjust the height of the centre of lens nearly equal to the height of the flame of the candle. Here the flame is considered as the object AB. Measure and record the height h of the candle flame. (It is important that the flame does not flicker. It will ensure the height h of the flame uniform through out the .2 : Locating the image of a lighted candle flame placed between 2f and f from the optical centre of a thin convex lens Sl. Position of Position of Position of Distance Distance Size Magni No. the optical of the the screen, between O between O of the fication centre O of flame, on the other and flame and image, image, the lens, l c side of lens, x = l ∼ c y = s ∼ l h′ (h′ /h) (cm) (cm) s (cm) (cm) (cm) (cm)",
       "experiment. Switch off the fans and no wind must disturb the flame. Perform the experiment at a dark place so that the image can be seen on the screen.)",
       "Place the lighted candle in front of the convex lens LL′ at a distance between 2f and f from the optical centre O of the lens (.2). Note and record the position of of the lighted candle (c). Find the distance, x (say) between the optical centre O of the lens and candle flame (object).",
       "Place the rice paper screen, fitted to a stand between, at a distance more than 2f from the optical centre of the lens on the other side of the convex lens LL′ .",
@@ -10016,7 +10016,7 @@ window.EXPERIMENTS_10 = [
       "titled “To draw the images of an object formed by a convex lens when placed at various positions” aims to learn qualitatively about the formation of images of an object and it is better to perform it before this experiment.",
       "A semi-transparent rice paper screen is good to use in this experiment. A screen may also be prepared by spreading few drops of an edible oil on a paper.",
       "The focal length of the thin convex lens must preferably be between 15 to 20 cm.",
-      "This method is not very accurate, but gives a rough quantitative description for recording the positions of the lighted candle, convex lens and the screen. Laboratory Manual Science 198"
+      "This method is not very accurate, but gives a rough quantitative description for recording the positions of the lighted candle, convex lens and the screen."
     ],
     "applications": [],
     "examGuide": {
@@ -10307,7 +10307,7 @@ window.EXPERIMENTS_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "Why is it advised to clean the ends of connecting wires before connecting them? Laboratory Manual Science 204",
+        "q": "Why is it advised to clean the ends of connecting wires before connecting them?",
         "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
       }
     ]
@@ -10428,7 +10428,7 @@ window.EXPERIMENTS_10 = [
       "Fresh connecting wires have an insulating layer at the top. Similarly the connecting wires lying unused for some time may also develop an insulating layer. (How?) It is therefore important to clean the ends of connecting wires using a sand paper.",
       "Draw a circuit diagram for studying the factors that affect the resistance of a resistor, 1 in your notebook. Observe how different components like the ammeter, voltmeter, and the plug key are connected with the cells or battery eliminator. Note that a resistor is to be connected in the circuit between points A and B.",
       "Set up the circuit by connecting different components with the help of connecting wires. Connect all the four cells in the circuit. In case if a battery eleminator is used, keep the rating of the eliminator at about 6 V.",
-      "Label the given wires (resistors) as following: SWG-20 constantan (or manganin) wire of length 10 cm as wire 1, SWG 20 constantan (or manganin) wire of length 20 cm as wire 2, SWG-24 constantan (or manganin) wire of length 10 cm as wire 3, and SWG-20 (or SWG-24) nichrome wire of length 10 cm as wire 4. .1 : (a) Electric circuit for studying the factors that affects the resistance of a resistor; (b) Different wires to be used as resistor (a) (b) Laboratory Manual Science 206 Sl. Label of the Resistor Current through Potential difference Resistance No. connected between the resistor, I across the ends of of the resistor, points A and B resistor, V R = V/I (mA) (A) (V) (Ω)",
+      "Label the given wires (resistors) as following: SWG-20 constantan (or manganin) wire of length 10 cm as wire 1, SWG 20 constantan (or manganin) wire of length 20 cm as wire 2, SWG-24 constantan (or manganin) wire of length 10 cm as wire 3, and SWG-20 (or SWG-24) nichrome wire of length 10 cm as wire 4. .1 : (a) Electric circuit for studying the factors that affects the resistance of a resistor; (b) Different wires to be used as resistor (a) (b) Sl. Label of the Resistor Current through Potential difference Resistance No. connected between the resistor, I across the ends of of the resistor, points A and B resistor, V R = V/I (mA) (A) (V) (Ω)",
       "Wire 4 All the wires must be attached to connectors such as crocodile clips, 1(b). This will ensure that the entire length of the wire will come in the circuit as a resitor.",
       "Connect wire 1 between points A and B. Make sure that the positive and negative terminals of the ammeter and voltmeter are correctly connected in the circuit 1. Get the circuit checked by the teacher, before inserting the key into the plug.",
       "Insert the key in plug to let the current establish in the circuit. Note the readings of the ammeter and voltmeter and record them. Ensure that the key is removed from the plug just after taking the ammeter and voltmeter readings to avoid unnecessary heating of wires.",
@@ -10484,7 +10484,7 @@ window.EXPERIMENTS_10 = [
       "The number of cells to be used in the circuit is not fixed. The number of cells or the rating of the battery eliminator will, however, depend on the wires to be used as resistors in the circuit to give an appreciable amount of current to be measured by the ammeter.",
       "In place of dry cells a battery eliminator or a 9 V battery may be used. In case a battery eliminator is used, it is suggested to guide students accordingly while connecting it in the circuit and taking observations.",
       "In case your school laboratory possesses the voltmeter and ammeter of ranges other than the prescribed ranges, then the resistors may be chosen such that an appreciable deflection may appear on the ammeter and voltmeter scales.",
-      "In this experiment it is suggested to use SWG-20 and SWG-24 constantan (or manganin) and nichrome wires. However this is suggestive and not mandatory. In case, these are not available other wires may also be used. It is suggested that the choice of wires should be judicious to get an appreciable deflection on the scales of the ammeter and voltmeter available in the laboratory. Further the area of cross-section of each wire should also be provided to the students. Appendix - J may be consulted for this purpose. In case if the standard wire gauze of the wires are not known, the diameter of the wire may be determined using a screw gauge. Laboratory Manual Science 208"
+      "In this experiment it is suggested to use SWG-20 and SWG-24 constantan (or manganin) and nichrome wires. However this is suggestive and not mandatory. In case, these are not available other wires may also be used. It is suggested that the choice of wires should be judicious to get an appreciable deflection on the scales of the ammeter and voltmeter available in the laboratory. Further the area of cross-section of each wire should also be provided to the students. Appendix - J may be consulted for this purpose. In case if the standard wire gauze of the wires are not known, the diameter of the wire may be determined using a screw gauge."
     ],
     "applications": [],
     "examGuide": {
@@ -10565,7 +10565,7 @@ window.EXPERIMENTS_10 = [
     },
     "theory": [
       "When two resistors of resistance R1 and R2 respectively are connected in a series combination (.1), then their equivalent resistance Rs is given by Rs = R1 + R2.",
-      "(1) (a) Two resistors AB and CD are placed one after the other; (b) Two resistors AB and CD are connected in a series combination combination of two resistors AB and CD Laboratory Manual Science 210 In order to determine the resistance of a combination of resistors in series, the current I flowing through the circuit is measured with an ammeter connected in series with the combination. The potential difference V across the combination of resistors is measured with a voltmeter connected in parallel (.2)."
+      "(1) (a) Two resistors AB and CD are placed one after the other; (b) Two resistors AB and CD are connected in a series combination combination of two resistors AB and CD In order to determine the resistance of a combination of resistors in series, the current I flowing through the circuit is measured with an ammeter connected in series with the combination. The potential difference V across the combination of resistors is measured with a voltmeter connected in parallel (.2)."
     ],
     "formulas": [
       {
@@ -10686,7 +10686,7 @@ window.EXPERIMENTS_10 = [
       "Connections should be tight otherwise some external resistance may introduce in the circuit.",
       "The ammeter should be connected in series with the combination of resistors such that the current enters at the positve terminal and leaves at the negative terminal of the ammeter.",
       "Voltmeter should always be connected in parallel to the combination of resistors.",
-      "The pointers of the ammeter and voltmeter should be at zero mark when no current flows through the circuit. If not, then ask your teacher to correct it. Sl. Number Current Potential Equivalent Average No. of cells in through difference Resistance of value of the circuit the series across the series combination, RS RS combination, IS VS RS = Vs/Is (A) (V) (Ω) (Ω) 1. 2. 3. 4. Laboratory Manual Science 212",
+      "The pointers of the ammeter and voltmeter should be at zero mark when no current flows through the circuit. If not, then ask your teacher to correct it. Sl. Number Current Potential Equivalent Average No. of cells in through difference Resistance of value of the circuit the series across the series combination, RS RS combination, IS VS RS = Vs/Is (A) (V) (Ω) (Ω) 1. 2. 3. 4.",
       "Current should be passed through the circuit for a short time while taking observations; otherwise current would cause unnecessary heating in the circuit. Heating may change the resistance of resistors."
     ],
     "sourcesOfError": [],
@@ -10753,7 +10753,7 @@ window.EXPERIMENTS_10 = [
     "theory": [
       "When two resistors of resistance R1 and R2 respectively are connected in a parallel combination (.1), then their equivalent resistance Rp is given by 2 1 p R 1 R 1 R 1 + = or 2 1 2 1 p R R R R R + = (1) In order to determine the resistance of a combination of resistors connected in parallel, the current I flowing through the circuit is measured with an ammeter connected in series with the combination.",
       "The potential difference V across the combination of resistors is measured with a voltmeter connected in parallel (.2).",
-      "CD are placed side by side; (b) Two resistors AB and CD are connected in a parallel combination Laboratory Manual Science 214"
+      "CD are placed side by side; (b) Two resistors AB and CD are connected in a parallel combination"
     ],
     "formulas": [
       {
@@ -10883,7 +10883,7 @@ window.EXPERIMENTS_10 = [
     },
     "results": [
       "Compare the observed value of the equivalent resistannce of the parallel combination of the two given resistors (from observation table) with the calculated value of it using Eq. (1).",
-      "Laboratory Manual Science 216"
+      ""
     ],
     "precautions": [
       "The connecting wires should be thick copper wires and the insulation of their ends should be removed using the sand paper.",
@@ -11088,7 +11088,7 @@ window.EXPERIMENTS_10 = [
       "If it is found that this experiment, as explained, is difficult to perform within the given time, it may be suggested to draw the magnetic field lines only. The first part to observe the pattern of iron filings around a bar magnet may be skipped.",
       "North and south poles of a bar magnet can be identified using another magnet of known polarity.",
       "A small compass needle should be used for drawing the field lines so that sufficient number of field lines can be drawn on a sheet of paper.",
-      "It is advised to place the north and south poles of the bar magnet in the north-south direction. This is to avoid the variation in field patterns due to the effect of earth’s magnetic field. Laboratory Manual Science 220"
+      "It is advised to place the north and south poles of the bar magnet in the north-south direction. This is to avoid the variation in field patterns due to the effect of earth’s magnetic field."
     ],
     "applications": [
       "This method can be used to identify the magnetic materials. The strengths of two bar magnets can also be compared."
@@ -11288,7 +11288,7 @@ window.EXPERIMENTS_10 = [
     ],
     "procedure": [
       "Note the range and least count of the given ammeter.",
-      "Fresh connecting wires also have an insulating enamel layer at the top. Similarly the connecting wires lying unused for some time may Laboratory Manual Science 222 also develop an insulating layer. It is therefore important to clean the ends of connecting wires using a sand paper.",
+      "Fresh connecting wires also have an insulating enamel layer at the top. Similarly the connecting wires lying unused for some time may also develop an insulating layer. It is therefore important to clean the ends of connecting wires using a sand paper.",
       "Draw a circuit diagram connecting a variable resistance (a rheostat), an ammeter, battery (or a battery eliminator), plug key with the thick copper wire XY 1. .1 : An electric circuit to draw the magnetic field lines of a current carrying straight wire",
       "Fix a sheet of white paper on a rectangular wooden plank using adhesive tape. Make a small hole O at the centre of the white sheet such that it overlaps the hole on the plank. Insert the thick copper wire XY through the hole O. Place the plank horizontally on the table as shown.",
       "Set up the circuit, 1, by connecting different components. The position of the thick copper wire XY must be normal to the plane of the rectangular cardboard. The upper end X of the thick copper wire may be fixed on a laboratory (wooden) stand. This will ensure the position of the wire XY to be vertical.",
@@ -11384,7 +11384,7 @@ window.EXPERIMENTS_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "What will happen to the pattern of field lines if the thick copper wire is kept horizontally straight instead of vertically straight? Discuss in groups. Laboratory Manual Science 226",
+        "q": "What will happen to the pattern of field lines if the thick copper wire is kept horizontally straight instead of vertically straight? Discuss in groups.",
         "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
       }
     ]
@@ -11497,7 +11497,7 @@ window.EXPERIMENTS_10 = [
       "From one of the end of the electromagnet, draw a line PQ of more than 20 cm on the table along the axis of the electromagnet. Mark the divisons R, S, T, U at a regular inteval of 5 cm (say) on the line PQ.",
       "Place the compass needle on line PQ at point R near an end of the electromagnet such that the centre of compass coincides with the mark of point R. Rotate the compass such that its needle lies at 0°.",
       "Insert the key into the plug to allow the current flow through the coil wound round the soft iron core of the electromagnet. The core will become magnetized and will produce magnetic field around it. This will produce a deflection in the compass needle. By means of changing the position of variable connector on the rheostat, adjust the value of current through the coil such that a deflection of about 30° appears in the compass needle placed at point R. Note and record the value of current through the coil and deflection in the compass needle.",
-      "Increase the current through the coil by changing the position of varaible on the rheostat. What happens to the compass needle? Does it deflect more now? Note and record the ammeter and compass needle readings. Repeat this step for three more values of current through Laboratory Manual Science 228 the coil. Keep the current in the coil such that it does not produce a deflection more than 60° in the compass needle. Remove the key from the plug.",
+      "Increase the current through the coil by changing the position of varaible on the rheostat. What happens to the compass needle? Does it deflect more now? Note and record the ammeter and compass needle readings. Repeat this step for three more values of current through the coil. Keep the current in the coil such that it does not produce a deflection more than 60° in the compass needle. Remove the key from the plug.",
       "To change the direction of the current through the coil, interchange the connections of battery terminals. Observe the change in the deflection of the compass needle.",
       "Insert the key into the plug. Again note and record the current through the coil and deflection in the compass needle placed at point R along the axis PQ of the elctromagnet. Remove the key from the plug.",
       "Move the compass needle to position S. Ensure that the compass needle lies at 0°. Insert the key into the plug and observe the deflection in the compass needle. Now the compass needle is placed at a distance of 10 cm from the end P of the electromagnet. Observe and record the deflection in the compass needle when placed at different distances from the end P of the electromagnet. That is when the compass needle is placed at points T, U etc. Remove the key from the plug.",
@@ -11532,7 +11532,7 @@ window.EXPERIMENTS_10 = [
       "Plug key should only be inserted in the circuit when you are recording the observations.",
       "There should not be any magnetic material near the electromagnet except the compass needle. Electromagnet should be kept on a wooden table.",
       "Size of the compass needle should not be very large.",
-      "The amount of current through the coil of the electromagnet should be such that its magnetic field is sufficiently strong to produce an appreciable deflection in the compass needle placed at a distnce of 20 cm from an end of the electromagnet. Laboratory Manual Science 230"
+      "The amount of current through the coil of the electromagnet should be such that its magnetic field is sufficiently strong to produce an appreciable deflection in the compass needle placed at a distnce of 20 cm from an end of the electromagnet."
     ],
     "sourcesOfError": [],
     "teacherNotes": [
@@ -11614,7 +11614,7 @@ window.EXPERIMENTS_10 = [
     },
     "theory": [
       "A current carrying conductor placed in a magnetic field experiences a force (.1). If the direction of the field and that of current are mutually perpendicular to each other, then the force acting on the conductor will be perpendicular to both and that can be determined using the Fleming’s left-hand rule (.2). To study the force on a current-carrying conductor, an alminium rod (AB) can be placed in a magnetic field of a horse shoe magnet, 1. When current establishes in the conductor (aluminium rod), it gets displaced which verifies the existance of a force on the conductor. In this experiment we shall study the dependence of force on the conductor upon the direction of the magnetic field, and upon the magnitude and direction of the current through the conductor.",
-      "experiences a force perpendicular to its length and the magnetic field Laboratory Manual Science 232"
+      "experiences a force perpendicular to its length and the magnetic field"
     ],
     "formulas": [
       {
@@ -11741,7 +11741,7 @@ window.EXPERIMENTS_10 = [
     "results": [
       "From your observations, infer the following: • On passing current through a straight conductor (aluminium rod) kept in a magnetic field, the conductor gets displaced.",
       "• The displacement of the conductor increases as the current increases in the conductor. • The direction of displacement of the conductor rod changes with the change in the direction of current through it.",
-      "• The displacement of aluminium rod is in accordance with Fleming’s left-hand rule. Laboratory Manual Science 234"
+      "• The displacement of aluminium rod is in accordance with Fleming’s left-hand rule."
     ],
     "precautions": [
       "Clean the ends of the connecting wire using a sand paper to remove the insulating layer from them.",
@@ -11800,7 +11800,7 @@ window.EXPERIMENTS_10 = [
       {
         "type": "short",
         "source": "end",
-        "q": "What do you expect if the position of horseshoe magnet and the aluminium rod are interchanged in this experiment. Laboratory Manual Science 236",
+        "q": "What do you expect if the position of horseshoe magnet and the aluminium rod are interchanged in this experiment.",
         "a": "Refer to the Theory, Observations, Conclusion & Deep Exam Guide above — explain clearly using the exact balanced equation/formula and principle from this experiment."
       }
     ]
@@ -11909,14 +11909,14 @@ window.EXPERIMENTS_10 = [
       }
     ],
     "procedure": [
-      "A. Existance of induced current in a coil due to the relative motion between a coil and magnet",
+      "A. Existence of induced current in a coil due to the relative motion between a coil and magnet",
       "Take a coil AB and connect it with a galvanometer 1.",
       "Take a strong bar magnet and move its north pole (or south pole) towards an end (say B) of the coil. Observe the position of needle of galvanometer. Is there any deflection in it? There is a momentary deflection in the galvanometer needle in one direction (say in right direction). What does this indicate? This indicates the presence of a current in the coil AB.",
       "Stop moving the bar magnet. What do you observe now? Does the galvanometer shows any reading? No. The deflection of the galvanometer becomes zero when the motion of the bar magnet stops. What does it mean?",
       "Now withdraw the north pole of the magnet away from the coil and observe the deflection in galvanometer. The galvanometer needle now deflects in the opposite side (that is in left side), depicting that the current is now set up in the direction opposite to the first.",
-      "Move South Pole of the magnet towards the end B of the coil and observe the deflection in the galvanometer needle. .2 : Current is induced in coil-2 when current in coil-1 is changed Laboratory Manual Science 238",
+      "Move South Pole of the magnet towards the end B of the coil and observe the deflection in the galvanometer needle. .2 : Current is induced in coil-2 when current in coil-1 is changed",
       "Place the magnet stationary at a point near to the coil retaining its north pole towards the end B of the coil and observe it. The galvanometer needle deflects towards the right when the coil is moved towards the north pole of the magnet. Similarly, the needle moves towards the left when the coil is moved away. Deflection of galvanometer drops to zero when coil is kept stationary.",
-      "Finally keep the coil and the magnet both stationery and observe the deflection. There is no deflection in the galvanometer. It is thus clear that motion of a magnet with respect to the coil produces an induced potential difference which sets up an induced electric current in the circuit as has been noticed by the deflection of galvanometer in above steps. Record your observations. B. Existance of induced current in a coil due to a change in the current through another coil placed close to it",
+      "Finally keep the coil and the magnet both stationary and observe the deflection. There is no deflection in the galvanometer. It is thus clear that motion of a magnet with respect to the coil produces an induced potential difference which sets up an induced electric current in the circuit as has been noticed by the deflection of galvanometer in above steps. Record your observations. B. Existence of induced current in a coil due to a change in the current through another coil placed close to it",
       "Connect a coil (coil-1, say) of copper wire with a source (a cell or a battery), through a rheostat, an ammeter and a plug key, 2. Use clean connecting wires to make the circuit.",
       "Bring another coil (coil-2) connected with a galvanometer close to the coil-1 circuit.",
       "Plug the key and allow a current to flow through coil-1. What do you observe? Does the galvanometer needle connected with coil-2 deflects. Yes it momentarily deflects. It stops at the zero mark as soon as the current in coil-1 becomes steady. (Adjust the variable connector of the rheostat to allow an appreciable current to flow through the coil-",
